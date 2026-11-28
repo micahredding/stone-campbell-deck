@@ -209,36 +209,36 @@
   {
    "index": 29,
    "n": 30,
-   "title": "The embrace \" Come, Brother Rains, and preach with me the everlasting gospel to the inhabi",
+   "title": "The fourth night: Hebrews 11 \" Here I virtually surrendered - not that I was convinced tha",
    "path": "spine",
    "doc": null
   },
   {
    "index": 30,
    "n": 31,
-   "title": "The fourth night: Hebrews 11 \" Here I virtually surrendered - not that I was convinced tha",
+   "title": "Two ways of reading Raines, before and after Before: a verse as proof. \"The scrap.\" The co",
    "path": "spine",
    "doc": null
   },
   {
    "index": 31,
    "n": 32,
-   "title": "Two ways of reading Raines, before and after Before: a verse as proof. \"The scrap.\" The co",
+   "title": "What Scott said about his Universalism \"Bro. Scott said nothing on this subject, only that",
    "path": "spine",
    "doc": null
   },
   {
    "index": 32,
    "n": 33,
-   "title": "What Scott said about his Universalism \"Bro. Scott said nothing on this subject, only that",
-   "path": "spine",
+   "title": "Side path lay it aside \" He convinced me that I ought to lay my philosophy aside, and prea",
+   "path": "Lay it aside",
    "doc": null
   },
   {
    "index": 33,
    "n": 34,
-   "title": "Side path lay it aside \" He convinced me that I ought to lay my philosophy aside, and prea",
-   "path": "Lay it aside",
+   "title": "The embrace \" Come, Brother Rains, and preach with me the everlasting gospel to the inhabi",
+   "path": "spine",
    "doc": null
   },
   {
@@ -980,7 +980,7 @@
   29,
   30,
   31,
-  32,
+  33,
   34,
   35,
   36,
@@ -1098,9 +1098,9 @@
   },
   {
    "label": "Lay it aside",
-   "fork": 32,
+   "fork": 31,
    "slides": [
-    33
+    32
    ]
   },
   {
@@ -1238,19 +1238,19 @@
   },
   {
    "slide": 29,
-   "text": "Come, Brother Rains, and preach with me the everlasting gospel to the inhabitants of earth."
-  },
-  {
-   "slide": 30,
    "text": "Here I virtually surrendered — not that I was convinced that all men would not be finally saved."
   },
   {
-   "slide": 32,
+   "slide": 31,
    "text": "Bro. Scott said nothing on this subject, only that it was a philosophy, as was Calvinism, Arminianism, etc., and no part of Christianity."
   },
   {
-   "slide": 33,
+   "slide": 32,
    "text": "He convinced me that I ought to lay my philosophy aside, and preach the gospel as the apostles preached, making their discourses a model to be accurately copied by me in all my ministrations."
+  },
+  {
+   "slide": 33,
+   "text": "Come, Brother Rains, and preach with me the everlasting gospel to the inhabitants of earth."
   },
   {
    "slide": 34,
