@@ -309,7 +309,7 @@ A(QK('&ldquo;Often have I seen him, when he had no reason to believe that any ey
      '&ldquo;Not only by word, but by example, he deeply impressed my warm and susceptible heart. He was, emphatically, a godly man.&rdquo;'))
 A(CARD('A Calvinist and a Universalist,<br>' + G('on the road together.'),
   'An old Calvinist and a young Universalist, travelling and preaching for months. They disagreed about the end of all things, and Thomas never set out to argue him out of it. Thomas, in Raines&rsquo;s memory: &ldquo;we have mutually unbosomed ourselves to each other.&rdquo;'))
-A(CARD('What were all these people<br>' + G('doing with the Bible?'), 'Asked now, answered by their own words; it comes back as question 3 at the end of the section.', 'The question'))
+A(CARD('What were all these people<br>' + G('doing with the Bible?'), 'Asked now, answered by their own words; the testimonies that follow answer it. Farmers, diarists, lay preachers: what were they doing?', 'The question'))
 
 # ---------- VII. THE HINGE ----------
 A(QK('&ldquo;They got their Bibles, and went to reading and searching for the truth. <b>No word fell on the floor, or hit the wall&mdash;all was eagerly caught and tried by the book.</b>&rdquo;',
@@ -321,14 +321,14 @@ A(QK('&ldquo;I also discovered that I had never read the Scriptures, to form sen
 A(QK('&ldquo;It was easily perceived <b>the book was to be read like other books</b>&hellip; From that time the Bible was studied as a new book, and oh, what a change it made! It is better remembered and felt than told.&rdquo;',
      'William Hayden, in his own words &middot; ' + BAX + ', pp. 198&ndash;199', 'A new book', 'bax',
      'At a preachers&rsquo; meeting in New Lisbon, on &ldquo;the true principles of interpretation&rdquo;: &ldquo;first, find who speaks, who it is spoken to, what is the subject, what is the object, and what is the context.&rdquo; Then: &ldquo;every diligent student of it could be a self-taught disciple.&rdquo; Campbell&rsquo;s method, in a lay preacher&rsquo;s mouth.'))
-A(ASK(3, 'Farmers, diarists, lay preachers. What were they doing? Hold it: the Association is about to meet.'))
+HIDE(ASK(3, 'Farmers, diarists, lay preachers. What were they doing? Hold it: the Association is about to meet.'))
+A(CARD('The worry<br>' + G('rises.'), 'News of Raines&rsquo;s baptism, and of fifty more, spread through the Reserve. Joy, and a fear.', ''))
 A(QK('&ldquo;He had, therefore, offered to receive it by the hands of both Baptist and Methodist, but <b>neither would baptize him unless he would renounce his faith in Universal Salvation.</b>&rdquo;',
      'Nathaniel Stacy, on Cornelius G. Person, New York, 1817 &middot; in Eddy, <i>Universalism in America</i>, vol. 2, p. 7', 'Elsewhere, a Universalist asks to be immersed', 'eddy2',
      'Person, a Universalist preacher in Greenfield, N.Y., came to believe he should be immersed; he &ldquo;considered all who named the name of Christ as Christians.&rdquo; Refused by both, he asked Stacy, a fellow Universalist, who came the next February: &ldquo;we had a hole cut in the ice, and I baptized him&rdquo; (Eddy II, 8). The contrast with Warren: the Baptists and Methodists asked him to give up the opinion first; the Mahoning Association, itself still a Baptist association in 1828, received Raines with his opinion kept as private property.'))
 A(QK('&ldquo;One grand objection that is very generally made against the doctrine of the Restoration, is, that <b>it tends to licentiousness</b>.&rdquo;',
      'The objector in Winchester&rsquo;s <i>Dialogues</i> (1831 ed.), p. 147', 'Side path &middot; why the orthodox shunned them', 'winc31',
      'The charge everyone knew: no hell, no restraint, no social order (<i>Encyclopedia</i>, &ldquo;Universalism&rdquo;). For a Baptist association to receive a Universalist preacher was unheard of.'))
-A(CARD('The worry<br>' + G('rises.'), 'News of Raines&rsquo;s baptism, and of fifty more, spread through the Reserve. Joy, and a fear.', ''))
 
 # ---------- V. WARREN ----------
 A(QK('&ldquo;It was feared that they were, after all, <b>merely baptized Universalists</b>. If this was all, it was nothing.&rdquo;',
@@ -390,8 +390,8 @@ A(QK('&ldquo;&hellip;so much dissatisfied were some who had come to the meeting 
 A(QK('&ldquo;It gave an example, however, of <b>a freedom of thought of which the religious community had never dreamed</b>&hellip;&rdquo;',
      RICH + ', p. 247', 'Richardson&rsquo;s verdict', 'rich2',
      'The sentence goes on: &ldquo;and presented in a very striking light the liberality of the basis of Christian union advocated by Mr. Campbell.&rdquo; His reasoning just before: Raines believed God &ldquo;would reward the righteous and punish the wicked according to their works&rdquo;; that was the substance of the revelation, and anything beyond it &ldquo;mere opinions or speculations.&rdquo;'))
-A(ASK(4, 'Hold it. Campbell&rsquo;s own reasons come at the end, after Wright.'))
-A(ASK(0, 'Our questions so far. To answer them, a detour, through a Wright.', 'Our questions', upto=4))
+A(ASK(4, 'Our questions so far. Hold this one: Campbell&rsquo;s own reasons come at the end. To answer them, a detour, through a Wright.'))
+HIDE(ASK(0, 'Our questions so far. To answer them, a detour, through a Wright.', 'Our questions', upto=4))
 HIDE(CARD('The accuser at Warren was a<br>' + G('Dr. Wright.'),
   'A small joke on the way. Two centuries later, another Wright is read all over the Churches of Christ, and here, and he reads the Bible the way Scott read it to Raines: as a story, in acts.', 'Another Wright'))
 
@@ -500,10 +500,15 @@ A(CARD('Campbell finds the Bible&rsquo;s authority in its story,<br>' + G('and i
 A(QK('&ldquo;On such a stage, covered with so many actors, one might expect a splendid drama. And such indeed is <b>the momentous drama of human life</b>.&rdquo;',
      AC + ', &ldquo;To the Graduates of Bethany College,&rdquo; July 4, 1846, <i>Popular Lectures and Addresses</i>, pp. 503&ndash;504', 'Campbell: the drama', 'pl',
      'He goes on: &ldquo;Its acts are numerous and eventful. Its scenes are infinitely diversified and interesting&hellip; Its master-spirits are a fallen seraph and a risen Lord.&rdquo; Campbell&rsquo;s play, a century and a half before Wright&rsquo;s.'))
-A(QK('&ldquo;<b>The first act of the great drama closes with the Deluge.</b>&hellip; <b>The second grand act</b> of the great drama of human existence closes with the confusion of language and the dispersion of the founders of all the Asiatic, African, and European nations.&rdquo;',
+A(LIST('Campbell&rsquo;s acts', 'Campbell&rsquo;s drama',
+  ['<b>1.</b> Creation to the Deluge', '<b>2.</b> The Deluge to Babel', '<b>3.</b> The patriarchs: star-light',
+   '<b>4.</b> Moses to the Messiah: moonlight', '<b>5.</b> Christ made Lord: the Christian age, sun-light, and we play our parts.'],
+  'Five clicks, set beside Wright&rsquo;s five. Campbell&rsquo;s own words, from his serial on the ages in the <i>Christian Baptist</i> 6 (1828), running the very months of the Raines story: &ldquo;The first act of the great drama closes with the Deluge&rdquo;; &ldquo;The second grand act&hellip; closes with the confusion of language and the dispersion&rdquo; (pp. 118&ndash;119); after Babel the call of Abraham &ldquo;begins a new chapter.&rdquo; The three ages: &ldquo;The Patriarchal continued from Adam to Moses; the Jewish, from Moses to the Messias; and the Christian, from the Messias till now&rdquo;; &ldquo;the patriarchal age was the star-light of the moral world; the Jewish age was the moonlight; the ministry of the harbinger the twilight; and the Christian age the sun-light&rdquo; (p. 96). The climax: &ldquo;To make Christ Lord for us, as well as of us, was the last act of the sublime drama&rdquo; (<i>Christian System</i>, p. 54). The numbering 3&ndash;5 is ours: Campbell names two acts, three ages and a last act.',
+  size='clamp(36px,7vmin,88px)', gap='1.6vmin'))
+HIDE(QK('&ldquo;<b>The first act of the great drama closes with the Deluge.</b>&hellip; <b>The second grand act</b> of the great drama of human existence closes with the confusion of language and the dispersion of the founders of all the Asiatic, African, and European nations.&rdquo;',
      'Alexander Campbell&rsquo;s <i>Christian Baptist</i> 6 (Dec. 1, 1828), &ldquo;The Patriarchal Age.&mdash;No. V,&rdquo; pp. 118&ndash;119 (unsigned)', 'Campbell: the first acts', 'cb6',
      'From his sixteen-part serial on the ages (1828&ndash;30), running in his paper the very months of the Raines story. Between the two: &ldquo;So begins the second act of the great drama of human existence.&rdquo; After Babel, the call of Abraham &ldquo;begins a new chapter.&rdquo;'))
-A(QK('&ldquo;&hellip;they are scripturally distinguished into three&hellip; <b>The Patriarchal continued from Adam to Moses; the Jewish, from Moses to the Messias; and the Christian, from the Messias till now</b>&hellip;&rdquo;',
+HIDE(QK('&ldquo;&hellip;they are scripturally distinguished into three&hellip; <b>The Patriarchal continued from Adam to Moses; the Jewish, from Moses to the Messias; and the Christian, from the Messias till now</b>&hellip;&rdquo;',
      AC + ', <i>Christian Baptist</i> 6 (Nov. 3, 1828), p. 96', 'Campbell: three ages', 'cb6',
      'The three &ldquo;ages&rdquo; or &ldquo;economies&rdquo;: the family&rsquo;s, the nation&rsquo;s, the church&rsquo;s. &ldquo;Religion is one and the same thing in all ages of the world&hellip; But the developement of the divine character, and of all our relations to God and each other, has been progressive, and not consummated at once&rdquo; (same page).'))
 HIDE(QK('&ldquo;Thus <b>the patriarchal age was the star-light</b> of the moral world; <b>the Jewish age was the moonlight</b>; the ministry of the harbinger <b>the twilight</b>; and <b>the Christian age the sun-light</b> of the moral world.&rdquo;',
@@ -528,7 +533,7 @@ A(QK('&ldquo;So long as union of opinion was regarded as a proper basis of relig
 A(QK('&ldquo;Such is the measure of light and liberty which I now enjoy under Jesus Christ, that <b>I could unite in all christian communion and co-operation with all the baptized believers in all the sects in America</b>, so far as their opinions are considered&hellip;&rdquo;',
      AC + ', <i>Millennial Harbinger</i> 3 (1832), opening address', 'Campbell: union with all', 'mh1832',
      'The sentence goes on: &ldquo;provided only, that they hold the head, Jesus; believing all the facts attested concerning him, and are obedient to his commands.&rdquo; The same month as Lexington: the Stone-Campbell union, January 1832. Wright: &ldquo;We belong to one another.&rdquo;'))
-A(QK('&ldquo;&hellip;<b>It could never be considered a matter of belief, since there was no testimony to render it such.</b>&rdquo;',
+HIDE(QK('&ldquo;&hellip;<b>It could never be considered a matter of belief, since there was no testimony to render it such.</b>&rdquo;',
      RICH + ', p. 245 (summarizing Campbell at Warren)', 'Applied to Raines', 'rich2',
      'Richardson: Raines&rsquo; view &ldquo;could be regarded as nothing but an opinion, since there was not a passage anywhere in the writings of prophets or apostles affirming it.&rdquo; Campbell then proposed that Raines &ldquo;should express his willingness to preach the gospel as the apostles preached it, and to retain his opinions as private property in harmony with the principles of the Reformation.&rdquo;'))
 A(QK('&ldquo;If a person say such is his private opinion, let him have it as his private opinion; but lay no stress upon it; and <b>if it be a wrong private opinion, it will die a natural death much sooner than if you attempt to kill it</b>.&rdquo;',
