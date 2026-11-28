@@ -152,7 +152,21 @@ def W8(anchor):
     hits = [x for x in w8.S if anchor in x]
     assert hits, anchor
     return hits[0]
-for _a in ('Points of contention', 'Stained-glass window, Cane Ridge Meeting House', 'Handshake by', 'The union spreading', 'One movement, spreading', 'From 1850 to 2000'): A(W8(_a))
+def _fold_last_two(x):
+    # Micah, 2026-11-28: the last two clicks only changed the caption. Fold the 1852-57 dots into the 1840-47 click; drop the 1860 caption click.
+    import re as _re
+    st = [m.start() for m in _re.finditer(r'<g class=["\']?frag', x)]
+    assert len(st) == 5, len(st)
+    g4 = x[st[3]:st[4]]
+    dots = _re.sub(r'<text class=cap[^>]*>.*?</text>', '', g4[g4.index('>') + 1:g4.rindex('</g>')])
+    g3 = x[st[2]:st[3]]
+    g3 = _re.sub(r'(<text class=cap[^>]*>)1840&ndash;47: Arkansas, Texas, North Carolina, Oregon(</text>)', r'\g<1>1840&ndash;57: Arkansas, Texas, North Carolina, Oregon, California, Kansas\g<2>', g3)
+    g3 = g3[:g3.rindex('</g>')] + dots + '</g>'
+    end = x.index('</g></svg>', st[4])
+    x = x[:st[2]] + g3 + x[end:]
+    return x.replace('Five clicks.', 'Three clicks (the later steps folded in for Chapter 9).', 1)
+for _a in ('Points of contention', 'Stained-glass window, Cane Ridge Meeting House', 'Handshake by', 'The union spreading', 'One movement, spreading', 'From 1850 to 2000'):
+    A(_fold_last_two(W8(_a)) if _a == 'One movement, spreading' else W8(_a))
 A(PORTRAIT('cane-ridge-window-lexington-handshake.jpg', 'How did they unite<br>' + G('around the Bible?'),
   'Lexington, New Year&rsquo;s Eve, 1831.<br><span style="font-size:.7em;opacity:.75">The handshake: stained glass, Cane Ridge Meeting House</span>',
   'Recap. Stone&rsquo;s Christians and Campbell&rsquo;s Disciples, disagreeing on nearly everything, united on the Bible, not on their readings of it. Smith: &ldquo;While there is but one faith, there may be ten thousand opinions.&rdquo; Stone took his hand. The answer, next slide. Window: photograph from therestorationmovement.com (Chapter 8 images, SOURCES.md); maker and date unknown.', eyebrow='Recap'))
