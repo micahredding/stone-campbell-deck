@@ -399,7 +399,6 @@ A(QK('&ldquo;<b>The point about new creation is that it is the renewal of this w
      W18 + ', p. 19', 'Wright, on new creation', 'w18',
      'Chapter 7&rsquo;s theme: God&rsquo;s future, lived now.'))
 A(CARD('Wright finds the Bible&rsquo;s authority in its story,<br>' + G('and invites us to live in it.'), 'The last of Wright&rsquo;s five: story authority.', 'Wright &middot; 5 of 5'))
-A(w7.NEXT_WEEK[1])   # "Story authority"
 A(QK('&ldquo;Suppose there exists a Shakespeare play <b>whose fifth act had been lost</b>.&rdquo;',
      LAING + ', p. 18', 'Wright&rsquo;s parable', 'hcba',
      'He goes on: the first four acts are so rich that the play ought to be staged; rather than write a fifth act once for all, give the parts to experienced actors &ldquo;who would immerse themselves in the first four acts, and in the language and culture of Shakespeare and his time, and who would then be told to work out a fifth act for themselves.&rdquo; &ldquo;The first four acts, existing as they did, would be the undoubted &lsquo;authority&rsquo; for the task in hand.&rdquo;', size='clamp(44px,9.6vmin,124px)', width='22ch'))
@@ -414,6 +413,7 @@ A(QK('&ldquo;<b>The Old Testament has the authority that an earlier act of the p
 A(QK('&ldquo;The church would then live under the &lsquo;authority&rsquo; of the extant story, being required to offer <b>something between an improvisation and an actual performance of the final act</b>.&rdquo;',
      LAING + ', p. 19', 'Wright: our part', 'hcba',
      'Wright goes on: &ldquo;And that is the task of the whole church. Need I say, not merely of the professional caste within it&rdquo; (p. 27).'))
+A(w7.NEXT_WEEK[1])   # "Story authority"
 A(CARD('Now Campbell,<br>' + G('in the same five.'), 'Two centuries earlier, the same structure. Read each card as an echo of Wright&rsquo;s.', 'And Campbell?'))
 A(CARD('Campbell is a historian.<br>' + G('He reads the Bible as a story.'), 'A historian of facts: what God has done.', 'Campbell &middot; 1 of 5'))
 A(QK('&ldquo;The words and sentences of the Bible are to be translated, interpreted, and understood according to <b>the same code of laws and principles of interpretation by which other ancient writings are translated and understood</b>&hellip;&rdquo;',
