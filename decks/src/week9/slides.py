@@ -260,7 +260,7 @@ A(QK('&ldquo;<b>Germs of truth, and beauties and glories sprang from the bosom o
      RAINES + ', p. 153', 'The second night: the resurrection', 'hay',
      'The same chapter he had quoted for years, read whole. Richardson: under Scott, the chapter &ldquo;soon presented itself to Mr. Raines as a thing of life, and made to him a revelation of such lofty trains of thought and unspeakable glories that his heart was touched&rdquo; (II, p. 221).'))
 ROG = 'W. C. Rogers, <i>Recollections of Men of Faith</i> (1889), pp. 30&ndash;52, from conversations with Raines'
-A(TALK('The resurrection sermon, as Rogers heard it told', [
+HIDE(TALK('The resurrection sermon, as Rogers heard it told', [
     ('Scott', '&ldquo;Brother Rains, is not this so?&rdquo;'),
     ('Raines', '&ldquo;I presume it is so.&rdquo;')],
   'Two clicks. Rogers&rsquo;s telling, from fireside conversations with Raines late in life (<i>Recollections of Men of Faith</i>, 1889): a great meeting, 1 Corinthians 15 all day, Raines sent by his brethren to take notes and seated right before the speaker. An hour in, Scott drove home a passage against Restorationism, then pointed at him. Raines was &ldquo;afraid to say yes, lest Scott might reply, Then why not come over on our side? He was afraid to say no, lest he might be challenged for a discussion.&rdquo; Rogers&rsquo;s scene is bigger than Raines&rsquo;s own (a night meeting at Robbins&rsquo;s house, Hayden p. 152); it may be a later day of the same weeks, or memory folding them together. Say so.'))
