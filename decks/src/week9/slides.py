@@ -323,17 +323,17 @@ A(QK('&ldquo;It was easily perceived <b>the book was to be read like other books
      'At a preachers&rsquo; meeting in New Lisbon, on &ldquo;the true principles of interpretation&rdquo;: &ldquo;first, find who speaks, who it is spoken to, what is the subject, what is the object, and what is the context.&rdquo; Then: &ldquo;every diligent student of it could be a self-taught disciple.&rdquo; Campbell&rsquo;s method, in a lay preacher&rsquo;s mouth.'))
 HIDE(ASK(3, 'Farmers, diarists, lay preachers. What were they doing? Hold it: the Association is about to meet.'))
 A(CARD('The worry<br>' + G('rises.'), 'News of Raines&rsquo;s baptism, and of fifty more, spread through the Reserve. Joy, and a fear.', ''))
-A(QK('&ldquo;He had, therefore, offered to receive it by the hands of both Baptist and Methodist, but <b>neither would baptize him unless he would renounce his faith in Universal Salvation.</b>&rdquo;',
-     'Nathaniel Stacy, on Cornelius G. Person, New York, 1817 &middot; in Eddy, <i>Universalism in America</i>, vol. 2, p. 7', 'Elsewhere, a Universalist asks to be immersed', 'eddy2',
-     'Person, a Universalist preacher in Greenfield, N.Y., came to believe he should be immersed; he &ldquo;considered all who named the name of Christ as Christians.&rdquo; Refused by both, he asked Stacy, a fellow Universalist, who came the next February: &ldquo;we had a hole cut in the ice, and I baptized him&rdquo; (Eddy II, 8). The contrast with Warren: the Baptists and Methodists asked him to give up the opinion first; the Mahoning Association, itself still a Baptist association in 1828, received Raines with his opinion kept as private property.'))
-A(QK('&ldquo;One grand objection that is very generally made against the doctrine of the Restoration, is, that <b>it tends to licentiousness</b>.&rdquo;',
-     'The objector in Winchester&rsquo;s <i>Dialogues</i> (1831 ed.), p. 147', 'Side path &middot; why the orthodox shunned them', 'winc31',
-     'The charge everyone knew: no hell, no restraint, no social order (<i>Encyclopedia</i>, &ldquo;Universalism&rdquo;). For a Baptist association to receive a Universalist preacher was unheard of.'))
 
 # ---------- V. WARREN ----------
 A(QK('&ldquo;It was feared that they were, after all, <b>merely baptized Universalists</b>. If this was all, it was nothing.&rdquo;',
      HAY + ', p. 158', 'The worry', 'hay',
      'Hayden goes on: &ldquo;Baptized Universalism is Universalism still; not the gospel.&rdquo; There were &ldquo;out-of-door discussions touching the prudence of such a loose proceeding&rdquo; (p. 163). Richardson: some &ldquo;doubted whether under such circumstances Mr. Raines could be received&rdquo; (II, p. 244).'))
+A(QK('&ldquo;He had, therefore, offered to receive it by the hands of both Baptist and Methodist, but <b>neither would baptize him unless he would renounce his faith in Universal Salvation.</b>&rdquo;',
+     'Nathaniel Stacy, on Cornelius G. Person, New York, 1817 &middot; in Eddy, <i>Universalism in America</i>, vol. 2, p. 7', 'Side path &middot; elsewhere, a Universalist asks to be immersed', 'eddy2',
+     'Person, a Universalist preacher in Greenfield, N.Y., came to believe he should be immersed; he &ldquo;considered all who named the name of Christ as Christians.&rdquo; Refused by both, he asked Stacy, a fellow Universalist, who came the next February: &ldquo;we had a hole cut in the ice, and I baptized him&rdquo; (Eddy II, 8). The contrast with Warren: the Baptists and Methodists asked him to give up the opinion first; the Mahoning Association, itself still a Baptist association in 1828, received Raines with his opinion kept as private property.'))
+A(QK('&ldquo;One grand objection that is very generally made against the doctrine of the Restoration, is, that <b>it tends to licentiousness</b>.&rdquo;',
+     'The objector in Winchester&rsquo;s <i>Dialogues</i> (1831 ed.), p. 147', 'Side path &middot; why the orthodox shunned them', 'winc31',
+     'The charge everyone knew: no hell, no restraint, no social order (<i>Encyclopedia</i>, &ldquo;Universalism&rdquo;). For a Baptist association to receive a Universalist preacher was unheard of.'))
 A(TALK('In the street at Warren', [
     ('Dr. Wright', '&ldquo;I understand that you sometimes tell people that you still believe that all men will finally become holy and happy.&rdquo;'),
     ('Raines', '&ldquo;I do, sir.&rdquo;'),

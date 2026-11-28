@@ -335,22 +335,22 @@
   {
    "index": 47,
    "n": 48,
-   "title": "Elsewhere, a Universalist asks to be immersed \"He had, therefore, offered to receive it by",
+   "title": "The worry \"It was feared that they were, after all, merely baptized Universalists . If thi",
    "path": "spine",
    "doc": null
   },
   {
    "index": 48,
    "n": 49,
-   "title": "Side path why the orthodox shunned them \"One grand objection that is very generally made a",
-   "path": "Why the orthodox shunned them",
+   "title": "Side path elsewhere, a Universalist asks to be immersed \"He had, therefore, offered to rec",
+   "path": "Elsewhere",
    "doc": null
   },
   {
    "index": 49,
    "n": 50,
-   "title": "The worry \"It was feared that they were, after all, merely baptized Universalists . If thi",
-   "path": "spine",
+   "title": "Side path why the orthodox shunned them \"One grand objection that is very generally made a",
+   "path": "Why the orthodox shunned them",
    "doc": null
   },
   {
@@ -960,7 +960,6 @@
   45,
   46,
   47,
-  49,
   50,
   51,
   52,
@@ -1064,10 +1063,17 @@
    ]
   },
   {
-   "label": "Why the orthodox shunned them",
+   "label": "Elsewhere",
    "fork": 47,
    "slides": [
     48
+   ]
+  },
+  {
+   "label": "Why the orthodox shunned them",
+   "fork": 47,
+   "slides": [
+    49
    ]
   },
   {
@@ -1101,27 +1107,27 @@
   },
   {
    "label": "The trial",
-   "at": 45
+   "at": 44
   },
   {
    "label": "Alexander&rsquo;s proposal",
-   "at": 55
+   "at": 54
   },
   {
    "label": "N. T. Wright",
-   "at": 62
+   "at": 61
   },
   {
    "label": "Wright and Campbell",
-   "at": 64
+   "at": 63
   },
   {
    "label": "The rest of the story",
-   "at": 115
+   "at": 114
   },
   {
    "label": "Close",
-   "at": 119
+   "at": 118
   }
  ],
  "docs": [],
@@ -1250,15 +1256,15 @@
   },
   {
    "slide": 47,
-   "text": "He had, therefore, offered to receive it by the hands of both Baptist and Methodist, but neither would baptize him unless he would renounce his faith in Universal Salvation."
+   "text": "It was feared that they were, after all, merely baptized Universalists. If this was all, it was nothing."
   },
   {
    "slide": 48,
-   "text": "One grand objection that is very generally made against the doctrine of the Restoration, is, that it tends to licentiousness."
+   "text": "He had, therefore, offered to receive it by the hands of both Baptist and Methodist, but neither would baptize him unless he would renounce his faith in Universal Salvation."
   },
   {
    "slide": 49,
-   "text": "It was feared that they were, after all, merely baptized Universalists. If this was all, it was nothing."
+   "text": "One grand objection that is very generally made against the doctrine of the Restoration, is, that it tends to licentiousness."
   },
   {
    "slide": 50,

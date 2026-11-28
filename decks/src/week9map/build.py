@@ -13,6 +13,7 @@ SIDE = [
     ('This time', 'Side path &middot; this time', 'Side path &middot; this time'),
     ('The photograph', 'Side path &middot; the photograph', 'Side path &middot; the photograph'),
     ('Lay it aside', 'Side path &middot; lay it aside', 'Side path &middot; lay it aside'),
+    ('Elsewhere', 'Side path &middot; elsewhere, a Universalist asks to be immersed', 'Side path &middot; elsewhere, a Universalist asks to be immersed'),
     ('Why the orthodox shunned them', 'Side path &middot; why the orthodox shunned them', 'Side path &middot; why the orthodox shunned them'),
     ('The Friday sermon', 'Side path &middot; the Friday sermon', 'Side path &middot; the Friday sermon'),
 ]
