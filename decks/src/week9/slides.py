@@ -381,11 +381,25 @@ HIDE(CARD('The accuser at Warren was a<br>' + G('Dr. Wright.'),
 A(C('N. T. Wright', 'Bishop of Durham (2003&ndash;2010); New Testament scholar at St Andrews and Oxford. Read across the Churches of Christ, and here at Otter Creek. Held over from Chapter 7: how Wright reads Scripture.', 'Two centuries later'))
 A(CARD('Why is Wright<br>' + G('popular among us?'), 'Asked now; it comes back as question 5 after Wright and Campbell have both been laid out. How many know Wright? How many would say they have been shaped by him? [Micah: Otter Creek examples.]', 'The question'))
 
-# Wright's four positions (Micah, 2026-11-28), then Campbell's in the same structure
-A(CARD('Wright is a historian.<br>' + G('He reads the Bible as a story.'), 'The first of Wright&rsquo;s four. Then Campbell, in the same four.', 'Wright &middot; 1 of 4'))
+# Wright's five positions (Micah, 2026-11-28; the fifth, story authority, added the same day), then Campbell's in the same structure
+A(CARD('Wright is a historian.<br>' + G('He reads the Bible as a story.'), 'The first of Wright&rsquo;s five. Then Campbell, in the same five.', 'Wright &middot; 1 of 5'))
 A(QK('&ldquo;The historian has to plunge into the real world&hellip; in order to find out <b>what it is in fact that God has sovereignly done</b>&hellip;&rdquo;',
      W18 + ', p. 22', 'Wright, the historian', 'w18',
      'From &ldquo;The Meanings of History&rdquo; (2018). Then: &ldquo;We do not know this in advance. The first disciples didn&rsquo;t know it in advance.&rdquo;'))
+A(CARD('Wright pushes back on the creeds:<br>' + G('they divorce us from the text.'), 'Not that they are false. They are incomplete as narrative.', 'Wright &middot; 2 of 5'))
+A(QK('&ldquo;&hellip;some of Christianity&rsquo;s Great Traditions have <b>slipped their moorings and floated off into the blue sky of speculation</b>&hellip;&rdquo;',
+     W18 + ', p. 20', 'Wright, on the creeds', 'w18',
+     'His example is Chalcedon, through Henry Chadwick: &ldquo;Abstract terms do not do justice to the vivid figure of the four Gospels.&rdquo; And: the Bible is not &ldquo;creeds&mdash;lists of things to be believed&rdquo; (Laing Lecture, p. 9).'))
+A(CARD('Wright pushes back on atonement theories<br>' + G('that leave the story behind.'), 'The story first; the theories grow out of it.', 'Wright &middot; 3 of 5'))
+A(QK('&ldquo;<b>Theories of atonement do not need to be superimposed on an abstract narrative about Jesus</b>, as has so often been attempted. They grow out of the real-life Jesus stories we already have.&rdquo;',
+     NTW + ', <i>The Day the Revolution Began</i> (2016), p. 193', 'Wright, on the atonement', 'none',
+     'Checked in Micah&rsquo;s ebook (2026-11-04), not yet against a text in the database: recheck before class. Also p. 223: the meaning of Jesus&rsquo;s death &ldquo;is not a theological theme to be abstracted from this narrative or superimposed upon it.&rdquo;'))
+A(CARD('Wright points us to<br>' + G('the renewal of all things.'), 'God&rsquo;s future for this world.', 'Wright &middot; 4 of 5'))
+A(QK('&ldquo;<b>The point about new creation is that it is the renewal of this world</b>, not the substitution of another one.&rdquo;',
+     W18 + ', p. 19', 'Wright, on new creation', 'w18',
+     'Chapter 7&rsquo;s theme: God&rsquo;s future, lived now.'))
+A(CARD('Wright finds the Bible&rsquo;s authority in its story,<br>' + G('and invites us to live in it.'), 'The last of Wright&rsquo;s five: story authority.', 'Wright &middot; 5 of 5'))
+A(w7.NEXT_WEEK[1])   # "Story authority"
 A(QK('&ldquo;Suppose there exists a Shakespeare play <b>whose fifth act had been lost</b>.&rdquo;',
      LAING + ', p. 18', 'Wright&rsquo;s parable', 'hcba',
      'He goes on: the first four acts are so rich that the play ought to be staged; rather than write a fifth act once for all, give the parts to experienced actors &ldquo;who would immerse themselves in the first four acts, and in the language and culture of Shakespeare and his time, and who would then be told to work out a fifth act for themselves.&rdquo; &ldquo;The first four acts, existing as they did, would be the undoubted &lsquo;authority&rsquo; for the task in hand.&rdquo;', size='clamp(44px,9.6vmin,124px)', width='22ch'))
@@ -397,23 +411,11 @@ A(LIST('The five acts', 'Wright&rsquo;s play',
 A(QK('&ldquo;<b>The Old Testament has the authority that an earlier act of the play would have, no more, no less.</b>&rdquo;',
      LAING + ', p. 19', 'Wright: earlier acts', 'hcba',
      'Earlier acts are not to be &ldquo;picked up and hurled forward&rdquo; into the last act. Hold this for Raines&rsquo;s &ldquo;chaos&rdquo; of the covenants.'))
-A(CARD('Wright pushes back on the creeds:<br>' + G('they divorce us from the text.'), 'Not that they are false. They are incomplete as narrative.', 'Wright &middot; 2 of 4'))
-A(QK('&ldquo;&hellip;some of Christianity&rsquo;s Great Traditions have <b>slipped their moorings and floated off into the blue sky of speculation</b>&hellip;&rdquo;',
-     W18 + ', p. 20', 'Wright, on the creeds', 'w18',
-     'His example is Chalcedon, through Henry Chadwick: &ldquo;Abstract terms do not do justice to the vivid figure of the four Gospels.&rdquo; And: the Bible is not &ldquo;creeds&mdash;lists of things to be believed&rdquo; (Laing Lecture, p. 9).'))
-A(CARD('Wright pushes back on atonement theories<br>' + G('that leave the story behind.'), 'The story first; the theories grow out of it.', 'Wright &middot; 3 of 4'))
-A(QK('&ldquo;<b>Theories of atonement do not need to be superimposed on an abstract narrative about Jesus</b>, as has so often been attempted. They grow out of the real-life Jesus stories we already have.&rdquo;',
-     NTW + ', <i>The Day the Revolution Began</i> (2016), p. 193', 'Wright, on the atonement', 'none',
-     'Checked in Micah&rsquo;s ebook (2026-11-04), not yet against a text in the database: recheck before class. Also p. 223: the meaning of Jesus&rsquo;s death &ldquo;is not a theological theme to be abstracted from this narrative or superimposed upon it.&rdquo;'))
-A(CARD('Wright points us to the renewal of all things,<br>' + G('and invites us to live in that story.'), 'The last of Wright&rsquo;s four.', 'Wright &middot; 4 of 4'))
-A(QK('&ldquo;<b>The point about new creation is that it is the renewal of this world</b>, not the substitution of another one.&rdquo;',
-     W18 + ', p. 19', 'Wright, on new creation', 'w18',
-     'Chapter 7&rsquo;s theme: God&rsquo;s future, lived now.'))
 A(QK('&ldquo;The church would then live under the &lsquo;authority&rsquo; of the extant story, being required to offer <b>something between an improvisation and an actual performance of the final act</b>.&rdquo;',
      LAING + ', p. 19', 'Wright: our part', 'hcba',
      'Wright goes on: &ldquo;And that is the task of the whole church. Need I say, not merely of the professional caste within it&rdquo; (p. 27).'))
-A(CARD('Now Campbell,<br>' + G('in the same four.'), 'Two centuries earlier, the same structure. Read each card as an echo of Wright&rsquo;s.', 'And Campbell?'))
-A(CARD('Campbell is a historian.<br>' + G('He reads the Bible as a story.'), 'A historian of facts: what God has done.', 'Campbell &middot; 1 of 4'))
+A(CARD('Now Campbell,<br>' + G('in the same five.'), 'Two centuries earlier, the same structure. Read each card as an echo of Wright&rsquo;s.', 'And Campbell?'))
+A(CARD('Campbell is a historian.<br>' + G('He reads the Bible as a story.'), 'A historian of facts: what God has done.', 'Campbell &middot; 1 of 5'))
 A(QK('&ldquo;The words and sentences of the Bible are to be translated, interpreted, and understood according to <b>the same code of laws and principles of interpretation by which other ancient writings are translated and understood</b>&hellip;&rdquo;',
      AC + ', <i>The Christian System</i> (1839), &ldquo;Rules of Interpretation,&rdquo; p. 16', 'Like any other book', 'cs',
      'He goes on: &ldquo;for when God spoke to man in his own language, he spoke as one person converses with another.&rdquo; Rule 1: &ldquo;consider first the historical circumstances of the book&rdquo;: the order, title, author, date, place and occasion. Rule 2: &ldquo;observe who it is that speaks, and under what dispensation he officiates.&rdquo;'))
@@ -426,33 +428,37 @@ A(QK('&ldquo;The Bible is a book of facts, not of opinions, theories, abstract g
 A(QK('&ldquo;<b>Fact means something done.</b>&hellip; That God exists, is a truth, but not a fact; <b>that he created the heavens and the earth, is a fact and a truth</b>.&rdquo;',
      AC + ', <i>The Christian System</i> (1839), p. 115', 'Campbell: a fact', 'cs',
      'Wright&rsquo;s history and Campbell&rsquo;s fact are the same thing: what God did. Campbell goes on: &ldquo;The work of redemption is a system of works, or deeds, on the part of Heaven&hellip; the most splendid series of moral facts which man or angel ever saw&rdquo; (p. 116). Raines: Scott preached Hebrews 11, faith as a story of deeds, and &ldquo;here I virtually surrendered.&rdquo;'))
-A(QK('&ldquo;<b>The first act of the great drama closes with the Deluge.</b>&rdquo;',
-     'Alexander Campbell&rsquo;s <i>Christian Baptist</i> 6 (Dec. 1, 1828), &ldquo;The Patriarchal Age.&mdash;No. V,&rdquo; p. 118 (unsigned)', 'Campbell, too, reads in acts', 'cb6',
-     'Raines&rsquo;s third night: &ldquo;I certainly did not know the difference between the old covenant and the new&hellip; I made of them a chaos.&rdquo; Scott put the acts in order. Campbell&rsquo;s serial on the ages ran in his paper the very months of the Raines story; Babel closes the second act, Abraham begins &ldquo;a new chapter.&rdquo; Rule 2: &ldquo;Is he a Patriarch, a Jew, or a Christian?&rdquo;'))
-A(CARD('Campbell pushes back on the creeds:<br>' + G('they divorce us from the text.'), 'Not that they are false: &ldquo;may be metaphysically true.&rdquo;', 'Campbell &middot; 2 of 4'))
+A(CARD('Campbell pushes back on the creeds:<br>' + G('they divorce us from the text.'), 'Not that they are false: &ldquo;may be metaphysically true.&rdquo;', 'Campbell &middot; 2 of 5'))
 A(QK('&ldquo;I can say&hellip; that I believe every word of it. Because <b>it is not, like all modern creeds, a synopsis of opinions, but a brief narrative of facts</b>, and of all the great gospel facts.&rdquo;',
      AC + ', on the Apostles&rsquo; Creed &middot; ' + '<i>Millennial Harbinger</i> (1832), &ldquo;Reply to Barnabas,&rdquo; pp. 602&ndash;603', 'Campbell: the creed he could sign', 'mh1832',
      'He prints the Apostles&rsquo; Creed in full first (from the Hartford prayer book of 1826). The creed he could sign is the one that tells the story. His objection to the others: not that they are false, but that they are opinions in the place of the narrative. Wright: the creeds read rightly are &ldquo;portable stories.&rdquo;'))
 A(QK('&ldquo;Some of those dogmas <b>may be metaphysically true, but they are distilled truths.</b> They have come from the Calvinistic or Arminian distillery.&rdquo;',
      AC + ', <i>Christian Baptist</i> 2 (March 7, 1825), p. 151', 'Campbell, on the creeds', 'cb2',
      'Neither says the creeds are false: Campbell, &ldquo;may be metaphysically true&rdquo;; Wright&rsquo;s example is Chalcedon, whose abstract terms &ldquo;do not do justice to the vivid figure of the four Gospels&rdquo; (Chadwick, quoted p. 20). Wright also: the Bible is not &ldquo;creeds&mdash;lists of things to be believed&rdquo; (Laing Lecture, p. 9). Raines: Scott said his Universalism &ldquo;was a philosophy, as was Calvinism, Arminianism, etc., and no part of Christianity.&rdquo;'))
-A(CARD('Campbell pushes back on atonement theories<br>' + G('that leave the story behind.'), 'On his own first great sermon, thirty years on.', 'Campbell &middot; 3 of 4'))
+A(CARD('Campbell pushes back on atonement theories<br>' + G('that leave the story behind.'), 'The history first; then what the cross is not: a payment.', 'Campbell &middot; 3 of 5'))
 A(QK('&ldquo;<b>The history of sacrifice is the history of atonement</b>, reconciliation, redemption, and remission of sins.&rdquo;',
      AC + ', <i>The Christian System</i> (1839), &ldquo;Sacrifice for Sin,&rdquo; p. 37', 'Campbell: the atonement as a history', 'cs',
      'The opening sentence of his chapter on the atonement: he starts not with a theory but with a history, the sacrifices from Abel to the cross. Wright: theories of atonement &ldquo;grow out of the real-life Jesus stories we already have.&rdquo;'))
 A(QK('&ldquo;&lsquo;The redemption, then, which is in Christ Jesus,&rsquo; is <b>a moral, and not a commercial consideration</b>.&rdquo;',
      AC + ', <i>The Christian System</i> (1839), p. 40', 'Campbell: not a transaction', 'cs',
-     'He goes on: &ldquo;If sin were only a debt, and not a crime, it might be forgiven without atonement. Nay, if sin were a debt, and sacrifice a payment of that debt, then could there be no forgiveness at all with God!&rdquo; And on the controversies over the &ldquo;extent&rdquo; of the atonement: confusing its aspects &ldquo;has, in our opinion, been the fruitful source of interminable controversies&rdquo; (p. 41).'))
-A(QK('&ldquo;It was rather a youthful performance&hellip; <b>Its views of the atonement are rather commercial than evangelical.</b>&rdquo;',
+     'He goes on: &ldquo;If sin were only a debt, and not a crime, it might be forgiven without atonement. Nay, if sin were a debt, and sacrifice a payment of that debt, then could there be no forgiveness at all with God!&rdquo; And on the controversies over the &ldquo;extent&rdquo; of the atonement: confusing its aspects &ldquo;has, in our opinion, been the fruitful source of interminable controversies&rdquo; (p. 41). What he means by commercial: sin as a debt and the cross as its payment. If a third person pays a debt, the creditor must release the debtor as a matter of justice, and nothing is left to forgive. Campbell: sin is a crime against God&rsquo;s moral government, not a debt; Christ&rsquo;s sacrifice is an expiation that makes it just for God to forgive, and pardon stays grace: &ldquo;There is room, then, for both justice and mercy&rdquo; (p. 41).'))
+HIDE(QK('&ldquo;It was rather a youthful performance&hellip; <b>Its views of the atonement are rather commercial than evangelical.</b>&rdquo;',
      AC + ', <i>Millennial Harbinger</i> (1846), on his <i>Sermon on the Law</i> (1816), p. 493', 'Campbell, on his own sermon', 'mh1846',
      'Wright&rsquo;s line: checked in Micah&rsquo;s ebook (2026-11-04), not yet against a text in the database; recheck before class. Campbell reprinted the 1816 sermon thirty years on, unchanged, and flagged its atonement as a transaction (commercial) rather than the gospel (evangelical). That sermon got him tried for heresy by the Redstone Baptists: the young Campbell had his own Warren.'))
-A(CARD('Campbell points us to the renewal of all things,<br>' + G('and invites us to live in that story.'), 'The <i>Millennial Harbinger</i>, and facts that change us.', 'Campbell &middot; 4 of 4'))
+A(CARD('Campbell points us to<br>' + G('the renewal of all things.'), 'The <i>Millennial Harbinger</i>, and facts that change us.', 'Campbell &middot; 4 of 5'))
 A(QK('&ldquo;The Bible begins with the generations of the heavens and the earth; but the christian revelation ends with <b>the regenerations, or new creation of the heavens and the earth</b>&hellip; <b>God recreates, regenerates, but annihilates nothing</b>; and, therefore, the present earth is not to be annihilated.&rdquo;',
      AC + ', <i>The Christian System</i> (1839), p. 311', 'Campbell: God annihilates nothing', 'cs',
      'Set it beside Wright: &ldquo;The point about new creation is that it is the renewal of this world, not the substitution of another one.&rdquo; Campbell, two centuries earlier, nearly word for word. The same passage appears in the <i>Millennial Harbinger</i> (1833). The story ends where it began, with this earth, made new.'))
 A(QK('&ldquo;It shall have for its object the developement, and introduction of that political and religious order of society called <b>THE MILLENNIUM</b>&hellip;&rdquo;',
      AC + ', <i>Millennial Harbinger</i> 1 (1830), prospectus', 'Campbell, on the millennium', 'mh1830',
      'The Harbinger began in January 1830, the year of Raines&rsquo;s letter. The prospectus goes on: &ldquo;which will be the consummation of that ultimate amelioration of society proposed in the Christian Scriptures.&rdquo; Chapter 7&rsquo;s theme: God&rsquo;s future, lived now.'))
+A(CARD('Campbell finds the Bible&rsquo;s authority in its story,<br>' + G('and invites us to live in it.'), 'The last of Campbell&rsquo;s five: each act has its own authority, and the facts themselves change us.', 'Campbell &middot; 5 of 5'))
+A(QK('&ldquo;In examining the contents of any book, as respects precepts, promises, exhortations, &amp;c, <b>observe who it is that speaks, and under what dispensation he officiates. Is he a Patriarch, a Jew, or a Christian?</b>&rdquo;',
+     AC + ', <i>The Christian System</i> (1839), &ldquo;Rules of Interpretation,&rdquo; Rule 2, p. 16', 'Campbell: whose act?', 'cs',
+     'Wright: the Old Testament has &ldquo;the authority that an earlier act of the play would have, no more, no less.&rdquo; Campbell&rsquo;s Rule 2 asks the same question of every command: in which act was it given, and to whom? Rule 2 goes on: &ldquo;Consider also the persons addressed.&rdquo; Raines had made &ldquo;a chaos&rdquo; of the two covenants; Scott put the acts in order.'))
+A(QK('&ldquo;<b>The first act of the great drama closes with the Deluge.</b>&rdquo;',
+     'Alexander Campbell&rsquo;s <i>Christian Baptist</i> 6 (Dec. 1, 1828), &ldquo;The Patriarchal Age.&mdash;No. V,&rdquo; p. 118 (unsigned)', 'Campbell, too, reads in acts', 'cb6',
+     'Raines&rsquo;s third night: &ldquo;I certainly did not know the difference between the old covenant and the new&hellip; I made of them a chaos.&rdquo; Scott put the acts in order. Campbell&rsquo;s serial on the ages ran in his paper the very months of the Raines story; Babel closes the second act, Abraham begins &ldquo;a new chapter.&rdquo; Rule 2: &ldquo;Is he a Patriarch, a Jew, or a Christian?&rdquo;'))
 A(QK('&ldquo;<b>The fact, or the thing said to be done, produces the change</b> in the frame of mind.&rdquo;',
      AC + ', <i>The Christian System</i> (1839), p. 122', 'Campbell: the story does the work', 'cs',
      'Wright goes on: &ldquo;And that is the task of the whole church. Need I say, not merely of the professional caste within it&rdquo; (p. 27). Campbell&rsquo;s chain: &ldquo;fact, testimony, faith, and feeling&rdquo; (p. 122), then action; the facts are &ldquo;a moral seal or archetype&rdquo; that draws God&rsquo;s image on the soul (p. 116). Raines, 1830: &ldquo;The facts of the New Testament will conquer the world. They have conquered me.&rdquo;'))
