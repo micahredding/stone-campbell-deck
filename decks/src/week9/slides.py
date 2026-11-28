@@ -347,7 +347,7 @@ HIDE(QK('&ldquo;I think&hellip; that Bro. Raines has been very badly treated, an
      'Scott: he &ldquo;concurred with the preceding speakers, and would not have said any thing on the occasion but to give me time for reflection.&rdquo; Scott buying him a minute to cool down.'))
 
 # ---------- VI. ALEXANDER'S PROPOSAL (his reasoning moved to the close, 2026-11-28) ----------
-A(PORTRAIT('acyoung-oval.jpg', 'Alexander Campbell', 'Forty years old. His proposal.',
+A(PORTRAIT('ac-middle-engraving.jpg', 'Alexander Campbell', 'Forty years old. His proposal.',
   'Then Alexander rose, and &ldquo;substantially repeated what he had said in his introductory discourse, on the difference between faith and opinion&rdquo; (Raines, Hayden p. 168). What was that discourse?', 'Saturday afternoon'))
 A(QK('&ldquo;Him that is weak in the faith receive ye, <b>but without regard to differences of opinion</b>.&rdquo;',
      'Romans 14:1, in Campbell&rsquo;s translation &middot; Alexander Campbell&rsquo;s text at Warren, Friday', 'The day before: his opening sermon', 'hay',
