@@ -272,56 +272,56 @@
   {
    "index": 38,
    "n": 39,
-   "title": "On the road, summer 1828 Thomas Campbell Sixty-five, a Calvinist all his life.",
-   "path": "spine",
+   "title": "Side path how people responded How people responded",
+   "path": "How people responded",
    "doc": null
   },
   {
    "index": 39,
    "n": 40,
-   "title": "Raines, on Thomas Campbell \"He interested himself in my favor, and had me travel and preac",
-   "path": "spine",
+   "title": "Tried by the book \"They got their Bibles, and went to reading and searching for the truth.",
+   "path": "How people responded",
    "doc": null
   },
   {
    "index": 40,
    "n": 41,
-   "title": "What Raines saw \"Often have I seen him, when he had no reason to believe that any eye saw ",
-   "path": "spine",
+   "title": "Opinions, rather than faith \"I also discovered that I had never read the Scriptures, to fo",
+   "path": "How people responded",
    "doc": null
   },
   {
    "index": 41,
    "n": 42,
-   "title": "A Calvinist and a Universalist, on the road together.",
-   "path": "spine",
+   "title": "A new book \"It was easily perceived the book was to be read like other books ... From that",
+   "path": "How people responded",
    "doc": null
   },
   {
    "index": 42,
    "n": 43,
-   "title": "How people responded",
+   "title": "On the road, summer 1828 Thomas Campbell Sixty-five, a Calvinist all his life.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 43,
    "n": 44,
-   "title": "Tried by the book \"They got their Bibles, and went to reading and searching for the truth.",
+   "title": "Raines, on Thomas Campbell \"He interested himself in my favor, and had me travel and preac",
    "path": "spine",
    "doc": null
   },
   {
    "index": 44,
    "n": 45,
-   "title": "Opinions, rather than faith \"I also discovered that I had never read the Scriptures, to fo",
+   "title": "What Raines saw \"Often have I seen him, when he had no reason to believe that any eye saw ",
    "path": "spine",
    "doc": null
   },
   {
    "index": 45,
    "n": 46,
-   "title": "A new book \"It was easily perceived the book was to be read like other books ... From that",
+   "title": "A Calvinist and a Universalist, on the road together.",
    "path": "spine",
    "doc": null
   },
@@ -950,10 +950,6 @@
   35,
   36,
   37,
-  38,
-  39,
-  40,
-  41,
   42,
   43,
   44,
@@ -1063,6 +1059,16 @@
    ]
   },
   {
+   "label": "How people responded",
+   "fork": 37,
+   "slides": [
+    38,
+    39,
+    40,
+    41
+   ]
+  },
+  {
    "label": "Elsewhere",
    "fork": 47,
    "slides": [
@@ -1102,32 +1108,28 @@
    "at": 35
   },
   {
-   "label": "How people heard it",
-   "at": 39
-  },
-  {
    "label": "The trial",
-   "at": 44
+   "at": 40
   },
   {
    "label": "Alexander&rsquo;s proposal",
-   "at": 54
+   "at": 50
   },
   {
    "label": "N. T. Wright",
-   "at": 61
+   "at": 57
   },
   {
    "label": "Wright and Campbell",
-   "at": 63
+   "at": 59
   },
   {
    "label": "The rest of the story",
-   "at": 114
+   "at": 110
   },
   {
    "label": "Close",
-   "at": 118
+   "at": 114
   }
  ],
  "docs": [],
@@ -1224,35 +1226,35 @@
   },
   {
    "slide": 39,
-   "text": "He interested himself in my favor, and had me travel and preach with him several months"
-  },
-  {
-   "slide": 39,
-   "text": "By day and by night, publicly and from house to house, he was my teacher."
-  },
-  {
-   "slide": 40,
-   "text": "Often have I seen him, when he had no reason to believe that any eye saw him"
-  },
-  {
-   "slide": 40,
-   "text": "prostrate on his face, pouring out his soul in prayer to God."
-  },
-  {
-   "slide": 43,
    "text": "They got their Bibles, and went to reading and searching for the truth. No word fell on the floor, or hit the wall—all was eagerly caught and tried by the book."
   },
   {
-   "slide": 44,
+   "slide": 40,
    "text": "I also discovered that I had never read the Scriptures, to form sentiments for myself. My religion consisted in opinions, rather than faith. I had been acting upon the credit system, and I was determined to abandon it at once."
   },
   {
-   "slide": 45,
+   "slide": 41,
    "text": "It was easily perceived the book was to be read like other books"
   },
   {
-   "slide": 45,
+   "slide": 41,
    "text": "From that time the Bible was studied as a new book, and oh, what a change it made! It is better remembered and felt than told."
+  },
+  {
+   "slide": 43,
+   "text": "He interested himself in my favor, and had me travel and preach with him several months"
+  },
+  {
+   "slide": 43,
+   "text": "By day and by night, publicly and from house to house, he was my teacher."
+  },
+  {
+   "slide": 44,
+   "text": "Often have I seen him, when he had no reason to believe that any eye saw him"
+  },
+  {
+   "slide": 44,
+   "text": "prostrate on his face, pouring out his soul in prayer to God."
   },
   {
    "slide": 47,

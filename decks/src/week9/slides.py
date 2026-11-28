@@ -298,6 +298,18 @@ A(WITHBG(QK('&ldquo;&hellip;<b>taking hold of each other&rsquo;s hands, we walke
      'Williams, the minister ordained by the Universalian Association in 1821, had just preached against baptism at Shalersville and could not sleep. Then: &ldquo;a child came and informed me that Bro. Raines was at the house&hellip; Bro. Raines said he had been hearing Walter Scott; that he had got into trouble, and wanted me to help him out&rdquo; (p. 156). Sandy Lake: &ldquo;a beautiful pond in the corners of Brimfield and Rootstown.&rdquo; It cost Williams his salary: &ldquo;Thus I turned my back on the four hundred a year.&rdquo; Raines: &ldquo;within five weeks I immersed fifty persons, three of them, counting Bro. Williams, talented [Universalist] preachers&rdquo; (p. 154).'), 'bg-baptism.jpg', .26))
 
 A(ASK(2, 'The end of the Windham story. Hold the question: question 1 was last week&rsquo;s, still open.'))
+A(CARD('How people<br>' + G('responded'), 'Asked now, answered by their own words: farmers, diarists, lay preachers. What were all these people doing with the Bible? (Question 3; it returns on the ladder at the end of the trial.)', 'Side path &middot; how people responded'))
+
+# ---------- VII. THE HINGE ----------
+A(QK('&ldquo;They got their Bibles, and went to reading and searching for the truth. <b>No word fell on the floor, or hit the wall&mdash;all was eagerly caught and tried by the book.</b>&rdquo;',
+     'J. G. Mitchell, on Scott at Warren, 1828 &middot; ' + HAY + ', p. 97', 'Tried by the book', 'hay',
+     'The hearers checked the preacher against their own Bibles. Mitchell goes on: &ldquo;They could do nothing against it; it was the simple gospel of Christ in its facts, and commands, and promises.&rdquo; Elsewhere on the Reserve: &ldquo;The Bibles were looked up, the dust brushed off, and the people began to read&rdquo; (Hayden, p. 121).'))
+A(QK('&ldquo;I also discovered that I had never read the Scriptures, to form sentiments for myself. <b>My religion consisted in opinions, rather than faith.</b> I had been acting upon the credit system, and I was determined to abandon it at once.&rdquo;',
+     'Jonas Hartzel, a farmer of Deerfield, in his own account &middot; ' + HAY + ', p. 315', 'Opinions, rather than faith', 'hay',
+     'Not a hearer of a preacher but a reader: Hartzel, a Presbyterian farmer at Deerfield, could not answer his wife&rsquo;s question (&ldquo;What evidence is there for infant baptism?&rdquo;) from the Bible, and the words here follow. Early in 1827, before Scott&rsquo;s revival reached Deerfield, a dispute in the family over Campbell&rsquo;s <i>Christian Baptist</i> had set them reading (Hayden, pp. 313&ndash;317). Next: &ldquo;We now began to read the Bible as we had never read it before.&rdquo; Their study group of every sect: &ldquo;No doctrinal standard was appealed to. All human authorities were ignored. The Bible was our book; Jesus Christ and his apostles were our umpire&rdquo; (pp. 318&ndash;319).'))
+A(QK('&ldquo;It was easily perceived <b>the book was to be read like other books</b>&hellip; From that time the Bible was studied as a new book, and oh, what a change it made! It is better remembered and felt than told.&rdquo;',
+     'William Hayden, in his own words &middot; ' + BAX + ', pp. 198&ndash;199', 'A new book', 'bax',
+     'At a preachers&rsquo; meeting in New Lisbon, on &ldquo;the true principles of interpretation&rdquo;: &ldquo;first, find who speaks, who it is spoken to, what is the subject, what is the object, and what is the context.&rdquo; Then: &ldquo;every diligent student of it could be a self-taught disciple.&rdquo; Campbell&rsquo;s method, in a lay preacher&rsquo;s mouth.'))
 # ---------- IV. THOMAS CAMPBELL ----------
 A(PORTRAIT('tcampbell-oval.png', 'Thomas Campbell', 'Sixty-five, a Calvinist all his life.',
   'The author of the <i>Declaration and Address</i> (1809), now on the Western Reserve helping the work. Hayden: &ldquo;probably no man within the reformation who possessed such authority of personal influence; of noble mien and manly form; grave and serene of countenance&rdquo; (p. 149).', 'On the road, summer 1828', frame=False))
@@ -309,18 +321,6 @@ A(QK('&ldquo;Often have I seen him, when he had no reason to believe that any ey
      '&ldquo;Not only by word, but by example, he deeply impressed my warm and susceptible heart. He was, emphatically, a godly man.&rdquo;'))
 A(CARD('A Calvinist and a Universalist,<br>' + G('on the road together.'),
   'An old Calvinist and a young Universalist, travelling and preaching for months. They disagreed about the end of all things, and Thomas never set out to argue him out of it. Thomas, in Raines&rsquo;s memory: &ldquo;we have mutually unbosomed ourselves to each other.&rdquo;'))
-A(CARD('How people<br>' + G('responded'), 'Asked now, answered by their own words: farmers, diarists, lay preachers. What were all these people doing with the Bible? (Question 3; it returns on the ladder at the end of the trial.)', ''))
-
-# ---------- VII. THE HINGE ----------
-A(QK('&ldquo;They got their Bibles, and went to reading and searching for the truth. <b>No word fell on the floor, or hit the wall&mdash;all was eagerly caught and tried by the book.</b>&rdquo;',
-     'J. G. Mitchell, on Scott at Warren, 1828 &middot; ' + HAY + ', p. 97', 'Tried by the book', 'hay',
-     'The hearers checked the preacher against their own Bibles. Mitchell goes on: &ldquo;They could do nothing against it; it was the simple gospel of Christ in its facts, and commands, and promises.&rdquo; Elsewhere on the Reserve: &ldquo;The Bibles were looked up, the dust brushed off, and the people began to read&rdquo; (Hayden, p. 121).'))
-A(QK('&ldquo;I also discovered that I had never read the Scriptures, to form sentiments for myself. <b>My religion consisted in opinions, rather than faith.</b> I had been acting upon the credit system, and I was determined to abandon it at once.&rdquo;',
-     'Jonas Hartzel, a farmer of Deerfield, in his own account &middot; ' + HAY + ', p. 315', 'Opinions, rather than faith', 'hay',
-     'A hearer using Campbell&rsquo;s distinction for himself. Next: &ldquo;We now began to read the Bible as we had never read it before.&rdquo; Their study group of every sect: &ldquo;No doctrinal standard was appealed to. All human authorities were ignored. The Bible was our book; Jesus Christ and his apostles were our umpire&rdquo; (pp. 318&ndash;319).'))
-A(QK('&ldquo;It was easily perceived <b>the book was to be read like other books</b>&hellip; From that time the Bible was studied as a new book, and oh, what a change it made! It is better remembered and felt than told.&rdquo;',
-     'William Hayden, in his own words &middot; ' + BAX + ', pp. 198&ndash;199', 'A new book', 'bax',
-     'At a preachers&rsquo; meeting in New Lisbon, on &ldquo;the true principles of interpretation&rdquo;: &ldquo;first, find who speaks, who it is spoken to, what is the subject, what is the object, and what is the context.&rdquo; Then: &ldquo;every diligent student of it could be a self-taught disciple.&rdquo; Campbell&rsquo;s method, in a lay preacher&rsquo;s mouth.'))
 HIDE(ASK(3, 'Farmers, diarists, lay preachers. What were they doing? Hold it: the Association is about to meet.'))
 A(CARD('The worry<br>' + G('rises.'), 'News of Raines&rsquo;s baptism, and of fifty more, spread through the Reserve. Joy, and a fear.', ''))
 
