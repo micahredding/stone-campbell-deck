@@ -538,7 +538,7 @@ HIDE(QK('&ldquo;&hellip;<b>It could never be considered a matter of belief, sinc
 A(QK('&ldquo;If a person say such is his private opinion, let him have it as his private opinion; but lay no stress upon it; and <b>if it be a wrong private opinion, it will die a natural death much sooner than if you attempt to kill it</b>.&rdquo;',
      AC + ', ' + MH30 + ', p. 147', 'Alexander Campbell, in his own words', 'mh1830',
      'Written in 1830, telling this very story. Before it: &ldquo;And will you receive a Universalist too? No; not as a Universalist. If a man, professing Universalist opinions, should apply for admission, we will receive him, if he will consent to use and apply all the Bible phrases in their plain reference to the future state of men and angels.&rdquo; And of the essay&rsquo;s whole argument: &ldquo;We do not ask them to give up their opinions&mdash;we ask them only not to impose them upon others&rdquo; (p. 145).'))
-A(QK('&ldquo;Faith stands on testimony. <b>No testimony, no faith.</b>&rdquo;',
+HIDE(QK('&ldquo;Faith stands on testimony. <b>No testimony, no faith.</b>&rdquo;',
      'Campbell&rsquo;s Friday sermon, in Hayden&rsquo;s summary, p. 164', 'The rule', 'hay',
      'Hayden goes on: &ldquo;Testimony is delivered by witnesses. Christ&rsquo;s apostles are his witnesses&hellip; Our faith in Christ is founded on the testimony of his witnesses&hellip; &lsquo;Faith comes by hearing, and hearing by the word of God&rsquo;; Rom. x: 17.&rdquo; Hayden&rsquo;s words, summarizing; not Campbell verbatim.', size='clamp(50px,11vmin,140px)', width='18ch'))
 A(LIST('Side path &middot; the Friday sermon, as Hayden heard it', 'Three kinds of thing',

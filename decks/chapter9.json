@@ -811,104 +811,97 @@
   {
    "index": 115,
    "n": 116,
-   "title": "The rule \"Faith stands on testimony. No testimony, no faith. \" Campbell's Friday sermon, i",
-   "path": "spine",
-   "doc": null
-  },
-  {
-   "index": 116,
-   "n": 117,
    "title": "Side path the Friday sermon, as Hayden heard it Three kinds of thing Knowledge: what one h",
    "path": "The Friday sermon",
    "doc": null
   },
   {
+   "index": 116,
+   "n": 117,
+   "title": "Campbell's lesson \"Reason and experience unite their testimony in assuring us that, in the",
+   "path": "spine",
+   "doc": null
+  },
+  {
    "index": 117,
    "n": 118,
-   "title": "Campbell's lesson \"Reason and experience unite their testimony in assuring us that, in the",
+   "title": "The question 1. How did they unite around the Bible? 2. What made Scott's preaching so com",
    "path": "spine",
    "doc": null
   },
   {
    "index": 118,
    "n": 119,
-   "title": "The question 1. How did they unite around the Bible? 2. What made Scott's preaching so com",
+   "title": "Why Wright is popular among us Both point us to the power of the story.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 119,
    "n": 120,
-   "title": "Why Wright is popular among us Both point us to the power of the story.",
+   "title": "Raines The rest of the story.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 120,
    "n": 121,
-   "title": "Raines The rest of the story.",
+   "title": "Forty years later \" Had they attempted to brow-beat me I might have been ruined forever. B",
    "path": "spine",
    "doc": null
   },
   {
    "index": 121,
    "n": 122,
-   "title": "Forty years later \" Had they attempted to brow-beat me I might have been ruined forever. B",
+   "title": "Two years later \" The facts of the New Testament will conquer the world. They have conquer",
    "path": "spine",
    "doc": null
   },
   {
    "index": 122,
    "n": 123,
-   "title": "Two years later \" The facts of the New Testament will conquer the world. They have conquer",
+   "title": "To Thomas Campbell \"I am strongly disposed to reciprocate the kindness of that beloved bro",
    "path": "spine",
    "doc": null
   },
   {
    "index": 123,
    "n": 124,
-   "title": "To Thomas Campbell \"I am strongly disposed to reciprocate the kindness of that beloved bro",
+   "title": "The quiz, again \"Obey the gospel\" Which gospel? The story, read whole.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 124,
    "n": 125,
-   "title": "The quiz, again \"Obey the gospel\" Which gospel? The story, read whole.",
+   "title": "Our questions 1. How did they unite around the Bible? 2. What made Scott's preaching so co",
    "path": "spine",
    "doc": null
   },
   {
    "index": 125,
    "n": 126,
-   "title": "Our questions 1. How did they unite around the Bible? 2. What made Scott's preaching so co",
+   "title": "Today's idea The story does the work. This is how Walter Scott can be so compelling. This ",
    "path": "spine",
    "doc": null
   },
   {
    "index": 126,
    "n": 127,
-   "title": "Today's idea The story does the work. This is how Walter Scott can be so compelling. This ",
+   "title": "for discussion Chapter 9 What is beautiful here? What do we carry forward?",
    "path": "spine",
    "doc": null
   },
   {
    "index": 127,
    "n": 128,
-   "title": "for discussion Chapter 9 What is beautiful here? What do we carry forward?",
+   "title": "Online stone-campbell .micahredding.com Home Timeline Exhibits People Exhibits Timeline Pe",
    "path": "spine",
    "doc": null
   },
   {
    "index": 128,
    "n": 129,
-   "title": "Online stone-campbell .micahredding.com Home Timeline Exhibits People Exhibits Timeline Pe",
-   "path": "spine",
-   "doc": null
-  },
-  {
-   "index": 129,
-   "n": 130,
    "title": "(black)",
    "path": "spine",
    "doc": null
@@ -1021,7 +1014,7 @@
   112,
   113,
   114,
-  115,
+  116,
   117,
   118,
   119,
@@ -1033,8 +1026,7 @@
   125,
   126,
   127,
-  128,
-  129
+  128
  ],
  "branches": [
   {
@@ -1084,9 +1076,9 @@
   },
   {
    "label": "The Friday sermon",
-   "fork": 115,
+   "fork": 114,
    "slides": [
-    116
+    115
    ]
   }
  ],
@@ -1125,11 +1117,11 @@
   },
   {
    "label": "The rest of the story",
-   "at": 110
+   "at": 109
   },
   {
    "label": "Close",
-   "at": 114
+   "at": 113
   }
  ],
  "docs": [],
@@ -1550,26 +1542,22 @@
   },
   {
    "slide": 115,
-   "text": "Faith stands on testimony. No testimony, no faith."
-  },
-  {
-   "slide": 116,
    "text": "The fruitful source of all the schism."
   },
   {
-   "slide": 117,
+   "slide": 116,
    "text": "Reason and experience unite their testimony in assuring us that, in the same proportion as individuals labor to be of one opinion, they disagree."
   },
   {
-   "slide": 121,
+   "slide": 120,
    "text": "Had they attempted to brow-beat me I might have been ruined forever. But treating me kindly, at the same time that they convinced me that my opinion, whether true or false, dwindled into nothingness in comparison with the faith of the gospel, redeemed me."
   },
   {
-   "slide": 122,
+   "slide": 121,
    "text": "The facts of the New Testament will conquer the world. They have conquered me, and are now conquering thousands of others."
   },
   {
-   "slide": 123,
+   "slide": 122,
    "text": "I am strongly disposed to reciprocate the kindness of that beloved brother, by declaring, that, if I were Timothy, father Campbell should"
   }
  ]
