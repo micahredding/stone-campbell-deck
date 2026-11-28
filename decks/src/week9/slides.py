@@ -387,15 +387,21 @@ A(QK('&ldquo;The historian has to plunge into the real world&hellip; in order to
      W18 + ', p. 22', 'Wright, the historian', 'w18',
      'From &ldquo;The Meanings of History&rdquo; (2018). Then: &ldquo;We do not know this in advance. The first disciples didn&rsquo;t know it in advance.&rdquo;'))
 A(CARD('Wright pushes back on the creeds:<br>' + G('they divorce us from the text.'), 'Not that they are false. They are incomplete as narrative.', 'Wright &middot; 2 of 5'))
+A(QK('&ldquo;<b>The great creeds, when they refer to Jesus, pass directly from his virgin birth to his suffering and death.</b> The four gospels don&rsquo;t.&rdquo;',
+     NTW + ', <i>How God Became King</i> (2012), ch. 1, &ldquo;The Missing Middle&rdquo;' + ', p. 11', 'Wright: the missing middle', 'hgbk',
+     'Checked by Micah against a scan of the book. On the next page: &ldquo;The one thing the creeds do not do&hellip; is to mention anything that Jesus did or said between his birth and his death&rdquo; (p. 12).'))
 A('<section class="slide"><div class=eyebrow>The creed, and the gap</div>'
   '<div class=litany style="text-align:center;gap:2vmin;align-items:center">'
   '<div class=no style="font-size:clamp(36px,7vmin,88px)">&hellip;born of the Virgin Mary,</div>'
   '<div class="no frag" style="font-size:clamp(26px,4.8vmin,60px);color:var(--gold);font-style:italic;padding:2vmin 0">[ the whole of the Gospels ]</div>'
   '<div class=no style="font-size:clamp(36px,7vmin,88px)">suffered under Pontius Pilate&hellip;</div>'
-  '</div><aside class=notes>One click. The Apostles&rsquo; Creed, in the words Campbell printed (<i>Millennial Harbinger</i> 1832, p. 602). Wright&rsquo;s point in <i>How God Became King</i>, paraphrased: the great creeds go straight from the virgin birth to the suffering and death; the Gospels spend nearly all their pages on what lies between, Jesus announcing and enacting God&rsquo;s kingdom. (The often-quoted sentence is not yet checked against the book: keep it a paraphrase.) Campbell signed this creed because it is &ldquo;a brief narrative of facts&rdquo;; Wright wants the narrative filled back in.</aside></section>')
+  '</div><aside class=notes>One click. The Apostles&rsquo; Creed, in the words Campbell printed (<i>Millennial Harbinger</i> 1832, p. 602). Wright, later in the same book: &ldquo;The virgin birth and the crucifixion, with nothing but a comma in between&rdquo; (p. 261). The Gospels spend nearly all their pages on what lies between: Jesus announcing and enacting God&rsquo;s kingdom. Campbell signed this creed because it is &ldquo;a brief narrative of facts&rdquo;; Wright wants the narrative filled back in.</aside></section>')
+A(QK('&ldquo;There is, in short, <b>an enormous gap</b>. At precisely the point where Matthew, Mark, Luke, and John think something very important needs to be said, <b>the creeds say nothing at all</b>.&rdquo;',
+     NTW + ', <i>How God Became King</i> (2012), ch. 1, &ldquo;The Missing Middle&rdquo;' + ', p. 15', 'Wright: an enormous gap', 'hgbk',
+     'Checked by Micah against the scan. Scott, a century and a half earlier, called a gospel of only &ldquo;the death, burial and resurrection of Christ&rdquo; &ldquo;a very cramped and limited view of the facts,&rdquo; and listed instead the Incarnation, Inauguration, Transfiguration, Crucifixion, Resurrection, Ascension and Glorification (<i>The Messiahship</i>, 1859, pp. 252&ndash;253).'))
 A(QK('&ldquo;This problem can be summarized quite easily: <b>we have all forgotten what the four gospels are about</b>.&rdquo;',
      NTW + ', <i>How God Became King</i> (2012), Preface' + ', p. ix', 'Wright: the forgotten Gospels', 'hgbk',
-     'The opening of <i>How God Became King</i>. His argument there: the creeds, the way we use them, have trained us to read the Gospels for Jesus&rsquo;s birth and death and to skip what comes between (the slide before).'))
+     'The opening of <i>How God Became King</i>. His argument there: the creeds, the way we use them, have trained us to read the Gospels for Jesus&rsquo;s birth and death and to skip what comes between.'))
 A(QK('&ldquo;&hellip;some of Christianity&rsquo;s Great Traditions have <b>slipped their moorings and floated off into the blue sky of speculation</b>&hellip;&rdquo;',
      W18 + ', p. 20', 'Wright, on the creeds', 'w18',
      'His example is Chalcedon, through Henry Chadwick: &ldquo;Abstract terms do not do justice to the vivid figure of the four Gospels.&rdquo; And: the Bible is not &ldquo;creeds&mdash;lists of things to be believed&rdquo; (Laing Lecture, p. 9).'))
