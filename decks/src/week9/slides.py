@@ -431,7 +431,7 @@ A(QK('&ldquo;<b>The Old Testament has the authority that an earlier act of the p
 A(QK('&ldquo;The church would then live under the &lsquo;authority&rsquo; of the extant story, being required to offer <b>something between an improvisation and an actual performance of the final act</b>.&rdquo;',
      LAING + ', p. 19', 'Wright: our part', 'hcba',
      'Wright goes on: &ldquo;And that is the task of the whole church. Need I say, not merely of the professional caste within it&rdquo; (p. 27).'))
-A(w7.NEXT_WEEK[1])   # "Story authority"
+A(BIGQ(w7.NEXT_WEEK[1], 'clamp(34px,6.5vmin,84px)', '36ch'))   # "Story authority", larger (Micah, 2026-11-28)
 A(CARD('Now Campbell,<br>' + G('in the same five.'), 'Two centuries earlier, the same structure. Read each card as an echo of Wright&rsquo;s.', 'And Campbell?'))
 A(CARD('Campbell is a historian.<br>' + G('He reads the Bible as a story.'), 'A historian of facts: what God has done.', 'Campbell &middot; 1 of 5'))
 A(QK('&ldquo;The words and sentences of the Bible are to be translated, interpreted, and understood according to <b>the same code of laws and principles of interpretation by which other ancient writings are translated and understood</b>&hellip;&rdquo;',
