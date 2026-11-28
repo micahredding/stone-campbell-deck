@@ -10,7 +10,11 @@ import mapdeck, resources as R
 
 SIDE = [
     # (label, first-slide anchor, last-slide anchor)
+    ('This time', 'Side path &middot; this time', 'Side path &middot; this time'),
     ('The photograph', 'Side path &middot; the photograph', 'Side path &middot; the photograph'),
+    ('Lay it aside', 'Side path &middot; lay it aside', 'Side path &middot; lay it aside'),
+    ('Why the orthodox shunned them', 'Side path &middot; why the orthodox shunned them', 'Side path &middot; why the orthodox shunned them'),
+    ('The Friday sermon', 'Side path &middot; the Friday sermon', 'Side path &middot; the Friday sermon'),
 ]
 SECTIONS = [
     ('Opening', 'Our Wild Democracy &middot; Chapter 9'),
@@ -19,11 +23,9 @@ SECTIONS = [
     ('Thomas Campbell', 'probably no man within the reformation who possessed'),
     ('The trial', 'merely baptized Universalists'),
     ('Alexander&rsquo;s proposal', 'substantially repeated what he had said in his introductory discourse'),
-    ('How people heard it', 'Up all night'),
+    ('How people heard it', 'Tried by the book'),
     ('N. T. Wright', 'Two centuries later'),
     ('Wright and Campbell', 'Wright is a historian.'),
-    ('Against opinions', 'First, what Campbell would not do'),
-    ('For facts', 'Then the other half, Campbell&rsquo;s positive case'),
     ('The rest of the story', 'forty years on and two years on'),
     ('Close', 'The quiz, again'),
 ]

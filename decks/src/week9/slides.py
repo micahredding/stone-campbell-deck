@@ -170,10 +170,10 @@ for _a in ('Points of contention', 'Stained-glass window, Cane Ridge Meeting Hou
 A(PORTRAIT('cane-ridge-window-lexington-handshake.jpg', 'How did they unite<br>' + G('around the Bible?'),
   'Lexington, New Year&rsquo;s Eve, 1831.<br><span style="font-size:.7em;opacity:.75">The handshake: stained glass, Cane Ridge Meeting House</span>',
   'Recap. Stone&rsquo;s Christians and Campbell&rsquo;s Disciples, disagreeing on nearly everything, united on the Bible, not on their readings of it. Smith: &ldquo;While there is but one faith, there may be ten thousand opinions.&rdquo; Stone took his hand. The answer, next slide. Window: photograph from therestorationmovement.com (Chapter 8 images, SOURCES.md); maker and date unknown.', eyebrow='Recap'))
+A(CARD('A young<br>' + G('Universalist.'),
+  'This time: a Universalist preacher comes to heckle Walter Scott, and stays. Aylett Raines, the Western Reserve, 1828.', 'Side path &middot; this time'))
 HIDE(CARD('Scripture, like the table:<br>' + G('shared by all.'),
   'Last week&rsquo;s last idea. They came to Scripture as to a table: not a set of agreed readings, but a shared inheritance. This morning: what kind of reading made it live?', 'Last week'))
-A(CARD('A young<br>' + G('Universalist.'),
-  'This time: a Universalist preacher comes to heckle Walter Scott, and stays. Aylett Raines, the Western Reserve, 1828.', 'This time'))
 
 # ---------- I. UNIVERSALISM (hidden: Micah, 2026-11-25, "we don't need the backstory on universalism") ----------
 HIDE(C('A movement of its own', 'Before the story, the man&rsquo;s church. In 1828 Universalism was not a stray opinion. It was a denomination: preachers, conventions, papers, a confession of faith, and growing fast on the Western Reserve.', 'Universalism'))
@@ -205,9 +205,6 @@ HIDE(LIST('Two kinds of Universalist', 'After death, then what?',
 HIDE(QK('&ldquo;&hellip;your whole number, seven years ago, who believed in the universal love of God, did not exceed twenty; and at this time, on the same ground, <b>your numbers are more than fifteen hundred</b>.&rdquo;',
      'Timothy Bigelow, to the Northern Ohio Universalian Association, 1821 &middot; in Whittemore, <i>Modern History of Universalism</i> (1830), p. 428', 'On the Western Reserve', 'whit',
      'New Englanders carried it west: Bigelow came from Winchester, N.H., in 1814, because his former neighbors wanted &ldquo;a Universalist Minister to break up the ground&rdquo; (Eddy II, 126). At this 1821 meeting the association ordained Ebenezer Williams of Ravenna &ldquo;minister at large.&rdquo; Remember the name. Hayden, of 1828: &ldquo;Restorationists, who were numerous&rdquo; (p. 130).'))
-HIDE(QK('&ldquo;One grand objection that is very generally made against the doctrine of the Restoration, is, that <b>it tends to licentiousness</b>.&rdquo;',
-     'The objector in Winchester&rsquo;s <i>Dialogues</i> (1831 ed.), p. 147', 'Why the orthodox shunned them', 'winc31',
-     'The charge everyone knew: no hell, no restraint, no social order (<i>Encyclopedia</i>, &ldquo;Universalism&rdquo;). For a Baptist association to receive a Universalist preacher was unheard of.'))
 
 # ---------- II. RAINES, AND WHERE ----------
 A(PORTRAIT('raines-1828-reconstruction.png', 'Aylett Raines', 'Born in Virginia, 1797 or 1798. Five years a Universalist preacher.<br><span style="font-size:.6em;opacity:.7">A reconstruction: Raines at about thirty, in 1828</span>',
@@ -216,9 +213,6 @@ A(PORTRAIT('aylett-raines-oval.png', 'Aylett Raines', 'The photograph: Raines la
   'Side path off the reconstruction: the one known photograph, an oval portrait captioned &ldquo;Aylett Raines, 1798&ndash;1881,&rdquo; from therestorationmovement.com (images/SOURCES.md). Only 355&times;480 pixels, so it shows small. The reconstruction on the spine was worked back from a face like this one to the man of about thirty who heckled Walter Scott. He preached for fifty years after Warren, in Ohio and Kentucky, and died at Eminence, Kentucky, in 1881.',
   'Side path &middot; the photograph', h='60vh', frame=False))
 A(SVG('map-road.svg', 'His road: Virginia; at fourteen, Jefferson County, Kentucky; teaching near Fredonia, Indiana, where he became a Universalist; then two years preaching &ldquo;at large,&rdquo; which brought him to the Western Reserve in 1828. Map drawn for the class from U.S. Census boundaries; the Reserve is shaded by today&rsquo;s counties.'))
-A(QK('&ldquo;He had, therefore, offered to receive it by the hands of both Baptist and Methodist, but <b>neither would baptize him unless he would renounce his faith in Universal Salvation.</b>&rdquo;',
-     'Nathaniel Stacy, on Cornelius G. Person, New York, 1817 &middot; in Eddy, <i>Universalism in America</i>, vol. 2, p. 7', 'Elsewhere, a Universalist asks to be immersed', 'eddy2',
-     'Person, a Universalist preacher in Greenfield, N.Y., came to believe he should be immersed; he &ldquo;considered all who named the name of Christ as Christians.&rdquo; Refused by both, he asked Stacy, a fellow Universalist, who came the next February: &ldquo;we had a hole cut in the ice, and I baptized him&rdquo; (Eddy II, 8). The contrast with Warren: the Baptists and Methodists asked him to give up the opinion first; the Mahoning Association, itself still a Baptist association in 1828, received Raines with his opinion kept as private property.'))
 A(QK('&ldquo;I got religion. <b>The sky appeared to be bluer, the leaves looked greener, and the birds sang more sweetly than ever before.</b>&rdquo;',
      RAINES + ', p. 151', 'Raines, on becoming a Universalist', 'hay',
      'He goes on: &ldquo;I underwent a great moral change. There was much of the love of God in it. Shrouded as I was in error, yet there were apertures through which the love of God passed into my heart, and made me inexpressibly happy.&rdquo; Then: &ldquo;I now commenced the study of the Scriptures in good earnest, and after two years commenced preaching.&rdquo; He preached Restorationism &ldquo;five years.&rdquo; A real conversion, in his own telling, to a faith he would later leave.'))
@@ -233,6 +227,9 @@ HIDE(QK('&ldquo;Misrepresentations&hellip; <b>were as numerous as blackbirds in 
 # ---------- III. WINDHAM ----------
 A(PORTRAIT('walter-scott-oval.png', 'Walter Scott', 'The evangelist of the Mahoning Association, 1827&ndash;30.',
   'Scott (1796&ndash;1861): Scottish-born, a schoolmaster in Pittsburgh, the Association&rsquo;s evangelist from August 1827. His plan of the gospel in &ldquo;six points&rdquo; (later counted on five fingers): faith, repentance, baptism, remission of sins, the gift of the Holy Spirit, eternal life. He was known to call for objections at the end of a sermon.', 'Windham, 1828', frame=False))
+A(QK('&ldquo;His main object was to convince the people <b>that God meant what he said</b> in his Word, which caused great excitement&hellip; <b>many sitting up all night reading the Scriptures to see if they meant what they said</b>&hellip;&rdquo;',
+     'Samuel Robbins&rsquo;s diary, Braceville Ridge, February 23, 1828 &middot; ' + HAY + ', p. 143', 'Up all night', 'hay',
+     'Scott preaching, the winter before Warren; the excitement ran through &ldquo;Braceville and Windham.&rdquo; Robbins goes on: Scott held up his left hand and counted the five items on his fingers, &ldquo;then contrast it with the five points of Calvinism; and thus he made the Scripture order of the gospel so plain, that little boys could carry it home.&rdquo;'))
 A(QK('&ldquo;&hellip;I had been told that he was a very bold man, and at the close of his discourses he challenged objectors to make known their objections. Here, thought I, will be a good opportunity for me! and hence <b>I let a number of my brethren know that I intended to oppose him</b>.&rdquo;',
      RAINES + ', p. 152', 'He came to argue', 'hay',
      'At Samuel Robbins&rsquo;s house, in the town of Windham, at night. Richardson (II, p. 220): Raines &ldquo;did not believe in water baptism, but in the baptism of fire and the Holy Ghost,&rdquo; and &ldquo;expected to have a discussion with him.&rdquo;'))
@@ -279,11 +276,15 @@ A(QK('&ldquo;<b>Come, Brother Rains, and preach with me the everlasting gospel</
 A(QK('&ldquo;<b>Here I virtually surrendered</b> &mdash; not that I was convinced that all men would not be finally saved.&rdquo;',
      RAINES + ', p. 154', 'The fourth night: Hebrews 11', 'hay',
      'Scott &ldquo;still bore himself aloft in all the grandeur of the gospel, and in the captivating intelligence of the truth as it is in Jesus.&rdquo; Note what did not happen: Scott did not argue him out of his Universalism. Next slide.'))
+A(LIST('Two ways of reading', 'Raines, before and after',
+  ['<b>Before:</b> a verse as proof. &ldquo;The scrap.&rdquo; The covenants a &ldquo;hotch-potch,&rdquo; &ldquo;a chaos.&rdquo;',
+   '<b>Scott:</b> the whole chapter. The covenants in order. The story of faith.'],
+  'Two clicks. Same Bible, same man. What changed was the unit of reading: not the verse, the story.', size='clamp(36px,7vmin,88px)', gap='3.4vmin'))
 A(QK('&ldquo;Bro. Scott said nothing on this subject, only that <b>it was a philosophy, as was Calvinism, Arminianism, etc., and no part of Christianity</b>.&rdquo;',
      RAINES + ', p. 154', 'What Scott said about his Universalism', 'hay',
      'Raines goes on: &ldquo;He convinced me that I ought to lay my philosophy aside, and preach the gospel as the apostles preached&hellip; This was, so far, a capital conquest, for it terminated in due time in the conviction, in my mind, that Restorationism itself&hellip; is founded in error.&rdquo; Scott set the opinion to one side and preached the story. Baxter&rsquo;s paraphrase of Scott (not Scott&rsquo;s own words): Universalism was &ldquo;a gospel to get people out of hell,&rdquo; and his own was &ldquo;designed to prevent them from going there&rdquo; (<i>Life of Elder Walter Scott</i>, 1874, p. 179).'))
 A(QK('&ldquo;<b>He convinced me that I ought to lay my philosophy aside, and preach the gospel as the apostles preached</b>, making their discourses a model to be accurately copied by me in all my ministrations.&rdquo;',
-     RAINES + ', p. 154', 'Lay it aside', 'hay',
+     RAINES + ', p. 154', 'Side path &middot; lay it aside', 'hay',
      'Then: &ldquo;This was, so far, a capital conquest, for it terminated in due time in the conviction, in my mind, that Restorationism itself, as much as I had formerly idolized it, is founded in error.&rdquo; Not argued out of the opinion: asked to set it aside, and the opinion faded on its own.'))
 A(QK('&ldquo;<b>I resolved that I would preach as Bro. Scott had done</b>, and as I believed the apostles did, and that <b>at the close of each discourse I would call for objections</b>.&rdquo;',
      RAINES + ', p. 154', 'The heckler invites hecklers', 'hay',
@@ -308,6 +309,12 @@ A(QK('&ldquo;Often have I seen him, when he had no reason to believe that any ey
      '&ldquo;Not only by word, but by example, he deeply impressed my warm and susceptible heart. He was, emphatically, a godly man.&rdquo;'))
 A(CARD('A Calvinist and a Universalist,<br>' + G('on the road together.'),
   'An old Calvinist and a young Universalist, travelling and preaching for months. They disagreed about the end of all things, and Thomas never set out to argue him out of it. Thomas, in Raines&rsquo;s memory: &ldquo;we have mutually unbosomed ourselves to each other.&rdquo;'))
+A(QK('&ldquo;He had, therefore, offered to receive it by the hands of both Baptist and Methodist, but <b>neither would baptize him unless he would renounce his faith in Universal Salvation.</b>&rdquo;',
+     'Nathaniel Stacy, on Cornelius G. Person, New York, 1817 &middot; in Eddy, <i>Universalism in America</i>, vol. 2, p. 7', 'Elsewhere, a Universalist asks to be immersed', 'eddy2',
+     'Person, a Universalist preacher in Greenfield, N.Y., came to believe he should be immersed; he &ldquo;considered all who named the name of Christ as Christians.&rdquo; Refused by both, he asked Stacy, a fellow Universalist, who came the next February: &ldquo;we had a hole cut in the ice, and I baptized him&rdquo; (Eddy II, 8). The contrast with Warren: the Baptists and Methodists asked him to give up the opinion first; the Mahoning Association, itself still a Baptist association in 1828, received Raines with his opinion kept as private property.'))
+A(QK('&ldquo;One grand objection that is very generally made against the doctrine of the Restoration, is, that <b>it tends to licentiousness</b>.&rdquo;',
+     'The objector in Winchester&rsquo;s <i>Dialogues</i> (1831 ed.), p. 147', 'Side path &middot; why the orthodox shunned them', 'winc31',
+     'The charge everyone knew: no hell, no restraint, no social order (<i>Encyclopedia</i>, &ldquo;Universalism&rdquo;). For a Baptist association to receive a Universalist preacher was unheard of.'))
 A(CARD('The worry<br>' + G('rises.'), 'News of Raines&rsquo;s baptism, and of fifty more, spread through the Reserve. Joy, and a fear.', ''))
 
 # ---------- V. WARREN ----------
@@ -374,9 +381,6 @@ A(ASK(3, 'Hold it. Campbell&rsquo;s own reasons come at the end, after Wright.')
 A(CARD('What were all these people<br>' + G('doing with the Bible?'), 'Asked now, answered by their own words; it comes back as question 4 at the end of the section.', 'The question'))
 
 # ---------- VII. THE HINGE ----------
-A(QK('&ldquo;His main object was to convince the people <b>that God meant what he said</b> in his Word, which caused great excitement&hellip; <b>many sitting up all night reading the Scriptures to see if they meant what they said</b>&hellip;&rdquo;',
-     'Samuel Robbins&rsquo;s diary, Braceville Ridge, February 23, 1828 &middot; ' + HAY + ', p. 143', 'Up all night', 'hay',
-     'Scott preaching, the winter before Warren; the excitement ran through &ldquo;Braceville and Windham.&rdquo; Robbins goes on: Scott held up his left hand and counted the five items on his fingers, &ldquo;then contrast it with the five points of Calvinism; and thus he made the Scripture order of the gospel so plain, that little boys could carry it home.&rdquo;'))
 A(QK('&ldquo;They got their Bibles, and went to reading and searching for the truth. <b>No word fell on the floor, or hit the wall&mdash;all was eagerly caught and tried by the book.</b>&rdquo;',
      'J. G. Mitchell, on Scott at Warren, 1828 &middot; ' + HAY + ', p. 97', 'Tried by the book', 'hay',
      'The hearers checked the preacher against their own Bibles. Mitchell goes on: &ldquo;They could do nothing against it; it was the simple gospel of Christ in its facts, and commands, and promises.&rdquo; Elsewhere on the Reserve: &ldquo;The Bibles were looked up, the dust brushed off, and the people began to read&rdquo; (Hayden, p. 121).'))
@@ -524,44 +528,41 @@ A(QK('&ldquo;So long as union of opinion was regarded as a proper basis of relig
 A(QK('&ldquo;Such is the measure of light and liberty which I now enjoy under Jesus Christ, that <b>I could unite in all christian communion and co-operation with all the baptized believers in all the sects in America</b>, so far as their opinions are considered&hellip;&rdquo;',
      AC + ', <i>Millennial Harbinger</i> 3 (1832), opening address', 'Campbell: union with all', 'mh1832',
      'The sentence goes on: &ldquo;provided only, that they hold the head, Jesus; believing all the facts attested concerning him, and are obedient to his commands.&rdquo; The same month as Lexington: the Stone-Campbell union, January 1832. Wright: &ldquo;We belong to one another.&rdquo;'))
-
-A(ASK(5, 'The sub-question, asked after the pairs, and the storytelling trick: answer this one, and it frames the answer to the others. Answer, next slide.'))
-A(CARD('Both point us to<br>' + G('the power of the story.'),
-  'The answer to question 6. We are drawn to Wright because he points where Campbell pointed: the story of Scripture, read whole, read as history, with power of its own to change us. Historian and story; past the creeds; past the atonement theories; into the renewal of all things. Campbell&rsquo;s heirs kept his rules and lost his story; Wright gives it back.', 'Why Wright is popular among us'))
-
-# ---------- BACK TO WARREN (moved here 2026-11-28) ----------
-HIDE(CARD('Back to Warren:<br>' + G('what Campbell said.'), 'With Wright&rsquo;s frame in hand: the Friday sermon, and the rule behind the vote.', 'Back to Warren'))
-# ---------- FOR FACTS; AGAINST OPINIONS (Micah, 2026-11-28) ----------
-A(CARD('Against<br>' + G('opinions.'), 'First, what Campbell would not do: whatever the testimony does not reach is opinion, and opinion is no test of fellowship. This is how Raines was received.', 'Campbell'))
 A(QK('&ldquo;&hellip;<b>It could never be considered a matter of belief, since there was no testimony to render it such.</b>&rdquo;',
      RICH + ', p. 245 (summarizing Campbell at Warren)', 'Applied to Raines', 'rich2',
      'Richardson: Raines&rsquo; view &ldquo;could be regarded as nothing but an opinion, since there was not a passage anywhere in the writings of prophets or apostles affirming it.&rdquo; Campbell then proposed that Raines &ldquo;should express his willingness to preach the gospel as the apostles preached it, and to retain his opinions as private property in harmony with the principles of the Reformation.&rdquo;'))
 A(QK('&ldquo;If a person say such is his private opinion, let him have it as his private opinion; but lay no stress upon it; and <b>if it be a wrong private opinion, it will die a natural death much sooner than if you attempt to kill it</b>.&rdquo;',
      AC + ', ' + MH30 + ', p. 147', 'Alexander Campbell, in his own words', 'mh1830',
      'Written in 1830, telling this very story. Before it: &ldquo;And will you receive a Universalist too? No; not as a Universalist. If a man, professing Universalist opinions, should apply for admission, we will receive him, if he will consent to use and apply all the Bible phrases in their plain reference to the future state of men and angels.&rdquo; And of the essay&rsquo;s whole argument: &ldquo;We do not ask them to give up their opinions&mdash;we ask them only not to impose them upon others&rdquo; (p. 145).'))
-A(QK('&ldquo;Reason and experience unite their testimony in assuring us that, <b>in the same proportion as individuals labor to be of one opinion, they disagree</b>.&rdquo;',
-     AC + ', ' + MH30 + ', p. 149', 'Campbell&rsquo;s lesson', 'mh1830',
-     'He goes on: &ldquo;The greater the emphasis laid upon opinions, the more rapidly they generate. The nearest approaches to a unity of opinion which I have ever witnessed, have appeared in those societies in which no effort was made to be of one opinion; in which they allowed the greatest liberty of opinion, and in which they talked more and boasted more of the glory and majesty of the great facts, the wonderful works of God&rsquo;s loving kindness.&rdquo; Honest notes: the terms were that Raines not teach his opinion; a minority nearly split the Association, and some would-be members walked away (Richardson II, p. 246).'))
-A(CARD('For<br>' + G('facts.'), 'Then the other half, Campbell&rsquo;s positive case: the Bible is a book of facts, and faith rests on testimony to them. This is what he preached at Warren on the Friday.', 'Campbell'))
-A(QK('&ldquo;The Bible is a book of facts, not of opinions, theories, abstract generalities, nor of verbal definitions&hellip; <b>History is therefore the plan pursued in both Testaments</b>&hellip;&rdquo;',
-     AC + ', <i>The Christian System</i> (1839), p. 19', 'Campbell: a book of facts', 'cs',
-     'In full: &ldquo;It is a book of awful facts, grand and sublime beyond description. These facts reveal God and man&hellip; The meaning of the Bible facts is the true biblical doctrine. History is therefore the plan pursued in both Testaments; for testimony has primarily to do with faith, and reasoning with the understanding.&rdquo; History and prophecy &ldquo;make up exactly four-fifths of all the volumes of inspiration.&rdquo; And: &ldquo;Fact means something done&rdquo; (p. 115). A book of deeds, a story; and its facts are received on testimony. That is the Warren sermon.'))
-A(QK('&ldquo;<b>Fact means something done.</b>&hellip; That God exists, is a truth, but not a fact; <b>that he created the heavens and the earth, is a fact and a truth</b>.&rdquo;',
-     AC + ', <i>The Christian System</i> (1839), p. 115', 'Campbell: a fact', 'cs',
-     'Wright&rsquo;s history and Campbell&rsquo;s fact are the same thing: what God did. Campbell goes on: &ldquo;The work of redemption is a system of works, or deeds, on the part of Heaven&hellip; the most splendid series of moral facts which man or angel ever saw&rdquo; (p. 116). Raines: Scott preached Hebrews 11, faith as a story of deeds, and &ldquo;here I virtually surrendered.&rdquo;'))
-A(LIST('The Friday sermon, as Hayden heard it', 'Three kinds of thing',
+A(QK('&ldquo;Faith stands on testimony. <b>No testimony, no faith.</b>&rdquo;',
+     'Campbell&rsquo;s Friday sermon, in Hayden&rsquo;s summary, p. 164', 'The rule', 'hay',
+     'Hayden goes on: &ldquo;Testimony is delivered by witnesses. Christ&rsquo;s apostles are his witnesses&hellip; Our faith in Christ is founded on the testimony of his witnesses&hellip; &lsquo;Faith comes by hearing, and hearing by the word of God&rsquo;; Rom. x: 17.&rdquo; Hayden&rsquo;s words, summarizing; not Campbell verbatim.', size='clamp(50px,11vmin,140px)', width='18ch'))
+A(LIST('Side path &middot; the Friday sermon, as Hayden heard it', 'Three kinds of thing',
   ['<b>Knowledge:</b> what one has seen and heard for oneself. The apostles knew Jesus.',
    '<b>Faith:</b> the facts reported to us, received on their testimony.',
    '<b>Opinion:</b> everything else. &ldquo;The fruitful source of all the schism.&rdquo;'],
   'Three clicks. Hayden&rsquo;s summary of Campbell&rsquo;s sermon on Romans 14:1, pp. 164&ndash;165: &ldquo;1st. Matters of knowledge &mdash; personal knowledge; 2d. The things of faith, the facts reported to us, which we accept on testimony; 3d. Matters of opinion.&rdquo; &ldquo;The apostles knew the gospel to be true, and none but they stood on this high ground of knowledge.&rdquo; &ldquo;As the facts of the gospel are always one and invariable&hellip; the faith of all persons is a unit. The important conclusion was thus reached, that Christians are not divided on the faith.&rdquo; Opinion &ldquo;was the fruitful source of all the schism which checkers, disgraces, and weakens the Christian profession.&rdquo;',
   size='clamp(32px,6.2vmin,78px)', gap='3vmin'))
-A(QK('&ldquo;Faith stands on testimony. <b>No testimony, no faith.</b>&rdquo;',
-     'Campbell&rsquo;s Friday sermon, in Hayden&rsquo;s summary, p. 164', 'The rule', 'hay',
-     'Hayden goes on: &ldquo;Testimony is delivered by witnesses. Christ&rsquo;s apostles are his witnesses&hellip; Our faith in Christ is founded on the testimony of his witnesses&hellip; &lsquo;Faith comes by hearing, and hearing by the word of God&rsquo;; Rom. x: 17.&rdquo; Hayden&rsquo;s words, summarizing; not Campbell verbatim.', size='clamp(50px,11vmin,140px)', width='18ch'))
-A(LIST('Two ways of reading', 'Raines, before and after',
-  ['<b>Before:</b> a verse as proof. &ldquo;The scrap.&rdquo; The covenants a &ldquo;hotch-potch,&rdquo; &ldquo;a chaos.&rdquo;',
-   '<b>Scott:</b> the whole chapter. The covenants in order. The story of faith.'],
-  'Two clicks. Same Bible, same man. What changed was the unit of reading: not the verse, the story.', size='clamp(36px,7vmin,88px)', gap='3.4vmin'))
+A(QK('&ldquo;Reason and experience unite their testimony in assuring us that, <b>in the same proportion as individuals labor to be of one opinion, they disagree</b>.&rdquo;',
+     AC + ', ' + MH30 + ', p. 149', 'Campbell&rsquo;s lesson', 'mh1830',
+     'He goes on: &ldquo;The greater the emphasis laid upon opinions, the more rapidly they generate. The nearest approaches to a unity of opinion which I have ever witnessed, have appeared in those societies in which no effort was made to be of one opinion; in which they allowed the greatest liberty of opinion, and in which they talked more and boasted more of the glory and majesty of the great facts, the wonderful works of God&rsquo;s loving kindness.&rdquo; Honest notes: the terms were that Raines not teach his opinion; a minority nearly split the Association, and some would-be members walked away (Richardson II, p. 246).'))
+
+A(ASK(5, 'The sub-question, asked after the pairs, and the storytelling trick: answer this one, and it frames the answer to the others. Answer, next slide.'))
+A(CARD('Both point us to<br>' + G('the power of the story.'),
+  'The answer to question 6. We are drawn to Wright because he points where Campbell pointed: the story of Scripture, read whole, read as history, with power of its own to change us. Historian and story; past the creeds; past the atonement theories; into the renewal of all things. Campbell&rsquo;s heirs kept his rules and lost his story; Wright gives it back.', 'Why Wright is popular among us'))
+
+# Folded into Campbell's sixth position (2026-11-28): section cards and duplicates, kept for reference
+HIDE(CARD('Against<br>' + G('opinions.'), 'First, what Campbell would not do: whatever the testimony does not reach is opinion, and opinion is no test of fellowship. This is how Raines was received.', 'Campbell'))
+HIDE(CARD('For<br>' + G('facts.'), 'Then the other half, Campbell&rsquo;s positive case: the Bible is a book of facts, and faith rests on testimony to them. This is what he preached at Warren on the Friday.', 'Campbell'))
+HIDE(QK('&ldquo;The Bible is a book of facts, not of opinions, theories, abstract generalities, nor of verbal definitions&hellip; <b>History is therefore the plan pursued in both Testaments</b>&hellip;&rdquo;',
+     AC + ', <i>The Christian System</i> (1839), p. 19', 'Campbell: a book of facts', 'cs',
+     'In full: &ldquo;It is a book of awful facts, grand and sublime beyond description. These facts reveal God and man&hellip; The meaning of the Bible facts is the true biblical doctrine. History is therefore the plan pursued in both Testaments; for testimony has primarily to do with faith, and reasoning with the understanding.&rdquo; History and prophecy &ldquo;make up exactly four-fifths of all the volumes of inspiration.&rdquo; And: &ldquo;Fact means something done&rdquo; (p. 115). A book of deeds, a story; and its facts are received on testimony. That is the Warren sermon.'))
+HIDE(QK('&ldquo;<b>Fact means something done.</b>&hellip; That God exists, is a truth, but not a fact; <b>that he created the heavens and the earth, is a fact and a truth</b>.&rdquo;',
+     AC + ', <i>The Christian System</i> (1839), p. 115', 'Campbell: a fact', 'cs',
+     'Wright&rsquo;s history and Campbell&rsquo;s fact are the same thing: what God did. Campbell goes on: &ldquo;The work of redemption is a system of works, or deeds, on the part of Heaven&hellip; the most splendid series of moral facts which man or angel ever saw&rdquo; (p. 116). Raines: Scott preached Hebrews 11, faith as a story of deeds, and &ldquo;here I virtually surrendered.&rdquo;'))
+# ---------- BACK TO WARREN (moved here 2026-11-28) ----------
+HIDE(CARD('Back to Warren:<br>' + G('what Campbell said.'), 'With Wright&rsquo;s frame in hand: the Friday sermon, and the rule behind the vote.', 'Back to Warren'))
+# ---------- FOR FACTS; AGAINST OPINIONS (Micah, 2026-11-28) ----------
 A(CARD('The rest<br>' + G('of the story.'),
   'In Raines&rsquo;s own words, forty years on and two years on.', 'Raines'))
 A(QK('&ldquo;<b>Had they attempted to brow-beat me I might have been ruined forever.</b> But treating me kindly, at the same time that they convinced me that my opinion, whether true or false, dwindled into nothingness in comparison with the faith of the gospel, <b>redeemed me</b>.&rdquo;',
