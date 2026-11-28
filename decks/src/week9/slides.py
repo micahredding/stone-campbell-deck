@@ -387,9 +387,21 @@ A(QK('&ldquo;The historian has to plunge into the real world&hellip; in order to
      W18 + ', p. 22', 'Wright, the historian', 'w18',
      'From &ldquo;The Meanings of History&rdquo; (2018). Then: &ldquo;We do not know this in advance. The first disciples didn&rsquo;t know it in advance.&rdquo;'))
 A(CARD('Wright pushes back on the creeds:<br>' + G('they divorce us from the text.'), 'Not that they are false. They are incomplete as narrative.', 'Wright &middot; 2 of 5'))
+A(QK('&ldquo;This problem can be summarized quite easily: <b>we have all forgotten what the four gospels are about</b>.&rdquo;',
+     NTW + ', <i>How God Became King</i> (2012), Preface' + ', p. ix', 'Wright: the forgotten Gospels', 'hgbk',
+     'The opening of <i>How God Became King</i>. His argument there: the creeds, the way we use them, have trained us to read the Gospels for Jesus&rsquo;s birth and death and to skip what comes between. Next slide.'))
+A('<section class="slide"><div class=eyebrow>The creed, and the gap</div>'
+  '<div class=litany style="text-align:center;gap:2vmin;align-items:center">'
+  '<div class=no style="font-size:clamp(36px,7vmin,88px)">&hellip;born of the Virgin Mary,</div>'
+  '<div class="no frag" style="font-size:clamp(26px,4.8vmin,60px);color:var(--gold);font-style:italic;padding:2vmin 0">[ the whole of the Gospels ]</div>'
+  '<div class=no style="font-size:clamp(36px,7vmin,88px)">suffered under Pontius Pilate&hellip;</div>'
+  '</div><aside class=notes>One click. The Apostles&rsquo; Creed, in the words Campbell printed (<i>Millennial Harbinger</i> 1832, p. 602). Wright&rsquo;s point in <i>How God Became King</i>, paraphrased: the great creeds go straight from the virgin birth to the suffering and death; the Gospels spend nearly all their pages on what lies between, Jesus announcing and enacting God&rsquo;s kingdom. (The often-quoted sentence is not yet checked against the book: keep it a paraphrase.) Campbell signed this creed because it is &ldquo;a brief narrative of facts&rdquo;; Wright wants the narrative filled back in.</aside></section>')
 A(QK('&ldquo;&hellip;some of Christianity&rsquo;s Great Traditions have <b>slipped their moorings and floated off into the blue sky of speculation</b>&hellip;&rdquo;',
      W18 + ', p. 20', 'Wright, on the creeds', 'w18',
      'His example is Chalcedon, through Henry Chadwick: &ldquo;Abstract terms do not do justice to the vivid figure of the four Gospels.&rdquo; And: the Bible is not &ldquo;creeds&mdash;lists of things to be believed&rdquo; (Laing Lecture, p. 9).'))
+A(QK('&ldquo;&hellip;though we have indeed allowed them to lull us into a frame of mind in which it&rsquo;s all too easy to <b>screen out the central message of the gospels</b>, it is just as possible, once we realize that mistake, to say or sing them as rich affirmations of that full message.&rdquo;',
+     NTW + ', <i>How God Became King</i> (2012), Preface' + ', p. xii, on the great creeds', 'Wright: keep the creeds, fill them in', 'hgbk',
+     'Not against the creeds: against reading them as the whole story. Campbell is close: he could sign the Apostles&rsquo; Creed because it narrates facts, and objected when creeds became tests.'))
 A(CARD('Wright pushes back on atonement theories<br>' + G('that leave the story behind.'), 'The story first; the theories grow out of it.', 'Wright &middot; 3 of 5'))
 A(QK('&ldquo;<b>Theories of atonement do not need to be superimposed on an abstract narrative about Jesus</b>, as has so often been attempted. They grow out of the real-life Jesus stories we already have.&rdquo;',
      NTW + ', <i>The Day the Revolution Began</i> (2016), p. 193', 'Wright, on the atonement', 'none',
@@ -453,12 +465,27 @@ A(QK('&ldquo;It shall have for its object the developement, and introduction of 
      AC + ', <i>Millennial Harbinger</i> 1 (1830), prospectus', 'Campbell, on the millennium', 'mh1830',
      'The Harbinger began in January 1830, the year of Raines&rsquo;s letter. The prospectus goes on: &ldquo;which will be the consummation of that ultimate amelioration of society proposed in the Christian Scriptures.&rdquo; Chapter 7&rsquo;s theme: God&rsquo;s future, lived now.'))
 A(CARD('Campbell finds the Bible&rsquo;s authority in its story,<br>' + G('and invites us to live in it.'), 'The last of Campbell&rsquo;s five: each act has its own authority, and the facts themselves change us.', 'Campbell &middot; 5 of 5'))
+A(QK('&ldquo;On such a stage, covered with so many actors, one might expect a splendid drama. And such indeed is <b>the momentous drama of human life</b>.&rdquo;',
+     AC + ', &ldquo;To the Graduates of Bethany College,&rdquo; July 4, 1846, <i>Popular Lectures and Addresses</i>, pp. 503&ndash;504', 'Campbell: the drama', 'pl',
+     'He goes on: &ldquo;Its acts are numerous and eventful. Its scenes are infinitely diversified and interesting&hellip; Its master-spirits are a fallen seraph and a risen Lord.&rdquo; Campbell&rsquo;s play, a century and a half before Wright&rsquo;s.'))
+A(QK('&ldquo;<b>The first act of the great drama closes with the Deluge.</b>&hellip; <b>The second grand act</b> of the great drama of human existence closes with the confusion of language and the dispersion of the founders of all the Asiatic, African, and European nations.&rdquo;',
+     'Alexander Campbell&rsquo;s <i>Christian Baptist</i> 6 (Dec. 1, 1828), &ldquo;The Patriarchal Age.&mdash;No. V,&rdquo; pp. 118&ndash;119 (unsigned)', 'Campbell: the first acts', 'cb6',
+     'From his sixteen-part serial on the ages (1828&ndash;30), running in his paper the very months of the Raines story. Between the two: &ldquo;So begins the second act of the great drama of human existence.&rdquo; After Babel, the call of Abraham &ldquo;begins a new chapter.&rdquo;'))
+A(QK('&ldquo;&hellip;they are scripturally distinguished into three&hellip; <b>The Patriarchal continued from Adam to Moses; the Jewish, from Moses to the Messias; and the Christian, from the Messias till now</b>, and is never to be superseded by another.&rdquo;',
+     AC + ', <i>Christian Baptist</i> 6 (Nov. 3, 1828), p. 96', 'Campbell: three ages', 'cb6',
+     'The three &ldquo;ages&rdquo; or &ldquo;economies&rdquo;: the family&rsquo;s, the nation&rsquo;s, the church&rsquo;s. &ldquo;Religion is one and the same thing in all ages of the world&hellip; But the developement of the divine character, and of all our relations to God and each other, has been progressive, and not consummated at once&rdquo; (same page).'))
+A(QK('&ldquo;Thus <b>the patriarchal age was the star-light</b> of the moral world; <b>the Jewish age was the moonlight</b>; the ministry of the harbinger <b>the twilight</b>; and <b>the Christian age the sun-light</b> of the moral world.&rdquo;',
+     AC + ', <i>Christian Baptist</i> 6 (Nov. 3, 1828), p. 96', 'Campbell: growing light', 'cb6',
+     'John the Baptist (&ldquo;the harbinger&rdquo;) is the twilight between the acts. Earlier light is real light, but not the full day: Wright&rsquo;s &ldquo;no more, no less.&rdquo; Raines on the third night had made &ldquo;a chaos&rdquo; of the two covenants.'))
+A(QK('&ldquo;To make Christ Lord for us, as well as of us, was <b>the last act of the sublime drama</b> of man&rsquo;s redemption from sin.&rdquo;',
+     AC + ', <i>The Christian System</i> (1839), &ldquo;The Lordship of the Messiah,&rdquo; p. 54', 'Campbell: the last act', 'cs',
+     'For Campbell the climax of the drama is the ascension: Christ made Lord. The church lives after it, in the Christian age.'))
 A(QK('&ldquo;In examining the contents of any book, as respects precepts, promises, exhortations, &amp;c, <b>observe who it is that speaks, and under what dispensation he officiates. Is he a Patriarch, a Jew, or a Christian?</b>&rdquo;',
      AC + ', <i>The Christian System</i> (1839), &ldquo;Rules of Interpretation,&rdquo; Rule 2, p. 16', 'Campbell: whose act?', 'cs',
      'Wright: the Old Testament has &ldquo;the authority that an earlier act of the play would have, no more, no less.&rdquo; Campbell&rsquo;s Rule 2 asks the same question of every command: in which act was it given, and to whom? Rule 2 goes on: &ldquo;Consider also the persons addressed.&rdquo; Raines had made &ldquo;a chaos&rdquo; of the two covenants; Scott put the acts in order.'))
-A(QK('&ldquo;<b>The first act of the great drama closes with the Deluge.</b>&rdquo;',
-     'Alexander Campbell&rsquo;s <i>Christian Baptist</i> 6 (Dec. 1, 1828), &ldquo;The Patriarchal Age.&mdash;No. V,&rdquo; p. 118 (unsigned)', 'Campbell, too, reads in acts', 'cb6',
-     'Raines&rsquo;s third night: &ldquo;I certainly did not know the difference between the old covenant and the new&hellip; I made of them a chaos.&rdquo; Scott put the acts in order. Campbell&rsquo;s serial on the ages ran in his paper the very months of the Raines story; Babel closes the second act, Abraham begins &ldquo;a new chapter.&rdquo; Rule 2: &ldquo;Is he a Patriarch, a Jew, or a Christian?&rdquo;'))
+A(QK('&ldquo;<b>On the proper performance of our respective parts eternal issues hang.</b>&rdquo;',
+     AC + ', &ldquo;To the Graduates of Bethany College,&rdquo; July 4, 1846, <i>Popular Lectures and Addresses</i>, pp. 503&ndash;504', 'Campbell: our parts', 'pl',
+     'Wright: the church offers &ldquo;something between an improvisation and an actual performance of the final act.&rdquo; Campbell, 1846, to the graduates: &ldquo;Not empires nor worlds only, but the universe itself, is the prize for which we play.&rdquo; The players are &ldquo;grouped in generations, making their respective debuts and exits.&rdquo;', size='clamp(44px,9vmin,116px)', width='22ch'))
 A(QK('&ldquo;<b>The fact, or the thing said to be done, produces the change</b> in the frame of mind.&rdquo;',
      AC + ', <i>The Christian System</i> (1839), p. 122', 'Campbell: the story does the work', 'cs',
      'Wright goes on: &ldquo;And that is the task of the whole church. Need I say, not merely of the professional caste within it&rdquo; (p. 27). Campbell&rsquo;s chain: &ldquo;fact, testimony, faith, and feeling&rdquo; (p. 122), then action; the facts are &ldquo;a moral seal or archetype&rdquo; that draws God&rsquo;s image on the soul (p. 116). Raines, 1830: &ldquo;The facts of the New Testament will conquer the world. They have conquered me.&rdquo;'))
