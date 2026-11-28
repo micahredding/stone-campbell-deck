@@ -442,12 +442,12 @@ A(LIST('The five acts', 'Wright&rsquo;s play',
    '<b>5.</b> The church: the New Testament its first scene, and we are on stage.'],
   'Five clicks. Laing Lecture, p. 19: &ldquo;the possibility of seeing the five acts as follows: (1) Creation; (2) Fall; (3) Israel; (4) Jesus. The New Testament would then form the first scene in the fifth act, giving hints as well (Rom 8; 1 Cor 15; parts of the Apocalypse) of how the play is supposed to end.&rdquo; Note 1 Corinthians 15: Raines&rsquo;s chapter. Campbell&rsquo;s acts: the Patriarchal, the Jewish, the Christian ages (<i>Sermon on the Law</i>, 1816; &ldquo;the star-light&hellip; the moonlight&hellip; the sun-light of the moral world,&rdquo; <i>Christian Baptist</i>, 1828).',
   size='clamp(36px,7vmin,88px)', gap='1.6vmin'))
-A(QK('&ldquo;<b>The Old Testament has the authority that an earlier act of the play would have, no more, no less.</b>&rdquo;',
-     LAING + ', p. 19', 'Wright: earlier acts', 'hcba',
-     'Earlier acts are not to be &ldquo;picked up and hurled forward&rdquo; into the last act. Hold this for Raines&rsquo;s &ldquo;chaos&rdquo; of the covenants.'))
 A(QK('&ldquo;The church would then live under the &lsquo;authority&rsquo; of the extant story, being required to offer <b>something between an improvisation and an actual performance of the final act</b>.&rdquo;',
      LAING + ', p. 19', 'Wright: our part', 'hcba',
      'Wright goes on: &ldquo;And that is the task of the whole church. Need I say, not merely of the professional caste within it&rdquo; (p. 27).'))
+A(QK('&ldquo;<b>The Old Testament has the authority that an earlier act of the play would have, no more, no less.</b>&rdquo;',
+     LAING + ', p. 19', 'Wright: earlier acts', 'hcba',
+     'Earlier acts are not to be &ldquo;picked up and hurled forward&rdquo; into the last act. Hold this for Raines&rsquo;s &ldquo;chaos&rdquo; of the covenants.'))
 A(BIGQ(w7.NEXT_WEEK[1].replace('&ldquo;Story authority, as Jesus knew only too well, is the authority that really works.', '&ldquo;<b>Story authority, as Jesus knew only too well, is the authority that really works.</b>', 1), 'clamp(34px,6.5vmin,84px)', '36ch'))   # "Story authority", larger (Micah, 2026-11-28)
 A(CARD('Wright calls the church to visible unity:<br>' + G('one family, in all its colors.'), 'The sixth: unity. Ephesians, the church as the small working model of new creation.', 'Wright &middot; 6 of 6'))
 A(QK('&ldquo;The whole picture comes together to insist that <b>it makes no sense to think or act in terms of factions or divisions. We belong to one another</b>&hellip; we must constantly be looking for ways to make our God-given unity a reality in visible practice and mutual love.&rdquo;',
