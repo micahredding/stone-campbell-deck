@@ -98,7 +98,6 @@ def IDEASUM(note):
 QUESTIONS = [
     'How did they unite <span style="color:var(--gold)">around the Bible?</span>',
     'What made Scott&rsquo;s preaching <span style="color:var(--gold)">so compelling?</span>',
-    'What were all these people <span style="color:var(--gold)">doing with the Bible?</span>',
     'How could the Campbells <span style="color:var(--gold)">embrace a Universalist?</span>',
     'Why is Wright <span style="color:var(--gold)">popular among us?</span>',
 ]
@@ -298,7 +297,7 @@ A(WITHBG(QK('&ldquo;&hellip;<b>taking hold of each other&rsquo;s hands, we walke
      'Williams, the minister ordained by the Universalian Association in 1821, had just preached against baptism at Shalersville and could not sleep. Then: &ldquo;a child came and informed me that Bro. Raines was at the house&hellip; Bro. Raines said he had been hearing Walter Scott; that he had got into trouble, and wanted me to help him out&rdquo; (p. 156). Sandy Lake: &ldquo;a beautiful pond in the corners of Brimfield and Rootstown.&rdquo; It cost Williams his salary: &ldquo;Thus I turned my back on the four hundred a year.&rdquo; Raines: &ldquo;within five weeks I immersed fifty persons, three of them, counting Bro. Williams, talented [Universalist] preachers&rdquo; (p. 154).'), 'bg-baptism.jpg', .26))
 
 A(ASK(2, 'The end of the Windham story. Hold the question: question 1 was last week&rsquo;s, still open.'))
-A(CARD('How people<br>' + G('responded'), 'Asked now, answered by their own words: farmers, diarists, lay preachers. What were all these people doing with the Bible? (Question 3; it returns on the ladder at the end of the trial.)', 'Side path &middot; how people responded'))
+A(CARD('How people<br>' + G('responded'), 'Asked now, answered by their own words: farmers, diarists, lay preachers. What were all these people doing with the Bible?', 'Side path &middot; how people responded'))
 
 # ---------- VII. THE HINGE ----------
 A(QK('&ldquo;They got their Bibles, and went to reading and searching for the truth. <b>No word fell on the floor, or hit the wall&mdash;all was eagerly caught and tried by the book.</b>&rdquo;',
@@ -390,14 +389,14 @@ A(QK('&ldquo;&hellip;so much dissatisfied were some who had come to the meeting 
 A(QK('&ldquo;It gave an example, however, of <b>a freedom of thought of which the religious community had never dreamed</b>&hellip;&rdquo;',
      RICH + ', p. 247', 'Richardson&rsquo;s verdict', 'rich2',
      'The sentence goes on: &ldquo;and presented in a very striking light the liberality of the basis of Christian union advocated by Mr. Campbell.&rdquo; His reasoning just before: Raines believed God &ldquo;would reward the righteous and punish the wicked according to their works&rdquo;; that was the substance of the revelation, and anything beyond it &ldquo;mere opinions or speculations.&rdquo;'))
-A(ASK(4, 'Our questions so far. Hold this one: Campbell&rsquo;s own reasons come at the end. To answer them, a detour, through a Wright.'))
+A(ASK(3, 'Our questions so far. Hold this one: Campbell&rsquo;s own reasons come at the end. To answer them, a detour, through a Wright.'))
 HIDE(ASK(0, 'Our questions so far. To answer them, a detour, through a Wright.', 'Our questions', upto=4))
 HIDE(CARD('The accuser at Warren was a<br>' + G('Dr. Wright.'),
   'A small joke on the way. Two centuries later, another Wright is read all over the Churches of Christ, and here, and he reads the Bible the way Scott read it to Raines: as a story, in acts.', 'Another Wright'))
 
 # ---------- VIII. N. T. WRIGHT, AND CAMPBELL (paired slides, Micah, 2026-11-27) ----------
 A(C('N. T. Wright', 'Bishop of Durham (2003&ndash;2010); New Testament scholar at St Andrews and Oxford. Read across the Churches of Christ, and here at Otter Creek. Held over from Chapter 7: how Wright reads Scripture.', 'Two centuries later'))
-A(CARD('Why is Wright<br>' + G('popular among us?'), 'Asked now; it comes back as question 5 after Wright and Campbell have both been laid out. How many know Wright? How many would say they have been shaped by him? [Micah: Otter Creek examples.]', 'The question'))
+A(CARD('Why is Wright<br>' + G('popular among us?'), 'Asked now; it comes back as question 4 after Wright and Campbell have both been laid out. How many know Wright? How many would say they have been shaped by him? [Micah: Otter Creek examples.]', 'The question'))
 
 # Wright's six positions (Micah, 2026-11-28; the fifth, story authority, and the sixth, unity, added the same day), then Campbell's in the same structure
 A(CARD('Wright is a historian.<br>' + G('He reads the Bible as a story.'), 'The first of Wright&rsquo;s six. Then Campbell, in the same six.', 'Wright &middot; 1 of 6'))
@@ -552,7 +551,7 @@ A(QK('&ldquo;Reason and experience unite their testimony in assuring us that, <b
      AC + ', ' + MH30 + ', p. 149', 'Campbell&rsquo;s lesson', 'mh1830',
      'He goes on: &ldquo;The greater the emphasis laid upon opinions, the more rapidly they generate. The nearest approaches to a unity of opinion which I have ever witnessed, have appeared in those societies in which no effort was made to be of one opinion; in which they allowed the greatest liberty of opinion, and in which they talked more and boasted more of the glory and majesty of the great facts, the wonderful works of God&rsquo;s loving kindness.&rdquo; Honest notes: the terms were that Raines not teach his opinion; a minority nearly split the Association, and some would-be members walked away (Richardson II, p. 246).'))
 
-A(ASK(5, 'The sub-question, asked after the pairs, and the storytelling trick: answer this one, and it frames the answer to the others. Answer, next slide.'))
+A(ASK(4, 'The sub-question, asked after the pairs, and the storytelling trick: answer this one, and it frames the answer to the others. Answer, next slide.'))
 A(CARD('Both point us to<br>' + G('the power of the story.'),
   'The answer to question 6. We are drawn to Wright because he points where Campbell pointed: the story of Scripture, read whole, read as history, with power of its own to change us. Historian and story; past the creeds; past the atonement theories; into the renewal of all things. Campbell&rsquo;s heirs kept his rules and lost his story; Wright gives it back.', 'Why Wright is popular among us'))
 
@@ -612,7 +611,7 @@ A('<section class="slide"><div class=eyebrow>The quiz, again</div>'
   '<h2 style="max-width:none;font-size:clamp(40px,8vmin,104px)">&ldquo;Obey the gospel&rdquo;</h2>'
   '<div class="sub frag" style="font-size:clamp(26px,5vmin,62px);color:var(--gold)">Which gospel? The story, read whole.</div>'
   '<aside class=notes>One click. Scott&rsquo;s gospel was a story with points you could count on five fingers, preached a whole chapter at a time; Raines obeyed it before he had given up his opinion. The gospel to obey is the story, not a system about it.</aside></section>')
-A(ASK(0, 'All five, together. One answer serves them.', 'Our questions'))
+A(ASK(0, 'All four, together. One answer serves them.', 'Our questions'))
 # One idea, three ramifications (Micah, 2026-11-26). The four earlier ideas (IDEAS, above) are no longer shown.
 A('<section class="slide idea room"><div class=eyebrow>Today&rsquo;s idea</div>'
   '<h2 style="max-width:none">The story ' + G('does the work.') + '</h2>'
