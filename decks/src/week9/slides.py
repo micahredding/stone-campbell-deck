@@ -407,7 +407,7 @@ A(QK('&ldquo;<b>The great creeds, when they refer to Jesus, pass directly from h
 A('<section class="slide"><div class=eyebrow>The creed, and the gap</div>'
   '<div class=litany style="text-align:center;gap:2vmin;align-items:center">'
   '<div class=no style="font-size:clamp(36px,7vmin,88px)">&hellip;born of the Virgin Mary,</div>'
-  '<div class="no frag" style="font-size:clamp(26px,4.8vmin,60px);color:var(--gold);font-style:italic;padding:2vmin 0">[ the whole of the Gospels ]</div>'
+  '<div class="no frag" style="font-size:clamp(40px,8.4vmin,108px);color:var(--gold);font-style:italic;padding:2vmin 0">[ the whole of the Gospels ]</div>'
   '<div class=no style="font-size:clamp(36px,7vmin,88px)">suffered under Pontius Pilate&hellip;</div>'
   '</div><aside class=notes>One click. The Apostles&rsquo; Creed, in the words Campbell printed (<i>Millennial Harbinger</i> 1832, p. 602). Wright, later in the same book: &ldquo;The virgin birth and the crucifixion, with nothing but a comma in between&rdquo; (p. 261). The Gospels spend nearly all their pages on what lies between: Jesus announcing and enacting God&rsquo;s kingdom. Campbell signed this creed because it is &ldquo;a brief narrative of facts&rdquo;; Wright wants the narrative filled back in.</aside></section>')
 A(QK('&ldquo;There is, in short, <b>an enormous gap</b>. At precisely the point where Matthew, Mark, Luke, and John think something very important needs to be said, <b>the creeds say nothing at all</b>.&rdquo;',
