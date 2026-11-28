@@ -142,10 +142,6 @@ A('<section class="slide"><div class=eyebrow>Quiz</div>'
   '</div>'
   '<aside class=notes>From <code>quizzes.md</code>. Answer: C (say it; no click). Let the room argue first. &ldquo;Obey the gospel&rdquo; is Walter Scott&rsquo;s language, and Raines&rsquo;s: &ldquo;I can see no way out, with the Word of God in my hand, but through the obedience of faith in baptism.&rdquo; Hold it: which gospel, and how did they hear it? We come back to it at the end.</aside></section>')
 
-A('<section class="slide"><div class=eyebrow>Our Wild Democracy &middot; Chapter 9</div>'
-  '<h1>The Tale of a<br>Young Universalist</h1><div class=table-line></div>'
-  '<div class=sub>Aylett Raines, Walter Scott and the Campbells &middot; 1828</div>'
-  '<aside class=notes>Chapter 9. Last week: Lexington, where they united on the Bible and not on their readings of it. This morning: how did they read it? A story about a man who came to argue and could not.</aside></section>')
 
 # Recap from Chapter 8 (Micah, 2026-11-28): the points of division, the handshake, handshake by handshake, the union spreading
 def W8(anchor):
@@ -172,6 +168,10 @@ A(PORTRAIT('cane-ridge-window-lexington-handshake.jpg', 'How did they unite<br>'
   'Recap. Stone&rsquo;s Christians and Campbell&rsquo;s Disciples, disagreeing on nearly everything, united on the Bible, not on their readings of it. Smith: &ldquo;While there is but one faith, there may be ten thousand opinions.&rdquo; Stone took his hand. The answer, next slide. Window: photograph from therestorationmovement.com (Chapter 8 images, SOURCES.md); maker and date unknown.', eyebrow='Recap'))
 A(CARD('A young<br>' + G('Universalist.'),
   'This time: a Universalist preacher comes to heckle Walter Scott, and stays. Aylett Raines, the Western Reserve, 1828.', 'Side path &middot; this time'))
+A('<section class="slide"><div class=eyebrow>Our Wild Democracy &middot; Chapter 9</div>'
+  '<h1>The Tale of a<br>Young Universalist</h1><div class=table-line></div>'
+  '<div class=sub>Aylett Raines, Walter Scott and the Campbells &middot; 1828</div>'
+  '<aside class=notes>Chapter 9. Last week: Lexington, where they united on the Bible and not on their readings of it. This morning: how did they read it? A story about a man who came to argue and could not.</aside></section>')
 HIDE(CARD('Scripture, like the table:<br>' + G('shared by all.'),
   'Last week&rsquo;s last idea. They came to Scripture as to a table: not a set of agreed readings, but a shared inheritance. This morning: what kind of reading made it live?', 'Last week'))
 

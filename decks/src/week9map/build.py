@@ -17,8 +17,8 @@ SIDE = [
     ('The Friday sermon', 'Side path &middot; the Friday sermon', 'Side path &middot; the Friday sermon'),
 ]
 SECTIONS = [
-    ('Opening', 'Our Wild Democracy &middot; Chapter 9'),
-    ('A young Universalist', 'Fredericksburg, Spotsylvania County'),
+    ('Opening', 'When someone becomes'),
+    ('A young Universalist', 'The Tale of a<br>Young Universalist'),
     ('Raines and Scott', 'Scottish-born, a schoolmaster in Pittsburgh'),
     ('Thomas Campbell', 'probably no man within the reformation who possessed'),
     ('The trial', 'merely baptized Universalists'),

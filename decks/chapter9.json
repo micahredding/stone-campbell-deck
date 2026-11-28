@@ -20,64 +20,64 @@
   {
    "index": 2,
    "n": 3,
-   "title": "Our Wild Democracy Chapter 9 The Tale of a Young Universalist Aylett Raines, Walter Scott ",
+   "title": "Points of contention Trinity Atonement Clergy Communion Baptism Future .twomv>*:not(.twobg",
    "path": "spine",
    "doc": null
   },
   {
    "index": 3,
    "n": 4,
-   "title": "Points of contention Trinity Atonement Clergy Communion Baptism Future .twomv>*:not(.twobg",
+   "title": "The handshake Stained-glass window, Cane Ridge Meeting House (photograph: therestorationmo",
    "path": "spine",
    "doc": null
   },
   {
    "index": 4,
    "n": 5,
-   "title": "The handshake Stained-glass window, Cane Ridge Meeting House (photograph: therestorationmo",
+   "title": "Handshake by handshake Person by person Congregation by congregation",
    "path": "spine",
    "doc": null
   },
   {
    "index": 5,
    "n": 6,
-   "title": "Handshake by handshake Person by person Congregation by congregation",
+   "title": "The union spreading, 1831-1835 .um .st{fill:#1a1510;stroke:#5c4a33;stroke-width:1.1}.um .h",
    "path": "spine",
    "doc": null
   },
   {
    "index": 6,
    "n": 7,
-   "title": "The union spreading, 1831-1835 .um .st{fill:#1a1510;stroke:#5c4a33;stroke-width:1.1}.um .h",
+   "title": "One movement, spreading 1836-1860 .sm .st{fill:#1a1510;stroke:#5c4a33;stroke-width:1}.sm .",
    "path": "spine",
    "doc": null
   },
   {
    "index": 7,
    "n": 8,
-   "title": "One movement, spreading 1836-1860 .sm .st{fill:#1a1510;stroke:#5c4a33;stroke-width:1}.sm .",
+   "title": "From 1850 to 2000 .tm .lit{position:absolute;inset:0;opacity:0;transition:opacity 1.2s eas",
    "path": "spine",
    "doc": null
   },
   {
    "index": 8,
    "n": 9,
-   "title": "From 1850 to 2000 .tm .lit{position:absolute;inset:0;opacity:0;transition:opacity 1.2s eas",
+   "title": "Recap How did they unite around the Bible? Lexington, New Year's Eve, 1831. The handshake:",
    "path": "spine",
    "doc": null
   },
   {
    "index": 9,
    "n": 10,
-   "title": "Recap How did they unite around the Bible? Lexington, New Year's Eve, 1831. The handshake:",
-   "path": "spine",
+   "title": "Side path this time A young Universalist.",
+   "path": "This time",
    "doc": null
   },
   {
    "index": 10,
    "n": 11,
-   "title": "Side path this time A young Universalist.",
-   "path": "This time",
+   "title": "Our Wild Democracy Chapter 9 The Tale of a Young Universalist Aylett Raines, Walter Scott ",
+   "path": "spine",
    "doc": null
   },
   {
@@ -959,7 +959,7 @@
   6,
   7,
   8,
-  9,
+  10,
   11,
   13,
   14,
@@ -1084,9 +1084,9 @@
  "branches": [
   {
    "label": "This time",
-   "fork": 9,
+   "fork": 8,
    "slides": [
-    10
+    9
    ]
   },
   {
@@ -1121,11 +1121,11 @@
  "sections": [
   {
    "label": "Opening",
-   "at": 2
+   "at": 1
   },
   {
    "label": "A young Universalist",
-   "at": 10
+   "at": 9
   },
   {
    "label": "Raines and Scott",
