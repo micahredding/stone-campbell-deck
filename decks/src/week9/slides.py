@@ -481,7 +481,7 @@ A(QK('&ldquo;Thus <b>the patriarchal age was the star-light</b> of the moral wor
 A(QK('&ldquo;To make Christ Lord for us, as well as of us, was <b>the last act of the sublime drama</b> of man&rsquo;s redemption from sin.&rdquo;',
      AC + ', <i>The Christian System</i> (1839), &ldquo;The Lordship of the Messiah,&rdquo; p. 54', 'Campbell: the last act', 'cs',
      'For Campbell the climax of the drama is the ascension: Christ made Lord. The church lives after it, in the Christian age.'))
-A(QK('&ldquo;In examining the contents of any book, as respects precepts, promises, exhortations, &amp;c, <b>observe who it is that speaks, and under what dispensation he officiates. Is he a Patriarch, a Jew, or a Christian?</b>&rdquo;',
+HIDE(QK('&ldquo;In examining the contents of any book, as respects precepts, promises, exhortations, &amp;c, <b>observe who it is that speaks, and under what dispensation he officiates. Is he a Patriarch, a Jew, or a Christian?</b>&rdquo;',
      AC + ', <i>The Christian System</i> (1839), &ldquo;Rules of Interpretation,&rdquo; Rule 2, p. 16', 'Campbell: whose act?', 'cs',
      'Wright: the Old Testament has &ldquo;the authority that an earlier act of the play would have, no more, no less.&rdquo; Campbell&rsquo;s Rule 2 asks the same question of every command: in which act was it given, and to whom? Rule 2 goes on: &ldquo;Consider also the persons addressed.&rdquo; Raines had made &ldquo;a chaos&rdquo; of the two covenants; Scott put the acts in order.'))
 A(QK('&ldquo;<b>On the proper performance of our respective parts eternal issues hang.</b>&rdquo;',
