@@ -309,7 +309,7 @@ A(QK('&ldquo;Often have I seen him, when he had no reason to believe that any ey
      '&ldquo;Not only by word, but by example, he deeply impressed my warm and susceptible heart. He was, emphatically, a godly man.&rdquo;'))
 A(CARD('A Calvinist and a Universalist,<br>' + G('on the road together.'),
   'An old Calvinist and a young Universalist, travelling and preaching for months. They disagreed about the end of all things, and Thomas never set out to argue him out of it. Thomas, in Raines&rsquo;s memory: &ldquo;we have mutually unbosomed ourselves to each other.&rdquo;'))
-A(CARD('What were all these people<br>' + G('doing with the Bible?'), 'Asked now, answered by their own words; the testimonies that follow answer it. Farmers, diarists, lay preachers: what were they doing?', 'The question'))
+A(CARD('How people<br>' + G('responded'), 'Asked now, answered by their own words: farmers, diarists, lay preachers. What were all these people doing with the Bible? (Question 3; it returns on the ladder at the end of the trial.)', ''))
 
 # ---------- VII. THE HINGE ----------
 A(QK('&ldquo;They got their Bibles, and went to reading and searching for the truth. <b>No word fell on the floor, or hit the wall&mdash;all was eagerly caught and tried by the book.</b>&rdquo;',
