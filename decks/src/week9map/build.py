@@ -22,8 +22,8 @@ SECTIONS = [
     ('How people heard it', 'Up all night'),
     ('N. T. Wright', 'Two centuries later'),
     ('Wright and Campbell', 'Wright is a historian.'),
-    ('For facts', 'Campbell&rsquo;s positive case'),
-    ('Against opinions', 'The other half: whatever the testimony'),
+    ('Against opinions', 'First, what Campbell would not do'),
+    ('For facts', 'Then the other half, Campbell&rsquo;s positive case'),
     ('The rest of the story', 'forty years on and two years on'),
     ('Close', 'The quiz, again'),
 ]

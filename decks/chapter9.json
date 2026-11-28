@@ -790,70 +790,70 @@
   {
    "index": 112,
    "n": 113,
-   "title": "Campbell For facts.",
+   "title": "Campbell Against opinions.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 113,
    "n": 114,
-   "title": "Campbell: a book of facts \"The Bible is a book of facts, not of opinions, theories, abstra",
+   "title": "Applied to Raines \"... It could never be considered a matter of belief, since there was no",
    "path": "spine",
    "doc": null
   },
   {
    "index": 114,
    "n": 115,
-   "title": "Campbell: a fact \" Fact means something done. ... That God exists, is a truth, but not a f",
+   "title": "Alexander Campbell, in his own words \"If a person say such is his private opinion, let him",
    "path": "spine",
    "doc": null
   },
   {
    "index": 115,
    "n": 116,
-   "title": "The Friday sermon, as Hayden heard it Three kinds of thing Knowledge: what one has seen an",
+   "title": "Campbell's lesson \"Reason and experience unite their testimony in assuring us that, in the",
    "path": "spine",
    "doc": null
   },
   {
    "index": 116,
    "n": 117,
-   "title": "The rule \"Faith stands on testimony. No testimony, no faith. \" Campbell's Friday sermon, i",
+   "title": "Campbell For facts.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 117,
    "n": 118,
-   "title": "Two ways of reading Raines, before and after Before: a verse as proof. \"The scrap.\" The co",
+   "title": "Campbell: a book of facts \"The Bible is a book of facts, not of opinions, theories, abstra",
    "path": "spine",
    "doc": null
   },
   {
    "index": 118,
    "n": 119,
-   "title": "Campbell Against opinions.",
+   "title": "Campbell: a fact \" Fact means something done. ... That God exists, is a truth, but not a f",
    "path": "spine",
    "doc": null
   },
   {
    "index": 119,
    "n": 120,
-   "title": "Applied to Raines \"... It could never be considered a matter of belief, since there was no",
+   "title": "The Friday sermon, as Hayden heard it Three kinds of thing Knowledge: what one has seen an",
    "path": "spine",
    "doc": null
   },
   {
    "index": 120,
    "n": 121,
-   "title": "Alexander Campbell, in his own words \"If a person say such is his private opinion, let him",
+   "title": "The rule \"Faith stands on testimony. No testimony, no faith. \" Campbell's Friday sermon, i",
    "path": "spine",
    "doc": null
   },
   {
    "index": 121,
    "n": 122,
-   "title": "Campbell's lesson \"Reason and experience unite their testimony in assuring us that, in the",
+   "title": "Two ways of reading Raines, before and after Before: a verse as proof. \"The scrap.\" The co",
    "path": "spine",
    "doc": null
   },
@@ -1108,12 +1108,12 @@
    "at": 68
   },
   {
-   "label": "For facts",
+   "label": "Against opinions",
    "at": 111
   },
   {
-   "label": "Against opinions",
-   "at": 117
+   "label": "For facts",
+   "at": 115
   },
   {
    "label": "The rest of the story",
@@ -1534,39 +1534,39 @@
   },
   {
    "slide": 113,
-   "text": "The Bible is a book of facts, not of opinions, theories, abstract generalities, nor of verbal definitions"
-  },
-  {
-   "slide": 113,
-   "text": "History is therefore the plan pursued in both Testaments"
-  },
-  {
-   "slide": 114,
-   "text": "Fact means something done."
-  },
-  {
-   "slide": 114,
-   "text": "That God exists, is a truth, but not a fact; that he created the heavens and the earth, is a fact and a truth."
-  },
-  {
-   "slide": 115,
-   "text": "The fruitful source of all the schism."
-  },
-  {
-   "slide": 116,
-   "text": "Faith stands on testimony. No testimony, no faith."
-  },
-  {
-   "slide": 119,
    "text": "It could never be considered a matter of belief, since there was no testimony to render it such."
   },
   {
-   "slide": 120,
+   "slide": 114,
    "text": "If a person say such is his private opinion, let him have it as his private opinion; but lay no stress upon it; and if it be a wrong private opinion, it will die a natural death much sooner than if you attempt to kill it."
   },
   {
-   "slide": 121,
+   "slide": 115,
    "text": "Reason and experience unite their testimony in assuring us that, in the same proportion as individuals labor to be of one opinion, they disagree."
+  },
+  {
+   "slide": 117,
+   "text": "The Bible is a book of facts, not of opinions, theories, abstract generalities, nor of verbal definitions"
+  },
+  {
+   "slide": 117,
+   "text": "History is therefore the plan pursued in both Testaments"
+  },
+  {
+   "slide": 118,
+   "text": "Fact means something done."
+  },
+  {
+   "slide": 118,
+   "text": "That God exists, is a truth, but not a fact; that he created the heavens and the earth, is a fact and a truth."
+  },
+  {
+   "slide": 119,
+   "text": "The fruitful source of all the schism."
+  },
+  {
+   "slide": 120,
+   "text": "Faith stands on testimony. No testimony, no faith."
   },
   {
    "slide": 123,
