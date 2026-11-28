@@ -231,8 +231,8 @@ HIDE(QK('&ldquo;Misrepresentations&hellip; <b>were as numerous as blackbirds in 
      'In full: &ldquo;Hundreds were being baptized. Much interest had been awakened in behalf of the gospel, and bitter was the opposition which had been enlisted against it. Misrepresentations &mdash; not to use a harsher term &mdash; were as numerous as blackbirds in August, and these too, very often by those who professed to be &lsquo;embassadors for Christ&rsquo;&rdquo;. The rumor about Scott&rsquo;s preaching: &ldquo;Just say you believe, and let a preacher dip you&rdquo;.', size='clamp(40px,8.6vmin,110px)', width='26ch'))
 
 # ---------- III. WINDHAM ----------
-A(PORTRAIT('walter-scott.jpg', 'Walter Scott', 'The evangelist of the Mahoning Association, 1827&ndash;30.',
-  'Scott (1796&ndash;1861): Scottish-born, a schoolmaster in Pittsburgh, the Association&rsquo;s evangelist from August 1827. His plan of the gospel in &ldquo;six points&rdquo; (later counted on five fingers): faith, repentance, baptism, remission of sins, the gift of the Holy Spirit, eternal life. He was known to call for objections at the end of a sermon.', 'Windham, 1828'))
+A(PORTRAIT('walter-scott-oval.png', 'Walter Scott', 'The evangelist of the Mahoning Association, 1827&ndash;30.',
+  'Scott (1796&ndash;1861): Scottish-born, a schoolmaster in Pittsburgh, the Association&rsquo;s evangelist from August 1827. His plan of the gospel in &ldquo;six points&rdquo; (later counted on five fingers): faith, repentance, baptism, remission of sins, the gift of the Holy Spirit, eternal life. He was known to call for objections at the end of a sermon.', 'Windham, 1828', frame=False))
 A(QK('&ldquo;&hellip;I had been told that he was a very bold man, and at the close of his discourses he challenged objectors to make known their objections. Here, thought I, will be a good opportunity for me! and hence <b>I let a number of my brethren know that I intended to oppose him</b>.&rdquo;',
      RAINES + ', p. 152', 'He came to argue', 'hay',
      'At Samuel Robbins&rsquo;s house, in the town of Windham, at night. Richardson (II, p. 220): Raines &ldquo;did not believe in water baptism, but in the baptism of fire and the Holy Ghost,&rdquo; and &ldquo;expected to have a discussion with him.&rdquo;'))
@@ -298,8 +298,8 @@ A(WITHBG(QK('&ldquo;&hellip;<b>taking hold of each other&rsquo;s hands, we walke
 
 A(ASK(2, 'The end of the Windham story. Hold the question: question 1 was last week&rsquo;s, still open.'))
 # ---------- IV. THOMAS CAMPBELL ----------
-A(PORTRAIT('tcampbell-oval.jpg', 'Thomas Campbell', 'Sixty-five, a Calvinist all his life.',
-  'The author of the <i>Declaration and Address</i> (1809), now on the Western Reserve helping the work. Hayden: &ldquo;probably no man within the reformation who possessed such authority of personal influence; of noble mien and manly form; grave and serene of countenance&rdquo; (p. 149).', 'On the road, summer 1828'))
+A(PORTRAIT('tcampbell-oval.png', 'Thomas Campbell', 'Sixty-five, a Calvinist all his life.',
+  'The author of the <i>Declaration and Address</i> (1809), now on the Western Reserve helping the work. Hayden: &ldquo;probably no man within the reformation who possessed such authority of personal influence; of noble mien and manly form; grave and serene of countenance&rdquo; (p. 149).', 'On the road, summer 1828', frame=False))
 A(QK('&ldquo;He interested himself in my favor, and had me travel and preach with him several months&hellip; <b>By day and by night, publicly and from house to house, he was my teacher.</b>&rdquo;',
      RAINES + ', pp. 149&ndash;150', 'Raines, on Thomas Campbell', 'hay',
      'Before: &ldquo;Not long after this period I made the acquaintance of Bro. Thomas Campbell.&rdquo; &ldquo;This I view as a merciful interposition of my Heavenly Father.&rdquo;'))
@@ -347,8 +347,8 @@ HIDE(QK('&ldquo;I think&hellip; that Bro. Raines has been very badly treated, an
      'Scott: he &ldquo;concurred with the preceding speakers, and would not have said any thing on the occasion but to give me time for reflection.&rdquo; Scott buying him a minute to cool down.'))
 
 # ---------- VI. ALEXANDER'S PROPOSAL (his reasoning moved to the close, 2026-11-28) ----------
-A(PORTRAIT('ac-illustration.jpg', 'Alexander Campbell', 'Forty years old. His proposal.<br><span style="font-size:.6em;opacity:.7">A modern illustration</span>',
-  'The picture is a modern illustration (artist and source unknown; supplied by Micah, background marks removed), not a period likeness: say so. The real middle-aged engraving is in images/ac-middle-engraving.jpg. Then Alexander rose, and &ldquo;substantially repeated what he had said in his introductory discourse, on the difference between faith and opinion&rdquo; (Raines, Hayden p. 168). What was that discourse?', 'Saturday afternoon'))
+A(PORTRAIT('ac-illustration-oval.png', 'Alexander Campbell', 'Forty years old. His proposal.<br><span style="font-size:.6em;opacity:.7">A modern illustration</span>',
+  'The picture is a modern illustration (artist and source unknown; supplied by Micah, background marks removed), not a period likeness: say so. The real middle-aged engraving is in images/ac-middle-engraving.jpg. Then Alexander rose, and &ldquo;substantially repeated what he had said in his introductory discourse, on the difference between faith and opinion&rdquo; (Raines, Hayden p. 168). What was that discourse?', 'Saturday afternoon', frame=False))
 A(QK('&ldquo;Him that is weak in the faith receive ye, <b>but without regard to differences of opinion</b>.&rdquo;',
      'Romans 14:1, in Campbell&rsquo;s translation &middot; Alexander Campbell&rsquo;s text at Warren, Friday', 'The day before: his opening sermon', 'hay',
      'Raines heard Alexander Campbell that day for the first time. &ldquo;Bro. Campbell dilated lucidly, showing the difference between faith and opinion&hellip; I felt very much strengthened and comforted, knowing, if my case came up in the association, I would have at least Bro. Campbell on my side&rdquo; (Hayden p. 167). Richardson: &ldquo;As Mr. Campbell was aware of this state of feeling, he took as the subject of his introductory discourse the fourteenth chapter of Romans&rdquo; (II, p. 244). The sermon&rsquo;s substance comes back in a moment.', size='clamp(40px,8.6vmin,110px)', width='26ch'))
