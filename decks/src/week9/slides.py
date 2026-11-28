@@ -98,8 +98,8 @@ def IDEASUM(note):
 QUESTIONS = [
     'How did they unite <span style="color:var(--gold)">around the Bible?</span>',
     'What made Scott&rsquo;s preaching <span style="color:var(--gold)">so compelling?</span>',
-    'How could the Campbells <span style="color:var(--gold)">embrace a Universalist?</span>',
     'What were all these people <span style="color:var(--gold)">doing with the Bible?</span>',
+    'How could the Campbells <span style="color:var(--gold)">embrace a Universalist?</span>',
     'Why is Wright <span style="color:var(--gold)">popular among us?</span>',
 ]
 def ASK(k, note, eyebrow='The question', upto=None):
@@ -309,6 +309,19 @@ A(QK('&ldquo;Often have I seen him, when he had no reason to believe that any ey
      '&ldquo;Not only by word, but by example, he deeply impressed my warm and susceptible heart. He was, emphatically, a godly man.&rdquo;'))
 A(CARD('A Calvinist and a Universalist,<br>' + G('on the road together.'),
   'An old Calvinist and a young Universalist, travelling and preaching for months. They disagreed about the end of all things, and Thomas never set out to argue him out of it. Thomas, in Raines&rsquo;s memory: &ldquo;we have mutually unbosomed ourselves to each other.&rdquo;'))
+A(CARD('What were all these people<br>' + G('doing with the Bible?'), 'Asked now, answered by their own words; it comes back as question 3 at the end of the section.', 'The question'))
+
+# ---------- VII. THE HINGE ----------
+A(QK('&ldquo;They got their Bibles, and went to reading and searching for the truth. <b>No word fell on the floor, or hit the wall&mdash;all was eagerly caught and tried by the book.</b>&rdquo;',
+     'J. G. Mitchell, on Scott at Warren, 1828 &middot; ' + HAY + ', p. 97', 'Tried by the book', 'hay',
+     'The hearers checked the preacher against their own Bibles. Mitchell goes on: &ldquo;They could do nothing against it; it was the simple gospel of Christ in its facts, and commands, and promises.&rdquo; Elsewhere on the Reserve: &ldquo;The Bibles were looked up, the dust brushed off, and the people began to read&rdquo; (Hayden, p. 121).'))
+A(QK('&ldquo;I also discovered that I had never read the Scriptures, to form sentiments for myself. <b>My religion consisted in opinions, rather than faith.</b> I had been acting upon the credit system, and I was determined to abandon it at once.&rdquo;',
+     'Jonas Hartzel, a farmer of Deerfield, in his own account &middot; ' + HAY + ', p. 315', 'Opinions, rather than faith', 'hay',
+     'A hearer using Campbell&rsquo;s distinction for himself. Next: &ldquo;We now began to read the Bible as we had never read it before.&rdquo; Their study group of every sect: &ldquo;No doctrinal standard was appealed to. All human authorities were ignored. The Bible was our book; Jesus Christ and his apostles were our umpire&rdquo; (pp. 318&ndash;319).'))
+A(QK('&ldquo;It was easily perceived <b>the book was to be read like other books</b>&hellip; From that time the Bible was studied as a new book, and oh, what a change it made! It is better remembered and felt than told.&rdquo;',
+     'William Hayden, in his own words &middot; ' + BAX + ', pp. 198&ndash;199', 'A new book', 'bax',
+     'At a preachers&rsquo; meeting in New Lisbon, on &ldquo;the true principles of interpretation&rdquo;: &ldquo;first, find who speaks, who it is spoken to, what is the subject, what is the object, and what is the context.&rdquo; Then: &ldquo;every diligent student of it could be a self-taught disciple.&rdquo; Campbell&rsquo;s method, in a lay preacher&rsquo;s mouth.'))
+A(ASK(3, 'Farmers, diarists, lay preachers. What were they doing? Hold it: the Association is about to meet.'))
 A(QK('&ldquo;He had, therefore, offered to receive it by the hands of both Baptist and Methodist, but <b>neither would baptize him unless he would renounce his faith in Universal Salvation.</b>&rdquo;',
      'Nathaniel Stacy, on Cornelius G. Person, New York, 1817 &middot; in Eddy, <i>Universalism in America</i>, vol. 2, p. 7', 'Elsewhere, a Universalist asks to be immersed', 'eddy2',
      'Person, a Universalist preacher in Greenfield, N.Y., came to believe he should be immersed; he &ldquo;considered all who named the name of Christ as Christians.&rdquo; Refused by both, he asked Stacy, a fellow Universalist, who came the next February: &ldquo;we had a hole cut in the ice, and I baptized him&rdquo; (Eddy II, 8). The contrast with Warren: the Baptists and Methodists asked him to give up the opinion first; the Mahoning Association, itself still a Baptist association in 1828, received Raines with his opinion kept as private property.'))
@@ -377,20 +390,7 @@ A(QK('&ldquo;&hellip;so much dissatisfied were some who had come to the meeting 
 A(QK('&ldquo;It gave an example, however, of <b>a freedom of thought of which the religious community had never dreamed</b>&hellip;&rdquo;',
      RICH + ', p. 247', 'Richardson&rsquo;s verdict', 'rich2',
      'The sentence goes on: &ldquo;and presented in a very striking light the liberality of the basis of Christian union advocated by Mr. Campbell.&rdquo; His reasoning just before: Raines believed God &ldquo;would reward the righteous and punish the wicked according to their works&rdquo;; that was the substance of the revelation, and anything beyond it &ldquo;mere opinions or speculations.&rdquo;'))
-A(ASK(3, 'Hold it. Campbell&rsquo;s own reasons come at the end, after Wright.'))
-A(CARD('What were all these people<br>' + G('doing with the Bible?'), 'Asked now, answered by their own words; it comes back as question 4 at the end of the section.', 'The question'))
-
-# ---------- VII. THE HINGE ----------
-A(QK('&ldquo;They got their Bibles, and went to reading and searching for the truth. <b>No word fell on the floor, or hit the wall&mdash;all was eagerly caught and tried by the book.</b>&rdquo;',
-     'J. G. Mitchell, on Scott at Warren, 1828 &middot; ' + HAY + ', p. 97', 'Tried by the book', 'hay',
-     'The hearers checked the preacher against their own Bibles. Mitchell goes on: &ldquo;They could do nothing against it; it was the simple gospel of Christ in its facts, and commands, and promises.&rdquo; Elsewhere on the Reserve: &ldquo;The Bibles were looked up, the dust brushed off, and the people began to read&rdquo; (Hayden, p. 121).'))
-A(QK('&ldquo;I also discovered that I had never read the Scriptures, to form sentiments for myself. <b>My religion consisted in opinions, rather than faith.</b> I had been acting upon the credit system, and I was determined to abandon it at once.&rdquo;',
-     'Jonas Hartzel, a farmer of Deerfield, in his own account &middot; ' + HAY + ', p. 315', 'Opinions, rather than faith', 'hay',
-     'A hearer using Campbell&rsquo;s distinction for himself. Next: &ldquo;We now began to read the Bible as we had never read it before.&rdquo; Their study group of every sect: &ldquo;No doctrinal standard was appealed to. All human authorities were ignored. The Bible was our book; Jesus Christ and his apostles were our umpire&rdquo; (pp. 318&ndash;319).'))
-A(QK('&ldquo;It was easily perceived <b>the book was to be read like other books</b>&hellip; From that time the Bible was studied as a new book, and oh, what a change it made! It is better remembered and felt than told.&rdquo;',
-     'William Hayden, in his own words &middot; ' + BAX + ', pp. 198&ndash;199', 'A new book', 'bax',
-     'At a preachers&rsquo; meeting in New Lisbon, on &ldquo;the true principles of interpretation&rdquo;: &ldquo;first, find who speaks, who it is spoken to, what is the subject, what is the object, and what is the context.&rdquo; Then: &ldquo;every diligent student of it could be a self-taught disciple.&rdquo; Campbell&rsquo;s method, in a lay preacher&rsquo;s mouth.'))
-A(ASK(4, 'Farmers, diarists, lay preachers. What were they doing?'))
+A(ASK(4, 'Hold it. Campbell&rsquo;s own reasons come at the end, after Wright.'))
 A(ASK(0, 'Our questions so far. To answer them, a detour, through a Wright.', 'Our questions', upto=4))
 HIDE(CARD('The accuser at Warren was a<br>' + G('Dr. Wright.'),
   'A small joke on the way. Two centuries later, another Wright is read all over the Churches of Christ, and here, and he reads the Bible the way Scott read it to Raines: as a story, in acts.', 'Another Wright'))
