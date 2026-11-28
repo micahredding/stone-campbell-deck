@@ -445,7 +445,7 @@ A(QK('&ldquo;<b>The Old Testament has the authority that an earlier act of the p
 A(QK('&ldquo;The church would then live under the &lsquo;authority&rsquo; of the extant story, being required to offer <b>something between an improvisation and an actual performance of the final act</b>.&rdquo;',
      LAING + ', p. 19', 'Wright: our part', 'hcba',
      'Wright goes on: &ldquo;And that is the task of the whole church. Need I say, not merely of the professional caste within it&rdquo; (p. 27).'))
-A(BIGQ(w7.NEXT_WEEK[1], 'clamp(34px,6.5vmin,84px)', '36ch'))   # "Story authority", larger (Micah, 2026-11-28)
+A(BIGQ(w7.NEXT_WEEK[1].replace('&ldquo;Story authority, as Jesus knew only too well, is the authority that really works.', '&ldquo;<b>Story authority, as Jesus knew only too well, is the authority that really works.</b>', 1), 'clamp(34px,6.5vmin,84px)', '36ch'))   # "Story authority", larger (Micah, 2026-11-28)
 A(CARD('Wright calls the church to visible unity:<br>' + G('one family, in all its colors.'), 'The sixth: unity. Ephesians, the church as the small working model of new creation.', 'Wright &middot; 6 of 6'))
 A(QK('&ldquo;The whole picture comes together to insist that <b>it makes no sense to think or act in terms of factions or divisions. We belong to one another</b>&hellip; we must constantly be looking for ways to make our God-given unity a reality in visible practice and mutual love.&rdquo;',
      NTW + ', <i>The Vision of Ephesians</i> (2025), on Ephesians 4' + ', &sect;6 (Eph. 4:4&ndash;6)', 'Wright: we belong to one another', 'none',
