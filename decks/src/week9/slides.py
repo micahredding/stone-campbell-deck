@@ -434,12 +434,6 @@ A(QK('&ldquo;The words and sentences of the Bible are to be translated, interpre
 A(QK('&ldquo;In reading the historical and epistolary parts of the sacred writings, begin at the beginning and <b>follow the writer in the train of his own thoughts</b> and reasonings to the end of the subject on which he writes, <b>irrespective of chapters and verses</b>.&rdquo;',
      AC + ', <i>Millennial Harbinger</i> (1846), &ldquo;Tracts for the People,&rdquo; No. III, p. 22', 'Campbell&rsquo;s rule', 'mh1846',
      'On the same page: dividing the Bible into chapters and verses has given it &ldquo;the appearance of a book of proverbs.&rdquo; Rule 2 of his rules of interpretation: &ldquo;observe who it is that speaks, and under what dispensation he officiates. Is he a Patriarch, a Jew, or a Christian?&rdquo; (<i>Christian System</i>, p. 16).'))
-A(QK('&ldquo;The Bible is a book of facts, not of opinions, theories, abstract generalities, nor of verbal definitions&hellip; <b>History is therefore the plan pursued in both Testaments</b>&hellip;&rdquo;',
-     AC + ', <i>The Christian System</i> (1839), p. 19', 'Campbell: a book of facts', 'cs',
-     'In full: &ldquo;It is a book of awful facts, grand and sublime beyond description. These facts reveal God and man&hellip; The meaning of the Bible facts is the true biblical doctrine. History is therefore the plan pursued in both Testaments; for testimony has primarily to do with faith, and reasoning with the understanding.&rdquo; History and prophecy &ldquo;make up exactly four-fifths of all the volumes of inspiration.&rdquo; And: &ldquo;Fact means something done&rdquo; (p. 115). A book of deeds, a story; and its facts are received on testimony. That is the Warren sermon.'))
-A(QK('&ldquo;<b>Fact means something done.</b>&hellip; That God exists, is a truth, but not a fact; <b>that he created the heavens and the earth, is a fact and a truth</b>.&rdquo;',
-     AC + ', <i>The Christian System</i> (1839), p. 115', 'Campbell: a fact', 'cs',
-     'Wright&rsquo;s history and Campbell&rsquo;s fact are the same thing: what God did. Campbell goes on: &ldquo;The work of redemption is a system of works, or deeds, on the part of Heaven&hellip; the most splendid series of moral facts which man or angel ever saw&rdquo; (p. 116). Raines: Scott preached Hebrews 11, faith as a story of deeds, and &ldquo;here I virtually surrendered.&rdquo;'))
 A(CARD('Campbell pushes back on the creeds:<br>' + G('they divorce us from the text.'), 'Not that they are false: &ldquo;may be metaphysically true.&rdquo;', 'Campbell &middot; 2 of 5'))
 A(QK('&ldquo;I can say&hellip; that I believe every word of it. Because <b>it is not, like all modern creeds, a synopsis of opinions, but a brief narrative of facts</b>, and of all the great gospel facts.&rdquo;',
      AC + ', on the Apostles&rsquo; Creed &middot; ' + '<i>Millennial Harbinger</i> (1832), &ldquo;Reply to Barnabas,&rdquo; pp. 602&ndash;603', 'Campbell: the creed he could sign', 'mh1832',
@@ -495,7 +489,15 @@ A(CARD('Both point us to<br>' + G('the power of the story.'),
   'The answer to question 6. We are drawn to Wright because he points where Campbell pointed: the story of Scripture, read whole, read as history, with power of its own to change us. Historian and story; past the creeds; past the atonement theories; into the renewal of all things. Campbell&rsquo;s heirs kept his rules and lost his story; Wright gives it back.', 'Why Wright is popular among us'))
 
 # ---------- BACK TO WARREN (moved here 2026-11-28) ----------
-A(CARD('Back to Warren:<br>' + G('what Campbell said.'), 'With Wright&rsquo;s frame in hand: the Friday sermon, and the rule behind the vote.', 'Back to Warren'))
+HIDE(CARD('Back to Warren:<br>' + G('what Campbell said.'), 'With Wright&rsquo;s frame in hand: the Friday sermon, and the rule behind the vote.', 'Back to Warren'))
+# ---------- FOR FACTS; AGAINST OPINIONS (Micah, 2026-11-28) ----------
+A(CARD('For<br>' + G('facts.'), 'Campbell&rsquo;s positive case: the Bible is a book of facts, and faith rests on testimony to them. This is what he preached at Warren on the Friday.', 'Campbell'))
+A(QK('&ldquo;The Bible is a book of facts, not of opinions, theories, abstract generalities, nor of verbal definitions&hellip; <b>History is therefore the plan pursued in both Testaments</b>&hellip;&rdquo;',
+     AC + ', <i>The Christian System</i> (1839), p. 19', 'Campbell: a book of facts', 'cs',
+     'In full: &ldquo;It is a book of awful facts, grand and sublime beyond description. These facts reveal God and man&hellip; The meaning of the Bible facts is the true biblical doctrine. History is therefore the plan pursued in both Testaments; for testimony has primarily to do with faith, and reasoning with the understanding.&rdquo; History and prophecy &ldquo;make up exactly four-fifths of all the volumes of inspiration.&rdquo; And: &ldquo;Fact means something done&rdquo; (p. 115). A book of deeds, a story; and its facts are received on testimony. That is the Warren sermon.'))
+A(QK('&ldquo;<b>Fact means something done.</b>&hellip; That God exists, is a truth, but not a fact; <b>that he created the heavens and the earth, is a fact and a truth</b>.&rdquo;',
+     AC + ', <i>The Christian System</i> (1839), p. 115', 'Campbell: a fact', 'cs',
+     'Wright&rsquo;s history and Campbell&rsquo;s fact are the same thing: what God did. Campbell goes on: &ldquo;The work of redemption is a system of works, or deeds, on the part of Heaven&hellip; the most splendid series of moral facts which man or angel ever saw&rdquo; (p. 116). Raines: Scott preached Hebrews 11, faith as a story of deeds, and &ldquo;here I virtually surrendered.&rdquo;'))
 A(LIST('The Friday sermon, as Hayden heard it', 'Three kinds of thing',
   ['<b>Knowledge:</b> what one has seen and heard for oneself. The apostles knew Jesus.',
    '<b>Faith:</b> the facts reported to us, received on their testimony.',
@@ -505,16 +507,20 @@ A(LIST('The Friday sermon, as Hayden heard it', 'Three kinds of thing',
 A(QK('&ldquo;Faith stands on testimony. <b>No testimony, no faith.</b>&rdquo;',
      'Campbell&rsquo;s Friday sermon, in Hayden&rsquo;s summary, p. 164', 'The rule', 'hay',
      'Hayden goes on: &ldquo;Testimony is delivered by witnesses. Christ&rsquo;s apostles are his witnesses&hellip; Our faith in Christ is founded on the testimony of his witnesses&hellip; &lsquo;Faith comes by hearing, and hearing by the word of God&rsquo;; Rom. x: 17.&rdquo; Hayden&rsquo;s words, summarizing; not Campbell verbatim.', size='clamp(50px,11vmin,140px)', width='18ch'))
+A(LIST('Two ways of reading', 'Raines, before and after',
+  ['<b>Before:</b> a verse as proof. &ldquo;The scrap.&rdquo; The covenants a &ldquo;hotch-potch,&rdquo; &ldquo;a chaos.&rdquo;',
+   '<b>Scott:</b> the whole chapter. The covenants in order. The story of faith.'],
+  'Two clicks. Same Bible, same man. What changed was the unit of reading: not the verse, the story.', size='clamp(36px,7vmin,88px)', gap='3.4vmin'))
+A(CARD('Against<br>' + G('opinions.'), 'The other half: whatever the testimony does not reach is opinion, and opinion is no test of fellowship. This is how Raines was received.', 'Campbell'))
 A(QK('&ldquo;&hellip;<b>It could never be considered a matter of belief, since there was no testimony to render it such.</b>&rdquo;',
      RICH + ', p. 245 (summarizing Campbell at Warren)', 'Applied to Raines', 'rich2',
      'Richardson: Raines&rsquo; view &ldquo;could be regarded as nothing but an opinion, since there was not a passage anywhere in the writings of prophets or apostles affirming it.&rdquo; Campbell then proposed that Raines &ldquo;should express his willingness to preach the gospel as the apostles preached it, and to retain his opinions as private property in harmony with the principles of the Reformation.&rdquo;'))
 A(QK('&ldquo;If a person say such is his private opinion, let him have it as his private opinion; but lay no stress upon it; and <b>if it be a wrong private opinion, it will die a natural death much sooner than if you attempt to kill it</b>.&rdquo;',
      AC + ', ' + MH30 + ', p. 147', 'Alexander Campbell, in his own words', 'mh1830',
      'Written in 1830, telling this very story. Before it: &ldquo;And will you receive a Universalist too? No; not as a Universalist. If a man, professing Universalist opinions, should apply for admission, we will receive him, if he will consent to use and apply all the Bible phrases in their plain reference to the future state of men and angels.&rdquo; And of the essay&rsquo;s whole argument: &ldquo;We do not ask them to give up their opinions&mdash;we ask them only not to impose them upon others&rdquo; (p. 145).'))
-A(LIST('Two ways of reading', 'Raines, before and after',
-  ['<b>Before:</b> a verse as proof. &ldquo;The scrap.&rdquo; The covenants a &ldquo;hotch-potch,&rdquo; &ldquo;a chaos.&rdquo;',
-   '<b>Scott:</b> the whole chapter. The covenants in order. The story of faith.'],
-  'Two clicks. Same Bible, same man. What changed was the unit of reading: not the verse, the story.', size='clamp(36px,7vmin,88px)', gap='3.4vmin'))
+A(QK('&ldquo;Reason and experience unite their testimony in assuring us that, <b>in the same proportion as individuals labor to be of one opinion, they disagree</b>.&rdquo;',
+     AC + ', ' + MH30 + ', p. 149', 'Campbell&rsquo;s lesson', 'mh1830',
+     'He goes on: &ldquo;The greater the emphasis laid upon opinions, the more rapidly they generate. The nearest approaches to a unity of opinion which I have ever witnessed, have appeared in those societies in which no effort was made to be of one opinion; in which they allowed the greatest liberty of opinion, and in which they talked more and boasted more of the glory and majesty of the great facts, the wonderful works of God&rsquo;s loving kindness.&rdquo; Honest notes: the terms were that Raines not teach his opinion; a minority nearly split the Association, and some would-be members walked away (Richardson II, p. 246).'))
 A(CARD('The rest<br>' + G('of the story.'),
   'In Raines&rsquo;s own words, forty years on and two years on.', 'Raines'))
 A(QK('&ldquo;<b>Had they attempted to brow-beat me I might have been ruined forever.</b> But treating me kindly, at the same time that they convinced me that my opinion, whether true or false, dwindled into nothingness in comparison with the faith of the gospel, <b>redeemed me</b>.&rdquo;',
@@ -526,9 +532,6 @@ A(QK('&ldquo;<b>The facts of the New Testament will conquer the world. They have
 A(QK('&ldquo;I am strongly disposed to reciprocate the kindness of that beloved brother, by declaring, that, <b>if I were Timothy, father Campbell should&hellip; be my Paul</b>.&rdquo;',
      'Aylett Raines, letter, 1830 &middot; ' + MH30 + ', p. 149', 'To Thomas Campbell', 'mh1830',
      '&ldquo;You will not call this flattery. It is a warm sentimental effusion of my heart.&rdquo; Campbell printed the letter as proof of &ldquo;the wisdom of the course pursued.&rdquo; His own comment on his reasoning at Warren: &ldquo;I urged this course from the conviction that, if these opinions were not agitated nor discussed, the ancient gospel would cause them to wither away. This was my philosophy then&rdquo; (p. 148).'))
-A(QK('&ldquo;Reason and experience unite their testimony in assuring us that, <b>in the same proportion as individuals labor to be of one opinion, they disagree</b>.&rdquo;',
-     AC + ', ' + MH30 + ', p. 149', 'Campbell&rsquo;s lesson', 'mh1830',
-     'He goes on: &ldquo;The greater the emphasis laid upon opinions, the more rapidly they generate. The nearest approaches to a unity of opinion which I have ever witnessed, have appeared in those societies in which no effort was made to be of one opinion; in which they allowed the greatest liberty of opinion, and in which they talked more and boasted more of the glory and majesty of the great facts, the wonderful works of God&rsquo;s loving kindness.&rdquo; Honest notes: the terms were that Raines not teach his opinion; a minority nearly split the Association, and some would-be members walked away (Richardson II, p. 246).'))
 
 # Hidden in the reshape (2026-11-26), kept for reference
 HIDE(QK('&ldquo;<b>The Old Testament has the authority that an earlier act of the play would have, no more, no less.</b>&rdquo;',

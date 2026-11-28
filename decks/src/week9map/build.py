@@ -22,7 +22,9 @@ SECTIONS = [
     ('How people heard it', 'Up all night'),
     ('N. T. Wright', 'Two centuries later'),
     ('Wright and Campbell', 'Wright is a historian.'),
-    ('Back to Warren', 'what Campbell said.'),
+    ('For facts', 'Campbell&rsquo;s positive case'),
+    ('Against opinions', 'The other half: whatever the testimony'),
+    ('The rest of the story', 'forty years on and two years on'),
     ('Close', 'The quiz, again'),
 ]
 def docs(between, clean): return R.docs(between, clean, [])
