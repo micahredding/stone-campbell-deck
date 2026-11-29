@@ -172,8 +172,16 @@ def _fold_last_two(x):
     end = x.index('</g></svg>', st[4])
     x = x[:st[2]] + g3 + x[end:]
     return x.replace('Five clicks.', 'Three clicks (the later steps folded in for Chapter 9).', 1)
+def _full_build(x):
+    # Micah, 2026-11-29: the 1850-2000 map loads at its last frame (2000), no clicks.
+    import re as _re
+    blocks = list(_re.finditer(r'<div class="lit frag"><img[^>]*><div class=capbox><div class=cap>.*?</div><div class=tsub>.*?</div></div></div>', x, _re.S))
+    assert len(blocks) >= 2, len(blocks)
+    last = blocks[-1].group().replace('<div class="lit frag">', '<div class="lit on">', 1)
+    x = x[:blocks[0].start()] + last + x[blocks[-1].end():]
+    return x.replace('<aside class=notes>', '<aside class=notes>Chapter 9: shown at full build, the 2000 map, with no clicks. ', 1)
 for _a in ('Hill Street, Lexington', 'Points of contention', 'Stained-glass window, Cane Ridge Meeting House', 'Handshake by', 'The union spreading', 'One movement, spreading', 'From 1850 to 2000'):
-    A(_fold_last_two(W8(_a)) if _a == 'One movement, spreading' else W8(_a))
+    A(_fold_last_two(W8(_a)) if _a == 'One movement, spreading' else _full_build(W8(_a)) if _a == 'From 1850 to 2000' else W8(_a))
 A(PORTRAIT('cane-ridge-window-lexington-handshake.jpg', 'How did they unite<br>' + G('around the Bible?'),
   'Lexington, New Year&rsquo;s Eve, 1831.<br><span style="font-size:.7em;opacity:.75">The handshake: stained glass, Cane Ridge Meeting House</span>',
   'Recap. Stone&rsquo;s Christians and Campbell&rsquo;s Disciples, disagreeing on nearly everything, united on the Bible, not on their readings of it. Smith: &ldquo;While there is but one faith, there may be ten thousand opinions.&rdquo; Stone took his hand. The answer, next slide. Window: photograph from therestorationmovement.com (Chapter 8 images, SOURCES.md); maker and date unknown.', eyebrow='Recap'))
