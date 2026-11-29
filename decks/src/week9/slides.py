@@ -476,12 +476,12 @@ A(POSCARD('wright-oval-sm.webp', 'Wright is a historian.<br>' + G('He reads the 
 A(QK('&ldquo;Belief in divine sovereignty does not tell me&hellip; what it is that has happened in the real world over which I believe God is sovereign. As soon as someone says &lsquo;because God is sovereign, because Jesus is Lord, such-and-such must have happened&rsquo;&mdash;or alternatively &lsquo;cannot have happened&rsquo;&mdash;<b>I know I am listening to nonsense</b>.&rdquo;',
      W18 + ', p. 21', 'Wright: history, not deduction', 'w18',
      'Wright in his own voice: you do not reason your way from doctrine to what God has done; you go and look. Just before this: the Christian historian &ldquo;is not called upon to abandon belief in divine sovereignty or providence.&rdquo; (Inner quotation marks set as single here; double in the journal.)'))
-A(QK('&ldquo;And that is why we need <b>narrative, not timeless truth</b>. I&rsquo;m not a timeless person; I&rsquo;ve got a story. The world&rsquo;s not a timeless world; it&rsquo;s got a story.&rdquo;',
-     LAING + ', p. 27', 'Wright: narrative, not timeless truth', 'hcba',
-     'Near the end of the Laing Lecture. He goes on: &ldquo;And I&rsquo;ve got a responsibility, armed with scripture, to tell the world God&rsquo;s story, through song and in speech, in drama and in art.&rdquo; Earlier (p. 11): &ldquo;a very long tradition of Christians who have tried to make the Bible into a set of abstract truths and rules.&rdquo;', size='clamp(40px,8.4vmin,108px)', width='24ch'))
 A(QK('&ldquo;The historian has to plunge into the real world&hellip; in order to find out <b>what it is in fact that God has sovereignly done</b>&hellip;&rdquo;',
      W18 + ', p. 22', 'Wright, the historian', 'w18',
      'From &ldquo;The Meanings of History&rdquo; (2018). Then: &ldquo;We do not know this in advance. The first disciples didn&rsquo;t know it in advance.&rdquo;'))
+A(QK('&ldquo;And that is why we need <b>narrative, not timeless truth</b>. I&rsquo;m not a timeless person; I&rsquo;ve got a story. The world&rsquo;s not a timeless world; it&rsquo;s got a story.&rdquo;',
+     LAING + ', p. 27', 'Wright: narrative, not timeless truth', 'hcba',
+     'Near the end of the Laing Lecture. He goes on: &ldquo;And I&rsquo;ve got a responsibility, armed with scripture, to tell the world God&rsquo;s story, through song and in speech, in drama and in art.&rdquo; Earlier (p. 11): &ldquo;a very long tradition of Christians who have tried to make the Bible into a set of abstract truths and rules.&rdquo;', size='clamp(40px,8.4vmin,108px)', width='24ch'))
 A(POSCARD('wright-oval-sm.webp', 'Wright pushes back on the creeds:<br>' + G('they divorce us from the text.'), 'Not that they are false. They are incomplete as narrative.', 'Wright &middot; 2 of 5', WCREDIT))
 A(QK('&ldquo;<b>The great creeds, when they refer to Jesus, pass directly from his virgin birth to his suffering and death.</b> The four gospels don&rsquo;t.&rdquo;',
      NTW + ', <i>How God Became King</i> (2012), ch. 1, &ldquo;The Missing Middle&rdquo;' + ', p. 11', 'Wright: the missing middle', 'hgbk',
