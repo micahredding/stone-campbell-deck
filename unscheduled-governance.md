@@ -1,4 +1,6 @@
-# Chapter 13 — The Story of Governance
+# Not scheduled — The Story of Governance (formerly Chapter 13)
+
+*Taken off the schedule on 2026-11-29 (Micah): Chapter 6 covered governance (ordination by the choice of the congregation, Brush Run).*
 
 [← All chapters](.)
 

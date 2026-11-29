@@ -14,11 +14,12 @@ A movement drawn together from reformers, farmers, clergy, and laypeople of many
 - [Chapter 6 — Wherever Two or Three Are Gathered: Brush Run Ordination](week6) · [slides](decks/chapter6.html)
 - [Chapter 7 — Living into God's Future: Millennial Harbinger](week7) · [slides](decks/chapter7.html)
 - [Chapter 8 — The Stone-Campbell Merger](week8) · [slides](decks/chapter8.html)
-- [Chapter 9 — Eschatology & Non-Conformity: Lipscomb & Civil War](week9)
-- [Chapter 10 — The Story of Believer's Baptism](week10)
-- [Chapter 11 — The Story of Congregational Singing](week11)
-- [Chapter 12 — The Story of Studying Scripture](week12)
-- [Chapter 13 — The Story of Governance](week13)
+- [Chapter 9 — The Tale of a Young Universalist](week9) · [slides](decks/chapter9.html)
+- [Chapter 10 — Restoration and Science](week10) (December 6)
+- [Chapter 11 — The Story of Believer's Baptism](week11) (December 13)
+- [Chapter 12 — The Story of Congregational Singing](week12) (December 20, the last session)
+
+Not scheduled (2026-11-29): [Studying Scripture](unscheduled-studying-scripture) (covered in Chapters 8–9) · [Governance](unscheduled-governance) (covered in Chapter 6) · [Lipscomb & the Civil War](unscheduled-lipscomb)
 
 ## For co-teachers
 
