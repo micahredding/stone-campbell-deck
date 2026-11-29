@@ -721,8 +721,8 @@ A('<section class="slide"><div class=eyebrow>The quiz, again</div>'
 A(ASK(0, 'All four, together. One answer serves them.', 'Our questions'))
 # One idea, three ramifications (Micah, 2026-11-26). The four earlier ideas (IDEAS, above) are no longer shown.
 A('<section class="slide idea room"><div class=eyebrow>Today&rsquo;s idea</div>'
-  '<h2 style="max-width:none">The Story ' + G('does the work.') + '</h2>'
-  '<div class=litany style="text-align:left;gap:2.6vmin;max-width:90vw;margin-top:3vmin">'
+  '<h2 style="max-width:none">The Bible read as Story,<br>' + G('and the Story does the work.') + '</h2>'
+  '<div class=litany style="text-align:left;gap:2.6vmin;max-width:90vw;margin-top:6vmin">'
   + ''.join('<div class="no frag" style="font-size:clamp(30px,5.6vmin,70px)">%s</div>' % t for t in (
     'This is how <b>Stone-Campbell</b> can unite on the Bible.',
     'This is how <b>Walter Scott</b> can be so compelling.',
