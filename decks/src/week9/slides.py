@@ -474,6 +474,8 @@ HIDE(CARD('The accuser at Warren was a<br>' + G('Dr. Wright.'),
 # ---------- VIII. N. T. WRIGHT, AND CAMPBELL (paired slides, Micah, 2026-11-27) ----------
 A(C('N. T. Wright &amp; Alexander Campbell', 'Bishop of Durham (2003&ndash;2010); New Testament scholar at St Andrews and Oxford. Read across the Churches of Christ, and here at Otter Creek. Held over from Chapter 7: how Wright reads Scripture.', 'Two centuries later'))
 A(CARD('Why is Wright<br>' + G('popular among us?'), 'Asked now; it comes back as question 4 after Wright and Campbell have both been laid out. How many know Wright? How many would say they have been shaped by him? [Micah: Otter Creek examples.]', 'The question'))
+A(CARD('The Bible read as Story,<br>' + G('and the Story does the work.'),
+  'The thesis, before the comparison. Said aloud: Alexander Campbell was doing N. T. Wright two hundred years early. The next section lays the two side by side, five positions each; the answer comes back at the end (&ldquo;Both point us to the power of the story&rdquo;).', 'The claim'))
 
 # Wright's six positions (Micah, 2026-11-28; the fifth, story authority, and the sixth, unity, added the same day), then Campbell's in the same structure
 A(POSCARD('wright-oval-sm.webp', 'Wright is a historian.<br>' + G('He reads the Bible as a story.'), 'The first of Wright&rsquo;s five. Then Campbell, in the same five. (A sixth, unity, is a side path for each.)', 'Wright &middot; 1 of 5', WCREDIT))
