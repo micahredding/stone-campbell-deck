@@ -664,7 +664,7 @@
   {
    "index": 94,
    "n": 95,
-   "title": "Campbell: the creed he could sign \"I can say... that I believe every word of it. Because i",
+   "title": "Campbell: the creed he could sign \"I can say... that I believe every word of [the Apostles",
    "path": "spine",
    "doc": null
   },
@@ -1450,7 +1450,11 @@
   },
   {
    "slide": 94,
-   "text": "that I believe every word of it. Because it is not, like all modern creeds, a synopsis of opinions, but a brief narrative of facts, and of all the great gospel facts."
+   "text": "that I believe every word of"
+  },
+  {
+   "slide": 94,
+   "text": ". Because it is not, like all modern creeds, a synopsis of opinions, but a brief narrative of facts, and of all the great gospel facts."
   },
   {
    "slide": 96,
