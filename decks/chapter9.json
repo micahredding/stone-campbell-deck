@@ -769,63 +769,63 @@
   {
    "index": 109,
    "n": 110,
-   "title": "Alexander Campbell, in his own words \"If a person say such is his private opinion, let him",
-   "path": "spine",
+   "title": "Side path Campbell's lesson \"Reason and experience unite their testimony in assuring us th",
+   "path": "Campbell&rsquo;s lesson",
    "doc": null
   },
   {
    "index": 110,
    "n": 111,
-   "title": "Side path the Friday sermon, as Hayden heard it Three kinds of thing Knowledge: what one h",
-   "path": "The Friday sermon",
+   "title": "Alexander Campbell, in his own words \"If a person say such is his private opinion, let him",
+   "path": "spine",
    "doc": null
   },
   {
    "index": 111,
    "n": 112,
-   "title": "The question 1. How did they unite around the Bible? 2. What made Scott's preaching so com",
-   "path": "spine",
+   "title": "Side path the Friday sermon, as Hayden heard it Three kinds of thing Knowledge: what one h",
+   "path": "The Friday sermon",
    "doc": null
   },
   {
    "index": 112,
    "n": 113,
-   "title": "Why Wright is popular among us Both point us to the power of the story.",
+   "title": "The question 1. How did they unite around the Bible? 2. What made Scott's preaching so com",
    "path": "spine",
    "doc": null
   },
   {
    "index": 113,
    "n": 114,
-   "title": "Raines The rest of the story.",
+   "title": "Why Wright is popular among us Both point us to the power of the story.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 114,
    "n": 115,
-   "title": "Two years later \" The facts of the New Testament will conquer the world. They have conquer",
+   "title": "Raines The rest of the story.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 115,
    "n": 116,
-   "title": "To Thomas Campbell \"I am strongly disposed to reciprocate the kindness of that beloved bro",
+   "title": "Forty years later \" Had they attempted to brow-beat me I might have been ruined forever. B",
    "path": "spine",
    "doc": null
   },
   {
    "index": 116,
    "n": 117,
-   "title": "Campbell, printing the letter \"Reason and experience unite their testimony in assuring us ",
+   "title": "Two years later \" The facts of the New Testament will conquer the world. They have conquer",
    "path": "spine",
    "doc": null
   },
   {
    "index": 117,
    "n": 118,
-   "title": "Forty years later \" Had they attempted to brow-beat me I might have been ruined forever. B",
+   "title": "To Thomas Campbell \"I am strongly disposed to reciprocate the kindness of that beloved bro",
    "path": "spine",
    "doc": null
   },
@@ -972,8 +972,7 @@
   105,
   106,
   107,
-  109,
-  111,
+  110,
   112,
   113,
   114,
@@ -1041,10 +1040,17 @@
    ]
   },
   {
-   "label": "The Friday sermon",
-   "fork": 109,
+   "label": "Campbell&rsquo;s lesson",
+   "fork": 107,
    "slides": [
-    110
+    109
+   ]
+  },
+  {
+   "label": "The Friday sermon",
+   "fork": 110,
+   "slides": [
+    111
    ]
   }
  ],
@@ -1087,7 +1093,7 @@
   },
   {
    "label": "Close",
-   "at": 107
+   "at": 106
   }
  ],
  "docs": [],
@@ -1480,27 +1486,27 @@
   },
   {
    "slide": 109,
-   "text": "If a person say such is his private opinion, let him have it as his private opinion; but lay no stress upon it; and if it be a wrong private opinion, it will die a natural death much sooner than if you attempt to kill it."
-  },
-  {
-   "slide": 110,
-   "text": "The fruitful source of all the schism."
-  },
-  {
-   "slide": 114,
-   "text": "The facts of the New Testament will conquer the world. They have conquered me, and are now conquering thousands of others."
-  },
-  {
-   "slide": 115,
-   "text": "I am strongly disposed to reciprocate the kindness of that beloved brother, by declaring, that, if I were Timothy, father Campbell should"
-  },
-  {
-   "slide": 116,
    "text": "Reason and experience unite their testimony in assuring us that, in the same proportion as individuals labor to be of one opinion, they disagree."
   },
   {
-   "slide": 117,
+   "slide": 110,
+   "text": "If a person say such is his private opinion, let him have it as his private opinion; but lay no stress upon it; and if it be a wrong private opinion, it will die a natural death much sooner than if you attempt to kill it."
+  },
+  {
+   "slide": 111,
+   "text": "The fruitful source of all the schism."
+  },
+  {
+   "slide": 115,
    "text": "Had they attempted to brow-beat me I might have been ruined forever. But treating me kindly, at the same time that they convinced me that my opinion, whether true or false, dwindled into nothingness in comparison with the faith of the gospel, redeemed me."
+  },
+  {
+   "slide": 116,
+   "text": "The facts of the New Testament will conquer the world. They have conquered me, and are now conquering thousands of others."
+  },
+  {
+   "slide": 117,
+   "text": "I am strongly disposed to reciprocate the kindness of that beloved brother, by declaring, that, if I were Timothy, father Campbell should"
   }
  ]
 }

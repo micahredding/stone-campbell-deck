@@ -17,6 +17,7 @@ SIDE = [
     ('Elsewhere', 'Side path &middot; elsewhere, a Universalist asks to be immersed', 'Side path &middot; elsewhere, a Universalist asks to be immersed'),
     ('Why the orthodox shunned them', 'Side path &middot; why the orthodox shunned them', 'Side path &middot; why the orthodox shunned them'),
     ('Union with all', 'Side path &middot; union with all', 'Side path &middot; union with all'),
+    ('Campbell&rsquo;s lesson', 'Side path &middot; Campbell&rsquo;s lesson', 'Side path &middot; Campbell&rsquo;s lesson'),
     ('The Friday sermon', 'Side path &middot; the Friday sermon', 'Side path &middot; the Friday sermon'),
 ]
 SECTIONS = [
