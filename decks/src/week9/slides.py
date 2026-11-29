@@ -471,7 +471,7 @@ HIDE(CARD('The accuser at Warren was a<br>' + G('Dr. Wright.'),
   'A small joke on the way. Two centuries later, another Wright is read all over the Churches of Christ, and here, and he reads the Bible the way Scott read it to Raines: as a story, in acts.', 'Another Wright'))
 
 # ---------- VIII. N. T. WRIGHT, AND CAMPBELL (paired slides, Micah, 2026-11-27) ----------
-A(C('N. T. Wright', 'Bishop of Durham (2003&ndash;2010); New Testament scholar at St Andrews and Oxford. Read across the Churches of Christ, and here at Otter Creek. Held over from Chapter 7: how Wright reads Scripture.', 'Two centuries later'))
+A(C('N. T. Wright &amp; Alexander Campbell', 'Bishop of Durham (2003&ndash;2010); New Testament scholar at St Andrews and Oxford. Read across the Churches of Christ, and here at Otter Creek. Held over from Chapter 7: how Wright reads Scripture.', 'Two centuries later'))
 A(CARD('Why is Wright<br>' + G('popular among us?'), 'Asked now; it comes back as question 4 after Wright and Campbell have both been laid out. How many know Wright? How many would say they have been shaped by him? [Micah: Otter Creek examples.]', 'The question'))
 
 # Wright's six positions (Micah, 2026-11-28; the fifth, story authority, and the sixth, unity, added the same day), then Campbell's in the same structure
