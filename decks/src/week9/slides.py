@@ -651,7 +651,9 @@ A(PAIR('Both point us to the story',
   'One click brings Campbell in. Wright&rsquo;s middle sentence: &ldquo;Throw a rule book at people&rsquo;s head, or offer them a list of doctrines, and they can duck or avoid it, or simply disagree and go away.&rdquo; Campbell&rsquo;s chain: &ldquo;fact, testimony, faith, and feeling&rdquo; (p. 122). Raines, the heckler who could not answer a story read whole, is the proof. The answer to the question, next.',
   size='clamp(30px,5.6vmin,70px)'))
 A(CARD('Both point us to<br>' + G('the power of the story.'),
-  'The answer to question 6. We are drawn to Wright because he points where Campbell pointed: the story of Scripture, read whole, read as history, with power of its own to change us. Historian and story; past the creeds; past the atonement theories; into the renewal of all things. Campbell&rsquo;s heirs kept his rules and lost his story; Wright gives it back.', 'Why Wright is popular among us'))
+  'The answer to question 4. Both point us away from opinions, theories, abstractions; back to the story itself; and to the power of the story to change us. Next: what Wright gives back.', 'Why Wright is popular among us'))
+A(CARD('N. T. Wright gives us back<br>' + G('something that was our tradition all along.'),
+  'Campbell&rsquo;s heirs kept his rules and lost his story; Wright gives it back.', ''))
 
 # Folded into Campbell's sixth position (2026-11-28): section cards and duplicates, kept for reference
 HIDE(CARD('Against<br>' + G('opinions.'), 'First, what Campbell would not do: whatever the testimony does not reach is opinion, and opinion is no test of fellowship. This is how Raines was received.', 'Campbell'))

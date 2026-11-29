@@ -811,69 +811,76 @@
   {
    "index": 115,
    "n": 116,
-   "title": "Raines The rest of the story",
+   "title": "N. T. Wright gives us back something that was our tradition all along.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 116,
    "n": 117,
-   "title": "Forty years later \" Had they attempted to brow-beat me I might have been ruined forever. B",
+   "title": "Raines The rest of the story",
    "path": "spine",
    "doc": null
   },
   {
    "index": 117,
    "n": 118,
-   "title": "Two years later \" The facts of the New Testament will conquer the world. They have conquer",
+   "title": "Forty years later \" Had they attempted to brow-beat me I might have been ruined forever. B",
    "path": "spine",
    "doc": null
   },
   {
    "index": 118,
    "n": 119,
-   "title": "To Thomas Campbell \"I am strongly disposed to reciprocate the kindness of that beloved bro",
+   "title": "Two years later \" The facts of the New Testament will conquer the world. They have conquer",
    "path": "spine",
    "doc": null
   },
   {
    "index": 119,
    "n": 120,
-   "title": "The quiz, again \"Obey the gospel\" Which gospel? The story, read whole.",
+   "title": "To Thomas Campbell \"I am strongly disposed to reciprocate the kindness of that beloved bro",
    "path": "spine",
    "doc": null
   },
   {
    "index": 120,
    "n": 121,
-   "title": "Our questions 1. How did they unite around the Bible? 2. What made Scott's preaching so co",
+   "title": "The quiz, again \"Obey the gospel\" Which gospel? The story, read whole.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 121,
    "n": 122,
-   "title": "Today's idea The story does the work. This is how Walter Scott can be so compelling. This ",
+   "title": "Our questions 1. How did they unite around the Bible? 2. What made Scott's preaching so co",
    "path": "spine",
    "doc": null
   },
   {
    "index": 122,
    "n": 123,
-   "title": "for discussion Chapter 9 What is beautiful here? What do we carry forward?",
+   "title": "Today's idea The story does the work. This is how Walter Scott can be so compelling. This ",
    "path": "spine",
    "doc": null
   },
   {
    "index": 123,
    "n": 124,
-   "title": "Online stone-campbell .micahredding.com Home Timeline Exhibits People Exhibits Timeline Pe",
+   "title": "for discussion Chapter 9 What is beautiful here? What do we carry forward?",
    "path": "spine",
    "doc": null
   },
   {
    "index": 124,
    "n": 125,
+   "title": "Online stone-campbell .micahredding.com Home Timeline Exhibits People Exhibits Timeline Pe",
+   "path": "spine",
+   "doc": null
+  },
+  {
+   "index": 125,
+   "n": 126,
    "title": "(black)",
    "path": "spine",
    "doc": null
@@ -984,7 +991,8 @@
   121,
   122,
   123,
-  124
+  124,
+  125
  ],
  "branches": [
   {
@@ -1097,11 +1105,11 @@
   },
   {
    "label": "The rest of the story",
-   "at": 95
+   "at": 96
   },
   {
    "label": "Close",
-   "at": 99
+   "at": 100
   }
  ],
  "docs": [],
@@ -1541,15 +1549,15 @@
    "text": "The fact, or the thing said to be done, produces the change in the frame of mind."
   },
   {
-   "slide": 116,
+   "slide": 117,
    "text": "Had they attempted to brow-beat me I might have been ruined forever. But treating me kindly, at the same time that they convinced me that my opinion, whether true or false, dwindled into nothingness in comparison with the faith of the gospel, redeemed me."
   },
   {
-   "slide": 117,
+   "slide": 118,
    "text": "The facts of the New Testament will conquer the world. They have conquered me, and are now conquering thousands of others."
   },
   {
-   "slide": 118,
+   "slide": 119,
    "text": "I am strongly disposed to reciprocate the kindness of that beloved brother, by declaring, that, if I were Timothy, father Campbell should"
   }
  ]
