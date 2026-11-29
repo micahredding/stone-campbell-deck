@@ -638,7 +638,7 @@ A(LIST('The Friday sermon, as Hayden heard it', 'Three kinds of thing',
 
 A(ASK(4, 'The sub-question, asked after the pairs, and the storytelling trick: answer this one, and it frames the answer to the others. Answer, next slide.'))
 A(PAIR('Both point us to the story',
-  '&ldquo;<b>Story authority, as Jesus knew only too well, is the authority that really works.</b>&hellip; Tell them a story, though, and you invite them to come into a different world&hellip;&rdquo;',
+  '&ldquo;<b>Story authority, as Jesus knew only too well, is the authority that really works.</b>&hellip; Tell them a story&hellip; and you invite them to come into a different world&hellip;&rdquo;',
   LAING + ', p. 22', 'hcba',
   '&ldquo;<b>The fact, or the thing said to be done, produces the change</b> in the frame of mind.&rdquo;',
   AC + ', <i>The Christian System</i> (1839), p. 122', 'cs',
