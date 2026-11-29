@@ -46,7 +46,7 @@ def ZOOMMAP(wide, close, note):
             '<div style="position:absolute;inset:0">%s</div><div class="frag zoomin">%s</div>'
             '<aside class=notes>%s</aside></section>') % (ox, oy, sc, w_, c_, note)
 
-WCREDIT = 'Photo: Gareth Saunders, 2007, CC BY-SA 2.0'
+WCREDIT = 'Photo: University of Oxford, Faculty of Theology and Religion'
 def POSCARD(img, html, note, eyebrow, credit=None):
     # A position card with the speaker's portrait at the left (Micah, 2026-11-29); plain card if the image is missing.
     if not have(img):
