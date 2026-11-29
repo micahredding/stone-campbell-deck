@@ -344,7 +344,7 @@ A(TALK('In the street at Warren', [
     ('Dr. Wright', '&ldquo;It is impossible.&rdquo;'),
     ('Raines', '&ldquo;Well, try it.&rdquo;')],
   'Four clicks. Hayden p. 168. Raines (paraphrasing the first line): &ldquo;the Doctor, seeing that I was not in his trap, became excited.&rdquo;'))
-A(CARD('The' + G(' Trial'), 'Warren, August 1828: the Mahoning Association&rsquo;s annual meeting. Not a trial in form; a case brought before the whole assembly.', ''))
+A(CARD('The' + G(' Trial'), 'Warren, August 1828: the Mahoning Association&rsquo;s annual meeting. Not a trial in form; a case brought before the whole assembly.', '', ';font-size:clamp(90px,25vmin,320px)'))
 A(SCENE('bg-warren-1846.jpg', 'The Mahoning Association', 'Warren, August 1828', 'Public Square, Warren &middot; Henry Howe, <i>Historical Collections of Ohio</i> (1847)', 'The Mahoning Association met at Warren, the seat of Trumbull County, in the last week of August 1828 (exact days to check). Hayden was there &ldquo;from first to last&rdquo; (p. 161). A triumphant meeting: Methodists, Baptists, Universalists, now one body: &ldquo;a grand demonstration of the possibility of the union of Christians on original Bible ground&rdquo; (p. 162). And a worry. Engraving from Howe&rsquo;s drawings of the 1840s, the nearest view we have to the town of 1828.'))
 A(QK('&ldquo;I went to that association expecting trouble&hellip; <b>But I resolved to breast the storm.</b>&rdquo;',
      RAINES + ', p. 167', 'Raines', 'hay',
