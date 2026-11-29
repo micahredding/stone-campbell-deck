@@ -467,6 +467,8 @@ A(QK('&ldquo;It gave an example, however, of <b>a freedom of thought of which th
      RICH + ', p. 247', 'Richardson&rsquo;s verdict', 'rich2',
      'The sentence goes on: &ldquo;and presented in a very striking light the liberality of the basis of Christian union advocated by Mr. Campbell.&rdquo; His reasoning just before: Raines believed God &ldquo;would reward the righteous and punish the wicked according to their works&rdquo;; that was the substance of the revelation, and anything beyond it &ldquo;mere opinions or speculations.&rdquo;'))
 A(ASK(3, 'Our questions so far. Hold this one: Campbell&rsquo;s own reasons come at the end. To answer them, a detour, through a Wright.'))
+A(CARD('The Bible read as Story,<br>' + G('and the Story does the work.'),
+  'The thesis, before the comparison. Said aloud: Alexander Campbell was doing N. T. Wright two hundred years early. The next section lays the two side by side, five positions each; the answer comes back at the end (&ldquo;Both point us to the power of the story&rdquo;).', 'The claim'))
 HIDE(ASK(0, 'Our questions so far. To answer them, a detour, through a Wright.', 'Our questions', upto=4))
 HIDE(CARD('The accuser at Warren was a<br>' + G('Dr. Wright.'),
   'A small joke on the way. Two centuries later, another Wright is read all over the Churches of Christ, and here, and he reads the Bible the way Scott read it to Raines: as a story, in acts.', 'Another Wright'))
@@ -474,8 +476,6 @@ HIDE(CARD('The accuser at Warren was a<br>' + G('Dr. Wright.'),
 # ---------- VIII. N. T. WRIGHT, AND CAMPBELL (paired slides, Micah, 2026-11-27) ----------
 A(C('N. T. Wright &amp; Alexander Campbell', 'Bishop of Durham (2003&ndash;2010); New Testament scholar at St Andrews and Oxford. Read across the Churches of Christ, and here at Otter Creek. Held over from Chapter 7: how Wright reads Scripture.', 'Two centuries later'))
 A(CARD('Why is Wright<br>' + G('popular among us?'), 'Asked now; it comes back as question 4 after Wright and Campbell have both been laid out. How many know Wright? How many would say they have been shaped by him? [Micah: Otter Creek examples.]', 'The question'))
-A(CARD('The Bible read as Story,<br>' + G('and the Story does the work.'),
-  'The thesis, before the comparison. Said aloud: Alexander Campbell was doing N. T. Wright two hundred years early. The next section lays the two side by side, five positions each; the answer comes back at the end (&ldquo;Both point us to the power of the story&rdquo;).', 'The claim'))
 
 # Wright's six positions (Micah, 2026-11-28; the fifth, story authority, and the sixth, unity, added the same day), then Campbell's in the same structure
 A(POSCARD('wright-oval-sm.webp', 'Wright is a historian.<br>' + G('He reads the Bible as a story.'), 'The first of Wright&rsquo;s five. Then Campbell, in the same five. (A sixth, unity, is a side path for each.)', 'Wright &middot; 1 of 5', WCREDIT))
