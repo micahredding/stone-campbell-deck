@@ -554,6 +554,13 @@ A(LIST('Side path &middot; the Friday sermon, as Hayden heard it', 'Three kinds 
   size='clamp(32px,6.2vmin,78px)', gap='3vmin'))
 
 A(ASK(4, 'The sub-question, asked after the pairs, and the storytelling trick: answer this one, and it frames the answer to the others. Answer, next slide.'))
+A(PAIR('Both point us to the story',
+  '&ldquo;<b>Story authority, as Jesus knew only too well, is the authority that really works.</b>&hellip; Tell them a story, though, and you invite them to come into a different world&hellip;&rdquo;',
+  LAING + ', p. 22', 'hcba',
+  '&ldquo;<b>The fact, or the thing said to be done, produces the change</b> in the frame of mind.&rdquo;',
+  AC + ', <i>The Christian System</i> (1839), p. 122', 'cs',
+  'One click brings Campbell in. Wright&rsquo;s middle sentence: &ldquo;Throw a rule book at people&rsquo;s head, or offer them a list of doctrines, and they can duck or avoid it, or simply disagree and go away.&rdquo; Campbell&rsquo;s chain: &ldquo;fact, testimony, faith, and feeling&rdquo; (p. 122). Raines, the heckler who could not answer a story read whole, is the proof. The answer to the question, next.',
+  size='clamp(30px,5.6vmin,70px)'))
 A(CARD('Both point us to<br>' + G('the power of the story.'),
   'The answer to question 6. We are drawn to Wright because he points where Campbell pointed: the story of Scripture, read whole, read as history, with power of its own to change us. Historian and story; past the creeds; past the atonement theories; into the renewal of all things. Campbell&rsquo;s heirs kept his rules and lost his story; Wright gives it back.', 'Why Wright is popular among us'))
 
