@@ -226,16 +226,13 @@ HIDE(QK('&ldquo;Misrepresentations&hellip; <b>were as numerous as blackbirds in 
 # ---------- III. WINDHAM ----------
 A(PORTRAIT('walter-scott-oval.png', 'Walter Scott', 'The evangelist of the Mahoning Association, 1827&ndash;30.',
   'Scott (1796&ndash;1861): Scottish-born, a schoolmaster in Pittsburgh, the Association&rsquo;s evangelist from August 1827. His plan of the gospel in &ldquo;six points&rdquo; (later counted on five fingers): faith, repentance, baptism, remission of sins, the gift of the Holy Spirit, eternal life. He was known to call for objections at the end of a sermon.', 'Windham, 1828', frame=False))
-A(QK('&ldquo;His main object was to convince the people <b>that God meant what he said</b> in his Word, which caused great excitement&hellip; <b>many sitting up all night reading the Scriptures to see if they meant what they said</b>&hellip;&rdquo;',
-     'Samuel Robbins&rsquo;s diary, Braceville Ridge, February 23, 1828 &middot; ' + HAY + ', p. 143', 'Up all night', 'hay',
-     'Scott preaching, the winter before Warren; the excitement ran through &ldquo;Braceville and Windham.&rdquo; Robbins goes on: Scott held up his left hand and counted the five items on his fingers, &ldquo;then contrast it with the five points of Calvinism; and thus he made the Scripture order of the gospel so plain, that little boys could carry it home.&rdquo;'))
 A(QK('&ldquo;&hellip;I had been told that he was a very bold man, and at the close of his discourses he challenged objectors to make known their objections. Here, thought I, will be a good opportunity for me! and hence <b>I let a number of my brethren know that I intended to oppose him</b>.&rdquo;',
      RAINES + ', p. 152', 'He came to argue', 'hay',
      'At Samuel Robbins&rsquo;s house, in the town of Windham, at night. Richardson (II, p. 220): Raines &ldquo;did not believe in water baptism, but in the baptism of fire and the Holy Ghost,&rdquo; and &ldquo;expected to have a discussion with him.&rdquo;'))
 A(QK('&ldquo;&hellip;when he called for objections I was confounded. <b>I could see the heads of my brethren moving to the right and left, in the crowd, expecting to see me rise to my feet. But they didn&rsquo;t see me rise!</b>&rdquo;',
      RAINES + ', p. 152', 'The first night', 'hay',
-     'Scott read 1 Corinthians 1 and &ldquo;preached it through, not forgetting to state and defend what he styled the six points of the gospel. I was greatly surprised.&rdquo; Why he kept his seat: &ldquo;I felt certain that if I opposed Bro. Scott I would expose myself. His discourse appeared to me, at every point, invulnerable.&rdquo; Richardson: he was even asked to close the meeting in prayer, and slipped in his favorite petition, for &ldquo;a Pentecostean season&rdquo; and the baptism &ldquo;with fire&rdquo; (II, p. 220).'))
-A(QK('&ldquo;<b>I felt certain that if I opposed Bro. Scott I would expose myself.</b> His discourse appeared to me, at every point, invulnerable.&rdquo;',
+     'Scott read 1 Corinthians 1 and &ldquo;preached it through, not forgetting to state and defend what he styled the six points of the gospel. I was greatly surprised.&rdquo; Why he kept his seat: &ldquo;I felt certain that if I opposed Bro. Scott I would expose myself. His discourse appeared to me, at every point, invulnerable.&rdquo; Richardson: he was even asked to close the meeting in prayer, and slipped in his favorite petition, for &ldquo;a Pentecostean season&rdquo; and the baptism &ldquo;with fire&rdquo; (II, p. 220). Scott had not argued with him: he read a chapter and preached it through.'))
+HIDE(QK('&ldquo;<b>I felt certain that if I opposed Bro. Scott I would expose myself.</b> His discourse appeared to me, at every point, invulnerable.&rdquo;',
      RAINES + ', pp. 152&ndash;153', 'Why he kept his seat', 'hay',
      'Scott had not argued with him. He read a chapter and preached it through.'))
 HIDE(QK('&ldquo;&hellip;when called upon to close the meeting, made an excellent prayer, desiring that all might have a spirit of obedience, etc., but <b>taking care to introduce his favorite petition that they might have a Pentecostean season and be baptized with the Holy Ghost and with fire</b>.&rdquo;',
@@ -250,7 +247,7 @@ A(QK('&ldquo;I have never in all my life heard just such a speaker, or just such
      'The same answer to his brethren, in Rogers&rsquo;s later telling: they had sent him to take notes. Rogers puts this after the resurrection sermon (1 Corinthians 15, the second night); Raines&rsquo;s own account has his answer in the yard after the first. In full: &ldquo;I am not now prepared to deny what he says, nor am I ready to accept all. He interprets the Word of God after a new fashion. I tell you the truth. I have so far been unable to detect the slightest flaw in any of his arguments. I must think on these things.&rdquo; Rogers: &ldquo;This was a damper to his dear brethren.&rdquo; Rogers&rsquo;s report of Raines, not Raines&rsquo;s pen; checked against a web transcription of the 1889 book, not yet a page scan.'))
 A(QK('&ldquo;I understood the first I ever heard <b>a great deal better than I desired</b>.&rdquo;',
      RAINES + ', p. 153', 'Raines', 'hay', 'The laugh line. Then he went back the next night.', size='clamp(44px,9.6vmin,124px)', width='22ch'))
-A(LIST('Four nights', 'He kept coming back',
+HIDE(LIST('Four nights', 'He kept coming back',
   ['<b>1 Corinthians 1:</b> the points of the gospel.',
    '<b>1 Corinthians 15:</b> the resurrection.',
    '<b>The two covenants:</b> the old and the new.',
@@ -260,7 +257,7 @@ HIDE(CARD('&ldquo;As in Adam all die, even so in Christ<br>' + G('shall all be m
   '1 Corinthians 15:22, Raines&rsquo;s own proof-text. Raines: &ldquo;I deemed a passage of cardinal importance, and the whole chapter very good in its place; but as I did not understand it, of course I saw none of its beauties, and was superlatively ignorant of the meaning of the scrap just referred to, which was one of the proof-texts by which I attempted to prove the ultimate holiness and happiness of all men&rdquo; (Hayden p. 153). Richardson: Universalist preachers had little use for the chapter &ldquo;with the exception of a single sentence in it&rdquo; (II, p. 221).', 'His proof-text'))
 A(QK('&ldquo;<b>Germs of truth, and beauties and glories sprang from the bosom of that chapter</b> under the handling of Bro Scott, of which before I had scarcely any conception.&rdquo;',
      RAINES + ', p. 153', 'The second night: the resurrection', 'hay',
-     'The same chapter he had quoted for years, read whole. Richardson: under Scott, the chapter &ldquo;soon presented itself to Mr. Raines as a thing of life, and made to him a revelation of such lofty trains of thought and unspeakable glories that his heart was touched&rdquo; (II, p. 221).'))
+     'The same chapter he had quoted for years, read whole. Richardson: under Scott, the chapter &ldquo;soon presented itself to Mr. Raines as a thing of life, and made to him a revelation of such lofty trains of thought and unspeakable glories that his heart was touched&rdquo; (II, p. 221). Four nights in all, each a whole chapter or sweep of Scripture, not a verse: 1 Corinthians 1, 1 Corinthians 15, the two covenants, Hebrews 11. Richardson: Scott &ldquo;was accustomed to take the Scriptures connectedly&rdquo; (II, p. 221).'))
 HIDE(TALK('The resurrection sermon, as Rogers heard it told', [
     ('Scott', '&ldquo;Brother Rains, is not this so?&rdquo;'),
     ('Raines', '&ldquo;I presume it is so.&rdquo;')],
@@ -297,6 +294,9 @@ A(WITHBG(QK('&ldquo;&hellip;<b>taking hold of each other&rsquo;s hands, we walke
 
 A(ASK(2, 'The end of the Windham story. Hold the question: question 1 was last week&rsquo;s, still open.'))
 A(CARD('How people<br>' + G('responded'), 'Asked now, answered by their own words: farmers, diarists, lay preachers. What were all these people doing with the Bible?', 'Side path &middot; how people responded'))
+A(QK('&ldquo;His main object was to convince the people <b>that God meant what he said</b> in his Word, which caused great excitement&hellip; <b>many sitting up all night reading the Scriptures to see if they meant what they said</b>&hellip;&rdquo;',
+     'Samuel Robbins&rsquo;s diary, Braceville Ridge, February 23, 1828 &middot; ' + HAY + ', p. 143', 'Up all night', 'hay',
+     'Scott preaching, the winter before Warren; the excitement ran through &ldquo;Braceville and Windham.&rdquo; Robbins goes on: Scott held up his left hand and counted the five items on his fingers, &ldquo;then contrast it with the five points of Calvinism; and thus he made the Scripture order of the gospel so plain, that little boys could carry it home.&rdquo;'))
 
 # ---------- VII. THE HINGE ----------
 A(QK('&ldquo;They got their Bibles, and went to reading and searching for the truth. <b>No word fell on the floor, or hit the wall&mdash;all was eagerly caught and tried by the book.</b>&rdquo;',
