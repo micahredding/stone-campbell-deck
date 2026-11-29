@@ -114,7 +114,12 @@ places = [
     ('Austintown', -80.765, 41.102, 'the renunciation sermon', 22, 12, 'start', False),
 ]
 for t, lon, lat, sub, dx, dy, anc, star in places:
-    x, y = P(lon, lat); dot(o, x, y, 10, BONE, star)
+    x, y = P(lon, lat)
+    if t == 'Windham':   # where the story picks up (Micah, 2026-11-29)
+        o.append('<circle cx="%.1f" cy="%.1f" r="30" fill="%s" fill-opacity=".22" stroke="%s" stroke-width="3"/>' % (x, y, GOLD, GOLD))
+        dot(o, x, y, 13, GOLD)
+    else:
+        dot(o, x, y, 10, BONE, star)
     txt(o, x + dx, y + dy, t, 42, BONE, anc)
     if sub: txt(o, x + dx, y + dy + 34, sub, 30, GOLD, anc, italic=True)
 x, y = P(-80.80, 41.02); txt(o, x, y, '&#8595; New Lisbon 25 mi &#183; Bethany 70 mi', 30, BONE, 'middle', italic=True)
@@ -149,6 +154,9 @@ for t, lon, lat, sub, dx, dy, anc in (('Pittsburgh', -79.996, 40.44, 'Scott&#821
     txt(o, x + dx, y + dy, t, 36, BONE, anc)
     if sub: txt(o, x + dx, y + dy + 32, sub, 28, GOLD, anc, italic=True)
 bx0, by0 = P(ZLON0, ZLAT1); bx1, by1 = P(ZLON1, ZLAT0)
+x, y = P(-81.049, 41.234)   # Windham, where Scott preaches
+o.append('<circle cx="%.1f" cy="%.1f" r="17" fill="%s" stroke="%s" stroke-width="3.5"/>' % (x, y, INK, BONE)); dot(o, x, y, 8, GOLD)
+txt(o, x + 26, y + 10, 'Windham', 30, BONE, 'start')
 o.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="none" stroke="%s" stroke-width="3" stroke-dasharray="10 7"/>' % (bx0, by0, bx1 - bx0, by1 - by0, BONE))
 x, y = P(-86.2, 42.82); txt(o, x, y + 30, 'The Western Reserve', 60, GOLD, 'start')
 txt(o, x, y + 76, 'Connecticut&#8217;s strip of northeast Ohio, settled by New Englanders', 30, BONE, 'start', italic=True)
