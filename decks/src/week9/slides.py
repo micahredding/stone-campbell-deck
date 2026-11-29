@@ -722,13 +722,14 @@ A('<section class="slide idea room"><div class=eyebrow>Today&rsquo;s idea</div>'
   '<h2 style="max-width:none">The story ' + G('does the work.') + '</h2>'
   '<div class=litany style="text-align:left;gap:2.6vmin;max-width:90vw;margin-top:3vmin">'
   + ''.join('<div class="no frag" style="font-size:clamp(30px,5.6vmin,70px)">%s</div>' % t for t in (
+    'This is how <b>Stone-Campbell</b> can unite on the Bible.',
     'This is how <b>Walter Scott</b> can be so compelling.',
-    'This is how <b>Alexander Campbell</b> can embrace a Universalist.',
-    'This is how <b>Stone-Campbell</b> can unite on the Bible.'))
+    'This is how <b>Alexander Campbell</b> can embrace a Universalist.'))
   + '</div><aside class=notes>One idea, three clicks for its ramifications. '
+  '<b>Stone-Campbell:</b> Lexington, 1832, united on the story itself and left the readings free. Wright: the story is still going, and the whole church is in it. '
   '<b>Scott:</b> four nights of whole chapters (1 Cor 1, 1 Cor 15, the two covenants, Hebrews 11); the story converted a man no argument could. Robbins: he convinced them &ldquo;that God meant what he said.&rdquo; '
   '<b>Campbell:</b> faith rests on the testimony of the story, &ldquo;No testimony, no faith&rdquo;; Raines&rsquo;s Universalism was an opinion about what the story had not told, so it could be held &ldquo;as private property.&rdquo; And it was held kindly: Raines, &ldquo;Had they attempted to brow-beat me I might have been ruined forever. But treating me kindly&hellip; redeemed me.&rdquo; '
-  '<b>Stone-Campbell:</b> Lexington, 1832, united on the story itself and left the readings free. Wright: the story is still going, and the whole church is in it.</aside></section>')
+  '</aside></section>')
 A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>Backup prompts (off the slide): Where do we still read the Bible as a book of proverbs, a verse at a time? What opinions do we hold as tests of fellowship? Who has been our Thomas Campbell, kind while we were wrong?</aside>',
          w3b.pick('&#9670; for discussion', 0), flags=re.S).replace('&#9670; for discussion', '&#9670; for discussion &middot; Chapter 9', 1))
 A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>The site: stone-campbell.micahredding.com. Today&rsquo;s sources: Hayden, <i>Early History of the Disciples in the Western Reserve</i> (1875), with Raines&rsquo;s own recollections; Richardson&rsquo;s <i>Memoirs</i>; Campbell, &ldquo;Millennium.&mdash;No. II&rdquo; (1830); Eddy, <i>Universalism in America</i>; Wright&rsquo;s Laing Lecture.</aside>',
