@@ -667,7 +667,12 @@ HIDE(QK('&ldquo;<b>Fact means something done.</b>&hellip; That God exists, is a 
 # ---------- BACK TO WARREN (moved here 2026-11-28) ----------
 HIDE(CARD('Back to Warren:<br>' + G('what Campbell said.'), 'With Wright&rsquo;s frame in hand: the Friday sermon, and the rule behind the vote.', 'Back to Warren'))
 # ---------- FOR FACTS; AGAINST OPINIONS (Micah, 2026-11-28) ----------
-A(C('The rest of the story', 'In Raines&rsquo;s own words, forty years on and two years on.', 'Raines'))
+A('<section class="slide breath sect" style="flex-direction:row;gap:5vw;align-items:center;justify-content:center">'
+  '<img src="' + b64('raines-1828-reconstruction.png') + '" alt="" style="height:min(64vh,36vw);width:auto;filter:drop-shadow(0 6px 18px rgba(0,0,0,.7))">'
+  '<div style="text-align:left"><div class=eyebrow style="text-align:left">Raines</div><h2 style="text-align:left;max-width:none">The rest<br>of the story</h2>'
+  '<div class=table-line style="margin-left:0"></div></div>'
+  '<aside class=notes>In Raines&rsquo;s own words, forty years on and two years on. The same reconstruction as at the start (a modern image, not a period likeness).</aside></section>')
+
 A(QK('&ldquo;<b>Had they attempted to brow-beat me I might have been ruined forever.</b> But treating me kindly, at the same time that they convinced me that my opinion, whether true or false, dwindled into nothingness in comparison with the faith of the gospel, <b>redeemed me</b>.&rdquo;',
      RAINES + ', p. 169', 'Forty years later', 'hay',
      'Before it: &ldquo;I was dealt with, and my case managed, by Bro. Campbell and all the chief brethren in very great kindness and wisdom.&rdquo; After: &ldquo;I became a day and night preacher of the gospel, and my mind becoming absorbed in this vast work, the opinion faded, and in ten months was numbered with all my former errors&rdquo; (pp. 169&ndash;170; a page break falls in that sentence).', size='clamp(34px,6vmin,78px)', width='34ch'))
