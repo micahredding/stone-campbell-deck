@@ -1,5 +1,5 @@
 # Chapter 9 maps (2026-11-24): Raines's road west, and the Western Reserve in 1828.
-# Writes ../images/map-road.svg and ../images/map-reserve.svg.
+# Writes ../images/map-road.svg, ../images/map-reserve.svg and ../images/map-reserve-wide.svg (the context view that zooms into map-reserve).
 # Data: us-atlas 3.0.1 (U.S. Census cartographic boundaries, public domain), fetched from cdn.jsdelivr.net
 # into a cache dir given as argv[1]. The Reserve is shaded by today's counties that lie (mostly) within it:
 # approximate, since a few counties straddle its southern line (41 N).
@@ -124,3 +124,35 @@ o.append('<path d="M%.0f,%.0f H%.0f" stroke="%s" stroke-width="3"/>' % (x0, y0, 
 credit(o, 'Counties of the Western Reserve, with today&#8217;s lines. Data: U.S. Census Bureau (us-atlas).')
 o.append('</svg>'); open(os.path.join(IMG, 'map-reserve.svg'), 'w').write('\n'.join(o))
 print('wrote map-road.svg, map-reserve.svg')
+
+# ---- 3. Where the Reserve is (2026-11-29): the wide view the Reserve map zooms out of ----
+ZLON0, ZLON1, ZLAT1, ZLATC = -81.95, -80.45, 41.62, 41.2          # map 2's extent
+zc = math.cos(math.radians(ZLATC)); ZLAT0 = ZLAT1 - H / (W / ((ZLON1 - ZLON0) * zc))
+P, path = make(-86.4, -76.2, 42.95, 40.5)
+o = []; head(o)
+o.append('<rect width="%d" height="%d" fill="#141a1e"/>' % (W, H))
+for n, rs in states.items():
+    o.append('<path d="%s" fill="#1b1611" stroke="%s" stroke-width="1.6" stroke-linejoin="round"/>' % (path(rs), DIM))
+o.append('<g fill="%s" fill-opacity=".55" stroke="none">' % GOLD)
+for g in co['objects']['counties']['geometries']:
+    if g['id'][:2] == '39' and g['id'][2:] in RES: o.append('<path d="%s"/>' % path(rings(g, ca)))
+o.append('</g>')
+for n, (lon, lat) in {'OHIO': (-82.75, 40.25), 'PENNSYLVANIA': (-77.7, 40.75), 'WEST VIRGINIA': (-80.3, 38.85), 'KENTUCKY': (-84.6, 38.75),
+                      'INDIANA': (-85.7, 40.0), 'NEW YORK': (-77.3, 42.55), 'VIRGINIA': (-77.6, 38.75)}.items():
+    x, y = P(lon, lat); txt(o, x, y, n, 34, DIM, 'middle', ls=.1)
+x, y = P(-81.9, 42.25); txt(o, x, y, 'Lake Erie', 34, '#8fa3ad', 'middle', italic=True)
+for t, lon, lat, sub, dx, dy, anc in (('Pittsburgh', -79.996, 40.44, 'Scott&#8217;s schoolroom', 22, 12, 'start'),
+                                     ('Bethany', -80.56, 40.205, 'the Campbells&#8217; home', -22, 12, 'end'),
+                                     ('Cincinnati', -84.51, 39.10, '', 22, 12, 'start'),
+                                     ('Cleveland', -81.69, 41.50, '', -18, -30, 'end')):
+    x, y = P(lon, lat); dot(o, x, y, 9, BONE)
+    txt(o, x + dx, y + dy, t, 36, BONE, anc)
+    if sub: txt(o, x + dx, y + dy + 32, sub, 28, GOLD, anc, italic=True)
+bx0, by0 = P(ZLON0, ZLAT1); bx1, by1 = P(ZLON1, ZLAT0)
+o.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="none" stroke="%s" stroke-width="3" stroke-dasharray="10 7"/>' % (bx0, by0, bx1 - bx0, by1 - by0, BONE))
+x, y = P(-86.2, 42.82); txt(o, x, y + 30, 'The Western Reserve', 60, GOLD, 'start')
+txt(o, x, y + 76, 'Connecticut&#8217;s strip of northeast Ohio, settled by New Englanders', 30, BONE, 'start', italic=True)
+credit(o, 'Gold: the Western Reserve (approximate, by today&#8217;s counties). State lines are today&#8217;s. Data: U.S. Census Bureau (us-atlas).')
+o.append('</svg>'); open(os.path.join(IMG, 'map-reserve-wide.svg'), 'w').write('\n'.join(o))
+open(os.path.join(IMG, 'map-reserve-wide.box.json'), 'w').write(json.dumps({'x': bx0 / W, 'y': by0 / H, 'w': (bx1 - bx0) / W, 'h': (by1 - by0) / H}))
+print('wrote map-reserve-wide.svg', round(bx0), round(by0), round(bx1 - bx0), round(by1 - by0))

@@ -34,6 +34,18 @@ def SVG(name, note):
     svg = open(os.path.join(_H, 'images', name)).read()
     return '<section class="slide" style="padding:0;background:#0e0b09">' + svg + '<aside class=notes>%s</aside></section>' % note
 
+def ZOOMMAP(wide, close, note):
+    # The wide map first; one click grows the close map out of the dashed box (box from maps/reserve.py).
+    import json as _j
+    b = _j.load(open(os.path.join(_H, 'images', wide.replace('.svg', '.box.json'))))
+    sc = b['w']; ox = b['x'] / (1 - sc) * 100; oy = b['y'] / (1 - b['h']) * 100
+    w_ = open(os.path.join(_H, 'images', wide)).read(); c_ = open(os.path.join(_H, 'images', close)).read()
+    return ('<section class="slide" style="padding:0;background:#0e0b09">'
+            '<style>.zoomin.frag{position:absolute;inset:0;transform-origin:%.3f%% %.3f%%;transform:scale(%.4f);'
+            'transition:opacity .5s ease,transform 1.3s cubic-bezier(.4,0,.2,1)}.zoomin.frag.on{transform:none}</style>'
+            '<div style="position:absolute;inset:0">%s</div><div class="frag zoomin">%s</div>'
+            '<aside class=notes>%s</aside></section>') % (ox, oy, sc, w_, c_, note)
+
 def PORTRAIT(img, name, line, note, eyebrow='', h='74vh', frame=True):
     # a portrait at the left, the name and one line at the right
     if not have(img):
@@ -211,14 +223,14 @@ A(PORTRAIT('raines-1828-reconstruction.png', 'Aylett Raines', 'Born in Virginia,
 A(PORTRAIT('aylett-raines-oval.png', 'Aylett Raines', 'The photograph: Raines late in life.<br><span style="font-size:.6em;opacity:.7">Photographer and date unknown; before 1881</span>',
   'Side path off the reconstruction: the one known photograph, an oval portrait captioned &ldquo;Aylett Raines, 1798&ndash;1881,&rdquo; from therestorationmovement.com (images/SOURCES.md). Only 355&times;480 pixels, so it shows small. The reconstruction on the spine was worked back from a face like this one to the man of about thirty who heckled Walter Scott. He preached for fifty years after Warren, in Ohio and Kentucky, and died at Eminence, Kentucky, in 1881.',
   'Side path &middot; the photograph', h='60vh', frame=False))
-A(SVG('map-road.svg', 'His road: Virginia; at fourteen, Jefferson County, Kentucky; teaching near Fredonia, Indiana, where he became a Universalist; then two years preaching &ldquo;at large,&rdquo; which brought him to the Western Reserve in 1828. Map drawn for the class from U.S. Census boundaries; the Reserve is shaded by today&rsquo;s counties.'))
+HIDE(SVG('map-road.svg', 'His road: Virginia; at fourteen, Jefferson County, Kentucky; teaching near Fredonia, Indiana, where he became a Universalist; then two years preaching &ldquo;at large,&rdquo; which brought him to the Western Reserve in 1828. Map drawn for the class from U.S. Census boundaries; the Reserve is shaded by today&rsquo;s counties.'))
 A(QK('&ldquo;I got religion. <b>The sky appeared to be bluer, the leaves looked greener, and the birds sang more sweetly than ever before.</b>&rdquo;',
      RAINES + ', p. 151', 'Raines, on becoming a Universalist', 'hay',
      'He goes on: &ldquo;I underwent a great moral change. There was much of the love of God in it. Shrouded as I was in error, yet there were apertures through which the love of God passed into my heart, and made me inexpressibly happy.&rdquo; Then: &ldquo;I now commenced the study of the Scriptures in good earnest, and after two years commenced preaching.&rdquo; He preached Restorationism &ldquo;five years.&rdquo; A real conversion, in his own telling, to a faith he would later leave.'))
 HIDE(QK('&ldquo;In these, one sectarianism was arrayed against another; and those that came plunging and crashing against mine <b>seemed so very frail, and made so feeble a defense, as rather to confirm me in my errors</b>.&rdquo;',
      RAINES + ', p. 151', 'His debates', 'hay',
      'Five years a Universalist preacher, two of them traveling &ldquo;at large&rdquo;: &ldquo;This, of course, provoked great opposition, and I had a number of debates.&rdquo; Argument only confirmed him. Hold that against what Scott does.'))
-A(SVG('map-reserve.svg', 'The Western Reserve: Connecticut&rsquo;s strip of northeast Ohio, kept when it ceded its western claims (1786), sold in 1795, surveyed in 1796, and settled by New Englanders, who brought Universalism with them. Everything in this story happens within about thirty miles: Windham, Ravenna, Shalersville, Sandy Lake, Austintown, Warren. New Lisbon, where Walter Scott first preached the &ldquo;ancient gospel&rdquo; (November 1827), lies south of the Reserve; Bethany, the Campbells&rsquo; home, seventy miles south. The Mahoning Baptist Association had made Scott its evangelist in 1827; by August 1828 nearly a thousand had been added to its churches (Richardson II, p. 244).'))
+A(ZOOMMAP('map-reserve-wide.svg', 'map-reserve.svg', 'One click zooms from the region into the Reserve. Where it is: northeast Ohio, on Lake Erie, next to Pennsylvania; Pittsburgh, where Scott kept school, and Bethany, the Campbells&rsquo; home, both to the south-east. Raines&rsquo;s road here: born in Virginia; at fourteen, Jefferson County, Kentucky; teaching near Fredonia, Indiana, where he became a Universalist; then two years preaching at large, which brought him to the Reserve in 1828. The Western Reserve: Connecticut&rsquo;s strip of northeast Ohio, kept when it ceded its western claims (1786), sold in 1795, surveyed in 1796, and settled by New Englanders, who brought Universalism with them. Everything in this story happens within about thirty miles: Windham, Ravenna, Shalersville, Sandy Lake, Austintown, Warren. New Lisbon, where Walter Scott first preached the &ldquo;ancient gospel&rdquo; (November 1827), lies south of the Reserve; Bethany, the Campbells&rsquo; home, seventy miles south. The Mahoning Baptist Association had made Scott its evangelist in 1827; by August 1828 nearly a thousand had been added to its churches (Richardson II, p. 244).'))
 HIDE(QK('&ldquo;Misrepresentations&hellip; <b>were as numerous as blackbirds in August</b>&hellip;&rdquo;',
      RAINES + ', p. 152', 'The Reserve in 1828', 'hay',
      'In full: &ldquo;Hundreds were being baptized. Much interest had been awakened in behalf of the gospel, and bitter was the opposition which had been enlisted against it. Misrepresentations &mdash; not to use a harsher term &mdash; were as numerous as blackbirds in August, and these too, very often by those who professed to be &lsquo;embassadors for Christ&rsquo;&rdquo;. The rumor about Scott&rsquo;s preaching: &ldquo;Just say you believe, and let a preacher dip you&rdquo;.', size='clamp(40px,8.6vmin,110px)', width='26ch'))
