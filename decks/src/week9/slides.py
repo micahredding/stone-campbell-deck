@@ -241,6 +241,7 @@ A(QK('&ldquo;<b>I felt certain that if I opposed Bro. Scott I would expose mysel
 HIDE(QK('&ldquo;&hellip;when called upon to close the meeting, made an excellent prayer, desiring that all might have a spirit of obedience, etc., but <b>taking care to introduce his favorite petition that they might have a Pentecostean season and be baptized with the Holy Ghost and with fire</b>.&rdquo;',
      RICH + ', p. 220', 'Asked to close in prayer', 'rich2',
      'Richardson&rsquo;s telling, not Raines&rsquo;s own words. The heckler, asked to pray, got his objection in anyway: the Universalists held to the baptism of fire and the Spirit, not of water. Next day he went back, &ldquo;hoping that he would now be more successful in detecting errors&rdquo; (p. 220).'))
+ROG = 'W. C. Rogers, <i>Recollections of Men of Faith</i> (1889), pp. 30&ndash;52, from conversations with Raines'
 A(TALK('Outside, in the yard', [
     ('His brethren', '&ldquo;Bro. Raines, what do you think of the discourse?&rdquo;'),
     ('Raines', '&ldquo;I can do nothing against the gospel as preached by Bro. Scott; unless I should live to disgrace it; which may our gracious Lord forbid!&rdquo;')],
@@ -261,7 +262,6 @@ HIDE(CARD('&ldquo;As in Adam all die, even so in Christ<br>' + G('shall all be m
 A(QK('&ldquo;<b>Germs of truth, and beauties and glories sprang from the bosom of that chapter</b> under the handling of Bro Scott, of which before I had scarcely any conception.&rdquo;',
      RAINES + ', p. 153', 'The second night: the resurrection', 'hay',
      'The same chapter he had quoted for years, read whole. Richardson: under Scott, the chapter &ldquo;soon presented itself to Mr. Raines as a thing of life, and made to him a revelation of such lofty trains of thought and unspeakable glories that his heart was touched&rdquo; (II, p. 221).'))
-ROG = 'W. C. Rogers, <i>Recollections of Men of Faith</i> (1889), pp. 30&ndash;52, from conversations with Raines'
 HIDE(TALK('The resurrection sermon, as Rogers heard it told', [
     ('Scott', '&ldquo;Brother Rains, is not this so?&rdquo;'),
     ('Raines', '&ldquo;I presume it is so.&rdquo;')],
