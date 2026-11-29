@@ -339,7 +339,7 @@ HIDE(QK('&ldquo;<b>Here I virtually surrendered</b> &mdash; not that I was convi
      RAINES + ', p. 154', 'The fourth night: Hebrews 11', 'hay',
      'Scott &ldquo;still bore himself aloft in all the grandeur of the gospel, and in the captivating intelligence of the truth as it is in Jesus.&rdquo; Note what did not happen: Scott did not argue him out of his Universalism. Next slide.'))
 A(LIST('Two ways of reading', 'Raines, before and after',
-  ['<b>Before:</b> a verse as proof. &ldquo;The scrap.&rdquo; The covenants a &ldquo;hotch-potch,&rdquo; &ldquo;a chaos.&rdquo;',
+  ['<b>Before:</b> a verse as proof-text. &ldquo;The scrap.&rdquo; The covenants a &ldquo;hotch-potch,&rdquo; &ldquo;a chaos.&rdquo;',
    '<b>Scott:</b> the whole chapter. The covenants in order. The story of faith.'],
   'Two clicks. Same Bible, same man. What changed was the unit of reading: not the verse, the story.', size='clamp(36px,7vmin,88px)', gap='3.4vmin'))
 A(QK('&ldquo;Bro. Scott said nothing on this subject, only that <b>it was a philosophy, as was Calvinism, Arminianism, etc., and no part of Christianity</b>.&rdquo;',
