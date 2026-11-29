@@ -454,7 +454,7 @@
   {
    "index": 64,
    "n": 65,
-   "title": "Wright 1 of 6 Wright is a historian. He reads the Bible as a story.",
+   "title": "Wright 1 of 5 Wright is a historian. He reads the Bible as a story.",
    "path": "spine",
    "doc": null
   },
@@ -482,7 +482,7 @@
   {
    "index": 68,
    "n": 69,
-   "title": "Wright 2 of 6 Wright pushes back on the creeds: they divorce us from the text.",
+   "title": "Wright 2 of 5 Wright pushes back on the creeds: they divorce us from the text.",
    "path": "spine",
    "doc": null
   },
@@ -524,7 +524,7 @@
   {
    "index": 74,
    "n": 75,
-   "title": "Wright 3 of 6 Wright pushes back on atonement theories that leave the story behind.",
+   "title": "Wright 3 of 5 Wright pushes back on atonement theories that leave the story behind.",
    "path": "spine",
    "doc": null
   },
@@ -538,7 +538,7 @@
   {
    "index": 76,
    "n": 77,
-   "title": "Wright 4 of 6 Wright points us to the renewal of all things.",
+   "title": "Wright 4 of 5 Wright points us to the renewal of all things.",
    "path": "spine",
    "doc": null
   },
@@ -552,7 +552,7 @@
   {
    "index": 78,
    "n": 79,
-   "title": "Wright 5 of 6 Wright finds the Bible's authority in its story, and invites us to live in i",
+   "title": "Wright 5 of 5 Wright finds the Bible's authority in its story, and invites us to live in i",
    "path": "spine",
    "doc": null
   },
@@ -594,35 +594,35 @@
   {
    "index": 84,
    "n": 85,
-   "title": "Wright 6 of 6 Wright calls the church to visible unity: one family, in all its colors.",
-   "path": "spine",
+   "title": "Side path Wright on unity Wright calls the church to visible unity: one family, in all its",
+   "path": "Wright on unity",
    "doc": null
   },
   {
    "index": 85,
    "n": 86,
    "title": "Wright: we belong to one another \"The whole picture comes together to insist that it makes",
-   "path": "spine",
+   "path": "Wright on unity",
    "doc": null
   },
   {
    "index": 86,
    "n": 87,
    "title": "Wright: not uniformity \"Here's the trick: unity doesn't mean uniformity , but pluriformity",
-   "path": "spine",
+   "path": "Wright on unity",
    "doc": null
   },
   {
    "index": 87,
    "n": 88,
-   "title": "And Campbell? Now Campbell, in the same six.",
+   "title": "And Campbell? Now Campbell, in the same five.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 88,
    "n": 89,
-   "title": "Campbell 1 of 6 Campbell is a historian. He reads the Bible as a story.",
+   "title": "Campbell 1 of 5 Campbell is a historian. He reads the Bible as a story.",
    "path": "spine",
    "doc": null
   },
@@ -650,28 +650,28 @@
   {
    "index": 92,
    "n": 93,
-   "title": "Campbell 2 of 6 Campbell pushes back on the creeds: they divorce us from the text.",
+   "title": "Campbell 2 of 5 Campbell pushes back on the creeds: they divorce us from the text.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 93,
    "n": 94,
-   "title": "Campbell: the creed he could sign \"I can say... that I believe every word of it. Because i",
+   "title": "Campbell, on the creeds \"Some of those dogmas may be metaphysically true, but they are dis",
    "path": "spine",
    "doc": null
   },
   {
    "index": 94,
    "n": 95,
-   "title": "Campbell, on the creeds \"Some of those dogmas may be metaphysically true, but they are dis",
+   "title": "Campbell: the creed he could sign \"I can say... that I believe every word of it. Because i",
    "path": "spine",
    "doc": null
   },
   {
    "index": 95,
    "n": 96,
-   "title": "Campbell 3 of 6 Campbell pushes back on atonement theories that leave the story behind.",
+   "title": "Campbell 3 of 5 Campbell pushes back on atonement theories that leave the story behind.",
    "path": "spine",
    "doc": null
   },
@@ -692,7 +692,7 @@
   {
    "index": 98,
    "n": 99,
-   "title": "Campbell 4 of 6 Campbell points us to the renewal of all things.",
+   "title": "Campbell 4 of 5 Campbell points us to the renewal of all things.",
    "path": "spine",
    "doc": null
   },
@@ -706,7 +706,7 @@
   {
    "index": 100,
    "n": 101,
-   "title": "Campbell 5 of 6 Campbell finds the Bible's authority in its story, and invites us to live ",
+   "title": "Campbell 5 of 5 Campbell finds the Bible's authority in its story, and invites us to live ",
    "path": "spine",
    "doc": null
   },
@@ -741,43 +741,43 @@
   {
    "index": 105,
    "n": 106,
-   "title": "Campbell 6 of 6 Campbell calls Christians to unite: on the facts, not on opinions.",
-   "path": "spine",
+   "title": "Side path Campbell on unity Campbell calls Christians to unite: on the facts, not on opini",
+   "path": "Campbell on unity",
    "doc": null
   },
   {
    "index": 106,
    "n": 107,
    "title": "Campbell: a love of one's own opinion \"So long as union of opinion was regarded as a prope",
-   "path": "spine",
+   "path": "Campbell on unity",
    "doc": null
   },
   {
    "index": 107,
    "n": 108,
-   "title": "Side path union with all \"Such is the measure of light and liberty which I now enjoy under",
-   "path": "Union with all",
+   "title": "Campbell: union with all \"Such is the measure of light and liberty which I now enjoy under",
+   "path": "Campbell on unity",
    "doc": null
   },
   {
    "index": 108,
    "n": 109,
-   "title": "Side path Campbell's lesson \"Reason and experience unite their testimony in assuring us th",
-   "path": "Campbell&rsquo;s lesson",
+   "title": "Campbell's lesson \"Reason and experience unite their testimony in assuring us that, in the",
+   "path": "Campbell on unity",
    "doc": null
   },
   {
    "index": 109,
    "n": 110,
    "title": "Alexander Campbell, in his own words \"If a person say such is his private opinion, let him",
-   "path": "spine",
+   "path": "Campbell on unity",
    "doc": null
   },
   {
    "index": 110,
    "n": 111,
-   "title": "Side path the Friday sermon, as Hayden heard it Three kinds of thing Knowledge: what one h",
-   "path": "The Friday sermon",
+   "title": "The Friday sermon, as Hayden heard it Three kinds of thing Knowledge: what one has seen an",
+   "path": "Campbell on unity",
    "doc": null
   },
   {
@@ -947,9 +947,6 @@
   81,
   82,
   83,
-  84,
-  85,
-  86,
   87,
   88,
   89,
@@ -968,9 +965,6 @@
   102,
   103,
   104,
-  105,
-  106,
-  109,
   111,
   112,
   113,
@@ -1033,23 +1027,23 @@
    ]
   },
   {
-   "label": "Union with all",
-   "fork": 106,
+   "label": "Wright on unity",
+   "fork": 83,
    "slides": [
-    107
+    84,
+    85,
+    86
    ]
   },
   {
-   "label": "Campbell&rsquo;s lesson",
-   "fork": 106,
+   "label": "Campbell on unity",
+   "fork": 104,
    "slides": [
-    108
-   ]
-  },
-  {
-   "label": "The Friday sermon",
-   "fork": 109,
-   "slides": [
+    105,
+    106,
+    107,
+    108,
+    109,
     110
    ]
   }
@@ -1089,11 +1083,11 @@
   },
   {
    "label": "The rest of the story",
-   "at": 101
+   "at": 95
   },
   {
    "label": "Close",
-   "at": 105
+   "at": 99
   }
  ],
  "docs": [],
@@ -1438,11 +1432,11 @@
   },
   {
    "slide": 93,
-   "text": "that I believe every word of it. Because it is not, like all modern creeds, a synopsis of opinions, but a brief narrative of facts, and of all the great gospel facts."
+   "text": "Some of those dogmas may be metaphysically true, but they are distilled truths. They have come from the Calvinistic or Arminian distillery."
   },
   {
    "slide": 94,
-   "text": "Some of those dogmas may be metaphysically true, but they are distilled truths. They have come from the Calvinistic or Arminian distillery."
+   "text": "that I believe every word of it. Because it is not, like all modern creeds, a synopsis of opinions, but a brief narrative of facts, and of all the great gospel facts."
   },
   {
    "slide": 96,
