@@ -26,7 +26,7 @@ def img_path(name):
     return None
 def b64(name):
     p = img_path(name)
-    mime = 'image/png' if name.endswith('.png') else 'image/jpeg'
+    mime = 'image/png' if name.endswith('.png') else 'image/webp' if name.endswith('.webp') else 'image/jpeg'
     return 'data:%s;base64,%s' % (mime, base64.b64encode(open(p, 'rb').read()).decode())
 def have(name): return img_path(name) is not None
 
@@ -45,6 +45,48 @@ def ZOOMMAP(wide, close, note):
             'transition:opacity .5s ease,transform 1.3s cubic-bezier(.4,0,.2,1)}.zoomin.frag.on{transform:none}</style>'
             '<div style="position:absolute;inset:0">%s</div><div class="frag zoomin">%s</div>'
             '<aside class=notes>%s</aside></section>') % (ox, oy, sc, w_, c_, note)
+
+def POSCARD(img, html, note, eyebrow):
+    # A position card with the speaker's portrait at the left (Micah, 2026-11-29); plain card if the image is missing.
+    if not have(img):
+        return CARD(html, note, eyebrow)
+    return ('<section class="slide breath" style="flex-direction:row;gap:5vw;align-items:center;justify-content:center">'
+            '<img src="%s" alt="" style="height:min(62vh,34vw);width:auto;filter:drop-shadow(0 6px 18px rgba(0,0,0,.7))">'
+            '<div style="text-align:left;max-width:56vw"><div class=eyebrow style="text-align:left">%s</div>'
+            '<h2 style="max-width:none;text-align:left">%s</h2></div>'
+            '<aside class=notes>%s</aside></section>') % (b64(img), eyebrow, html, note)
+
+def RINGS(note):
+    # Campbell's Friday sermon at Warren as three rings: knowledge, faith, opinion (Micah, 2026-11-29). Labels follow Hayden's summary.
+    GOLD, BONE, DIM, INK = '#c9a24a', '#ede4d3', '#8a7f6e', '#0e0b09'
+    cx, cy = 800, 470
+    def ann(r0, r1):
+        return ('M%d,%d a%d,%d 0 1,0 %d,0 a%d,%d 0 1,0 %d,0 Z M%d,%d a%d,%d 0 1,0 %d,0 a%d,%d 0 1,0 %d,0 Z'
+                % (cx - r1, cy, r1, r1, 2 * r1, r1, r1, -2 * r1, cx - r0, cy, r0, r0, 2 * r0, r0, r0, -2 * r0))
+    def t(x, y, s, size, fill, extra=''):
+        return ('<text x="%d" y="%d" font-size="%d" fill="%s" text-anchor="middle" %s>%s</text>' % (x, y, size, fill, extra, s))
+    o = ['<svg viewBox="0 0 1600 900" style="width:min(96vw,150vh);height:auto;display:block;margin:0 auto" font-family="IM Fell English, Georgia, serif">']
+    o.append('<circle cx="%d" cy="%d" r="142" fill="%s" fill-opacity=".9"/>' % (cx, cy, GOLD))
+    o.append(t(cx, cy - 22, 'KNOWLEDGE', 30, INK, 'letter-spacing=".05em"'))
+    o.append(t(cx, cy + 22, 'what the apostles', 28, INK, 'font-style="italic"'))
+    o.append(t(cx, cy + 54, 'saw and heard', 28, INK, 'font-style="italic"'))
+    o.append('<g class=frag><path d="%s" fill="%s" fill-opacity=".42" fill-rule="evenodd" stroke="%s" stroke-width="2"/>' % (ann(142, 285), GOLD, GOLD))
+    o.append(t(cx, cy - 232, 'FAITH', 34, BONE, 'letter-spacing=".12em"'))
+    o.append(t(cx, cy - 194, 'the facts reported to us, received on testimony', 26, BONE, 'font-style="italic"'))
+    o.append(t(cx, cy + 210, 'one faith: here they unite', 30, GOLD, 'font-style="italic" stroke="%s" stroke-width="6" paint-order="stroke"' % INK) + '</g>')
+    o.append('<g class=frag><path d="%s" fill="%s" fill-opacity=".16" fill-rule="evenodd" stroke="%s" stroke-width="2" stroke-dasharray="10 8"/>' % (ann(285, 420), DIM, DIM))
+    o.append(t(cx, cy - 372, 'OPINION', 34, BONE, 'letter-spacing=".12em"'))
+    o.append(t(cx, cy - 334, 'everything else: free, and held privately', 26, BONE, 'font-style="italic"') + '</g>')
+    o.append('<g class=frag>')
+    for x, name, op, anc, lx in ((cx - 350, 'Aylett Raines', 'a Restorationist', 'end', cx - 440), (cx + 350, 'Thomas Campbell', 'a Calvinist', 'start', cx + 440)):
+        o.append('<circle cx="%d" cy="%d" r="16" fill="%s" stroke="%s" stroke-width="3"/>' % (x, cy + 40, BONE, INK))
+        o.append('<line x1="%d" y1="%d" x2="%d" y2="%d" stroke="%s" stroke-width="2"/>' % (x, cy + 40, lx + (10 if anc == 'end' else -10), cy + 40, BONE))
+        o.append('<text x="%d" y="%d" font-size="44" fill="%s" text-anchor="%s">%s</text>' % (lx, cy + 32, BONE, anc, name))
+        o.append('<text x="%d" y="%d" font-size="34" fill="%s" text-anchor="%s" font-style="italic">%s</text>' % (lx, cy + 74, GOLD, anc, op))
+    o.append('</g></svg>')
+    return ('<section class="slide" style="padding:2vmin 2vmin 4vmin"><div class=eyebrow>One faith, many opinions</div>%s'
+            '<div class=cite style="margin-top:1vmin">Campbell&rsquo;s Friday sermon at Warren, as A. S. Hayden summarized it, <i>Early History of the Disciples in the Western Reserve</i> (1875), pp. 164&ndash;165</div>'
+            '<aside class=notes>%s</aside></section>') % (''.join(o), note)
 
 def PORTRAIT(img, name, line, note, eyebrow='', h='74vh', frame=True):
     # a portrait at the left, the name and one line at the right
@@ -393,6 +435,7 @@ A(QK('&ldquo;Him that is weak in the faith receive ye, <b>but without regard to 
 A(QK('&ldquo;<b>But God&rsquo;s own Book of books is a book of facts, and not at all a book of theories.</b>&rdquo;',
      AC + ', &ldquo;Address on Education,&rdquo; <i>Popular Lectures and Addresses</i> (1863), p. 243', 'Campbell: facts, not theories', 'pl',
      'What the Friday sermon turned on: faith rests on facts, received on testimony; opinions are theories. He goes on: &ldquo;Facts are for children and the great masses of humanity; philosophies, speculations and doctrines, abstruse and metaphysical, are for philosophers and dogmatists, and not for the great masses of humanity. Moses begins with facts and palpable documents, and ends with them&hellip; They give us every thing in the concrete and nothing in the abstract&hellip; God is revealed to man by what he has done and what he has said.&rdquo; Farmers sitting up all night with their Bibles: this is why they could.', size='clamp(44px,9vmin,116px)', width='22ch'))
+A(RINGS('Three clicks: faith, opinion, then the two men. Hayden&rsquo;s summary of the Friday sermon on Romans 14:1 (pp. 164&ndash;165): &ldquo;1st. Matters of knowledge &mdash; personal knowledge; 2d. The things of faith, the facts reported to us, which we accept on testimony; 3d. Matters of opinion.&rdquo; &ldquo;The apostles knew the gospel to be true, and none but they stood on this high ground of knowledge.&rdquo; &ldquo;As the facts of the gospel are always one and invariable&hellip; the faith of all persons is a unit.&rdquo; Opinion &ldquo;was the fruitful source of all the schism.&rdquo; Then the two men: Thomas Campbell at the trial, &ldquo;I am a Calvinist, and he a Restorationist,&rdquo; both inside the one faith. The labels in the rings are Hayden&rsquo;s terms, paraphrased.'))
 A(QK('&ldquo;&hellip;Bro. Campbell requested me <b>to stand upon a bench</b>, and proclaim to the large concourse present, my own views of my obligations as a Christian and as a preacher of the gospel.&rdquo;',
      RAINES + ', p. 168', 'On the bench', 'hay',
      'Hayden&rsquo;s footnote: &ldquo;The better to be heard, the house being very full.&rdquo; What Raines said: &ldquo;That my Restorationism was a philosophy. That I would neither preach it nor contend for it, but would preach the whole gospel, and teach the whole truth of Christianity according to my best ability.&rdquo;'))
@@ -421,7 +464,7 @@ A(C('N. T. Wright', 'Bishop of Durham (2003&ndash;2010); New Testament scholar a
 A(CARD('Why is Wright<br>' + G('popular among us?'), 'Asked now; it comes back as question 4 after Wright and Campbell have both been laid out. How many know Wright? How many would say they have been shaped by him? [Micah: Otter Creek examples.]', 'The question'))
 
 # Wright's six positions (Micah, 2026-11-28; the fifth, story authority, and the sixth, unity, added the same day), then Campbell's in the same structure
-A(CARD('Wright is a historian.<br>' + G('He reads the Bible as a story.'), 'The first of Wright&rsquo;s five. Then Campbell, in the same five. (A sixth, unity, is a side path for each.)', 'Wright &middot; 1 of 5'))
+A(POSCARD('wright-oval-sm.webp', 'Wright is a historian.<br>' + G('He reads the Bible as a story.'), 'The first of Wright&rsquo;s five. Then Campbell, in the same five. (A sixth, unity, is a side path for each.)', 'Wright &middot; 1 of 5'))
 A(QK('&ldquo;Belief in divine sovereignty does not tell me&hellip; what it is that has happened in the real world over which I believe God is sovereign. As soon as someone says &lsquo;because God is sovereign, because Jesus is Lord, such-and-such must have happened&rsquo;&mdash;or alternatively &lsquo;cannot have happened&rsquo;&mdash;<b>I know I am listening to nonsense</b>.&rdquo;',
      W18 + ', p. 21', 'Wright: history, not deduction', 'w18',
      'Wright in his own voice: you do not reason your way from doctrine to what God has done; you go and look. Just before this: the Christian historian &ldquo;is not called upon to abandon belief in divine sovereignty or providence.&rdquo; (Inner quotation marks set as single here; double in the journal.)'))
@@ -431,7 +474,7 @@ A(QK('&ldquo;And that is why we need <b>narrative, not timeless truth</b>. I&rsq
 A(QK('&ldquo;The historian has to plunge into the real world&hellip; in order to find out <b>what it is in fact that God has sovereignly done</b>&hellip;&rdquo;',
      W18 + ', p. 22', 'Wright, the historian', 'w18',
      'From &ldquo;The Meanings of History&rdquo; (2018). Then: &ldquo;We do not know this in advance. The first disciples didn&rsquo;t know it in advance.&rdquo;'))
-A(CARD('Wright pushes back on the creeds:<br>' + G('they divorce us from the text.'), 'Not that they are false. They are incomplete as narrative.', 'Wright &middot; 2 of 5'))
+A(POSCARD('wright-oval-sm.webp', 'Wright pushes back on the creeds:<br>' + G('they divorce us from the text.'), 'Not that they are false. They are incomplete as narrative.', 'Wright &middot; 2 of 5'))
 A(QK('&ldquo;<b>The great creeds, when they refer to Jesus, pass directly from his virgin birth to his suffering and death.</b> The four gospels don&rsquo;t.&rdquo;',
      NTW + ', <i>How God Became King</i> (2012), ch. 1, &ldquo;The Missing Middle&rdquo;' + ', p. 11', 'Wright: the missing middle', 'hgbk',
      'Checked by Micah against a scan of the book. On the next page: &ldquo;The one thing the creeds do not do&hellip; is to mention anything that Jesus did or said between his birth and his death&rdquo; (p. 12).'))
@@ -453,18 +496,18 @@ A(QK('&ldquo;&hellip;some of Christianity&rsquo;s Great Traditions have <b>slipp
 A(QK('&ldquo;&hellip;though we have indeed allowed them to lull us into a frame of mind in which it&rsquo;s all too easy to <b>screen out the central message of the gospels</b>, it is just as possible, once we realize that mistake, to say or sing them as rich affirmations of that full message.&rdquo;',
      NTW + ', <i>How God Became King</i> (2012), Preface' + ', p. xii, on the great creeds', 'Wright: keep the creeds, fill them in', 'hgbk',
      'Not against the creeds: against reading them as the whole story. Campbell is close: he could sign the Apostles&rsquo; Creed because it narrates facts, and objected when creeds became tests.'))
-A(CARD('Wright pushes back on atonement theories<br>' + G('that leave the story behind.'), 'The story first; the theories grow out of it.', 'Wright &middot; 3 of 5'))
+A(POSCARD('wright-oval-sm.webp', 'Wright pushes back on atonement theories<br>' + G('that leave the story behind.'), 'The story first; the theories grow out of it.', 'Wright &middot; 3 of 5'))
 A(QK('&ldquo;<b>Theories of atonement do not need to be superimposed on an abstract narrative about Jesus</b>, as has so often been attempted. They grow out of the real-life Jesus stories we already have.&rdquo;',
      NTW + ', <i>The Day the Revolution Began</i> (2016), p. 193', 'Wright, on the atonement', 'none',
      'Checked in Micah&rsquo;s ebook (2026-11-04), not yet against a text in the database: recheck before class. Also p. 223: the meaning of Jesus&rsquo;s death &ldquo;is not a theological theme to be abstracted from this narrative or superimposed upon it.&rdquo;'))
 A(QK('&ldquo;&hellip;when the New Testament tells us the meaning of the cross, it gives us <b>not a system, but a story</b>; not a theory, but a meal and an act of humble service&hellip;&rdquo;',
      NTW + ', <i>The Day the Revolution Began</i> (2016), p. 415', 'Wright: not a system, but a story', 'none',
      'Checked in Micah&rsquo;s ebook (2026-11-10; Wright quote bank nw-2-30), not against a text in the database. The sentence goes on: &ldquo;not a celestial mechanism for punishing sin and taking people to heaven, but an earthly story of a human Messiah who embodies and incarnates Israel&rsquo;s God and who unveils his glory in bringing his kingdom to earth as in heaven.&rdquo; Also <i>God&rsquo;s Homecoming</i>, p. 243: Jesus &ldquo;didn&rsquo;t give them a theory; he gave them a meal.&rdquo;', size='clamp(40px,8.2vmin,104px)', width='26ch'))
-A(CARD('Wright points us to<br>' + G('the renewal of all things.'), 'God&rsquo;s future for this world.', 'Wright &middot; 4 of 5'))
+A(POSCARD('wright-oval-sm.webp', 'Wright points us to<br>' + G('the renewal of all things.'), 'God&rsquo;s future for this world.', 'Wright &middot; 4 of 5'))
 A(QK('&ldquo;<b>The point about new creation is that it is the renewal of this world</b>, not the substitution of another one.&rdquo;',
      W18 + ', p. 19', 'Wright, on new creation', 'w18',
      'Chapter 7&rsquo;s theme: God&rsquo;s future, lived now.'))
-A(CARD('Wright finds the Bible&rsquo;s authority in its story,<br>' + G('and invites us to live in it.'), 'The fifth: story authority.', 'Wright &middot; 5 of 5'))
+A(POSCARD('wright-oval-sm.webp', 'Wright finds the Bible&rsquo;s authority in its story,<br>' + G('and invites us to live in it.'), 'The fifth: story authority.', 'Wright &middot; 5 of 5'))
 A(QK('&ldquo;Suppose there exists a Shakespeare play <b>whose fifth act had been lost</b>.&rdquo;',
      LAING + ', p. 18', 'Wright&rsquo;s parable', 'hcba',
      'He goes on: the first four acts are so rich that the play ought to be staged; rather than write a fifth act once for all, give the parts to experienced actors &ldquo;who would immerse themselves in the first four acts, and in the language and culture of Shakespeare and his time, and who would then be told to work out a fifth act for themselves.&rdquo; &ldquo;The first four acts, existing as they did, would be the undoubted &lsquo;authority&rsquo; for the task in hand.&rdquo;', size='clamp(44px,9.6vmin,124px)', width='22ch'))
@@ -488,7 +531,7 @@ A(QK('&ldquo;Here&rsquo;s the trick: <b>unity doesn&rsquo;t mean uniformity</b>,
      NTW + ', <i>The Vision of Ephesians</i> (2025), on Ephesians 4' + ', &sect;6 (Eph. 4:11&ndash;13)', 'Wright: not uniformity', 'none',
      'Checked in Micah&rsquo;s ebook: recheck before class. Here he is speaking of the variety of ministries in one body. Elsewhere: the church is &ldquo;precisely polychrome,&rdquo; and the powers &ldquo;always tend toward a monochrome, drab uniformity&rdquo; (<i>God&rsquo;s Homecoming</i>, p. 276).', size='clamp(44px,9vmin,116px)', width='22ch'))
 A(CARD('Now Campbell,<br>' + G('in the same five.'), 'Two centuries earlier, the same structure. Read each card as an echo of Wright&rsquo;s.', 'And Campbell?'))
-A(CARD('Campbell is a historian.<br>' + G('He reads the Bible as a story.'), 'A historian of facts: what God has done.', 'Campbell &middot; 1 of 5'))
+A(POSCARD('ac-middle-oval-sm.webp', 'Campbell is a historian.<br>' + G('He reads the Bible as a story.'), 'A historian of facts: what God has done.', 'Campbell &middot; 1 of 5'))
 A(QK('&ldquo;The words and sentences of the Bible are to be translated, interpreted, and understood according to <b>the same code of laws and principles of interpretation by which other ancient writings are translated and understood</b>&hellip;&rdquo;',
      AC + ', <i>The Christian System</i> (1839), &ldquo;Rules of Interpretation,&rdquo; p. 16', 'Like any other book', 'cs',
      'He goes on: &ldquo;for when God spoke to man in his own language, he spoke as one person converses with another.&rdquo; Rule 1: &ldquo;consider first the historical circumstances of the book&rdquo;: the order, title, author, date, place and occasion. Rule 2: &ldquo;observe who it is that speaks, and under what dispensation he officiates.&rdquo;'))
@@ -502,14 +545,14 @@ A(QK('&ldquo;The Bible is a book of facts, not of opinions, theories, abstract g
 A(QK('&ldquo;<b>Fact means something done.</b>&hellip; That God exists, is a truth, but not a fact; <b>that he created the heavens and the earth, is a fact and a truth</b>.&rdquo;',
      AC + ', <i>The Christian System</i> (1839), p. 115', 'Campbell: a fact', 'cs',
      'Wright&rsquo;s history and Campbell&rsquo;s fact are the same thing: what God did. Campbell goes on: &ldquo;The work of redemption is a system of works, or deeds, on the part of Heaven&hellip; the most splendid series of moral facts which man or angel ever saw&rdquo; (p. 116). Raines: Scott preached Hebrews 11, faith as a story of deeds, and &ldquo;here I virtually surrendered.&rdquo;'))
-A(CARD('Campbell pushes back on the creeds:<br>' + G('they divorce us from the text.'), 'Not that they are false: &ldquo;may be metaphysically true.&rdquo;', 'Campbell &middot; 2 of 5'))
+A(POSCARD('ac-middle-oval-sm.webp', 'Campbell pushes back on the creeds:<br>' + G('they divorce us from the text.'), 'Not that they are false: &ldquo;may be metaphysically true.&rdquo;', 'Campbell &middot; 2 of 5'))
 A(QK('&ldquo;Some of those dogmas <b>may be metaphysically true, but they are distilled truths.</b> They have come from the Calvinistic or Arminian distillery.&rdquo;',
      AC + ', <i>Christian Baptist</i> 2 (March 7, 1825), p. 151', 'Campbell, on the creeds', 'cb2',
      'Neither says the creeds are false: Campbell, &ldquo;may be metaphysically true&rdquo;; Wright&rsquo;s example is Chalcedon, whose abstract terms &ldquo;do not do justice to the vivid figure of the four Gospels&rdquo; (Chadwick, quoted p. 20). Wright also: the Bible is not &ldquo;creeds&mdash;lists of things to be believed&rdquo; (Laing Lecture, p. 9). Raines: Scott said his Universalism &ldquo;was a philosophy, as was Calvinism, Arminianism, etc., and no part of Christianity.&rdquo;'))
 A(QK('&ldquo;I can say&hellip; that I believe every word of it. Because <b>it is not, like all modern creeds, a synopsis of opinions, but a brief narrative of facts</b>, and of all the great gospel facts.&rdquo;',
      AC + ', on the Apostles&rsquo; Creed &middot; ' + '<i>Millennial Harbinger</i> (1832), &ldquo;Reply to Barnabas,&rdquo; pp. 602&ndash;603', 'Campbell: the creed he could sign', 'mh1832',
      'He prints the Apostles&rsquo; Creed in full first (from the Hartford prayer book of 1826). The creed he could sign is the one that tells the story. His objection to the others: not that they are false, but that they are opinions in the place of the narrative. Wright: the creeds read rightly are &ldquo;portable stories.&rdquo;'))
-A(CARD('Campbell pushes back on atonement theories<br>' + G('that leave the story behind.'), 'The history first; then what the cross is not: a payment.', 'Campbell &middot; 3 of 5'))
+A(POSCARD('ac-middle-oval-sm.webp', 'Campbell pushes back on atonement theories<br>' + G('that leave the story behind.'), 'The history first; then what the cross is not: a payment.', 'Campbell &middot; 3 of 5'))
 A(QK('&ldquo;<b>The belief of the gospel is the belief of joyful facts</b>;&mdash;the death of Christ for our sins,&mdash;his resurrection for our justification,&mdash;his conquest of Satan for our eternal liberation from his malice and power.&rdquo;',
      AC + ', letter from Bethany College, April 5, 1849, <i>Millennial Harbinger</i> 1849, p. 230', 'Campbell: the cross as a fact', 'mh1849',
      'Answering a reader who asked the difference between a fact and a truth: &ldquo;Fact, is something done&hellip; fact, is an event.&rdquo; The death of Christ goes among the things done, not among the doctrines. And on the theories, 1834, answering a reader&rsquo;s query (unsigned, the editor): &ldquo;While many excellent christians may not understand all that is written on the person and glory of Jesus Christ&mdash;of the relations of Father, Son, and Holy Spirit&mdash;of the sacrifice of Christ, and his sufferings for us&mdash;and of the resurrection of the dead&mdash;it would be exceedingly improper and unbecoming for them to speculate and theorize on these subjects&rdquo; (<i>Millennial Harbinger</i> 1834, p. 547). Wright: theories of atonement &ldquo;grow out of the real-life Jesus stories we already have.&rdquo;'))
@@ -522,14 +565,14 @@ A(QK('&ldquo;&lsquo;The redemption, then, which is in Christ Jesus,&rsquo; is <b
 HIDE(QK('&ldquo;It was rather a youthful performance&hellip; <b>Its views of the atonement are rather commercial than evangelical.</b>&rdquo;',
      AC + ', <i>Millennial Harbinger</i> (1846), on his <i>Sermon on the Law</i> (1816), p. 493', 'Campbell, on his own sermon', 'mh1846',
      'Wright&rsquo;s line: checked in Micah&rsquo;s ebook (2026-11-04), not yet against a text in the database; recheck before class. Campbell reprinted the 1816 sermon thirty years on, unchanged, and flagged its atonement as a transaction (commercial) rather than the gospel (evangelical). That sermon got him tried for heresy by the Redstone Baptists: the young Campbell had his own Warren.'))
-A(CARD('Campbell points us to<br>' + G('the renewal of all things.'), 'The <i>Millennial Harbinger</i>, and facts that change us.', 'Campbell &middot; 4 of 5'))
+A(POSCARD('ac-middle-oval-sm.webp', 'Campbell points us to<br>' + G('the renewal of all things.'), 'The <i>Millennial Harbinger</i>, and facts that change us.', 'Campbell &middot; 4 of 5'))
 A(QK('&ldquo;The Bible begins with the generations of the heavens and the earth; but the christian revelation ends with <b>the regenerations, or new creation of the heavens and the earth</b>&hellip; <b>God recreates, regenerates, but annihilates nothing</b>; and, therefore, the present earth is not to be annihilated.&rdquo;',
      AC + ', <i>The Christian System</i> (1839), p. 311', 'Campbell: God annihilates nothing', 'cs',
      'Set it beside Wright: &ldquo;The point about new creation is that it is the renewal of this world, not the substitution of another one.&rdquo; Campbell, two centuries earlier, nearly word for word. The same passage appears in the <i>Millennial Harbinger</i> (1833). The story ends where it began, with this earth, made new.', size='clamp(34px,6.6vmin,84px)', width='34ch'))
 HIDE(QK('&ldquo;It shall have for its object the developement, and introduction of that political and religious order of society called <b>THE MILLENNIUM</b>&hellip;&rdquo;',
      AC + ', <i>Millennial Harbinger</i> 1 (1830), prospectus', 'Campbell, on the millennium', 'mh1830',
      'The Harbinger began in January 1830, the year of Raines&rsquo;s letter. The prospectus goes on: &ldquo;which will be the consummation of that ultimate amelioration of society proposed in the Christian Scriptures.&rdquo; Chapter 7&rsquo;s theme: God&rsquo;s future, lived now.'))
-A(CARD('Campbell finds the Bible&rsquo;s authority in its story,<br>' + G('and invites us to live in it.'), 'The fifth: each act has its own authority, and the facts themselves change us.', 'Campbell &middot; 5 of 5'))
+A(POSCARD('ac-middle-oval-sm.webp', 'Campbell finds the Bible&rsquo;s authority in its story,<br>' + G('and invites us to live in it.'), 'The fifth: each act has its own authority, and the facts themselves change us.', 'Campbell &middot; 5 of 5'))
 A(QK('&ldquo;On such a stage, covered with so many actors, one might expect a splendid drama. And such indeed is <b>the momentous drama of human life</b>.&rdquo;',
      AC + ', &ldquo;To the Graduates of Bethany College,&rdquo; July 4, 1846, <i>Popular Lectures and Addresses</i>, pp. 503&ndash;504', 'Campbell: the drama', 'pl',
      'He goes on: &ldquo;Its acts are numerous and eventful. Its scenes are infinitely diversified and interesting&hellip; Its master-spirits are a fallen seraph and a risen Lord.&rdquo; Campbell&rsquo;s play, a century and a half before Wright&rsquo;s.'))

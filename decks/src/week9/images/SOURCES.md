@@ -26,3 +26,5 @@ Downloaded 2026-11-24. Crops and resizing (to at most 1920 px on the long side) 
 - `bower-1955-hill-street-meetinghouse.jpg`: the Hill Street meetinghouse of the Christians, Lexington, painted by William Clayton Bower (1955); copied from Chapter 8 (`decks/src/week8/images`). Image: therestorationmovement.com (class use).
 
 - `map-road.svg`, `map-reserve.svg`, `map-reserve-wide.svg` (+ `map-reserve-wide.box.json`): drawn for the class by `decks/src/week9/maps/reserve.py` from us-atlas 3.0.1 (U.S. Census Bureau cartographic boundaries, public domain). The Reserve is shaded by today's counties (approximate). Since 2026-11-29 the road map is hidden and slide 14 opens on the wide view (Ohio, Lake Erie, Pittsburgh, Bethany), then one click zooms out of the dashed box into the Reserve map.
+
+- `ac-middle-oval-sm.webp` (2026-11-29): oval crop of `ac-middle-engraving.jpg`, 420 px wide, for the five "Campbell N of 5" position cards.
