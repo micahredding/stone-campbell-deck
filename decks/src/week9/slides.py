@@ -46,7 +46,10 @@ def ZOOMMAP(wide, close, note):
             '<div style="position:absolute;inset:0">%s</div><div class="frag zoomin">%s</div>'
             '<aside class=notes>%s</aside></section>') % (ox, oy, sc, w_, c_, note)
 
-WCREDIT = 'Photo: University of Oxford, Faculty of Theology and Religion'
+# The public copy (CH9_PUBLIC=1, built for the class site) swaps the two images not cleared for publication (2026-11-29).
+PUBLIC = os.environ.get('CH9_PUBLIC') == '1'
+WIMG = 'wright-cc-oval-sm.webp' if PUBLIC else 'wright-oval-sm.webp'
+WCREDIT = 'Photo: Gareth Saunders, 2007, CC BY-SA 2.0' if PUBLIC else 'Photo: University of Oxford, Faculty of Theology and Religion'
 def POSCARD(img, html, note, eyebrow, credit=None):
     # A position card with the speaker's portrait at the left (Micah, 2026-11-29); plain card if the image is missing.
     if not have(img):
@@ -436,7 +439,7 @@ HIDE(QK('&ldquo;I think&hellip; that Bro. Raines has been very badly treated, an
      'Scott: he &ldquo;concurred with the preceding speakers, and would not have said any thing on the occasion but to give me time for reflection.&rdquo; Scott buying him a minute to cool down.'))
 
 # ---------- VI. ALEXANDER'S PROPOSAL (his reasoning moved to the close, 2026-11-28) ----------
-A(PORTRAIT('ac-illustration-oval.png', 'Alexander Campbell', 'Forty years old. His proposal.<br><span style="font-size:.6em;opacity:.7">A modern illustration</span>',
+A(PORTRAIT('ac-middle-oval-sm.webp' if PUBLIC else 'ac-illustration-oval.png', 'Alexander Campbell', 'Forty years old. His proposal.' + ('' if PUBLIC else '<br><span style="font-size:.6em;opacity:.7">A modern illustration</span>'),
   'The picture is a modern illustration, not a period likeness: say so. Source: the uncredited header image of &ldquo;A Study of Alexander Campbell Part 1,&rdquo; <i>Christian Standard</i> online (Nov. 12, 2020); artist unknown, background marks removed and toned here. The real middle-aged engraving is in images/ac-middle-engraving.jpg. Then Alexander rose, and &ldquo;substantially repeated what he had said in his introductory discourse, on the difference between faith and opinion&rdquo; (Raines, Hayden p. 168). What was that discourse?', 'Saturday afternoon', frame=False))
 A(QK('&ldquo;Him that is weak in the faith receive ye, <b>but without regard to differences of opinion</b>.&rdquo;',
      'Romans 14:1, in Campbell&rsquo;s translation &middot; Alexander Campbell&rsquo;s text at Warren, Friday', 'The day before: his opening sermon', 'hay',
@@ -478,7 +481,7 @@ A(C('N. T. Wright &amp; Alexander Campbell', 'Bishop of Durham (2003&ndash;2010)
 A(CARD('Why is Wright<br>' + G('popular among us?'), 'Asked now; it comes back as question 4 after Wright and Campbell have both been laid out. How many know Wright? How many would say they have been shaped by him? [Micah: Otter Creek examples.]', 'The question'))
 
 # Wright's six positions (Micah, 2026-11-28; the fifth, story authority, and the sixth, unity, added the same day), then Campbell's in the same structure
-A(POSCARD('wright-oval-sm.webp', 'Wright is a historian.<br>' + G('He reads the Bible as a story.'), 'The first of Wright&rsquo;s five. Then Campbell, in the same five. (A sixth, unity, is a side path for each.)', 'Wright &middot; 1 of 5', WCREDIT))
+A(POSCARD(WIMG, 'Wright is a historian.<br>' + G('He reads the Bible as a story.'), 'The first of Wright&rsquo;s five. Then Campbell, in the same five. (A sixth, unity, is a side path for each.)', 'Wright &middot; 1 of 5', WCREDIT))
 A(QK('&ldquo;Belief in divine sovereignty does not tell me&hellip; what it is that has happened in the real world over which I believe God is sovereign. As soon as someone says &lsquo;because God is sovereign, because Jesus is Lord, such-and-such must have happened&rsquo;&mdash;or alternatively &lsquo;cannot have happened&rsquo;&mdash;<b>I know I am listening to nonsense</b>.&rdquo;',
      W18 + ', p. 21', 'Wright: history, not deduction', 'w18',
      'Wright in his own voice: you do not reason your way from doctrine to what God has done; you go and look. Just before this: the Christian historian &ldquo;is not called upon to abandon belief in divine sovereignty or providence.&rdquo; (Inner quotation marks set as single here; double in the journal.)'))
@@ -488,7 +491,7 @@ A(QK('&ldquo;The historian has to plunge into the real world&hellip; in order to
 A(QK('&ldquo;And that is why we need <b>narrative, not timeless truth</b>. I&rsquo;m not a timeless person; I&rsquo;ve got a story. The world&rsquo;s not a timeless world; it&rsquo;s got a story.&rdquo;',
      LAING + ', p. 27', 'Wright: narrative, not timeless truth', 'hcba',
      'Near the end of the Laing Lecture. He goes on: &ldquo;And I&rsquo;ve got a responsibility, armed with scripture, to tell the world God&rsquo;s story, through song and in speech, in drama and in art.&rdquo; Earlier (p. 11): &ldquo;a very long tradition of Christians who have tried to make the Bible into a set of abstract truths and rules.&rdquo;', size='clamp(40px,8.4vmin,108px)', width='24ch'))
-A(POSCARD('wright-oval-sm.webp', 'Wright pushes back on the creeds:<br>' + G('they divorce us from the text.'), 'Not that they are false. They are incomplete as narrative.', 'Wright &middot; 2 of 5', WCREDIT))
+A(POSCARD(WIMG, 'Wright pushes back on the creeds:<br>' + G('they divorce us from the text.'), 'Not that they are false. They are incomplete as narrative.', 'Wright &middot; 2 of 5', WCREDIT))
 A(QK('&ldquo;<b>The great creeds, when they refer to Jesus, pass directly from his virgin birth to his suffering and death.</b> The four gospels don&rsquo;t.&rdquo;',
      NTW + ', <i>How God Became King</i> (2012), ch. 1, &ldquo;The Missing Middle&rdquo;' + ', p. 11', 'Wright: the missing middle', 'hgbk',
      'Checked by Micah against a scan of the book. On the next page: &ldquo;The one thing the creeds do not do&hellip; is to mention anything that Jesus did or said between his birth and his death&rdquo; (p. 12).'))
@@ -510,18 +513,18 @@ A(QK('&ldquo;&hellip;some of Christianity&rsquo;s Great Traditions have <b>slipp
 A(QK('&ldquo;&hellip;though we have indeed allowed them to lull us into a frame of mind in which it&rsquo;s all too easy to <b>screen out the central message of the gospels</b>, it is just as possible, once we realize that mistake, to say or sing them as rich affirmations of that full message.&rdquo;',
      NTW + ', <i>How God Became King</i> (2012), Preface' + ', p. xii, on the great creeds', 'Wright: keep the creeds, fill them in', 'hgbk',
      'Not against the creeds: against reading them as the whole story. Campbell is close: he could sign the Apostles&rsquo; Creed because it narrates facts, and objected when creeds became tests.'))
-A(POSCARD('wright-oval-sm.webp', 'Wright pushes back on atonement theories<br>' + G('that leave the story behind.'), 'The story first; the theories grow out of it.', 'Wright &middot; 3 of 5', WCREDIT))
+A(POSCARD(WIMG, 'Wright pushes back on atonement theories<br>' + G('that leave the story behind.'), 'The story first; the theories grow out of it.', 'Wright &middot; 3 of 5', WCREDIT))
 A(QK('&ldquo;<b>Theories of atonement do not need to be superimposed on an abstract narrative about Jesus</b>, as has so often been attempted. They grow out of the real-life Jesus stories we already have.&rdquo;',
      NTW + ', <i>The Day the Revolution Began</i> (2016), p. 193', 'Wright, on the atonement', 'none',
      'Checked in Micah&rsquo;s ebook (2026-11-04), not yet against a text in the database: recheck before class. Also p. 223: the meaning of Jesus&rsquo;s death &ldquo;is not a theological theme to be abstracted from this narrative or superimposed upon it.&rdquo;'))
 A(QK('&ldquo;&hellip;when the New Testament tells us the meaning of the cross, it gives us <b>not a system, but a story</b>; not a theory, but a meal and an act of humble service&hellip;&rdquo;',
      NTW + ', <i>The Day the Revolution Began</i> (2016), p. 415', 'Wright: not a system, but a story', 'none',
      'Checked in Micah&rsquo;s ebook (2026-11-10; Wright quote bank nw-2-30), not against a text in the database. The sentence goes on: &ldquo;not a celestial mechanism for punishing sin and taking people to heaven, but an earthly story of a human Messiah who embodies and incarnates Israel&rsquo;s God and who unveils his glory in bringing his kingdom to earth as in heaven.&rdquo; Also <i>God&rsquo;s Homecoming</i>, p. 243: Jesus &ldquo;didn&rsquo;t give them a theory; he gave them a meal.&rdquo;', size='clamp(40px,8.2vmin,104px)', width='26ch'))
-A(POSCARD('wright-oval-sm.webp', 'Wright points us to<br>' + G('the renewal of all things.'), 'God&rsquo;s future for this world.', 'Wright &middot; 4 of 5', WCREDIT))
+A(POSCARD(WIMG, 'Wright points us to<br>' + G('the renewal of all things.'), 'God&rsquo;s future for this world.', 'Wright &middot; 4 of 5', WCREDIT))
 A(QK('&ldquo;<b>The point about new creation is that it is the renewal of this world</b>, not the substitution of another one.&rdquo;',
      W18 + ', p. 19', 'Wright, on new creation', 'w18',
      'Chapter 7&rsquo;s theme: God&rsquo;s future, lived now.'))
-A(POSCARD('wright-oval-sm.webp', 'Wright finds the Bible&rsquo;s authority in its story,<br>' + G('and invites us to live in it.'), 'The fifth: story authority.', 'Wright &middot; 5 of 5', WCREDIT))
+A(POSCARD(WIMG, 'Wright finds the Bible&rsquo;s authority in its story,<br>' + G('and invites us to live in it.'), 'The fifth: story authority.', 'Wright &middot; 5 of 5', WCREDIT))
 A(QK('&ldquo;Suppose there exists a Shakespeare play <b>whose fifth act had been lost</b>.&rdquo;',
      LAING + ', p. 18', 'Wright&rsquo;s parable', 'hcba',
      'He goes on: the first four acts are so rich that the play ought to be staged; rather than write a fifth act once for all, give the parts to experienced actors &ldquo;who would immerse themselves in the first four acts, and in the language and culture of Shakespeare and his time, and who would then be told to work out a fifth act for themselves.&rdquo; &ldquo;The first four acts, existing as they did, would be the undoubted &lsquo;authority&rsquo; for the task in hand.&rdquo;', size='clamp(44px,9.6vmin,124px)', width='22ch'))

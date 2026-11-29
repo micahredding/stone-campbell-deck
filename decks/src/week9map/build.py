@@ -47,3 +47,18 @@ src = open(os.path.join(_H, '..', 'week8map', 'build.py')).read()
 i = src.index('def slim('); j = src.index("slim('decks/chapter8.html')")
 exec(src[i:j])
 slim('decks/chapter9.html')
+
+# The taught Chapter 9 for the public site (Micah, 2026-11-29: "This is as taught. Prepare for adding to the site."):
+# the spine only, images slimmed to 960 px, and the two images not cleared for publication swapped (CH9_PUBLIC). Not committed here.
+# Publish with stone-campbell's scripts/strip-deck-notes.mjs decks/chapter9-taught.html site/decks/week-9.html.
+os.environ['CH9_PUBLIC'] = '1'
+sys.modules.pop('slides', None)   # the shared build does `from slides import S`; reload it with the public images
+mapdeck.build({
+    'part': '9', 'key': 'w9t', 'chapter': 'Chapter 9', 'title': 'Chapter 9 &middot; The Tale of a Young Universalist',
+    'page_title': 'Chapter 9 &middot; The Tale of a Young Universalist',
+    'out': 'decks/chapter9-taught.html', 'source': 'decks/src/week9/slides.py', 'built_by': 'decks/src/week9map/build.py',
+    'side': SIDE, 'sections': SECTIONS, 'docs': docs, 'short': R.SHORT, 'doc_doors': [], 'doc_order': R.doc_order,
+    'drop_side': True,
+})
+del os.environ['CH9_PUBLIC']; sys.modules.pop('slides', None)
+slim('decks/chapter9-taught.html', max_side=960)
