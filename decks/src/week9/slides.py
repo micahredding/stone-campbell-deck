@@ -350,7 +350,7 @@ A(SCENE('bg-warren-1846.jpg', 'The Mahoning Association', 'Warren, August 1828',
 A(QK('&ldquo;I went to that association expecting trouble&hellip; <b>But I resolved to breast the storm.</b>&rdquo;',
      RAINES + ', p. 167', 'Raines', 'hay',
      'In full: &ldquo;for, although I did not preach my [Universalist] opinions, yet I sometimes told such persons as approached me becomingly, that it was still my opinion that all men would, ultimately, in some distant period of eternity, be saved. Out of this the trouble was to grow.&rdquo;', size='clamp(40px,8.6vmin,110px)', width='26ch'))
-A(CARD('Saturday afternoon:<br>' + G('the case is called.'),
+HIDE(CARD('Saturday afternoon:<br>' + G('the case is called.'),
   'Not Dr. Wright but Jacob Osborne, &ldquo;very lugubriously&rdquo; (Raines), brought it before the Association. Hayden calls him &ldquo;the careful and judicious Osborne,&rdquo; pressed by others to have the matter settled. Some were for rejecting Raines, many in doubt, &ldquo;the greater number&rdquo; for him (p. 166).'))
 A(WITHBG(QK('&ldquo;<b>The devil has brought this question into this association</b> to sow discord among brethren.&rdquo;',
      'Thomas Campbell, as Raines remembered it &middot; Hayden, p. 168', 'Thomas Campbell rises first', 'hay',
@@ -416,7 +416,7 @@ A('<section class="slide"><div class=eyebrow>The creed, and the gap</div>'
 A(QK('&ldquo;There is, in short, <b>an enormous gap</b>. At precisely the point where Matthew, Mark, Luke, and John think something very important needs to be said, <b>the creeds say nothing at all</b>.&rdquo;',
      NTW + ', <i>How God Became King</i> (2012), ch. 1, &ldquo;The Missing Middle&rdquo;' + ', p. 15', 'Wright: an enormous gap', 'hgbk',
      'Checked by Micah against the scan. Scott, a century and a half earlier, called a gospel of only &ldquo;the death, burial and resurrection of Christ&rdquo; &ldquo;a very cramped and limited view of the facts,&rdquo; and listed instead the Incarnation, Inauguration, Transfiguration, Crucifixion, Resurrection, Ascension and Glorification (<i>The Messiahship</i>, 1859, pp. 252&ndash;253).'))
-A(QK('&ldquo;This problem can be summarized quite easily: <b>we have all forgotten what the four gospels are about</b>.&rdquo;',
+HIDE(QK('&ldquo;This problem can be summarized quite easily: <b>we have all forgotten what the four gospels are about</b>.&rdquo;',
      NTW + ', <i>How God Became King</i> (2012), Preface' + ', p. ix', 'Wright: the forgotten Gospels', 'hgbk',
      'The opening of <i>How God Became King</i>. His argument there: the creeds, the way we use them, have trained us to read the Gospels for Jesus&rsquo;s birth and death and to skip what comes between.'))
 A(QK('&ldquo;&hellip;some of Christianity&rsquo;s Great Traditions have <b>slipped their moorings and floated off into the blue sky of speculation</b>&hellip;&rdquo;',
@@ -461,7 +461,7 @@ A(CARD('Campbell is a historian.<br>' + G('He reads the Bible as a story.'), 'A 
 A(QK('&ldquo;The words and sentences of the Bible are to be translated, interpreted, and understood according to <b>the same code of laws and principles of interpretation by which other ancient writings are translated and understood</b>&hellip;&rdquo;',
      AC + ', <i>The Christian System</i> (1839), &ldquo;Rules of Interpretation,&rdquo; p. 16', 'Like any other book', 'cs',
      'He goes on: &ldquo;for when God spoke to man in his own language, he spoke as one person converses with another.&rdquo; Rule 1: &ldquo;consider first the historical circumstances of the book&rdquo;: the order, title, author, date, place and occasion. Rule 2: &ldquo;observe who it is that speaks, and under what dispensation he officiates.&rdquo;'))
-A(QK('&ldquo;In reading the historical and epistolary parts of the sacred writings, begin at the beginning and <b>follow the writer in the train of his own thoughts</b> and reasonings to the end of the subject on which he writes, <b>irrespective of chapters and verses</b>.&rdquo;',
+HIDE(QK('&ldquo;In reading the historical and epistolary parts of the sacred writings, begin at the beginning and <b>follow the writer in the train of his own thoughts</b> and reasonings to the end of the subject on which he writes, <b>irrespective of chapters and verses</b>.&rdquo;',
      AC + ', <i>Millennial Harbinger</i> (1846), &ldquo;Tracts for the People,&rdquo; No. III, p. 22', 'Campbell&rsquo;s rule', 'mh1846',
      'On the same page: dividing the Bible into chapters and verses has given it &ldquo;the appearance of a book of proverbs.&rdquo; Rule 2 of his rules of interpretation: &ldquo;observe who it is that speaks, and under what dispensation he officiates. Is he a Patriarch, a Jew, or a Christian?&rdquo; (<i>Christian System</i>, p. 16).'))
 # copies (Micah, 2026-11-28): also shown again under For facts
@@ -516,7 +516,7 @@ HIDE(QK('&ldquo;&hellip;they are scripturally distinguished into three&hellip; <
 HIDE(QK('&ldquo;Thus <b>the patriarchal age was the star-light</b> of the moral world; <b>the Jewish age was the moonlight</b>; the ministry of the harbinger <b>the twilight</b>; and <b>the Christian age the sun-light</b> of the moral world.&rdquo;',
      AC + ', <i>Christian Baptist</i> 6 (Nov. 3, 1828), p. 96', 'Campbell: growing light', 'cb6',
      'John the Baptist (&ldquo;the harbinger&rdquo;) is the twilight between the acts. Earlier light is real light, but not the full day: Wright&rsquo;s &ldquo;no more, no less.&rdquo; Raines on the third night had made &ldquo;a chaos&rdquo; of the two covenants.'))
-A(QK('&ldquo;To make Christ Lord for us, as well as of us, was <b>the last act of the sublime drama</b> of man&rsquo;s redemption from sin.&rdquo;',
+HIDE(QK('&ldquo;To make Christ Lord for us, as well as of us, was <b>the last act of the sublime drama</b> of man&rsquo;s redemption from sin.&rdquo;',
      AC + ', <i>The Christian System</i> (1839), &ldquo;The Lordship of the Messiah,&rdquo; p. 54', 'Campbell: the last act', 'cs',
      'For Campbell the climax of the drama is the ascension: Christ made Lord. The church lives after it, in the Christian age.'))
 HIDE(QK('&ldquo;In examining the contents of any book, as respects precepts, promises, exhortations, &amp;c, <b>observe who it is that speaks, and under what dispensation he officiates. Is he a Patriarch, a Jew, or a Christian?</b>&rdquo;',
@@ -533,7 +533,7 @@ A(QK('&ldquo;So long as union of opinion was regarded as a proper basis of relig
      AC + ', <i>The Christian System</i> (1839), &ldquo;Foundation of Christian Union,&rdquo; p. 127', 'Campbell: a love of one&rsquo;s own opinion', 'cs',
      'And on p. 133: the aim is &ldquo;to learn to love one another as much when we differ in opinion as when we agree.&rdquo; Wright: &ldquo;unity doesn&rsquo;t mean uniformity.&rdquo;'))
 A(QK('&ldquo;Such is the measure of light and liberty which I now enjoy under Jesus Christ, that <b>I could unite in all christian communion and co-operation with all the baptized believers in all the sects in America</b>, so far as their opinions are considered&hellip;&rdquo;',
-     AC + ', <i>Millennial Harbinger</i> 3 (1832), opening address', 'Campbell: union with all', 'mh1832',
+     AC + ', <i>Millennial Harbinger</i> 3 (1832), opening address', 'Side path &middot; union with all', 'mh1832',
      'The sentence goes on: &ldquo;provided only, that they hold the head, Jesus; believing all the facts attested concerning him, and are obedient to his commands.&rdquo; The same month as Lexington: the Stone-Campbell union, January 1832. Wright: &ldquo;We belong to one another.&rdquo;'))
 HIDE(QK('&ldquo;&hellip;<b>It could never be considered a matter of belief, since there was no testimony to render it such.</b>&rdquo;',
      RICH + ', p. 245 (summarizing Campbell at Warren)', 'Applied to Raines', 'rich2',
