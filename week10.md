@@ -30,6 +30,8 @@
 - **Alternative openings it offered:** "three persons only rose," or the 1966 bookend.
 - **Images still to gather:** Owen and Campbell portraits, New Harmony, the Cincinnati debate, Bethany before the fire, a fossil shell. The 728b hymnal page and the TIME cover are likely under copyright: describe, don't show.
 
+**Reading room for the 1857–58 quarrel:** the artifact "Faith versus Philosophy" (https://claude.ai/artifact/GTwkh6JcrLbHHw1kE3GLGi, built in the "sc deck" session, archived 2026-11-30) holds all 26 pieces in full with a map of who answered whom: Richardson's nine essays (MH 1857), Fanning's replies, Milligan's correction, and Campbell's turn from objecting to the series ("Christianity the True Philosophy," Sept. 1857, pp. 481–484, the source of "no true and real conflict") to defending Richardson (Feb.–June 1858; his last word, June 1858 p. 353, on Fanning's charge of "unmixed and unblushing infidelity"). Also listed: Fanning's July 1858 account of visiting the failing Campbell at Bethany (Gospel Advocate 4:219; via Foster, *A Life*, ch. 17, n. 25). Full text in the database: `91 Extracted Text/Primary Periodicals/Millennial Harbinger/Faith versus Philosophy Exchange (1857-1858).md`.
+
 **Handling Owen:** he is likable. Frame the contrast as hope against no hope, not good men against bad.
 
 **Primary themes to frame it:** freedom of conscience (to follow the evidence); the future (Campbell's millennium of science and education); tradition (faith and reason, from the Fathers on).
