@@ -15,6 +15,14 @@
 4. Waypoints: Milligan, *Reason and Revelation* (1868); Lipscomb ("education and evolution mean much the same thing"); Calhoun and the College of the Bible (1917); Scopes (1925); a 1963 survey.
 5. Coda: Aaron Wesley Dicus, physicist and inventor, and "Our God, He Is Alive" (728b, 1966). Quote only its title line (copyright).
 
+**More stories, researched 2026-11-30** (database notes 02–06; public exhibit: https://stone-campbell.micahredding.com/exhibits/restoration-and-science/):
+6. Richardson's ride to Shalersville, 1829: a doctor rides 120 miles alone to be baptized, on "the word of God alone."
+7. Garfield against Denton, Chagrin Falls, December 1858: 700 to 1,000 people a session; Garfield grants millions of years and won't take it back ("I am astonished at the ignorance of the masses on these subjects"); Almeda Booth's help; the Portland house church, 1878 ("They had no preacher, but each bore a part in mutual encouragement").
+8. The fire at Bethany, December 10, 1857, and the cornerstone: "Man never lives for a past generation. He lives for the present and for the future."
+9. W. S. Russell, 1856–1863: the young man no one defended; set beside Aylett Raines (Chapter 9).
+
+**Closing image, and the semester's arc (Micah, 2026-11-30):** the class began with Communion at Cane Ridge (Chapter 1) and ends with Communion in space. Victor Glover, whose family worships with a Church of Christ in Friendswood, Texas, took the Lord's Supper to the International Space Station in 2020: "I actually sent up communion cups and a Bible" (Bobby Ross Jr., *The Christian Chronicle*, Nov. 2020). Quote only his 2020 words; later accounts of what he said are secondhand. End this session there, and point back to Cane Ridge.
+
 **Handling Owen:** he is likable. Frame the contrast as hope against no hope, not good men against bad.
 
 **Primary themes to frame it:** freedom of conscience (to follow the evidence); the future (Campbell's millennium of science and education); tradition (faith and reason, from the Fathers on).
