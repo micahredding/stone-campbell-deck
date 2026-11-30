@@ -23,6 +23,13 @@
 
 **Closing image, and the semester's arc (Micah, 2026-11-30):** the class began with Communion at Cane Ridge (Chapter 1) and ends with Communion in space. Victor Glover, whose family worships with a Church of Christ in Friendswood, Texas, took the Lord's Supper to the International Space Station in 2020: "I actually sent up communion cups and a Bible" (Bobby Ross Jr., *The Christian Chronicle*, Nov. 2020). Quote only his 2020 words; later accounts of what he said are secondhand. End this session there, and point back to Cane Ridge.
 
+**Shape, from the "Restoration & Science (toward 728b)" session (2026-11-24; folded in here and archived 2026-11-30):**
+- **Cold open: the graveyard at Bethany, 1828.** Campbell asks Robert Owen, "have you any hope in death?" "After a solemn pause, 'No,' said Mr. Owen." (Richardson's report, *Memoirs* II, pp. 242–243; the only source. "After a solemn pause" exact; the question OCR-damaged but present.) Owen leaves "with the kindest feelings" (p. 243).
+- **Then:** Cincinnati 1829 (Owen's twelve "facts" against "Fact is derived from factum"; both men speak of a millennium; at the close "three persons only rose," Richardson, p. 282, exact) → Maysville 1839 (the fossil shell) → the Bethany fire, December 1857, amid the Fanning–Richardson quarrel → 1966, Dicus's "Our God, He Is Alive" (title line only).
+- **The arc it proposed:** from Owen's "No" to a congregation singing "He is alive": hope against no hope, sung in the pews. With Micah's semester arc, the session can run from the graveyard to the hymn to Communion in space.
+- **Alternative openings it offered:** "three persons only rose," or the 1966 bookend.
+- **Images still to gather:** Owen and Campbell portraits, New Harmony, the Cincinnati debate, Bethany before the fire, a fossil shell. The 728b hymnal page and the TIME cover are likely under copyright: describe, don't show.
+
 **Handling Owen:** he is likable. Frame the contrast as hope against no hope, not good men against bad.
 
 **Primary themes to frame it:** freedom of conscience (to follow the evidence); the future (Campbell's millennium of science and education); tradition (faith and reason, from the Fathers on).
