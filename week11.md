@@ -4,6 +4,8 @@
 
 [← All chapters](.)
 
+**Emphasis (Micah, 2026-12-01):** believers' baptism as progressive and liberating: relief from the mourner's bench and an empowerment of the person. Starting material: Raccoon John Smith ("wait the Lord's time"; the hand vote on his experience; Slate Creek 1828; "anxious seats and mourning-benches"), database `Facts and Story (Campbell and Wright)/README.md`; Campbell 1832 (*MH* p. 194); Garfield 1850 ("Determined to investigate"); Lunenburg 1837; dossier `One Baptism/`.
+
 ## Entering the Practices (Chapters 11–12)
 
 Everything so far has been the story of how the freedom was won. What remains is the harder question: what holds a church together once it has refused to be held together from above?

@@ -4,6 +4,8 @@
 
 [← All chapters](.)
 
+**Emphasis (Micah, 2026-12-01):** congregational singing as an embodied expression of the priesthood of all believers. Dossier: database `10 Research Projects/The Whole Church Sings/`. 728b ("Our God, He Is Alive," A. W. Dicus, 1966) links this week to Chapter 10: natural theology sung by the whole congregation (title line only; copyright).
+
 **The Story:** Before a cappella was ever a rule, it was a literacy movement — the church taught every farmer to sight-read four-part harmony the same way it taught every member to read Scripture. 
 
 **The Idea**: Congregrational singing is an embodied expression of the priesthood of all believers. All members have a voice.

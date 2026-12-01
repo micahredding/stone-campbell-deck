@@ -2,6 +2,8 @@
 
 [← All chapters](.)
 
+**Emphasis (Micah, 2026-12-01):** Enlightenment rationality and science as the property of the church: validating the Churches of Christ's Enlightenment roots and the natural theology of 728b. Current voices: Peter Harrison (Protestant Bible-reading and the birth of science), Benedict XVI ("the Enlightenment is of Christian origin"), Marilynne Robinson. Verified quotations: database `10 Research Projects/The Great Tradition on Reason and the Assembly/`.
+
 *Planned for Sunday, December 6, 2026.* Set up in Chapter 7 (the *Millennial Harbinger*: "Sets up Restoration & Science theme") and in Chapter 9's last words on facts ("God's own Book of books is a book of facts, and not at all a book of theories," with its jab at Robert Owen).
 
 **The Story (draft, for Micah to rewrite):** The movement that read the Bible as a book of facts expected the facts of nature to agree with it. In 1829 Alexander Campbell debated the freethinker Robert Owen in Cincinnati for eight days, on Owen's twelve "facts" and his own: "Fact is derived from factum. It means that which is done." Ten years later, at Maysville, Kentucky, he held up a fossil shell: "There is no bribing of these fossil witnesses." "We fear nothing from true science." The next century was harder.
