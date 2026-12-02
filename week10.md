@@ -6,6 +6,8 @@
 
 *Planned for Sunday, December 6, 2026.* Set up in Chapter 7 (the *Millennial Harbinger*: "Sets up Restoration & Science theme") and in Chapter 9's last words on facts ("God's own Book of books is a book of facts, and not at all a book of theories," with its jab at Robert Owen).
 
+**Narration draft:** [week10-narration](week10-narration) (Claude, 2026-12-02, in Micah's voice, following the proposed outline).
+
 **The Story (draft, for Micah to rewrite):** The movement that read the Bible as a book of facts expected the facts of nature to agree with it. In 1829 Alexander Campbell debated the freethinker Robert Owen in Cincinnati for eight days, on Owen's twelve "facts" and his own: "Fact is derived from factum. It means that which is done." Ten years later, at Maysville, Kentucky, he held up a fossil shell: "There is no bribing of these fossil witnesses." "We fear nothing from true science." The next century was harder.
 
 **The Idea (draft):** to come from Micah. A possible line from the research: Campbell, 1839: "The voice of nature will never contradict the voice of revelation."
