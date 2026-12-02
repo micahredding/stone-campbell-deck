@@ -6,6 +6,8 @@
 
 **Emphasis (Micah, 2026-12-01):** congregational singing as an embodied expression of the priesthood of all believers. Dossier: database `10 Research Projects/The Whole Church Sings/`. 728b ("Our God, He Is Alive," A. W. Dicus, 1966) links this week to Chapter 10: natural theology sung by the whole congregation (title line only; copyright).
 
+**The frame (Micah, 2026-12-02):** the story becomes how Christians over the centuries have found singing incredibly contentious, which softens our own contention over instruments, a question that did not enter the period we have been studying (instruments were argued in print from 1849–51 and first used about 1855–59). Every fight was over the people's voice: who may sing (Laodicea; Pius X and women), what and how (lining out; Watts; the Rankin schism in Kentucky, where admirers of Watts were "debarred from the Lord's table"), whether to sing at all (Keach and Maze Pond, 1690s). Stone in 1828 called the English Methodists' split over instruments "the extreme of folly." Research: database `The Whole Church Sings/` 08–10.
+
 **The Story:** Before a cappella was ever a rule, it was a literacy movement — the church taught every farmer to sight-read four-part harmony the same way it taught every member to read Scripture. 
 
 **The Idea**: Congregrational singing is an embodied expression of the priesthood of all believers. All members have a voice.
