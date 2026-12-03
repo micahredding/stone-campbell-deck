@@ -371,6 +371,10 @@ A(TALK('Hiram, Ohio &middot; 1828', [
 A(QK('&ldquo;Why have I been waiting so long? why has no one ever told me that before?&rdquo;',
      'A. S. Hayden, age fourteen, 1828 &middot; ' + HAY + ', p. 130', 'Young', 'hay',
      'Again, from Part III. Fourteen, and already feeling he had waited too long.', size='clamp(36px,7.4vmin,92px)'))
+A(LIST('The through-line', 'The movement would not&hellip;', [
+    '&hellip;fence the table.', '&hellip;fence baptism.', '&hellip;believe in a God who ' + G('fenced his mercies.')],
+  'Three clicks. Micah&rsquo;s summary of Parts I and II. The table: Cane Ridge, Glasgow, Brush Run. Baptism: Slate Creek and New Lisbon. And the third holds both of this morning&rsquo;s cannots: a decree that might damn a child, a door that kept the willing waiting. Next: what they found instead.',
+  'clamp(38px,7vmin,90px)', '3vmin'))
 A(LIST('Choosing the moment', 'For us', [
     'When a child asks to be baptized, do we say <span style="color:var(--gold)">&ldquo;wait&rdquo;?</span>',
     'When someone old asks, do we make it <span style="color:var(--gold)">a small thing?</span>',
@@ -409,7 +413,7 @@ S = [_ALL[0],
      P('better understood the work of the Spirit'), P('every hand in the congregation'), P('alone with her God'),
      P('Willing to come,<br>'), P('the Anxious Seat of the Presbyterians'), P('Side path &middot; who was waiting'), P('Side path &middot; Wesley'),
      P('according to the doctrine, the Lord was not'), P('Wait and not work'), P('How long?'), P('twenty-six years; but'),
-     P('Side path &middot; the trial of experience'), P('God is willing to pardon them'), P('why should the church reject'), P('better men than I am'), P('Now the water.'), P('The gates of admission'), CAN(2),
+     P('Side path &middot; the trial of experience'), P('God is willing to pardon them'), P('why should the church reject'), P('better men than I am'), P('Now the water.'), P('The gates of admission'), CAN(2), P('fenced his mercies.'),
   SECT('Part III', 'Welcome', 'That same hour', 'What they found: God receives the sinner the moment he comes. Smith in Kentucky and Scott in Ohio found it two hundred miles apart, in the same years.'),
      P('we are all in the dark'), P('his only oracle'), P('what other question to ask him'),
      P('Meanwhile, on the Western Reserve'), P('no more admitted of a proxy'), P('theory outrunning practice'), P('without knowing the blessings'), P('Thirty-four baptisms'),
