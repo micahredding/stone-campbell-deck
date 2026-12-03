@@ -222,6 +222,8 @@ A(TALK('William Amend', [
   'Two clicks. Amend&rsquo;s letter, 1833, in Baxter pp. 111&ndash;113. A Presbyterian, he had read Acts 2 and waited for a preacher who would say it; his wife had told him, &ldquo;William, you will never find any one that will agree with you on that subject&rdquo; (Hayden p. 75). He came in fifteen minutes before the end. Scott: &ldquo;Who is this man?&rdquo; &ldquo;The confusion of all, the preacher not excepted, was indescribable.&rdquo;'))
 A(PORTRAIT('wilcox-adamson-bentley.jpg', 'Adamson Bentley', 'Baptist preacher at Warren, Ohio',
   'He had first ordered the meetinghouse kept shut against Scott. Then twenty-nine were baptized in eight days. Drawing from Wilcox (1918).', eyebrow='Warren &middot; winter 1827&ndash;28', h='60vh'))
+A(PORTRAIT('wilcox-adamson-bentley.jpg', 'Adamson Bentley', 'Baptist preacher at Warren, Ohio',
+  'A Baptist father on the Western Reserve, a Calvinist of the Philadelphia Confession, his &ldquo;feelings and practice thus often getting the better of his theology&rdquo; (Baxter p. 136). We meet him again in Part III. Drawing from Wilcox (1918).', eyebrow='A father in Ohio', h='60vh'))
 A(QK('&ldquo;to take my little children on my knee, and to look upon them as they played in harmless innocence about me, and wonder which of them was to be finally and forever lost!&rdquo;',
      'Adamson Bentley, as Baxter gives it &middot; ' + BAX + ', p. 137', 'Adamson Bentley, before', 'bax',
      'Baptist preacher at Warren, Ohio, remembering his Calvinist years: &ldquo;I used,&rdquo; said he, &ldquo;to take&hellip;&rdquo; He goes on: &ldquo;It can not be that God has been so good to me as to elect all my children&hellip; Some of these little ones are, then, of the non-elect.&rdquo;'))
@@ -413,7 +415,7 @@ S = [_ALL[0],
      P('A father rides home'), P('Was it Eli?'), P('our babies are glorified'), P('What he had preached'),
      P('had a sweet voice'), P('fallen asleep in each other'), P('reprobation choked him'), P('predestined her children'),
      P('ashes of her children'), P('could not accept the doctrine of Infant Damnation'), P('raccoons make their homes'),
-     P('If I am one of the elect'), P('I dashed the book'), P('presumptuous charity'), P('on my knee'), P('everlasting burnings'), CAN(1),
+     P('If I am one of the elect'), P('I dashed the book'), P('presumptuous charity'), P('A father in Ohio'), P('on my knee'), P('everlasting burnings'), CAN(1),
   SECT('Part II', 'The Mourners&rsquo; Bench', 'Willing to come, and kept waiting', 'The second thing our people said could not be: that those who wish to come to Christ are turned away.'),
      P('come to this?'), P('nineteen years old'), P('one of the reprobate'), P('I shall die and be lost forever'),
      P('better understood the work of the Spirit'), P('every hand in the congregation'), P('alone with her God'),
@@ -424,7 +426,7 @@ S = [_ALL[0],
      P('we are all in the dark'), P('his only oracle'), P('what other question to ask him'),
      P('Meanwhile, on the Western Reserve'), P('no more admitted of a proxy'), P('theory outrunning practice'), P('without knowing the blessings'), P('Thirty-four baptisms'),
      P('The order, as Scott found it'), P('The effort was a failure'), P('that same hour will the Lord receive him'), P('take God at his word'),
-     P('gladly receive the Word'), P('Baptist preacher at Warren, Ohio'), P('Release. The same father'), P('A boy hears Scott'),
+     P('gladly receive the Word'), P('kept shut against Scott'), P('Release. The same father'), P('A boy hears Scott'),
      P('ghostly sycamores'), P('it is my wish to be a Christian'), P('I thank you for this, Colonel Mason'), P('called it Liberty'),
      P('one thousand new converts'),
      P('The recovery<br>of assurance'), P('<div class=eyebrow>No waiting</div>'), P('ready and willing to meet and receive'), P('a great way off'), P('the anxious seat does now'),
