@@ -146,7 +146,7 @@ A(PORTRAIT('david-purviance-1848.jpg', 'David Purviance', 'Cane Ridge, Kentucky 
 A(QK('&ldquo;The salvation of the non-elect must remain as it ever was, an impossibility.&rdquo;',
      'The book he was handed, as Purviance quotes it &middot; Levi Purviance, <i>Biography of Elder David Purviance</i> (1848), p. 138', 'What he read', 'pur',
      'Troubled by election, he asked a friend, Samuel Wilson, who handed him a book he thought would help. Purviance took it home and began reading &ldquo;with eager hope of relief.&rdquo; The writer, unnamed, showed &ldquo;the stability and certainty of every thing contained in the covenant of redemption,&rdquo; and then added this. Let it sit; the next slide is what he did.'))
-A(QK('&ldquo;I dashed the book across the room and never opened it again.&rdquo;',
+A(QK('<span style="font-style:italic;color:var(--gold)">&ldquo;I dashed the book across the room and never opened it again.&rdquo;</span>',
      'David Purviance, recalling 1792 &middot; Levi Purviance, <i>Biography of Elder David Purviance</i> (1848), p. 138', 'Cane Ridge, 1792', 'pur',
      'He had just read: &ldquo;The salvation of the non-elect must remain as it ever was, an impossibility.&rdquo; Earlier: &ldquo;The thought that God was hard, wounded my conscience and increased my distress.&rdquo; Purviance became one of Stone&rsquo;s Springfield Presbytery, and signed the Last Will (Chapter 4).'))
 
