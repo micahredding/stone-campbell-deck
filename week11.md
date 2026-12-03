@@ -2,7 +2,7 @@
 
 *Taught (planned) Sunday, December 13, 2026.*
 
-[← All chapters](.)
+[← All chapters](.) · [slides](decks/chapter11.html)
 
 **Deck (built 2026-12-03): `decks/chapter11.html`, "A Church Called Liberty"**, from `decks/src/week11/slides.py` (`python3 decks/src/week11map/build.py`; quotations: `python3 decks/src/week11/check_quotes.py`). The shape Micah agreed (2026-12-03): the recovery of assurance. Cold open on Smith's ride home (1815); two things our people said could not be (that infants who die might be damned; that those who wish to come to Christ are turned away); Smith's story (1804 to Slate Creek and a church named Liberty); Walter Scott (New Lisbon, Bentley, Sharon); the idea, *the immediacy of baptism is the immediacy of God's welcome*; homecoming (Luther, the Nicene Creed); Rowan Williams; candor (the same immediacy later read as danger: Micah's anecdote goes in the notes of the "read two ways" slide); Smith's mother ("think for yourself"). Research: database `10 Research Projects/One Baptism/` notes 10, 11, 13, 14. Open: the quiz (placeholder), the Chapter 10 recap card.
 

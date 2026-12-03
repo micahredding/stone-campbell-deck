@@ -16,7 +16,7 @@ A movement drawn together from reformers, farmers, clergy, and laypeople of many
 - [Chapter 8 — The Stone-Campbell Merger](week8) · [slides](decks/chapter8.html)
 - [Chapter 9 — The Tale of a Young Universalist](week9) · [slides](decks/chapter9.html)
 - [Chapter 10 — Restoration and Science](week10) (December 6)
-- [Chapter 11 — The Story of Believer's Baptism](week11) (December 13)
+- [Chapter 11 — A Church Called Liberty: The Story of Believer's Baptism](week11) (December 13) · [slides](decks/chapter11.html)
 - [Chapter 12 — The Story of Congregational Singing](week12) (December 20, the last session)
 
 Not scheduled (2026-11-29): [Studying Scripture](unscheduled-studying-scripture) (covered in Chapters 8–9) · [Governance](unscheduled-governance) (covered in Chapter 6) · [Lipscomb & the Civil War](unscheduled-lipscomb)
