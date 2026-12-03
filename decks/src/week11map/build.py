@@ -9,6 +9,7 @@ import mapdeck, resources as R
 
 SIDE = [
     # (label, first-slide anchor, last-slide anchor)
+    ('A Presbyterian boy', 'Side path &middot; a Presbyterian boy', 'If I am one of the elect'),
     ('How he got the name', 'Side path &middot; how he got the name', 'Side path &middot; how he got the name'),
     ('Three doors', 'Side path &middot; who was waiting, and where', 'Side path &middot; who was waiting, and where'),
     ('Wesley', 'Side path &middot; Wesley', 'Side path &middot; Wesley'),

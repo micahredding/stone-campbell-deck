@@ -137,12 +137,15 @@ A(CANNOT(1, 'Say it plainly: that a child who dies might be damned. Our people s
 
 # ---------- IV. NOT ONLY SMITH ----------
 A(PORTRAIT('james-b-finley-portrait.png', 'James B. Finley', 'A Presbyterian boy in Kentucky, later a Methodist preacher',
-  'Finley (1781&ndash;1856): the young skeptic in the crowd at Cane Ridge (Chapter 1). Raised Presbyterian; found release among the Methodists. Engraved portrait (public domain).', eyebrow='A son', h='60vh'))
+  'Finley (1781&ndash;1856): the young skeptic in the crowd at Cane Ridge (Chapter 1). Raised Presbyterian; found release among the Methodists. Engraved portrait (public domain).', eyebrow='Side path &middot; a Presbyterian boy', h='60vh'))
 A(QK('&ldquo;If I am one of the elect, I will be saved in God&rsquo;s good time; and if I am one of the non-elect, praying will do me no good, as Christ did not die for them.&rdquo;',
-     'James B. Finley, as a boy, to his father &middot; <i>Autobiography of Rev. James B. Finley</i> (1855), p. 162', 'Not only Smith: a Presbyterian boy', 'fin',
+     'James B. Finley, as a boy, to his father &middot; <i>Autobiography of Rev. James B. Finley</i> (1855), p. 162', 'Finley, as a boy', 'fin',
      'His father asked why he did not pray. A catechism child&rsquo;s logic. Finley: &ldquo;This doctrine had well nigh ruined me.&rdquo; He later found release among the Methodists and became one of their great preachers.'))
 A(PORTRAIT('david-purviance-1848.jpg', 'David Purviance', 'Cane Ridge, Kentucky &middot; 1792 &middot; about twenty-five',
   'Purviance (1766&ndash;1847): elder at Cane Ridge, one of Stone&rsquo;s Springfield Presbytery, a signer of the Last Will (Chapter 4). The engraving is the old man, the frontispiece of his <i>Biography</i> (1848), signed &ldquo;In the Bonds of Love.&rdquo;', eyebrow='A young man', h='64vh'))
+A(QK('&ldquo;The salvation of the non-elect must remain as it ever was, an impossibility.&rdquo;',
+     'The book he was handed, as Purviance quotes it &middot; Levi Purviance, <i>Biography of Elder David Purviance</i> (1848), p. 138', 'What he read', 'pur',
+     'Troubled by election, he asked a friend, Samuel Wilson, who handed him a book he thought would help. Purviance took it home and began reading &ldquo;with eager hope of relief.&rdquo; The writer, unnamed, showed &ldquo;the stability and certainty of every thing contained in the covenant of redemption,&rdquo; and then added this. Let it sit; the next slide is what he did.'))
 A(QK('&ldquo;I dashed the book across the room and never opened it again.&rdquo;',
      'David Purviance, recalling 1792 &middot; Levi Purviance, <i>Biography of Elder David Purviance</i> (1848), p. 138', 'Cane Ridge, 1792', 'pur',
      'He had just read: &ldquo;The salvation of the non-elect must remain as it ever was, an impossibility.&rdquo; Earlier: &ldquo;The thought that God was hard, wounded my conscience and increased my distress.&rdquo; Purviance became one of Stone&rsquo;s Springfield Presbytery, and signed the Last Will (Chapter 4).'))
@@ -424,7 +427,7 @@ S = [_ALL[0],
      P('A father rides home'), P('Was it Eli?'), P('our babies are glorified'), P('What he had preached'),
      P('had a sweet voice'), P('fallen asleep in each other'), P('reprobation choked him'), P('predestined her children'),
      P('ashes of her children'), P('could not accept the doctrine of Infant Damnation'), P('raccoons make their homes'),
-     P('presumptuous charity'), P('A father in Ohio'), P('on my knee'), P('everlasting burnings'), P('David Purviance</h2>'), P('I dashed the book'), P('James B. Finley</h2>'), P('If I am one of the elect'), CAN(1),
+     P('presumptuous charity'), P('A father in Ohio'), P('on my knee'), P('everlasting burnings'), P('David Purviance</h2>'), P('What he read'), P('I dashed the book'), P('James B. Finley</h2>'), P('If I am one of the elect'), CAN(1),
   SECT('Part II', 'The Mourners&rsquo; Bench', 'Willing to come, and kept waiting', 'The second thing our people said could not be: that those who wish to come to Christ are turned away.'),
      P('come to this?'), P('nineteen years old'), P('one of the reprobate'), P('I shall die and be lost forever'),
      P('better understood the work of the Spirit'), P('every hand in the congregation'), P('alone with her God'),
