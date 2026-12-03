@@ -21,7 +21,8 @@ SECTIONS = [
     ('I. Infant Damnation', 'Infant Damnation</h1>'),
     ('II. The Mourners&rsquo; Bench', 'The Mourners&rsquo; Bench</h1>'),
     ('III. Welcome', 'Welcome</h1>'),
-    ('IV. Agency', 'Agency</h1>'),
+    ('IV. Priesthood', 'Priesthood</h1>'),
+    ('V. Choosing the Moment', 'Choosing the Moment</h1>'),
     ('Close', 'Today&rsquo;s idea'),
 ]
 def docs(between, clean): return R.docs(between, clean, [])

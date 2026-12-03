@@ -27,6 +27,7 @@ RICH = 'Robert Richardson, <i>Memoirs of Alexander Campbell</i>, vol. 2 (1870)'
 CB = '<i>Christian Baptist</i>, July 2, 1827'
 MH30 = 'Alexander Campbell, &ldquo;Christian Experience.&mdash;No. IV,&rdquo; <i>Millennial Harbinger</i> (1830)'
 CS = 'Alexander Campbell, <i>The Christian System</i> (1839)'
+CB28 = 'Alexander Campbell, &ldquo;Ancient Gospel&mdash;No. I,&rdquo; <i>Christian Baptist</i>, January 7, 1828, p. 129'
 
 def TALK(eyebrow, lines, note, size='clamp(34px,6.2vmin,78px)'):
     # a conversation, one line per click: (speaker, words, source key)
@@ -320,19 +321,11 @@ A(QK('&ldquo;We know of no more strongly marked instance of theory outrunning pr
 A(QK('&ldquo;all who felt as did the multitude who on Pentecost cried out, &lsquo;Men and brethren, what shall we do?&rsquo; &hellip; might, like them, &lsquo;gladly receive the Word,&rsquo; and feel an assurance that the promise was fulfilled to the joy of their hearts.&rdquo;',
      BAX + ', pp. 123&ndash;124', 'The practical use', 'bax',
      'Baxter: &ldquo;One of the great elements restored by Scott was, that&hellip;&rdquo; The doctrine had been a description; Scott made it an invitation. His own phrase: &ldquo;a new advocacy, namely, immediate obedience.&rdquo;'))
-A(QK('&ldquo;It is hard to make a slave feel and act as a freeman.&rdquo;',
-     CS + ', p. 254', 'Campbell', 'cs',
-     'The waiting system kept people passive, waiting to be acted on. The gospel as command gives the person something to do.', size='clamp(40px,8vmin,100px)'))
-A(CARD('Assurance is agency.', 'Not only certainty that God has received you: God receives your act, even a feeble one, and raises it.', ''))
-A(TALK('Hiram, Ohio &middot; 1828', [
-    ('An old soldier, 84', '&ldquo;Sir, shall I receive a penny? it is the eleventh hour.&rdquo;', 'bax'),
-    ('Scott', '&ldquo;the Lord commands it, and you shall receive a penny.&rdquo;', 'bax')],
-  'Two clicks. Baxter p. 148: a Revolutionary colonel, at the end of his life. The parable of the laborers (Matthew 20): the last hired get the full wage. The feeble step, fully received.'))
 A(QK('&ldquo;True, when I was immersed, I submitted to it simply as a command of God, without knowing the blessings connected with it.&rdquo;',
      'John Smith, recalling 1804 &middot; ' + WIL + ', p. 294', 'Smith, looking back', 'wil',
-     'He went into the water not knowing what God was giving him. New York had the meaning without the practice; Smith had the practice without the meaning. God received the step anyway.'))
+     'He went into the water in 1804 not knowing what God was giving him. New York had the meaning without the practice; Smith had the practice without the meaning. Scott joined the two.'))
 A(QK('&ldquo;Now all christians being made priests to God, and made to worship in the place where the Jewish priests stood&rdquo;',
-     'Alexander Campbell, &ldquo;Ancient Gospel&mdash;No. I,&rdquo; <i>Christian Baptist</i>, January 7, 1828', 'The priest&rsquo;s washing', 'cb5',
+     CB28, 'The priest&rsquo;s washing', 'cb5',
      'Campbell reads baptism as the laver: the basin between the altar and the holy place, where the priests washed before going in. Immersion &ldquo;stands in the same place in the christian temple&rdquo; (Hebrews 10:22, &ldquo;our bodies washed with pure water&rdquo;). The water is a priest&rsquo;s washing.'))
 A(QK('&ldquo;so soon as they have believingly been immersed into the name of the Lord Jesus for the remission of their sins, they are all made sons and daughters, kings and priests to God&rdquo;',
      'Alexander Campbell, <i>Millennial Harbinger</i> (1830), p. 368', 'Kings and priests', 'mh30',
@@ -344,6 +337,46 @@ A(QK('&ldquo;Nearly every convert became a preacher either in public or private&
 def SECT(n, title, sub, note):
     return ('<section class="slide breath sect"><div class=eyebrow>%s</div><h1>%s</h1><div class=table-line></div>'
             '<h2 style="max-width:none;color:var(--gold);font-style:italic;font-size:clamp(32px,6.2vmin,78px);margin-top:3vmin">%s</h2><aside class=notes>%s</aside></section>' % (n, title, sub, note))
+
+
+# ---------- ADDED 2026-12-03 (Micah: "Agency -> Priesthood"; lean on Campbell's baptism as priesthood; personal implications at the end) ----------
+def QLIST(eyebrow, items, cite, note, size='clamp(28px,5vmin,62px)'):
+    # quoted items, one per click: (label, words, key)
+    rows = ''.join('<div class="frag" style="text-align:left;margin:0 0 2.4vmin"><span style="color:var(--gold);font-size:%s;display:inline-block;min-width:5.2em">%s</span>'
+                   '<p class=bigquote style="display:inline;font-size:%s;line-height:1.3"><span class=q data-chk="%s">%s</span></p></div>' % (size, l, size, k, w) for l, w, k in items)
+    return ('<section class="slide"><div class=eyebrow>%s</div><div style="max-width:88vw">%s</div><div class=cite style="margin-top:2vmin">%s</div>'
+            '<aside class=notes>%s</aside></section>' % (eyebrow, rows, cite, note))
+A(QK('&ldquo;Unto him that loved us, and washed us from our sins in his own blood, And hath made us kings and priests unto God and his Father&rdquo;',
+     'Revelation 1:5&ndash;6 (KJV)', 'Washed, and made priests', 'none',
+     'Campbell&rsquo;s &ldquo;kings and priests&rdquo; is this verse. Also 1 Peter 2:9, &ldquo;a royal priesthood.&rdquo; Washing and priesthood go together.'))
+A(QLIST('The tabernacle, as Campbell read it', [
+    ('Altar', '&ldquo;Faith in the sacrifice of Christ, the antitype of the altar&rdquo;', 'cb5'),
+    ('Laver', '&ldquo;Immersion, or the bath of regeneration, the antitype of the loutron, or the bath of purification&rdquo;', 'cb5'),
+    ('Holy place', '&ldquo;Prayer, praise, and vocal worship, the antitype of the priests approaching the holiest of all&rdquo;', 'cb5')],
+  CB28, 'Three clicks. In the tabernacle the priests passed the altar, washed at the laver (a basin of water), and went into the holy place. Campbell: Christian immersion &ldquo;stands in the same place in the christian temple&rdquo; that the laver stood in the Jewish one. Baptism is the priest&rsquo;s washing before going in.'))
+A(QK('&ldquo;The people worshipped in the outer court, the priests officiated, at the same time, in the holy place&mdash;but we christians stand not in the outer court, but in the sanctuary.&rdquo;',
+     CB28 + ' (his paraphrase of Hebrews 10)', 'Not in the outer court', 'cb5',
+     'Campbell&rsquo;s paraphrase of Paul: the baptized, &ldquo;having had our bodies washed in clean water, in the bath of regeneration, we are now to draw near, with a true heart, in the full assurance of faith.&rdquo; Priesthood and assurance in one sentence (Hebrews 10:22).'))
+A(QK('&ldquo;they have a right to meet in his name to break the loaf of blessing, to drink the cup of blessing, without the intervention of a mediator, priest, or prophet, consecrated by human hands.&rdquo;',
+     'Alexander Campbell, <i>Millennial Harbinger</i> (1830), p. 368', 'What the priests may do', 'mh30',
+     'The same paragraph as &ldquo;kings and priests.&rdquo; Back to Chapter 6: who keeps the table. The baptized need no one consecrated between them and the loaf.'))
+A(QK('&ldquo;By Baptism they share in the priesthood of Christ, in his prophetic and royal mission.&rdquo;',
+     '<i>Catechism of the Catholic Church</i>, &sect;1268', 'The whole church says it too', 'none',
+     'Also: &ldquo;Baptism gives a share in the common priesthood of all believers.&rdquo; Luther, 1520: whatever issues from baptism may boast that it is consecrated priest. Checked at vatican.va (database, One Baptism note 03). The difference: Rome keeps the altar for the ordained; we opened it.'))
+A(SECT('Part V', 'Choosing the Moment', 'Young and old', 'Personal implications. Talk it out. If baptism is the believer&rsquo;s own act, then the person chooses the moment, and receives a commission with it.'))
+A(TALK('Hiram, Ohio &middot; 1828', [
+    ('An old soldier, 84', '&ldquo;Sir, shall I receive a penny? it is the eleventh hour.&rdquo;', 'bax'),
+    ('Scott', '&ldquo;the Lord commands it, and you shall receive a penny.&rdquo;', 'bax')],
+  'Two clicks. Baxter p. 148: a Revolutionary War colonel. He is quoting Jesus&rsquo;s parable of the workers in the vineyard (Matthew 20:1&ndash;16). The workers hired at the eleventh hour, the last hour of the working day, were paid the same as those who worked all day: &ldquo;they received every man a penny&rdquo; (20:9, KJV; a penny = a denarius, a full day&rsquo;s wage). He is asking: am I too old? Is it too late for me to receive the full welcome? Scott: yes, the full wage.'))
+A(QK('&ldquo;Why have I been waiting so long? why has no one ever told me that before?&rdquo;',
+     'A. S. Hayden, age fourteen, 1828 &middot; ' + HAY + ', p. 130', 'Young', 'hay',
+     'Again, from Part III. Fourteen, and already feeling he had waited too long.', size='clamp(36px,7.4vmin,92px)'))
+A(LIST('Choosing the moment', 'For us', [
+    'When a child asks to be baptized, do we say <span style="color:var(--gold)">&ldquo;wait&rdquo;?</span>',
+    'When someone old asks, do we make it <span style="color:var(--gold)">a small thing?</span>',
+    'Whose decision is it, and how do we <span style="color:var(--gold)">honor it?</span>',
+    'What commission do we lay on <span style="color:var(--gold)">the newly baptized?</span>'],
+  'One click each. Talk it out. The person&rsquo;s own act, in relationship to God, received by the church as the making of a priest. What would that look like here: in how we answer a child, how we baptize an old man, what we say to someone coming up out of the water?', size='clamp(28px,5.2vmin,64px)'))
 
 _ALL = S[:]
 def P(anchor):
@@ -370,19 +403,20 @@ S = [_ALL[0],
      P('Side path &middot; the trial of experience'), P('God is willing to pardon them'), P('why should the church reject'), P('better men than I am'), CAN(2),
   SECT('Part III', 'Welcome', 'That same hour', 'What they found: God receives the sinner the moment he comes. Smith in Kentucky and Scott in Ohio found it two hundred miles apart, in the same years.'),
      P('we are all in the dark'), P('his only oracle'), P('what other question to ask him'),
-     P('Meanwhile, on the Western Reserve'), P('no more admitted of a proxy'), P('theory outrunning practice'), P('Thirty-four baptisms'),
+     P('Meanwhile, on the Western Reserve'), P('no more admitted of a proxy'), P('theory outrunning practice'), P('without knowing the blessings'), P('Thirty-four baptisms'),
      P('The order, as Scott found it'), P('The effort was a failure'), P('that same hour will the Lord receive him'), P('take God at his word'),
-     P('gladly receive the Word'), P('Baptist preacher at Warren, Ohio'), P('Release. The same father'), P('Why have I been waiting so long'),
+     P('gladly receive the Word'), P('Baptist preacher at Warren, Ohio'), P('Release. The same father'), P('A boy hears Scott'),
      P('I shall work no more'), P('ghostly sycamores'), P('it is my wish to be a Christian'), P('I thank you for this, Colonel Mason'), P('called it Liberty'),
      P('one thousand new converts'),
      P('The recovery<br>of assurance'), P('<div class=eyebrow>No waiting</div>'), P('ready and willing to meet and receive'), P('a great way off'), P('the anxious seat does now'),
-     P('all my former sins were remitted'), P('the ancients built'), P('Nevertheless I am baptized'), P('one Baptism for the remission'),
-  SECT('Part IV', 'Agency', 'The step of a priest', 'Assurance is agency. Baptism is the one act no one can do for you; God receives it, however feeble, and makes it the step of a priest.'),
-     P('engages the will and affections'), P('<span class=q>&ldquo;It is hard to make a slave'), P('Assurance is agency.'), P('shall I receive a penny'), P('without knowing the blessings'),
-     P('The priest&rsquo;s washing'), P('kings and priests to God'), P('Nearly every convert became a preacher'), P('Side path &middot; Nancy'),
-     P('the right to call me Father'),
+     P('all my former sins were remitted'), P('the ancients built'), P('engages the will and affections'), P('Nevertheless I am baptized'), P('one Baptism for the remission'),
+  SECT('Part IV', 'Priesthood', 'Made priests to God', 'Campbell&rsquo;s explanation of baptism: it makes the believer a priest. The water is the priest&rsquo;s washing; the baptized stand in the sanctuary, and may break the loaf.'),
+     P('Washed, and made priests'), P('The priest&rsquo;s washing'), P('The tabernacle, as Campbell read it'), P('Not in the outer court'), P('kings and priests to God'), P('What the priests may do'),
+     P('Nearly every convert became a preacher'), P('Side path &middot; Nancy'),
+     P('The whole church says it too'), P('the right to call me Father'),
      P('The same immediacy, read two ways'), P('abolish the mourners too'), P('Side path &middot; Lunenburg'),
-     P('wretchedness of hope deferred'), P('I suppose you are right, Johnny'), P('&ldquo;think for yourself&rdquo;'),
+  P('Choosing the Moment</h1>'), P('wretchedness of hope deferred'), P('I suppose you are right, Johnny'), P('&ldquo;think for yourself&rdquo;'),
+     P('Sir, shall I receive a penny'), P('<div class=eyebrow>Young</div>'), P('For us</h2>'),
      P('Today&rsquo;s idea'), P('for discussion &middot; Chapter 11'), P('stone-campbell</span>'), BLACK]
 _d = [re.sub(r'<[^>]+>', ' ', x)[:70] for i, x in enumerate(S) if any(x is y for y in S[:i])]
 assert not _d, _d
