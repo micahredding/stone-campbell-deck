@@ -76,6 +76,12 @@ A(CARD('A father rides home<br>' + G('to a burned cabin.'),
 A(QK('&ldquo;Was it Eli? Was it my boy? And did Anna have to stand and see it all? O my God! my God!&rdquo;',
      WIL + ', p. 102', 'On the road', 'wil',
      'Eli was in his seventh year; Elvira two years younger. Hold the silence.'))
+A(QK('&ldquo;that elect infants, dying in infancy, will be regenerated and cleansed from Adam&rsquo;s sin and Adam&rsquo;s guilt by the Holy Spirit, and saved&mdash;while non-elect infants will be left to perish in their corruption entailed upon them, and in the guilt imputed to them.&rdquo;',
+     WIL + ', p. 90', 'What he had preached', 'wil',
+     'Williams&rsquo;s summary of the Calvinism Smith preached as a young Baptist (not the Confession&rsquo;s own words). Williams goes on: &ldquo;This last doctrine he did not, it is true, love to preach; but neither did he, at that time, venture to call it in question.&rdquo; Now it was his own children.'))
+A(QK('&ldquo;Some of the more amiable, though less orthodox, ministers, ventured to speak a word in behalf of the little ones, causing much dissatisfaction by their presumptuous charity.&rdquo;',
+     WIL + ', p. 128', 'Kentucky Baptists, c. 1805', 'wil',
+     'Williams: &ldquo;the doctrine of infant corruption, and infant damnation, was often discussed.&rdquo; The Bald Eagle church asked the North District Association: &ldquo;What shall be done with preachers that thus propagate infant purity?&rdquo; The answer pointed to the rule just used to silence David Barrow for preaching against slavery: such ministers might be suspended. Hope for a dead child was a disciplinary offense.'))
 A(QK('&ldquo;If I tell her that our babies are glorified, the thought that possibly they were of the non-elect will only aggravate her woe.&rdquo;',
      WIL + ', p. 103', 'What he could not say', 'wil',
      'His thoughts as Williams gives them. In his theology a dying child&rsquo;s fate lay in God&rsquo;s secret decree; baptism had nothing to do with it (he was a Baptist; they did not baptize infants). He had no word of comfort to give.', size='clamp(30px,6vmin,76px)'))
@@ -178,9 +184,6 @@ A(QK('&ldquo;he pledged himself, both to heaven and to her, that he would take G
 A(QK('&ldquo;Brethren, with the Bible in my hand, if I were to die for it, I do not know what other question to ask him!&rdquo;',
      WIL + ', p. 194', 'Jacob Coons &middot; October 1825', 'wil',
      'Smith told Coons to &ldquo;go on in his own way, and say to the church whatever he pleased.&rdquo; Coons &ldquo;had seen no strange sights and had heard no strange sounds&rdquo;; he believed Jesus was the Christ and wished to obey him. The first free confession. But elsewhere Smith went along with the custom for three more years.'))
-A(QK('&ldquo;Nancy, I shall work no more! Get whom you please to carry on the farm, but do not call on me!&rdquo;',
-     WIL + ', p. 192', 'January 1828', 'wil',
-     'He goes on: &ldquo;I am determined, from this time forth, to preach the Gospel, and leave the consequences to God.&rdquo; Nancy ran the farm.'))
 A(CARD('She laid the baby under the elder bushes<br>' + G('and weeded the corn alone.'),
   'Williams pp. 239&ndash;240. Another time her grain stood ripe with no reapers; she woke one moonlit night to find the field reaped and every sheaf shocked: young converts had come by night to do it. The cost of the work was paid at home.', 'Side path &middot; Nancy'))
 A(QK('&ldquo;the torches and lanterns of the multitudes flared on the ghostly sycamores&rdquo;',
@@ -219,9 +222,12 @@ A(TALK('William Amend', [
   'Two clicks. Amend&rsquo;s letter, 1833, in Baxter pp. 111&ndash;113. A Presbyterian, he had read Acts 2 and waited for a preacher who would say it; his wife had told him, &ldquo;William, you will never find any one that will agree with you on that subject&rdquo; (Hayden p. 75). He came in fifteen minutes before the end. Scott: &ldquo;Who is this man?&rdquo; &ldquo;The confusion of all, the preacher not excepted, was indescribable.&rdquo;'))
 A(PORTRAIT('wilcox-adamson-bentley.jpg', 'Adamson Bentley', 'Baptist preacher at Warren, Ohio',
   'He had first ordered the meetinghouse kept shut against Scott. Then twenty-nine were baptized in eight days. Drawing from Wilcox (1918).', eyebrow='Warren &middot; winter 1827&ndash;28', h='60vh'))
-A(QK('&ldquo;to take my little children on my knee &hellip; and wonder which of them was to be finally and forever lost!&rdquo;',
+A(QK('&ldquo;to take my little children on my knee, and to look upon them as they played in harmless innocence about me, and wonder which of them was to be finally and forever lost!&rdquo;',
      'Adamson Bentley, as Baxter gives it &middot; ' + BAX + ', p. 137', 'Adamson Bentley, before', 'bax',
-     'Adamson Bentley, the Baptist preacher at Warren, Ohio, remembering. We hear his release later.'))
+     'Baptist preacher at Warren, Ohio, remembering his Calvinist years: &ldquo;I used,&rdquo; said he, &ldquo;to take&hellip;&rdquo; He goes on: &ldquo;It can not be that God has been so good to me as to elect all my children&hellip; Some of these little ones are, then, of the non-elect.&rdquo;'))
+A(QK('&ldquo;if I only knew which of my children were to dwell in everlasting burnings, Oh how kind and tender would I be to them, knowing that all the comfort they would ever experience would be here in this world!&rdquo;',
+     'Adamson Bentley, as Baxter gives it &middot; ' + BAX + ', p. 137', 'Which of my children', 'bax',
+     'The same speech, the next breath. Baxter: &ldquo;his paternal heart swelling with unutterable emotions.&rdquo; His release comes in Part III, in the same speech: &ldquo;But now I see the gospel admits all to salvation!&rdquo;'))
 A(QK('&ldquo;But now I see the gospel admits all to salvation! Now I can have hope of every one for eternal happiness!&rdquo;',
      'Adamson Bentley &middot; ' + BAX + ', p. 137', 'Bentley, after', 'bax', 'Release. The same father as in the first section.'))
 A(QK('&ldquo;if the Lord, as they believed, had received them, why should the church reject whom he had accepted?&rdquo;',
@@ -404,10 +410,10 @@ def CAN(k):
 S = [_ALL[0],
      P('Where do we meet'), P('in space.'), P('<h1>A Church Called Liberty</h1>'),
   SECT('Part I', 'Infant Damnation', 'Could God damn a child?', 'Five parts this morning: infant damnation, the mourners&rsquo; bench, welcome, priesthood, choosing the moment. The first two are things our people said could not be; the last three are what they found instead.'),
-     P('A father rides home'), P('Was it Eli?'), P('our babies are glorified'),
+     P('A father rides home'), P('Was it Eli?'), P('our babies are glorified'), P('What he had preached'),
      P('had a sweet voice'), P('fallen asleep in each other'), P('reprobation choked him'), P('predestined her children'),
      P('ashes of her children'), P('could not accept the doctrine of Infant Damnation'), P('raccoons make their homes'),
-     P('If I am one of the elect'), P('I dashed the book'), P('on my knee'), CAN(1),
+     P('If I am one of the elect'), P('I dashed the book'), P('presumptuous charity'), P('on my knee'), P('everlasting burnings'), CAN(1),
   SECT('Part II', 'The Mourners&rsquo; Bench', 'Willing to come, and kept waiting', 'The second thing our people said could not be: that those who wish to come to Christ are turned away.'),
      P('come to this?'), P('nineteen years old'), P('one of the reprobate'), P('I shall die and be lost forever'),
      P('better understood the work of the Spirit'), P('every hand in the congregation'), P('alone with her God'),
@@ -419,7 +425,7 @@ S = [_ALL[0],
      P('Meanwhile, on the Western Reserve'), P('no more admitted of a proxy'), P('theory outrunning practice'), P('without knowing the blessings'), P('Thirty-four baptisms'),
      P('The order, as Scott found it'), P('The effort was a failure'), P('that same hour will the Lord receive him'), P('take God at his word'),
      P('gladly receive the Word'), P('Baptist preacher at Warren, Ohio'), P('Release. The same father'), P('A boy hears Scott'),
-     P('I shall work no more'), P('ghostly sycamores'), P('it is my wish to be a Christian'), P('I thank you for this, Colonel Mason'), P('called it Liberty'),
+     P('ghostly sycamores'), P('it is my wish to be a Christian'), P('I thank you for this, Colonel Mason'), P('called it Liberty'),
      P('one thousand new converts'),
      P('The recovery<br>of assurance'), P('<div class=eyebrow>No waiting</div>'), P('ready and willing to meet and receive'), P('a great way off'), P('the anxious seat does now'),
      P('all my former sins were remitted'), P('the ancients built'), P('engages the will and affections'), P('Nevertheless I am baptized'), P('one Baptism for the remission'),
