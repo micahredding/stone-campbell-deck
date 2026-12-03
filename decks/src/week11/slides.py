@@ -1,0 +1,314 @@
+# -*- coding: utf-8 -*-
+# Chapter 11: A Church Called Liberty (believers' baptism and the recovery of assurance, 1804-1828).
+# The shape Micah agreed (2026-12-03): cold open (Smith's ride home, 1815); two things our people said could not be
+# (that infants who die might be damned; that those who wish to come to Christ are turned away); the stories
+# (Smith; the waiting; Smith's turn; Walter Scott); the idea, "The immediacy of baptism is the immediacy of God's
+# welcome"; the homecoming (Luther, the Creed); a current voice (Rowan Williams); candor; Smith's mother; close.
+# Research: stone-campbell-database, 10 Research Projects/One Baptism/ (notes 10, 11, 13, 14).
+# Build:  python3 decks/src/week11map/build.py   ->  decks/chapter11.html
+# Quotations: every quote slide carries data-chk=<source key>; python3 decks/src/week11/check_quotes.py.
+import importlib.util, os, re
+
+_H = os.path.dirname(os.path.abspath(__file__))
+def _load(name, rel):
+    spec = importlib.util.spec_from_file_location(name, os.path.join(_H, '..', rel))
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+w9 = _load('w9slides', 'week9/slides.py')
+w8, w4, w3b = w9.w8, w9.w4, w9.w3b
+C, CARD, G, BLACK, Q, N = w4.C, w4.CARD, w4.G, w4.BLACK, w8.Q, w8.N
+PATDEFS, CHRISTENDOM_CSS = w8.PATDEFS, w8.CHRISTENDOM_CSS
+QK, LIST, BIGQ = w8.QK, w8.LIST, w8.BIGQ
+PORTRAIT, WITHBG = w9.PORTRAIT, w9.WITHBG
+
+WIL = 'J. A. Williams, <i>Life of Elder John Smith</i> (1870)'
+BAX = 'William Baxter, <i>Life of Elder Walter Scott</i> (1874)'
+HAY = 'A. S. Hayden, <i>Early History of the Disciples in the Western Reserve</i> (1875)'
+RICH = 'Robert Richardson, <i>Memoirs of Alexander Campbell</i>, vol. 2 (1870)'
+CB = '<i>Christian Baptist</i>, July 2, 1827'
+MH30 = 'Alexander Campbell, &ldquo;Christian Experience.&mdash;No. IV,&rdquo; <i>Millennial Harbinger</i> (1830)'
+CS = 'Alexander Campbell, <i>The Christian System</i> (1839)'
+
+def TALK(eyebrow, lines, note, size='clamp(34px,6.2vmin,78px)'):
+    # a conversation, one line per click: (speaker, words, source key)
+    rows = ''.join('<div class="frag" style="text-align:left;margin:0 0 2.2vmin"><span style="color:var(--gold);font-style:italic;font-size:%s">%s:</span> '
+                   '<p class=bigquote style="display:inline;font-size:%s;line-height:1.3"><span class=q data-chk="%s">%s</span></p></div>' % (size, s, size, k, w) for s, w, k in lines)
+    return ('<section class="slide"><div class=eyebrow>%s</div><div style="max-width:86vw">%s</div>'
+            '<aside class=notes>%s</aside></section>' % (eyebrow, rows, note))
+
+def CANNOT(k, note):
+    # Micah's frame (2026-12-03): two things our people said could not be. k = 1: the first; k = 2: both, the second on a click.
+    items = ['that infants who die might be <span style="color:var(--gold)">damned;</span>',
+             'that those who wish to come to Christ are <span style="color:var(--gold)">turned away.</span>']
+    rows = ''.join('<div class="no%s" style="font-size:clamp(38px,7.4vmin,94px);line-height:1.2">%s</div>' % (' frag' if (k == 2 and n == 1) else '', t) for n, t in enumerate(items[:k]))
+    return ('<section class="slide room"><div class=eyebrow>Our people said</div>'
+            '<h2 style="max-width:none;font-size:clamp(48px,10vmin,128px)">This cannot be:</h2>'
+            '<div class=litany style="text-align:left;gap:2.4vmin;max-width:88vw;margin-top:3vmin">%s</div>'
+            '<aside class=notes>%s</aside></section>' % (rows, note))
+
+S = []
+A = S.append
+def HIDE(slide): pass
+
+# ---------- OPENING ----------
+A(w3b.S[0])   # the class title
+
+# Quiz: from quizzes.md (Micah to confirm the item; none of the remaining items is about baptism).
+A('<section class="slide"><div class=eyebrow>Quiz</div>'
+  '<h2 style="max-width:none;font-size:clamp(40px,7.4vmin,94px)">Where do we meet<br>on Sunday morning?</h2>'
+  '<div class="litany" style="text-align:left;gap:1.6vmin;margin-top:4vmin;font-size:clamp(34px,6.6vmin,84px)">'
+  '<div class=no><span style="color:var(--gold);display:inline-block;width:1.6em">A.</span>In the sanctuary</div>'
+  '<div class=no><span style="color:var(--gold);display:inline-block;width:1.6em">B.</span>In the temple</div>'
+  '<div class=no><span style="color:var(--gold);display:inline-block;width:1.6em">C.</span>In the auditorium</div>'
+  '</div><aside class=notes>From <code>quizzes.md</code> (placeholder: swap if you choose another). Answer: C. A room for hearing, not a holy place: no altar, no priest standing between. Let the room enjoy it.</aside></section>')
+
+A(CARD('Last week: Communion<br>' + G('in space.'),
+  'Recap (to fit to Chapter 10 as taught). Victor Glover took the Lord&rsquo;s Supper to the International Space Station in 2020; the semester began with Communion at Cane Ridge. The table has no fence. This morning, the water: the same question, asked at the door.', 'Recap'))
+
+A('<section class="slide"><div class=eyebrow>Our Wild Democracy &middot; Chapter 11</div>'
+  '<h1>A Church Called Liberty</h1><div class=table-line></div>'
+  '<div class=sub>Raccoon John Smith, Walter Scott, and the recovery of assurance &middot; 1804&ndash;1828</div>'
+  '<aside class=notes>Chapter 11, Baptism. Two stories, one discovery. Every word of Smith&rsquo;s comes to us through his biographer, J. A. Williams (1870), who heard much of it from Smith; Scott&rsquo;s through Baxter (1874) and Hayden (1875). Sympathetic biographers, reconstructed dialogue.</aside></section>')
+
+# ---------- I. THE RIDE HOME ----------
+A(CARD('A father rides home<br>' + G('to a burned cabin.'),
+  'Cold open. Saturday, January 7, 1815: Smith has ridden out to preach to strangers who loved his late father; his wife Anna and the children are at their new cabin near Huntsville, Alabama. A messenger meets him on the road the next day. (Williams pp. 99&ndash;102.)', 'January 8, 1815 &middot; north Alabama'))
+A(QK('&ldquo;Was it Eli? Was it my boy? And did Anna have to stand and see it all? O my God! my God!&rdquo;',
+     WIL + ', p. 102', 'On the road', 'wil',
+     'Eli was in his seventh year; Elvira two years younger. Hold the silence.'))
+A(QK('&ldquo;If I tell her that our babies are glorified, the thought that possibly they were of the non-elect will only aggravate her woe.&rdquo;',
+     WIL + ', p. 103', 'What he could not say', 'wil',
+     'His thoughts as Williams gives them. In his theology a dying child&rsquo;s fate lay in God&rsquo;s secret decree; baptism had nothing to do with it (he was a Baptist; they did not baptize infants). He had no word of comfort to give.', size='clamp(30px,6vmin,76px)'))
+A(CARD('How does a loving father<br>' + G('come to this?'), 'Back eleven years.', ''))
+
+# ---------- II. THE YOUNG MAN WHO WAITED ----------
+A(PORTRAIT('smith-sartain-1870.jpg', 'John Smith', 'Stockton&rsquo;s Valley, Kentucky<br>1804 &middot; nineteen years old',
+  'Born 1784 on the Tennessee frontier; raised a Baptist under the Philadelphia Confession. The portrait is the old man (Sartain&rsquo;s engraving, 1870): imagine him at nineteen.', eyebrow='The young man who waited'))
+A(QK('&ldquo;The thought that he was, perhaps, one of the reprobate, would sometimes paralyze his heart like a touch of death.&rdquo;',
+     WIL + ', p. 62', 'Ten months', 'wil',
+     'The reprobate: the non-elect, passed over by God&rsquo;s decree. He was willing; the question was whether God was.'))
+A(TALK('His mother', [('His mother', '&ldquo;you must wait the Lord&rsquo;s time.&rdquo;', 'wil'),
+                      ('John', '&ldquo;I do n&rsquo;t believe that the Lord&rsquo;s time will ever come; I shall die and be lost forever!&rdquo;', 'wil')],
+  'Two clicks. Williams p. 62. Keep her in mind: she comes back at the end.'))
+A(QK('&ldquo;This assurance he was to receive from those who better understood the work of the Spirit than himself.&rdquo;',
+     WIL + ', p. 61', 'Who decides', 'wil',
+     'Even his relief needed confirming by others.'))
+A(QK('&ldquo;and every hand in the congregation was raised in testimony of his conversion to God.&rdquo;',
+     WIL + ', p. 64', 'December 26, 1804', 'wil',
+     'He told the church his experience; the moderator asked all who believed it &ldquo;a work of grace&rdquo; to raise their right hand. Then, the next day, baptism. The church voted on his soul.'))
+A(QK('&ldquo;he reverently and hopefully left her alone with her God.&rdquo;',
+     WIL + ', p. 77', 'His wife, Anna &middot; c. 1807', 'wil',
+     'Married December 1806. When Anna was seeking, he would not help: &ldquo;no obtrusive human agency, thought he, must interfere with the work of the Spirit.&rdquo; He would not even explain a text to her, lest she &ldquo;improperly take comfort from it.&rdquo; The system made a loving man abandon his wife to her search.'))
+
+# ---------- III. THE FIRE ----------
+A(QK('&ldquo;for Mrs. Smith had a sweet voice, and sang, with pathos, all the melodies of the Church.&rdquo;',
+     WIL + ', p. 100', 'January 7, 1815', 'wil',
+     'That evening a dying neighbor sent for Anna to sing at her bedside. She took the baby and went, leaving the cabin and the older children with her brother and a younger sister.'))
+A(QK('&ldquo;in the very bed where, at twilight, they had fallen asleep in each other&rsquo;s arms&rdquo;',
+     WIL + ', p. 101', 'Eli and Elvira', 'wil',
+     'The cabin burned in the night. Neighbors gathered the children&rsquo;s bones into a handkerchief.'))
+A(QK('&ldquo;He tried to say something to her; but the thought of reprobation choked him.&rdquo;',
+     WIL + ', p. 103', 'Anna', 'wil',
+     'She asked him: &ldquo;Can you ever forgive me&hellip; for leaving home as I did last night?&rdquo;'))
+A(QK('&ldquo;A mother&rsquo;s heart had already predestined her children to glory&rdquo;',
+     WIL + ', p. 104', 'Williams', 'wil',
+     'Williams: &ldquo;That phantom was born of his own theology.&rdquo; Anna never had the fear; it was his.'))
+A(QK('&ldquo;the good woman sickened and died, and they buried her by the ashes of her children.&rdquo;',
+     WIL + ', p. 105', 'That year', 'wil',
+     '&ldquo;the pale, melancholy face of that wife never brightened again.&rdquo; Then Smith caught the &ldquo;cold plague&rdquo; and prayed to die; neighbors took his two surviving children.'))
+A(QK('&ldquo;the heart of the father could not accept the doctrine of Infant Damnation. &lsquo;My children are happy, for they were innocent,&rsquo; he argued&rdquo;',
+     WIL + ', p. 110', 'On the road back to Kentucky', 'wil',
+     'The first thread he pulled. Williams: Smith knew Calvinism was &ldquo;a logically constructed body of Divinity, and the unsoundness of any one tenet must compromise the whole system&rdquo; (p. 135). It took seven more years.'))
+A(QK('&ldquo;I am John Smith, from Stockton&rsquo;s Valley. In more recent years, I have lived in Wayne, among the rocks and hills of the Cumberland. Down there, saltpeter caves abound, and raccoons make their homes.&rdquo;',
+     WIL + ', p. 115', 'Side path &middot; how he got the name', 'wil',
+     'Side path. Crab Orchard, Kentucky, 1815, at the Tate&rsquo;s Creek Association: he arrived ragged, his white cravat buried with his wife; a young minister asked, &ldquo;Why does that dirty fellow follow us?&rdquo; This was his introduction. The name stuck.'))
+A(CANNOT(1, 'The first of two things our people said could not be. The second is coming. (Micah&rsquo;s frame; no quotation marks.)'))
+
+# ---------- IV. NOT ONLY SMITH ----------
+A(QK('&ldquo;If I am one of the elect, I will be saved in God&rsquo;s good time; and if I am one of the non-elect, praying will do me no good, as Christ did not die for them.&rdquo;',
+     'James B. Finley, as a boy, to his father &middot; <i>Autobiography of Rev. James B. Finley</i> (1855), p. 162', 'Not only Smith: a Presbyterian boy', 'fin',
+     'His father asked why he did not pray. A catechism child&rsquo;s logic. Finley: &ldquo;This doctrine had well nigh ruined me.&rdquo; He later found release among the Methodists and became one of their great preachers.'))
+A(QK('&ldquo;I dashed the book across the room and never opened it again.&rdquo;',
+     'David Purviance, recalling 1792 &middot; Levi Purviance, <i>Biography of Elder David Purviance</i> (1848), p. 138', 'Cane Ridge, 1792', 'pur',
+     'He had just read: &ldquo;The salvation of the non-elect must remain as it ever was, an impossibility.&rdquo; Earlier: &ldquo;The thought that God was hard, wounded my conscience and increased my distress.&rdquo; Purviance became one of Stone&rsquo;s Springfield Presbytery, and signed the Last Will (Chapter 4).'))
+
+# ---------- V. THE SECOND: WAITING ----------
+A(CARD('Willing to come,<br>' + G('and kept waiting.'), 'The second thing. The seekers.', 'The mourners'))
+A(QK('&ldquo;the Anxious Seat of the Presbyterians, the Mourning Bench of the Methodists and the Experience of the Baptists had usurped the place of christian Baptism&rdquo;',
+     'Walter Scott, <i>The Evangelist</i>, June 1841', 'Three seats', 'ev41',
+     'Three churches, three waiting places. Presbyterians baptized infants, but conversion came later and opened the Lord&rsquo;s Supper (the token, Chapter 1). Methodists held God willing, but the assurance had to be felt. Baptists voted on your experience before the water. In all three, baptism did not settle it; a feeling did.'))
+A(LIST('Side path &middot; who was waiting, and where', 'Three doors', [
+    '<b>Presbyterian:</b> baptized as an infant; waiting for conversion, and the Lord&rsquo;s table',
+    '<b>Methodist:</b> God is willing; waiting to <i>feel</i> it',
+    '<b>Baptist:</b> waiting for an experience the church would approve, and the water'],
+  'Side path. Two problems: the decree (God might not want you) and the feeling (you cannot know until you feel it). Scott&rsquo;s gospel met both.'))
+A(QK('&ldquo;willing to be saved, yet seeking God&rsquo;s favor in vain for thirteen long years. Was Wesley insincere or God unwilling to save?&rdquo;',
+     BAX + ', p. 123', 'Side path &middot; Wesley&rsquo;s thirteen years', 'bax',
+     'Side path. Baxter uses John Wesley before Aldersgate (1738): Peter B&ouml;hler told him pardon is given &ldquo;the moment he trusts in Christ&rdquo;; Wesley: &ldquo;Impossible!&rdquo; Baxter&rsquo;s answer: &ldquo;Neither.&rdquo; Not a villain; a seeker the system failed.'))
+A(QK('&ldquo;he was willing and anxious to be saved, but, according to the doctrine, the Lord was not&rdquo;',
+     BAX + ', p. 93', 'Three brothers, Ohio', 'bax',
+     'One brother sought for years, told to wait &ldquo;for God&rsquo;s good time and way.&rdquo; A second &ldquo;saw a coffin passing through the air.&rdquo; The third quietly read the Bible. &ldquo;The wonderful experience, however, was generally regarded as the best.&rdquo;', size='clamp(34px,7vmin,88px)'))
+A(QK('&ldquo;&lsquo;Wait and not work&rsquo; seemed to be the favorite motto, and thousands under this delusion waited, alas, too long.&rdquo;',
+     BAX + ', p. 94', 'Baxter', 'bax', 'Baxter&rsquo;s summary of the frontier.'))
+A(LIST('How long?', 'Waiting', [
+    '<b>John Smith:</b> ten months',
+    '<b>R. L. Coleman:</b> three years at the mourners&rsquo; bench',
+    '<b>John Applegate:</b> six years',
+    '<b>Isaac Reneau:</b> eleven years',
+    '<b>James Mason&rsquo;s brother:</b> twenty-six years'],
+  'One click each. Coleman: Richardson, <i>Memoirs</i> II pp. 314&ndash;316. Applegate: Hayden pp. 276&ndash;278 (&ldquo;I can do nothing but wait; if I am to be lost, I can but fulfill my destined doom&rdquo;). Reneau: Williams p. 409 (&ldquo;had at last begun to despair&rdquo;). Mason: next slide.'))
+A(QK('&ldquo;a believer in the Lord Jesus Christ for more than twenty-six years; but, because he could not tell what we have always been in the habit of calling a Christian experience, he has been kept out of the fold of God ever since&rdquo;',
+     'James Mason, of his brother, April 19, 1828 &middot; ' + WIL + ', p. 211', 'Twenty-six years', 'wil',
+     'A believer, not a doubter. Kept out because he could not tell a story the church would vote for. The letter goes on: now baptized, &ldquo;as happy a man as can be found.&rdquo;'))
+A(QK('&ldquo;She stands as a criminal at the bar in the presence of her judges, who at the end of her confession will pass the verdict of Guilty or Not Guilty.&rdquo;',
+     'A Baptist correspondent &middot; ' + CB, 'Side path &middot; the trial of experience', 'cb4',
+     'Side path. The same letter: &ldquo;But how much more severe is the trial for the young, the poor, the ignorant.&rdquo; Campbell replied in the same issue: &ldquo;we have no right, no law, nor precedent for putting off an applicant for one single day.&rdquo; (We come back to that line.)'))
+A(QK('&ldquo;We all know that God is willing to pardon them, and certainly they are anxious to receive it.&rdquo;',
+     'Barton Stone at Millersburg, Kentucky, c. 1821, as Samuel Rogers recalled it &middot; <i>Autobiography of Elder Samuel Rogers</i> (1880), p. 55', 'Stone, at the mourners&rsquo; bench', 'rog',
+     'His own revival&rsquo;s mourners &ldquo;refused to be comforted.&rdquo; Stone urged them to be baptized. Rogers thought &ldquo;our dear old brother was beside himself,&rdquo; and Stone dropped it. The habit outlived the doctrine: Gen. Samuel Williams told Smith, &ldquo;though we now reject it as absurd, we still strangely act under its influence&rdquo; (Williams p. 201).'))
+A(CANNOT(2, 'Both, now. One click brings the second. Same root: a hidden decree, or a feeling, that no one could read. Next: how Smith and Scott each found the way out.'))
+
+# ---------- VI. SMITH'S TURN ----------
+A(QK('&ldquo;Brethren,&rdquo; said he, &ldquo;something is wrong&mdash;I am in the dark&mdash;we are all in the dark; but how to lead you to the light, or to find the way myself, before God, I know not.&rdquo;',
+     WIL + ', p. 146', 'Spencer&rsquo;s Creek &middot; March 1822', 'wil',
+     'Mid-sermon he saw it: if the elect don&rsquo;t believe, his preaching is false; if the non-elect believe, their faith is false. He could no longer honestly say &ldquo;come.&rdquo; He sat down. &ldquo;The song hardly arose from the lips of the congregation.&rdquo;'))
+A(QK('&ldquo;he pledged himself, both to heaven and to her, that he would take God&rsquo;s Word as his only oracle&rdquo;',
+     WIL + ', p. 146', 'At home, with Nancy', 'wil',
+     'Her: Nancy Hurt, his second wife. He read by candle through the nights and concluded Calvinism rested on the notion &ldquo;that moral death destroys man&rsquo;s free agency.&rdquo; If a sinner can believe, there is nothing to wait for. Then the <i>Christian Baptist</i>, and Campbell at Flemingsburg, 1824.'))
+A(QK('&ldquo;Brethren, with the Bible in my hand, if I were to die for it, I do not know what other question to ask him!&rdquo;',
+     WIL + ', p. 194', 'Jacob Coons &middot; October 1825', 'wil',
+     'Smith told Coons to &ldquo;go on in his own way, and say to the church whatever he pleased.&rdquo; Coons &ldquo;had seen no strange sights and had heard no strange sounds&rdquo;; he believed Jesus was the Christ and wished to obey him. The first free confession. But elsewhere Smith went along with the custom for three more years.'))
+A(QK('&ldquo;Nancy, I shall work no more! Get whom you please to carry on the farm, but do not call on me!&rdquo;',
+     WIL + ', p. 192', 'January 1828', 'wil',
+     'He goes on: &ldquo;I am determined, from this time forth, to preach the Gospel, and leave the consequences to God.&rdquo; Nancy ran the farm.'))
+A(CARD('She laid the baby under the elder bushes<br>' + G('and weeded the corn alone.'),
+  'Williams pp. 239&ndash;240. Another time her grain stood ripe with no reapers; she woke one moonlit night to find the field reaped and every sheaf shocked: young converts had come by night to do it. The cost of the work was paid at home.', 'Side path &middot; Nancy'))
+A(QK('&ldquo;the torches and lanterns of the multitudes flared on the ghostly sycamores&rdquo;',
+     WIL + ', p. 200', 'Night baptisms &middot; 1828', 'wil',
+     '&ldquo;he did not think it right to postpone obedience.&rdquo; People were baptized the night they believed. Hold this picture: it is today&rsquo;s idea.'))
+A(TALK('Slate Creek &middot; spring 1828', [
+    ('Colonel Mason', '&ldquo;Mr. Smith, it is my wish to be a Christian, and I now present myself for that purpose.&rdquo;', 'wil'),
+    ('Colonel Mason', '&ldquo;I believe, with all my heart, that Jesus is the Christ, the Son of God; and upon this simple declaration I wish to be immersed.&rdquo;', 'wil')],
+  'Two clicks. Williams p. 218. Colonel John T. Mason, lawyer, father of a governor of Michigan. Two or three before him had told their experiences, as usual. Between his two lines: &ldquo;I could tell you much concerning the workings of my mind&hellip; but I do not believe that such a statement is divinely required as a condition of baptism.&rdquo; The layman went first.'))
+A(QK('&ldquo;I thank you for this, Colonel Mason. I have long been convinced that there is nothing in the Book that requires a sinner to tell all the workings of his guilty conscience, before he can lawfully be baptized.&rdquo;',
+     WIL + ', p. 218', 'Smith', 'wil',
+     'He had long been convinced. It took a convert to make him act. Then he urged the crowd &ldquo;to wait no longer for miraculous visions or changes.&rdquo; A dozen or more were immersed in Slate Creek. &ldquo;From that day Smith never received an experience again&rdquo; (p. 219).'))
+A(WITHBG(QK('&ldquo;he organized a church of one hundred members, and called it Liberty.&rdquo;',
+     WIL + ', p. 219', 'On the banks of the Slate', 'wil',
+     'The whole sentence: &ldquo;On the banks of the Slate, where he had liberated himself and so many of his brethren from the thraldom of an unauthorized custom, he organized a church of one hundred members, and called it Liberty.&rdquo; Today&rsquo;s title.', size='clamp(40px,8.4vmin,104px)'), 'bg-baptism.jpg', .32))
+
+# ---------- VII. WALTER SCOTT ----------
+A(PORTRAIT('walter-scott-oval.png', 'Walter Scott', 'Edinburgh-educated schoolmaster<br>Pittsburgh &middot; 1819',
+  'Meanwhile, two hundred miles north. Scott (1796&ndash;1861), raised Presbyterian, came to America in 1818 and walked west. Engraving from Baxter (1874).', eyebrow='Meanwhile, on the Western Reserve', frame=False))
+A(QK('&ldquo;a matter that no more admitted of a proxy than faith, repentance, or any other act of obedience&rdquo;',
+     BAX + ', p. 38', 'Pittsburgh, 1819', 'bax',
+     'Baxter on what Scott found, studying with George Forrester: baptism is &ldquo;a personal, and not a relative duty.&rdquo; His infant sprinkling had been done to him; &ldquo;he had not obeyed the command, &lsquo;be baptized.&rsquo;&rdquo; Forrester immersed him. Then a pamphlet from New York on baptism for remission, a truth its own authors did not practice.'))
+A(CARD('Fifteen churches.<br>' + G('Thirty-four baptisms.'),
+  'The Mahoning Baptist Association, eastern Ohio, 1827 (Baxter p. 89). In August it chose Scott, not even a member, as its evangelist. He left home &ldquo;dropping the bitterest tears he ever shed over his infant household&rdquo; (p. 102).', 'August 1827'))
+A(LIST('The order, as Scott found it', 'Autumn 1827', ['Faith', 'Repentance', 'Baptism', 'Remission of sins', 'The Holy Spirit', 'Eternal life'],
+  'One click each. Hayden pp. 70&ndash;71: &ldquo;Scott was transported with the discovery.&rdquo; Worked out with local preachers (Bentley, Osborne): &ldquo;impossible to tell, whether Mr. Scott was leading them, or they him.&rdquo; He taught it to children on the five fingers of the left hand, &ldquo;so plain, that little boys could carry it home&rdquo; (Hayden p. 143).', size='clamp(30px,5.6vmin,70px)', gap='1vmin'))
+A(QK('&ldquo;No one, however, came. The effort was a failure.&rdquo;',
+     RICH + ', p. 209', 'The first attempt', 'rich2',
+     'They were &ldquo;filled with amazement that any one should thus propose to dispense with all the usual processes to which &lsquo;mourners&rsquo; and penitents were subjected.&rdquo; Hayden: &ldquo;He felt the discouragement, and went on his knees to Jesus&rdquo; (p. 72).', size='clamp(44px,9vmin,112px)'))
+A(QK('&ldquo;that at any hour when a sinner yields and obeys the Lord Jesus, that same hour will the Lord receive him into favor and forgive his sins&rdquo;',
+     HAY + ', p. 74', 'New Lisbon, Ohio &middot; November 18, 1827', 'hay',
+     'Hayden&rsquo;s statement of what Scott preached, from Matthew 16:16 and Acts 2:38. &ldquo;the promise of the gospel is his evidence and assurance of this salvation.&rdquo; Not a feeling: a promise.'))
+A(TALK('William Amend', [
+    ('Scott', '&ldquo;Is there any man present who will take God at his word, and be baptized for remission of sins?&rdquo;', 'bax'),
+    ('Amend', '&ldquo;Glory to God! I have found the man whom I have long sought for.&rdquo;', 'bax')],
+  'Two clicks. Amend&rsquo;s letter, 1833, in Baxter pp. 111&ndash;113. A Presbyterian, he had read Acts 2 and waited for a preacher who would say it; his wife had told him, &ldquo;William, you will never find any one that will agree with you on that subject&rdquo; (Hayden p. 75). He came in fifteen minutes before the end. Scott: &ldquo;Who is this man?&rdquo; &ldquo;The confusion of all, the preacher not excepted, was indescribable.&rdquo;'))
+A(PORTRAIT('wilcox-adamson-bentley.jpg', 'Adamson Bentley', 'Baptist preacher at Warren, Ohio',
+  'He had first ordered the meetinghouse kept shut against Scott. Then twenty-nine were baptized in eight days. Drawing from Wilcox (1918).', eyebrow='Warren &middot; winter 1827&ndash;28', h='60vh'))
+A(QK('&ldquo;to take my little children on my knee &hellip; and wonder which of them was to be finally and forever lost!&rdquo;',
+     'Adamson Bentley, as Baxter gives it &middot; ' + BAX + ', p. 137', 'Before', 'bax',
+     'The first inconceivable again, in another father.'))
+A(QK('&ldquo;But now I see the gospel admits all to salvation! Now I can have hope of every one for eternal happiness!&rdquo;',
+     'Adamson Bentley &middot; ' + BAX + ', p. 137', 'After', 'bax', 'Release.'))
+A(QK('&ldquo;if the Lord, as they believed, had received them, why should the church reject whom he had accepted?&rdquo;',
+     BAX + ', p. 162', 'Sharon, Ohio &middot; 1828', 'bax',
+     'The Baptists refused Scott&rsquo;s converts: &ldquo;they had given in no experience.&rdquo; Thomas Campbell pleaded for three weeks.'))
+A(QK('&ldquo;Brethren, I can not accept your offer; if you reject my brethren I must go with them, for they are better men than I am.&rdquo;',
+     'Old John McCleary &middot; ' + BAX + ', p. 164', 'Sharon', 'bax',
+     'Offered membership himself. Afterward, over the door: &ldquo;Let no Campbellite put his foot over this threshhold!&rdquo; The excluded met in a barn.'))
+A(QK('&ldquo;Why have I been waiting so long? why has no one ever told me that before?&rdquo;',
+     'A. S. Hayden, age fourteen, Austintown, March 1828 &middot; ' + HAY + ', p. 130', 'A boy hears Scott', 'hay',
+     'Scott had preached that &ldquo;all things are now ready, and had been ready for eighteen hundred years.&rdquo; The boy grew up to write the history we are reading.', size='clamp(36px,7.4vmin,92px)'))
+A(QK('&ldquo;Not far from one thousand new converts had been made&rdquo;',
+     BAX + ', p. 188', 'Warren &middot; August 1828', 'bax',
+     'More than the Association&rsquo;s whole membership at the start of the year. &ldquo;Nearly every convert became a preacher either in public or private&rdquo; (p. 183). Night baptisms &ldquo;by the blaze of torches or the moon&rsquo;s pale beams&rdquo; (p. 182).'))
+
+# ---------- VIII. THE IDEA ----------
+A(C('The recovery<br>of assurance', 'Not a new doctrine: a lost one found. Smith and Scott, two hundred miles apart, in the same year.', ''))
+A(QK('&ldquo;as certain as I am that Jesus is the Messiah, so certain am I that all my former sins were remitted in immersion.&rdquo;',
+     MH30 + ', p. 501', 'Alexander Campbell', 'mh30',
+     'Assurance rests on God&rsquo;s promise, received in an act, not on the memory of a feeling.'))
+A(QK('&ldquo;On testimony true and faithful, the ancients built; on inference the moderns rely.&rdquo;',
+     MH30, 'Campbell', 'mh30',
+     'The moderns inferred their pardon from their feelings: &ldquo;Their feelings were the premises, and their pardon is the conclusion.&rdquo; When the feeling faded, the doubts came back.', size='clamp(36px,7.4vmin,92px)'))
+A(QK('&ldquo;it engages the will and affections of men, and puts it in their power to have an assurance of their salvation&rdquo;',
+     CS + ', p. 205', 'Why a command is a kindness', 'cs',
+     'The whole sentence: &ldquo;To present the gospel in the form of a command is an act of favour, because&hellip;&rdquo; A command gives you something to do. And p. 254: &ldquo;It is hard to make a slave feel and act as a freeman.&rdquo; Assurance is agency: God&rsquo;s pledge, and your yes.'))
+A(QK('&ldquo;We must remember that we have no right, no law, nor precedent for putting off an applicant for one single day.&rdquo;',
+     'Alexander Campbell &middot; ' + CB, 'No waiting', 'cb4',
+     'Next sentence: &ldquo;The applicant may, and, indeed, ought, to solicit baptism the hour he believes.&rdquo; And: &ldquo;we are assured that all who believe what they confess, are born of God; but we are not sure that all who have felt as that candidate feels, are born of God.&rdquo;'))
+A(QK('&ldquo;declaring that God was ready and willing to meet and receive the sinner the moment he was ready&rdquo;',
+     'Baxter, of Scott&rsquo;s preaching &middot; ' + BAX + ', p. 142', 'Ready', 'bax',
+     'Not hurry because God is strict. Now, because God is ready.'))
+A(QK('&ldquo;But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.&rdquo;',
+     'Luke 15:20 (KJV)', 'The father ran', 'none',
+     'The God the mourner&rsquo;s bench had hidden. And the jailer, baptized &ldquo;the same hour of the night&rdquo; (Acts 16:33); the eunuch, &ldquo;what doth hinder me to be baptized?&rdquo; (Acts 8:36).'))
+A(QK('&ldquo;It held the precise place that the anxious seat does now, as a public manifestation of their determination to be Christians.&rdquo;',
+     'Charles Finney, <i>Lectures on Revivals of Religion</i> (1835), p. 248', 'A witness from outside: the inventor of the anxious seat', 'none',
+     'Of baptism in the days of the apostles. Checked against the 1835 edition (archive.org), 2026-12-01; not in the local database. Scott reprinted it in 1841.'))
+
+# ---------- IX. HOMECOMING ----------
+A(QK('&ldquo;Nevertheless I am baptized; but if I am baptized, it is promised me that I shall be saved and have eternal life, both in soul and body.&rdquo;',
+     'Martin Luther, <i>Large Catechism</i> (1529), IV, &sect;44 (tr. Bente and Dau)', 'Luther', 'none',
+     '&ldquo;when our sins and conscience oppress us, we strengthen ourselves and take comfort and say&rdquo;&hellip; For Luther, baptism was assurance. Two centuries of revival piety moved assurance from the font to the feelings; Smith and Scott moved it back, and made it the person&rsquo;s own act. Checked at bookofconcord.org, 2026-12-01.'))
+A(QK('&ldquo;I acknowledge one Baptism for the remission of sins.&rdquo;',
+     'The Nicene Creed (381), as said at Orthodox baptisms &middot; Isabel Hapgood, <i>Service Book of the Holy Orthodox-Catholic Apostolic Church</i> (1906), p. 276', 'The whole church', 'hap',
+     'Acts 2:38&rsquo;s own phrase, the text Scott preached at New Lisbon. Confessed by Orthodox, Catholic, Anglican and Lutheran Christians for sixteen centuries. Reaching for the original, we found ourselves holding the inheritance.', size='clamp(40px,8vmin,100px)'))
+
+# ---------- X. A CURRENT VOICE ----------
+A(QK('&ldquo;as we come up out of the waters of baptism with Jesus, we hear what he hears: &lsquo;This is my son, this is my daughter, this is the one who has the right to call me Father.&rsquo;&rdquo;',
+     'Rowan Williams, <i>Being Christian</i> (2014), p. 6', 'A voice from outside our walls: Rowan Williams', 'none',
+     'Archbishop of Canterbury, 2002&ndash;2012. Baptism as the Father&rsquo;s welcome spoken to you. Checked against the SPCK preview, 2026-12-01. Learning from Christians beyond our walls is itself our tradition (Lunenburg).'))
+
+# ---------- XI. CANDOR ----------
+A('<section class="slide room"><div class=eyebrow>The same immediacy, read two ways</div>'
+  '<div class=litany style="text-align:left;gap:3vmin;max-width:88vw;margin-top:2vmin">'
+  '<div class="no frag" style="font-size:clamp(34px,6.6vmin,84px);opacity:.7">Hurry, before it&rsquo;s too late.</div>'
+  '<div class="no frag" style="font-size:clamp(34px,6.6vmin,84px)">Come: <span style="color:var(--gold)">he is already running.</span></div></div>'
+  '<aside class=notes>Two clicks. Later, some of us preached the immediacy as danger, as if God were inflexible: what if you die on the way to the water? [Micah&rsquo;s anecdote.] Our predecessors meant the second. Same practice; opposite God.</aside></section>')
+A(QK('&ldquo;We long since abolished them, and we did right in so doing; but I almost fear that we did it in such a way as to abolish the mourners too.&rdquo;',
+     'Samuel Rogers, <i>Autobiography of Elder Samuel Rogers</i> (1880), p. 30', 'An honest worry', 'rog',
+     'Of the mourners&rsquo; benches. Assurance is not indifference: the welcome is for people who are actually grieving their sins.'))
+A(QK('&ldquo;It is the image of Christ the Christian looks for and loves; and this does not consist in being exact in a few items, but in general devotion to the whole truth as far as known.&rdquo;',
+     'Alexander Campbell, the Lunenburg letter &middot; <i>Millennial Harbinger</i> (1837), p. 412', 'Side path &middot; Lunenburg', 'mh37',
+     'Side path. The same doctrine later bred its own anxiety: was my baptism valid? Did I understand it rightly? (John Thomas re-immersed Baptists.) Campbell refused: he could not &ldquo;make any one duty the standard of Christian state or character, not even immersion.&rdquo; &ldquo;Ignorance is always a crime when it is voluntary; and innocent when it is involuntary.&rdquo;'))
+
+# ---------- XII. HOMECOMING, 1831 ----------
+A(QK('&ldquo;still be waiting the Lord&rsquo;s time in all the wretchedness of hope deferred&rdquo;',
+     WIL + ', p. 401', 'Stockton&rsquo;s Valley &middot; 1831', 'wil',
+     'Why he went home: the thought that old friends &ldquo;might still be waiting&hellip;&rdquo; had cost him many a sleepless night. His old pastor closed a meetinghouse to him; Isaac Reneau, eleven years seeking, was baptized weeks later. And his mother was there.'))
+A(TALK('His mother', [
+    ('His mother', '&ldquo;why didn&rsquo;t you wait till your poor old mother was dead and gone?&rdquo;', 'wil'),
+    ('John', '&ldquo;if I must answer for myself then, do you not think, mother, that I ought to believe and act for myself now?&rdquo;', 'wil'),
+    ('His mother', '&ldquo;I suppose you are right, Johnny; you ought to think for yourself.&rdquo;', 'wil')],
+  'Three clicks. Williams pp. 410&ndash;411. She had heard he denied the Spirit; he offered to preach Calvinism again if she would answer for him at the judgment; she could not. Her line ends: &ldquo;But you will have to account for it in the great day.&rdquo; The woman who told him to wait the Lord&rsquo;s time.'))
+A(CARD('&ldquo;Wait the Lord&rsquo;s time&rdquo;<br>' + G('&ldquo;think for yourself&rdquo;'),
+  'Twenty-seven years between the two lines, from the same mother. That is the distance the movement traveled.', ''))
+
+# ---------- CLOSE ----------
+A('<section class="slide idea room"><div class=eyebrow>Today&rsquo;s idea</div>'
+  '<h2 style="max-width:none">The immediacy of baptism<br>' + G('is the immediacy of God&rsquo;s welcome.') + '</h2>'
+  '<div class=litany style="text-align:left;gap:2.6vmin;max-width:90vw;margin-top:6vmin">'
+  + ''.join('<div class="no frag" style="font-size:clamp(32px,6vmin,74px)">%s</div>' % t for t in (
+    'No one is condemned for what they cannot do; no one is kept from what they can do.',
+    'God won&rsquo;t force you, and he will not deny you.'))
+  + '</div><aside class=notes>Two clicks. Assurance recovered: not a feeling to wait for, but a promise to act on, the same hour. The torches at Slate Creek, the father who ran. The priesthood of all believers at the door: the act is yours, and no vote stands over it.</aside></section>')
+A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>Prompts: Where do we still ask people for proof of an inner experience before they fully belong? What is the modern mourners&rsquo; bench? When has the church kept someone waiting whom God had already received? Who in your life said &ldquo;think for yourself&rdquo;?</aside>',
+         w3b.pick('&#9670; for discussion', 0), flags=re.S).replace('&#9670; for discussion', '&#9670; for discussion &middot; Chapter 11', 1))
+A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>The site: stone-campbell.micahredding.com. Today&rsquo;s sources: Williams, <i>Life of Elder John Smith</i> (1870); Baxter, <i>Life of Elder Walter Scott</i> (1874); Hayden, <i>Early History of the Disciples in the Western Reserve</i> (1875); Campbell, <i>Christian Baptist</i> (1827), <i>Millennial Harbinger</i> (1830, 1837), <i>Christian System</i>; Luther, <i>Large Catechism</i>; Rowan Williams, <i>Being Christian</i>.</aside>',
+          w3b.pick('stone-campbell.micahredding.com'), flags=re.S).replace('<h2 class=url>stone-campbell.micahredding.com</h2>',
+          '<h2 class=url style="letter-spacing:.02em"><span style="color:var(--gold)">stone-campbell</span><span style="color:#ede4d3;opacity:.75">.micahredding.com</span></h2>', 1))
+A(BLACK)
