@@ -247,7 +247,7 @@ A(QK('&ldquo;On testimony true and faithful, the ancients built; on inference th
      'The moderns inferred their pardon from their feelings: &ldquo;Their feelings were the premises, and their pardon is the conclusion.&rdquo; When the feeling faded, the doubts came back.', size='clamp(36px,7.4vmin,92px)'))
 A(QK('&ldquo;it engages the will and affections of men, and puts it in their power to have an assurance of their salvation&rdquo;',
      CS + ', p. 205', 'Why a command is a kindness', 'cs',
-     'The whole sentence: &ldquo;To present the gospel in the form of a command is an act of favour, because&hellip;&rdquo; A command gives you something to do. And p. 254: &ldquo;It is hard to make a slave feel and act as a freeman.&rdquo; Assurance is agency: God&rsquo;s pledge, and your yes.'))
+     'The whole sentence: &ldquo;To present the gospel in the form of a command is an act of favour, because&hellip;&rdquo; A command gives you something to do. And p. 254: &ldquo;It is hard to make a slave feel and act as a freeman.&rdquo; God&rsquo;s pledge, and your yes.'))
 A(QK('&ldquo;We must remember that we have no right, no law, nor precedent for putting off an applicant for one single day.&rdquo;',
      'Alexander Campbell &middot; ' + CB, 'No waiting', 'cb4',
      'Next sentence: &ldquo;The applicant may, and, indeed, ought, to solicit baptism the hour he believes.&rdquo; And: &ldquo;we are assured that all who believe what they confess, are born of God; but we are not sure that all who have felt as that candidate feels, are born of God.&rdquo;'))
@@ -306,7 +306,7 @@ A('<section class="slide idea room"><div class=eyebrow>Today&rsquo;s idea</div>'
   + ''.join('<div class="no frag" style="font-size:clamp(32px,6vmin,74px)">%s</div>' % t for t in (
     'No one is condemned for what they cannot do; no one is kept from what they can do.',
     'God takes your yes, however small, and makes it a priest&rsquo;s.'))
-  + '</div><aside class=notes>Two clicks. Assurance recovered: not a feeling to wait for, but a promise to act on, the same hour. The torches at Slate Creek, the father who ran. Then agency: the act is yours, no vote stands over it, and God makes the small step a priest&rsquo;s. Also: God won&rsquo;t force you, and he will not deny you.</aside></section>')
+  + '</div><aside class=notes>Two clicks. Assurance recovered: not a feeling to wait for, but a promise to act on, the same hour. The torches at Slate Creek, the father who ran. Then priesthood: the act is yours, no vote stands over it, and God makes the small step a priest&rsquo;s. Also: God won&rsquo;t force you, and he will not deny you.</aside></section>')
 A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>Prompts: Where do we still ask people for proof of an inner experience before they fully belong? What is the modern mourners&rsquo; bench? When has the church kept someone waiting whom God had already received? Who in your life said &ldquo;think for yourself&rdquo;?</aside>',
          w3b.pick('&#9670; for discussion', 0), flags=re.S).replace('&#9670; for discussion', '&#9670; for discussion &middot; Chapter 11', 1))
 A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>The site: stone-campbell.micahredding.com. Today&rsquo;s sources: Williams, <i>Life of Elder John Smith</i> (1870); Baxter, <i>Life of Elder Walter Scott</i> (1874); Hayden, <i>Early History of the Disciples in the Western Reserve</i> (1875); Campbell, <i>Christian Baptist</i> (1827), <i>Millennial Harbinger</i> (1830, 1837), <i>Christian System</i>; Luther, <i>Large Catechism</i>; Rowan Williams, <i>Being Christian</i>.</aside>',
@@ -317,7 +317,7 @@ A(BLACK)
 # ---------- ADDED 2026-12-03 (Micah: "the practical use"; "assurance is agency") ----------
 A(QK('&ldquo;We know of no more strongly marked instance of theory outrunning practice&rdquo;',
      BAX + ', p. 53', 'A church in New York, 1820', 'bax',
-     'Scott read a pamphlet from a small Scotch Baptist church in New York: plainly read, the New Testament ties remission of sins to baptism; it asked &ldquo;whether it was not in baptism that they passed, as it were, out of one state into another.&rdquo; But they only described it. Its practical value &ldquo;even its authors did not seem to realize.&rdquo; Scott went to New York and found the practice &ldquo;far in the rear.&rdquo; The practical use: offer it, tonight, to the person asking what to do.'))
+     'Scott read a pamphlet from a small Scotch Baptist church in New York: plainly read, the New Testament ties remission of sins to baptism; it asked &ldquo;whether it was not in baptism that they passed, as it were, out of one state into another.&rdquo; But they only described it. Its practical value &ldquo;even its authors did not seem to realize.&rdquo; Scott went to New York and found the practice &ldquo;far in the rear.&rdquo; The practical use: offer it, that same hour, to the person asking what to do.'))
 A(QK('&ldquo;all who felt as did the multitude who on Pentecost cried out, &lsquo;Men and brethren, what shall we do?&rsquo; &hellip; might, like them, &lsquo;gladly receive the Word,&rsquo; and feel an assurance that the promise was fulfilled to the joy of their hearts.&rdquo;',
      BAX + ', pp. 123&ndash;124', 'The practical use', 'bax',
      'Baxter: &ldquo;One of the great elements restored by Scott was, that&hellip;&rdquo; The doctrine had been a description; Scott made it an invitation. His own phrase: &ldquo;a new advocacy, namely, immediate obedience.&rdquo;'))
@@ -399,7 +399,7 @@ def CAN(k):
 
 S = [_ALL[0],
      P('Where do we meet'), P('in space.'), P('<h1>A Church Called Liberty</h1>'),
-  SECT('Part I', 'Infant Damnation', 'Could God damn a child?', 'Four parts this morning: infant damnation, the mourners&rsquo; bench, welcome, agency. The first two are things our people said could not be; the last two are what they found instead.'),
+  SECT('Part I', 'Infant Damnation', 'Could God damn a child?', 'Five parts this morning: infant damnation, the mourners&rsquo; bench, welcome, priesthood, choosing the moment. The first two are things our people said could not be; the last three are what they found instead.'),
      P('A father rides home'), P('Was it Eli?'), P('our babies are glorified'),
      P('had a sweet voice'), P('fallen asleep in each other'), P('reprobation choked him'), P('predestined her children'),
      P('ashes of her children'), P('could not accept the doctrine of Infant Damnation'), P('raccoons make their homes'),
