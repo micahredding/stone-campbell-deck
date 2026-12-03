@@ -127,7 +127,7 @@ A(QK('&ldquo;A mother&rsquo;s heart had already predestined her children to glor
 A(QK('&ldquo;the good woman sickened and died, and they buried her by the ashes of her children.&rdquo;',
      WIL + ', p. 105', 'That year', 'wil',
      '&ldquo;the pale, melancholy face of that wife never brightened again.&rdquo; Then Smith caught the &ldquo;cold plague&rdquo; and prayed to die; neighbors took his two surviving children.'))
-A(QK('&ldquo;the heart of the father could not accept the doctrine of Infant Damnation. &lsquo;My children are happy, for they were innocent,&rsquo; he argued&rdquo;',
+A(QK('&ldquo;the heart of the father could not accept the doctrine of Infant Damnation. &lsquo;My children are happy, for they were innocent&rsquo;&rdquo;',
      WIL + ', p. 110', 'On the road back to Kentucky', 'wil',
      'The first thread he pulled. Williams: Smith knew Calvinism was &ldquo;a logically constructed body of Divinity, and the unsoundness of any one tenet must compromise the whole system&rdquo; (p. 135). It took seven more years.'))
 A(QK('&ldquo;I am John Smith, from Stockton&rsquo;s Valley. In more recent years, I have lived in Wayne, among the rocks and hills of the Cumberland. Down there, saltpeter caves abound, and raccoons make their homes.&rdquo;',
@@ -136,9 +136,13 @@ A(QK('&ldquo;I am John Smith, from Stockton&rsquo;s Valley. In more recent years
 A(CANNOT(1, 'Say it plainly: that a child who dies might be damned. Our people said, this cannot be. The list comes at the end of Part II, with the second thing. (Micah&rsquo;s frame; no quotation marks.)'))
 
 # ---------- IV. NOT ONLY SMITH ----------
+A(PORTRAIT('james-b-finley-portrait.png', 'James B. Finley', 'A Presbyterian boy in Kentucky, later a Methodist preacher',
+  'Finley (1781&ndash;1856): the young skeptic in the crowd at Cane Ridge (Chapter 1). Raised Presbyterian; found release among the Methodists. Engraved portrait (public domain).', eyebrow='A son', h='60vh'))
 A(QK('&ldquo;If I am one of the elect, I will be saved in God&rsquo;s good time; and if I am one of the non-elect, praying will do me no good, as Christ did not die for them.&rdquo;',
      'James B. Finley, as a boy, to his father &middot; <i>Autobiography of Rev. James B. Finley</i> (1855), p. 162', 'Not only Smith: a Presbyterian boy', 'fin',
      'His father asked why he did not pray. A catechism child&rsquo;s logic. Finley: &ldquo;This doctrine had well nigh ruined me.&rdquo; He later found release among the Methodists and became one of their great preachers.'))
+A(PORTRAIT('david-purviance-1848.jpg', 'David Purviance', 'Cane Ridge, Kentucky &middot; 1792 &middot; about twenty-five',
+  'Purviance (1766&ndash;1847): elder at Cane Ridge, one of Stone&rsquo;s Springfield Presbytery, a signer of the Last Will (Chapter 4). The engraving is the old man, the frontispiece of his <i>Biography</i> (1848), signed &ldquo;In the Bonds of Love.&rdquo;', eyebrow='A young man', h='64vh'))
 A(QK('&ldquo;I dashed the book across the room and never opened it again.&rdquo;',
      'David Purviance, recalling 1792 &middot; Levi Purviance, <i>Biography of Elder David Purviance</i> (1848), p. 138', 'Cane Ridge, 1792', 'pur',
      'He had just read: &ldquo;The salvation of the non-elect must remain as it ever was, an impossibility.&rdquo; Earlier: &ldquo;The thought that God was hard, wounded my conscience and increased my distress.&rdquo; Purviance became one of Stone&rsquo;s Springfield Presbytery, and signed the Last Will (Chapter 4).'))
@@ -420,7 +424,7 @@ S = [_ALL[0],
      P('A father rides home'), P('Was it Eli?'), P('our babies are glorified'), P('What he had preached'),
      P('had a sweet voice'), P('fallen asleep in each other'), P('reprobation choked him'), P('predestined her children'),
      P('ashes of her children'), P('could not accept the doctrine of Infant Damnation'), P('raccoons make their homes'),
-     P('If I am one of the elect'), P('I dashed the book'), P('presumptuous charity'), P('A father in Ohio'), P('on my knee'), P('everlasting burnings'), CAN(1),
+     P('presumptuous charity'), P('A father in Ohio'), P('on my knee'), P('everlasting burnings'), P('David Purviance</h2>'), P('I dashed the book'), P('James B. Finley</h2>'), P('If I am one of the elect'), CAN(1),
   SECT('Part II', 'The Mourners&rsquo; Bench', 'Willing to come, and kept waiting', 'The second thing our people said could not be: that those who wish to come to Christ are turned away.'),
      P('come to this?'), P('nineteen years old'), P('one of the reprobate'), P('I shall die and be lost forever'),
      P('better understood the work of the Spirit'), P('every hand in the congregation'), P('alone with her God'),
