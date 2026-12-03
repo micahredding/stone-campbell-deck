@@ -78,7 +78,7 @@ A(QK('&ldquo;Was it Eli? Was it my boy? And did Anna have to stand and see it al
 A(QK('&ldquo;If I tell her that our babies are glorified, the thought that possibly they were of the non-elect will only aggravate her woe.&rdquo;',
      WIL + ', p. 103', 'What he could not say', 'wil',
      'His thoughts as Williams gives them. In his theology a dying child&rsquo;s fate lay in God&rsquo;s secret decree; baptism had nothing to do with it (he was a Baptist; they did not baptize infants). He had no word of comfort to give.', size='clamp(30px,6vmin,76px)'))
-A(CARD('How does a loving father<br>' + G('come to this?'), 'Back eleven years.', ''))
+A(CARD('How does a loving father<br>' + G('come to this?'), 'Back to 1804: the young man who waited.', ''))
 
 # ---------- II. THE YOUNG MAN WHO WAITED ----------
 A(PORTRAIT('smith-sartain-1870.jpg', 'John Smith', 'Stockton&rsquo;s Valley, Kentucky<br>1804 &middot; nineteen years old',
@@ -219,10 +219,10 @@ A(TALK('William Amend', [
 A(PORTRAIT('wilcox-adamson-bentley.jpg', 'Adamson Bentley', 'Baptist preacher at Warren, Ohio',
   'He had first ordered the meetinghouse kept shut against Scott. Then twenty-nine were baptized in eight days. Drawing from Wilcox (1918).', eyebrow='Warren &middot; winter 1827&ndash;28', h='60vh'))
 A(QK('&ldquo;to take my little children on my knee &hellip; and wonder which of them was to be finally and forever lost!&rdquo;',
-     'Adamson Bentley, as Baxter gives it &middot; ' + BAX + ', p. 137', 'Before', 'bax',
-     'The first inconceivable again, in another father.'))
+     'Adamson Bentley, as Baxter gives it &middot; ' + BAX + ', p. 137', 'Adamson Bentley, before', 'bax',
+     'Adamson Bentley, the Baptist preacher at Warren, Ohio, remembering. We hear his release later.'))
 A(QK('&ldquo;But now I see the gospel admits all to salvation! Now I can have hope of every one for eternal happiness!&rdquo;',
-     'Adamson Bentley &middot; ' + BAX + ', p. 137', 'After', 'bax', 'Release.'))
+     'Adamson Bentley &middot; ' + BAX + ', p. 137', 'Bentley, after', 'bax', 'Release. The same father as in the first section.'))
 A(QK('&ldquo;if the Lord, as they believed, had received them, why should the church reject whom he had accepted?&rdquo;',
      BAX + ', p. 162', 'Sharon, Ohio &middot; 1828', 'bax',
      'The Baptists refused Scott&rsquo;s converts: &ldquo;they had given in no experience.&rdquo; Thomas Campbell pleaded for three weeks.'))
@@ -304,11 +304,87 @@ A('<section class="slide idea room"><div class=eyebrow>Today&rsquo;s idea</div>'
   '<div class=litany style="text-align:left;gap:2.6vmin;max-width:90vw;margin-top:6vmin">'
   + ''.join('<div class="no frag" style="font-size:clamp(32px,6vmin,74px)">%s</div>' % t for t in (
     'No one is condemned for what they cannot do; no one is kept from what they can do.',
-    'God won&rsquo;t force you, and he will not deny you.'))
-  + '</div><aside class=notes>Two clicks. Assurance recovered: not a feeling to wait for, but a promise to act on, the same hour. The torches at Slate Creek, the father who ran. The priesthood of all believers at the door: the act is yours, and no vote stands over it.</aside></section>')
+    'God takes your yes, however small, and makes it a priest&rsquo;s.'))
+  + '</div><aside class=notes>Two clicks. Assurance recovered: not a feeling to wait for, but a promise to act on, the same hour. The torches at Slate Creek, the father who ran. Then agency: the act is yours, no vote stands over it, and God makes the small step a priest&rsquo;s. Also: God won&rsquo;t force you, and he will not deny you.</aside></section>')
 A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>Prompts: Where do we still ask people for proof of an inner experience before they fully belong? What is the modern mourners&rsquo; bench? When has the church kept someone waiting whom God had already received? Who in your life said &ldquo;think for yourself&rdquo;?</aside>',
          w3b.pick('&#9670; for discussion', 0), flags=re.S).replace('&#9670; for discussion', '&#9670; for discussion &middot; Chapter 11', 1))
 A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>The site: stone-campbell.micahredding.com. Today&rsquo;s sources: Williams, <i>Life of Elder John Smith</i> (1870); Baxter, <i>Life of Elder Walter Scott</i> (1874); Hayden, <i>Early History of the Disciples in the Western Reserve</i> (1875); Campbell, <i>Christian Baptist</i> (1827), <i>Millennial Harbinger</i> (1830, 1837), <i>Christian System</i>; Luther, <i>Large Catechism</i>; Rowan Williams, <i>Being Christian</i>.</aside>',
           w3b.pick('stone-campbell.micahredding.com'), flags=re.S).replace('<h2 class=url>stone-campbell.micahredding.com</h2>',
           '<h2 class=url style="letter-spacing:.02em"><span style="color:var(--gold)">stone-campbell</span><span style="color:#ede4d3;opacity:.75">.micahredding.com</span></h2>', 1))
 A(BLACK)
+
+# ---------- ADDED 2026-12-03 (Micah: "the practical use"; "assurance is agency") ----------
+A(QK('&ldquo;We know of no more strongly marked instance of theory outrunning practice&rdquo;',
+     BAX + ', p. 53', 'A church in New York, 1820', 'bax',
+     'Scott read a pamphlet from a small Scotch Baptist church in New York: plainly read, the New Testament ties remission of sins to baptism; it asked &ldquo;whether it was not in baptism that they passed, as it were, out of one state into another.&rdquo; But they only described it. Its practical value &ldquo;even its authors did not seem to realize.&rdquo; Scott went to New York and found the practice &ldquo;far in the rear.&rdquo; The practical use: offer it, tonight, to the person asking what to do.'))
+A(QK('&ldquo;all who felt as did the multitude who on Pentecost cried out, &lsquo;Men and brethren, what shall we do?&rsquo; &hellip; might, like them, &lsquo;gladly receive the Word,&rsquo; and feel an assurance that the promise was fulfilled to the joy of their hearts.&rdquo;',
+     BAX + ', pp. 123&ndash;124', 'The practical use', 'bax',
+     'Baxter: &ldquo;One of the great elements restored by Scott was, that&hellip;&rdquo; The doctrine had been a description; Scott made it an invitation. His own phrase: &ldquo;a new advocacy, namely, immediate obedience.&rdquo;'))
+A(QK('&ldquo;It is hard to make a slave feel and act as a freeman.&rdquo;',
+     CS + ', p. 254', 'Campbell', 'cs',
+     'The waiting system kept people passive, waiting to be acted on. The gospel as command gives the person something to do.', size='clamp(40px,8vmin,100px)'))
+A(CARD('Assurance is agency.', 'Not only certainty that God has received you: God receives your act, even a feeble one, and raises it.', ''))
+A(TALK('Hiram, Ohio &middot; 1828', [
+    ('An old soldier, 84', '&ldquo;Sir, shall I receive a penny? it is the eleventh hour.&rdquo;', 'bax'),
+    ('Scott', '&ldquo;the Lord commands it, and you shall receive a penny.&rdquo;', 'bax')],
+  'Two clicks. Baxter p. 148: a Revolutionary colonel, at the end of his life. The parable of the laborers (Matthew 20): the last hired get the full wage. The feeble step, fully received.'))
+A(QK('&ldquo;True, when I was immersed, I submitted to it simply as a command of God, without knowing the blessings connected with it.&rdquo;',
+     'John Smith, recalling 1804 &middot; ' + WIL + ', p. 294', 'Smith, looking back', 'wil',
+     'He went into the water not knowing what God was giving him. New York had the meaning without the practice; Smith had the practice without the meaning. God received the step anyway.'))
+A(QK('&ldquo;Now all christians being made priests to God, and made to worship in the place where the Jewish priests stood&rdquo;',
+     'Alexander Campbell, &ldquo;Ancient Gospel&mdash;No. I,&rdquo; <i>Christian Baptist</i>, January 7, 1828', 'The priest&rsquo;s washing', 'cb5',
+     'Campbell reads baptism as the laver: the basin between the altar and the holy place, where the priests washed before going in. Immersion &ldquo;stands in the same place in the christian temple&rdquo; (Hebrews 10:22, &ldquo;our bodies washed with pure water&rdquo;). The water is a priest&rsquo;s washing.'))
+A(QK('&ldquo;so soon as they have believingly been immersed into the name of the Lord Jesus for the remission of their sins, they are all made sons and daughters, kings and priests to God&rdquo;',
+     'Alexander Campbell, <i>Millennial Harbinger</i> (1830), p. 368', 'Kings and priests', 'mh30',
+     'He goes on: they &ldquo;have a right to meet in his name to break the loaf of blessing&hellip; without the intervention of a mediator, priest, or prophet, consecrated by human hands.&rdquo; Sons and daughters: the ideal voiced, not yet extended to women at the table.'))
+A(QK('&ldquo;Nearly every convert became a preacher either in public or private&rdquo;',
+     BAX + ', p. 183', 'The Western Reserve, 1828', 'bax',
+     'The feeble step became a priest&rsquo;s step. Ordinary people, waiting a year before, now teaching, exhorting, baptizing.', size='clamp(40px,8vmin,100px)'))
+
+def SECT(n, title, sub, note):
+    return ('<section class="slide breath sect"><div class=eyebrow>%s</div><h1>%s</h1><div class=table-line></div>'
+            '<h2 style="max-width:none;color:var(--gold);font-style:italic;font-size:clamp(32px,6.2vmin,78px);margin-top:3vmin">%s</h2><aside class=notes>%s</aside></section>' % (n, title, sub, note))
+
+_ALL = S[:]
+def P(anchor):
+    hits = [x for x in _ALL if anchor in x]
+    if len(hits) > 1:   # prefer the slide that shows the phrase, not one that only mentions it in its notes
+        hits = [x for x in hits if anchor in re.sub(r'<aside.*?</aside>', '', x, flags=re.S)]
+    assert len(hits) == 1, (anchor, len(hits))
+    return hits[0]
+def CAN(k):
+    return [x for x in _ALL if 'This cannot be:' in x][k - 1]
+
+S = [_ALL[0],
+     P('Where do we meet'), P('in space.'), P('<h1>A Church Called Liberty</h1>'),
+  SECT('Part I', 'Infant Damnation', 'Could God damn a child?', 'Four parts this morning: infant damnation, the mourners&rsquo; bench, welcome, agency. The first two are things our people said could not be; the last two are what they found instead.'),
+     P('A father rides home'), P('Was it Eli?'), P('our babies are glorified'),
+     P('had a sweet voice'), P('fallen asleep in each other'), P('reprobation choked him'), P('predestined her children'),
+     P('ashes of her children'), P('could not accept the doctrine of Infant Damnation'), P('raccoons make their homes'),
+     P('If I am one of the elect'), P('I dashed the book'), P('on my knee'), CAN(1),
+  SECT('Part II', 'The Mourners&rsquo; Bench', 'Willing to come, and kept waiting', 'The second thing our people said could not be: that those who wish to come to Christ are turned away.'),
+     P('come to this?'), P('nineteen years old'), P('one of the reprobate'), P('I shall die and be lost forever'),
+     P('better understood the work of the Spirit'), P('every hand in the congregation'), P('alone with her God'),
+     P('Willing to come,<br>'), P('the Anxious Seat of the Presbyterians'), P('Side path &middot; who was waiting'), P('Side path &middot; Wesley'),
+     P('according to the doctrine, the Lord was not'), P('Wait and not work'), P('How long?'), P('twenty-six years; but'),
+     P('Side path &middot; the trial of experience'), P('God is willing to pardon them'), P('why should the church reject'), P('better men than I am'), CAN(2),
+  SECT('Part III', 'Welcome', 'That same hour', 'What they found: God receives the sinner the moment he comes. Smith in Kentucky and Scott in Ohio found it two hundred miles apart, in the same years.'),
+     P('we are all in the dark'), P('his only oracle'), P('what other question to ask him'),
+     P('Meanwhile, on the Western Reserve'), P('no more admitted of a proxy'), P('theory outrunning practice'), P('Thirty-four baptisms'),
+     P('The order, as Scott found it'), P('The effort was a failure'), P('that same hour will the Lord receive him'), P('take God at his word'),
+     P('gladly receive the Word'), P('Baptist preacher at Warren, Ohio'), P('Release. The same father'), P('Why have I been waiting so long'),
+     P('I shall work no more'), P('ghostly sycamores'), P('it is my wish to be a Christian'), P('I thank you for this, Colonel Mason'), P('called it Liberty'),
+     P('one thousand new converts'),
+     P('The recovery<br>of assurance'), P('<div class=eyebrow>No waiting</div>'), P('ready and willing to meet and receive'), P('a great way off'), P('the anxious seat does now'),
+     P('all my former sins were remitted'), P('the ancients built'), P('Nevertheless I am baptized'), P('one Baptism for the remission'),
+  SECT('Part IV', 'Agency', 'The step of a priest', 'Assurance is agency. Baptism is the one act no one can do for you; God receives it, however feeble, and makes it the step of a priest.'),
+     P('engages the will and affections'), P('<span class=q>&ldquo;It is hard to make a slave'), P('Assurance is agency.'), P('shall I receive a penny'), P('without knowing the blessings'),
+     P('The priest&rsquo;s washing'), P('kings and priests to God'), P('Nearly every convert became a preacher'), P('Side path &middot; Nancy'),
+     P('the right to call me Father'),
+     P('The same immediacy, read two ways'), P('abolish the mourners too'), P('Side path &middot; Lunenburg'),
+     P('wretchedness of hope deferred'), P('I suppose you are right, Johnny'), P('&ldquo;think for yourself&rdquo;'),
+     P('Today&rsquo;s idea'), P('for discussion &middot; Chapter 11'), P('stone-campbell</span>'), BLACK]
+_d = [re.sub(r'<[^>]+>', ' ', x)[:70] for i, x in enumerate(S) if any(x is y for y in S[:i])]
+assert not _d, _d
+_left = [x for x in _ALL if all(x is not y for y in S)]
+assert not _left, ['unplaced: ' + re.sub(r'<[^>]+>', ' ', x)[:80] for x in _left]

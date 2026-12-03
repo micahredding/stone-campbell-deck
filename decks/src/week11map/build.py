@@ -18,18 +18,10 @@ SIDE = [
 ]
 SECTIONS = [
     ('Opening', 'Where do we meet'),
-    ('The ride home', 'A father rides home'),
-    ('The young man who waited', 'Stockton&rsquo;s Valley, Kentucky<br>1804'),
-    ('The fire', 'had a sweet voice'),
-    ('Not only Smith', 'If I am one of the elect'),
-    ('The mourners', 'Willing to come,'),
-    ('Smith&rsquo;s turn', 'we are all in the dark'),
-    ('Walter Scott', 'Meanwhile, on the Western Reserve'),
-    ('The recovery of assurance', 'The recovery<br>of assurance'),
-    ('Homecoming', 'Nevertheless I am baptized'),
-    ('A current voice', 'Rowan Williams, <i>Being Christian</i>'),
-    ('Candor', 'The same immediacy, read two ways'),
-    ('His mother', 'wretchedness of hope deferred'),
+    ('I. Infant Damnation', 'Infant Damnation</h1>'),
+    ('II. The Mourners&rsquo; Bench', 'The Mourners&rsquo; Bench</h1>'),
+    ('III. Welcome', 'Welcome</h1>'),
+    ('IV. Agency', 'Agency</h1>'),
     ('Close', 'Today&rsquo;s idea'),
 ]
 def docs(between, clean): return R.docs(between, clean, [])
