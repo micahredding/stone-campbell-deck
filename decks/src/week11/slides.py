@@ -37,10 +37,15 @@ def TALK(eyebrow, lines, note, size='clamp(34px,6.2vmin,78px)'):
             '<aside class=notes>%s</aside></section>' % (eyebrow, rows, note))
 
 def CANNOT(k, note):
-    # Micah's frame (2026-12-03): two things our people said could not be. k = 1: the first; k = 2: both, the second on a click.
+    # Micah's frame (2026-12-03): two things our people said could not be.
+    # k = 1 (end of Part I): only "This cannot be." k = 2 (end of Part II): the list, one item per click.
+    if k == 1:
+        return ('<section class="slide room"><div class=eyebrow>Our people said</div>'
+                '<h1 style="max-width:none;font-size:clamp(64px,14vmin,180px)">This cannot be.</h1>'
+                '<aside class=notes>%s</aside></section>' % note)
     items = ['that infants who die might be <span style="color:var(--gold)">damned;</span>',
              'that those who wish to come to Christ are <span style="color:var(--gold)">turned away.</span>']
-    rows = ''.join('<div class="no%s" style="font-size:clamp(38px,7.4vmin,94px);line-height:1.2">%s</div>' % (' frag' if (k == 2 and n == 1) else '', t) for n, t in enumerate(items[:k]))
+    rows = ''.join('<div class="no frag" style="font-size:clamp(38px,7.4vmin,94px);line-height:1.2">%s</div>' % t for t in items)
     return ('<section class="slide room"><div class=eyebrow>Our people said</div>'
             '<h2 style="max-width:none;font-size:clamp(48px,10vmin,128px)">This cannot be:</h2>'
             '<div class=litany style="text-align:left;gap:2.4vmin;max-width:88vw;margin-top:3vmin">%s</div>'
@@ -128,7 +133,7 @@ A(QK('&ldquo;the heart of the father could not accept the doctrine of Infant Dam
 A(QK('&ldquo;I am John Smith, from Stockton&rsquo;s Valley. In more recent years, I have lived in Wayne, among the rocks and hills of the Cumberland. Down there, saltpeter caves abound, and raccoons make their homes.&rdquo;',
      WIL + ', p. 115', 'Side path &middot; how he got the name', 'wil',
      'Side path. Crab Orchard, Kentucky, 1815, at the Tate&rsquo;s Creek Association: he arrived ragged, his white cravat buried with his wife; a young minister asked, &ldquo;Why does that dirty fellow follow us?&rdquo; This was his introduction. The name stuck.'))
-A(CANNOT(1, 'The first of two things our people said could not be. The second is coming. (Micah&rsquo;s frame; no quotation marks.)'))
+A(CANNOT(1, 'Say it plainly: that a child who dies might be damned. Our people said, this cannot be. The list comes at the end of Part II, with the second thing. (Micah&rsquo;s frame; no quotation marks.)'))
 
 # ---------- IV. NOT ONLY SMITH ----------
 A(QK('&ldquo;If I am one of the elect, I will be saved in God&rsquo;s good time; and if I am one of the non-elect, praying will do me no good, as Christ did not die for them.&rdquo;',
@@ -172,7 +177,7 @@ A(QK('&ldquo;She stands as a criminal at the bar in the presence of her judges, 
 A(QK('&ldquo;We all know that God is willing to pardon them, and certainly they are anxious to receive it.&rdquo;',
      'Barton Stone at Millersburg, Kentucky, c. 1821, as Samuel Rogers recalled it &middot; <i>Autobiography of Elder Samuel Rogers</i> (1880), p. 55', 'Stone, at the mourners&rsquo; bench', 'rog',
      'His own revival&rsquo;s mourners &ldquo;refused to be comforted.&rdquo; Stone urged them to be baptized. Rogers thought &ldquo;our dear old brother was beside himself,&rdquo; and Stone dropped it. The habit outlived the doctrine: Gen. Samuel Williams told Smith, &ldquo;though we now reject it as absurd, we still strangely act under its influence&rdquo; (Williams p. 201).'))
-A(CANNOT(2, 'Both, now. One click brings the second. Same root: a hidden decree, or a feeling, that no one could read. Next: how Smith and Scott each found the way out.'))
+A(CANNOT(2, 'The list: two clicks, one per item. The first we met in Part I; the second is this part. Same root: a hidden decree, or a feeling, that no one could read. Next: how Smith and Scott each found the way out.'))
 
 # ---------- VI. SMITH'S TURN ----------
 A(QK('&ldquo;Brethren,&rdquo; said he, &ldquo;something is wrong&mdash;I am in the dark&mdash;we are all in the dark; but how to lead you to the light, or to find the way myself, before God, I know not.&rdquo;',
@@ -407,7 +412,7 @@ def P(anchor):
     assert len(hits) == 1, (anchor, len(hits))
     return hits[0]
 def CAN(k):
-    return [x for x in _ALL if 'This cannot be:' in x][k - 1]
+    return [x for x in _ALL if ('This cannot be.' if k == 1 else 'This cannot be:') in x][0]
 
 S = [_ALL[0],
      P('Where do we meet'), P('in space.'), P('<h1>A Church Called Liberty</h1>'),
