@@ -17,7 +17,7 @@ w9 = _load('w9slides', 'week9/slides.py')
 w8, w4, w3b = w9.w8, w9.w4, w9.w3b
 C, CARD, G, BLACK, Q, N = w4.C, w4.CARD, w4.G, w4.BLACK, w8.Q, w8.N
 PATDEFS, CHRISTENDOM_CSS = w8.PATDEFS, w8.CHRISTENDOM_CSS
-QK, LIST, BIGQ = w8.QK, w8.LIST, w8.BIGQ
+QK, LIST, BIGQ, K = w8.QK, w8.LIST, w8.BIGQ, w8.K
 PORTRAIT, WITHBG = w9.PORTRAIT, w9.WITHBG
 
 WIL = 'J. A. Williams, <i>Life of Elder John Smith</i> (1870)'
@@ -378,6 +378,15 @@ A(LIST('Choosing the moment', 'For us', [
     'What commission do we lay on <span style="color:var(--gold)">the newly baptized?</span>'],
   'One click each. Talk it out. The person&rsquo;s own act, in relationship to God, received by the church as the making of a priest. What would that look like here: in how we answer a child, how we baptize an old man, what we say to someone coming up out of the water?', size='clamp(28px,5.2vmin,64px)'))
 
+
+# ---------- ADDED 2026-12-03 (Micah: the bench churches fenced baptism, and the whole church, as the table had been fenced) ----------
+A(WITHBG(CARD('First the table.<br>' + G('Now the water.'),
+  'The same fence. At Cane Ridge (Chapter 1) the elders examined you and handed you a token before you could come to the table; Alexander gave his token back in Glasgow (Chapter 5). The mourners&rsquo; bench churches put the same examination at the water: no approved experience, no baptism; no baptism, no table, no membership. They fenced baptism, and with it the whole church. Stone had taken the fence down at the table by calling sinners simply to come; Smith and Scott took it down at the water. A Scottish communion token, 1750.', 'The same fence'),
+  'recap-communion-token-1750.jpg', .3))
+A(BIGQ(K(Q('&ldquo;to open the gates of admission into the Church as wide as the gates of heaven&rdquo;',
+     'Alexander Campbell, November 1810 &middot; in Richardson, <i>Memoirs of Alexander Campbell</i>, vol. 1', 'The gates of admission'), 'rich2'), 'clamp(38px,8.4vmin,106px)', '26ch') +
+  N('Chapter 5: his own line, eighteen years before Slate Creek, said against making infant baptism a term of communion. The movement had already said it of the table. Now it would be true at the water: Campbell, 1827, &ldquo;no right, no law, nor precedent for putting off an applicant for one single day.&rdquo;'))
+
 _ALL = S[:]
 def P(anchor):
     hits = [x for x in _ALL if anchor in x]
@@ -400,7 +409,7 @@ S = [_ALL[0],
      P('better understood the work of the Spirit'), P('every hand in the congregation'), P('alone with her God'),
      P('Willing to come,<br>'), P('the Anxious Seat of the Presbyterians'), P('Side path &middot; who was waiting'), P('Side path &middot; Wesley'),
      P('according to the doctrine, the Lord was not'), P('Wait and not work'), P('How long?'), P('twenty-six years; but'),
-     P('Side path &middot; the trial of experience'), P('God is willing to pardon them'), P('why should the church reject'), P('better men than I am'), CAN(2),
+     P('Side path &middot; the trial of experience'), P('God is willing to pardon them'), P('why should the church reject'), P('better men than I am'), P('Now the water.'), P('The gates of admission'), CAN(2),
   SECT('Part III', 'Welcome', 'That same hour', 'What they found: God receives the sinner the moment he comes. Smith in Kentucky and Scott in Ohio found it two hundred miles apart, in the same years.'),
      P('we are all in the dark'), P('his only oracle'), P('what other question to ask him'),
      P('Meanwhile, on the Western Reserve'), P('no more admitted of a proxy'), P('theory outrunning practice'), P('without knowing the blessings'), P('Thirty-four baptisms'),
