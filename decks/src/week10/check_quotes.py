@@ -8,6 +8,7 @@ DB = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, '..', 'stone-campb
 QC = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, '..', 'agent-framework', 'tools', 'quote_check.py')
 X = os.path.join(DB, '91 Extracted Text'); P = os.path.join(X, 'Primary Periodicals'); U = os.path.join(X, 'Universalism Sources (2026-11-24)')
 SRC = {
+    'sto': os.path.join(X, 'The Biography of Eld. Barton Warren Stone.md'),
     'wil': os.path.join(X, 'Life of Elder John Smith (Williams 1870, archive.org text).md'),
     'bax': os.path.join(X, 'Life of Elder Walter Scott (William Baxter 1874).txt'),
     'hay': os.path.join(X, 'Early History of the Disciples in the Western Reserve (A. S. Hayden 1875).txt'),
