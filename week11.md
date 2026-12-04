@@ -2,7 +2,7 @@
 
 [← All chapters](.)
 
-*Was Chapter 10 (December 6) until Micah, 2026-12-04, when Baptism moved up to Chapter 10. Date to be set.*
+*Planned for Sunday, December 13, 2026. Was Chapter 10 (December 6) until Micah, 2026-12-04, when Baptism moved up to Chapter 10.*
 
 **Emphasis (Micah, 2026-12-01):** Enlightenment rationality and science as the property of the church: validating the Churches of Christ's Enlightenment roots and the natural theology of 728b. Current voices: Peter Harrison (Protestant Bible-reading and the birth of science), Benedict XVI ("the Enlightenment is of Christian origin"), Marilynne Robinson. Verified quotations: database `10 Research Projects/The Great Tradition on Reason and the Assembly/`.
 
