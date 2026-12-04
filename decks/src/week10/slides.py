@@ -146,7 +146,7 @@ A(QK('<span style="font-style:italic;color:var(--gold)">&ldquo;I dashed the book
      'He had just read: &ldquo;The salvation of the non-elect must remain as it ever was, an impossibility.&rdquo; Earlier: &ldquo;The thought that God was hard, wounded my conscience and increased my distress.&rdquo; Purviance became one of Stone&rsquo;s Springfield Presbytery, and signed the Last Will (Chapter 4).'))
 
 # ---------- V. THE SECOND: WAITING ----------
-A(CARD('Willing to come,<br>' + G('and kept waiting.'), 'The second thing. The seekers.', 'The mourners'))
+A(CARD('Many people wanted to come,<br>but the church ' + G('turned them away.'), 'The second thing. The seekers: willing to come, and kept waiting.', 'The mourners'))
 A(QK('&ldquo;the Anxious Seat of the Presbyterians, the Mourning Bench of the Methodists and the Experience of the Baptists had usurped the place of christian Baptism&rdquo;',
      'Walter Scott, <i>The Evangelist</i>, June 1841', 'Three seats', 'ev41',
      'Three churches, three waiting places. Presbyterians baptized infants, but conversion came later and opened the Lord&rsquo;s Supper (the token, Chapter 1). Methodists held God willing, but the assurance had to be felt. Baptists voted on your experience before the water. In all three, baptism did not settle it; a feeling did.'))
@@ -413,37 +413,40 @@ def P(anchor):
         hits = [x for x in hits if anchor in re.sub(r'<aside.*?</aside>', '', x, flags=re.S)]
     assert len(hits) == 1, (anchor, len(hits))
     return hits[0]
+def ST(html, note, eyebrow=''):
+    # a story card (Micah, 2026-12-04): the narrative in plain words between the quotations
+    return CARD(html, note, eyebrow)
 def CAN(k):
     return [x for x in _ALL if ('This cannot be.' if k == 1 else 'This cannot be:') in x][0]
 
 S = [_ALL[0],
      P('Which image depicts baptism?'), P('does the work.'), P('<h1>A Church Called Liberty</h1>'),
   SECT('Part I', 'Infant Damnation', 'Could God damn a child?', 'Five parts this morning: infant damnation, the mourners&rsquo; bench, welcome, priesthood, choosing the moment. The first two are things our people said could not be; the last three are what they found instead.'),
-     P('A father rides home'), P('Was it Eli?'), P('our babies are glorified'), P('What he had preached'),
-     P('had a sweet voice'), P('fallen asleep in each other'), P('reprobation choked him'), P('predestined her children'),
-     P('ashes of her children'), P('could not accept the doctrine of Infant Damnation'), P('raccoons make their homes'),
-     P('presumptuous charity'), P('A father in Ohio'), P('on my knee'), P('everlasting burnings'), P('David Purviance</h2>'), P('What he read'), P('I dashed the book'), P('James B. Finley</h2>'), P('If I am one of the elect'), CAN(1),
+     P('A father rides home'), P('Was it Eli?'), P('our babies are glorified'), ST('He had preached it himself.', 'Smith had been a Baptist preacher for years, a Calvinist of the Philadelphia Confession. Next: what he preached about children who die.', 'A Baptist preacher'), P('What he had preached'),
+     ST('The night before, Anna had gone out<br>' + G('to sing to a dying neighbor.'), 'Back up one night. She took the baby; the older children stayed home with her brother and a younger sister.', 'January 7, 1815'), P('had a sweet voice'), P('fallen asleep in each other'), P('reprobation choked him'), P('predestined her children'),
+     P('ashes of her children'), ST('Riding home to Kentucky,<br>' + G('he began to doubt.'), 'He took his two surviving children back to Kentucky.', 'After the fire'), P('could not accept the doctrine of Infant Damnation'), P('raccoons make their homes'),
+     ST('Smith was not the only one.', 'Parents and young people across the frontier lay awake over the same doctrine. Some ministers dared to hope out loud, and were disciplined for it.', 'Not only Smith'), P('presumptuous charity'), P('A father in Ohio'), P('on my knee'), P('everlasting burnings'), ST('A young man at Cane Ridge<br>' + G('went looking for comfort in a book.'), 'Troubled by election, he asked a friend for help, and the friend handed him a book.', 'Cane Ridge, 1792'), P('David Purviance</h2>'), P('What he read'), P('I dashed the book'), P('James B. Finley</h2>'), P('If I am one of the elect'), CAN(1),
   SECT('Part II', 'The Mourners&rsquo; Bench', 'Willing to come, and kept waiting', 'The second thing our people said could not be: that those who wish to come to Christ are turned away.'),
-     P('come to this?'), P('nineteen years old'), P('one of the reprobate'), P('I shall die and be lost forever'),
-     P('Willing to come,<br>'), P('the Anxious Seat of the Presbyterians'), P('Side path &middot; who was waiting'), P('Side path &middot; Wesley'),
-     P('according to the doctrine, the Lord was not'), P('Wait and not work'), P('How long?'), P('twenty-six years; but'),
-     P('Side path &middot; the trial of experience'), P('God is willing to pardon them'), P('why should the church reject'), P('better men than I am'), P('Now the water.'), P('The gates of admission'), CAN(2), P('fenced his mercies.'),
+     P('come to this?'), ST('At nineteen, Smith wanted to come to Christ.<br>' + G('He was told to wait.'), 'Stockton&rsquo;s Valley, Kentucky, 1804. Ten months of waiting for a sign that he was one of the elect.', '1804'), P('nineteen years old'), P('one of the reprobate'), P('I shall die and be lost forever'),
+     P('Many people wanted to come'), P('the Anxious Seat of the Presbyterians'), P('Side path &middot; who was waiting'), P('Side path &middot; Wesley'),
+     P('according to the doctrine, the Lord was not'), P('Wait and not work'), ST('Some waited for years.', 'The numbers on the next slide, one name per click.', 'How long'), P('How long?'), P('twenty-six years; but'),
+     P('Side path &middot; the trial of experience'), ST('Even Barton Stone saw it,<br>' + G('and could not change it.'), 'Millersburg, Kentucky, about 1821, as Samuel Rogers remembered it.', 'Stone'), P('God is willing to pardon them'), ST('When Scott&rsquo;s converts asked to join,<br>' + G('the Baptists said no.'), 'Sharon, Ohio, 1828. They had believed and been baptized, but had told the church no experience.', 'Sharon, Ohio &middot; 1828'), P('why should the church reject'), P('better men than I am'), P('Now the water.'), P('The gates of admission'), CAN(2), P('fenced his mercies.'),
   SECT('Part III', 'Welcome', 'That same hour', 'What they found: God receives the sinner the moment he comes. Smith in Kentucky and Scott in Ohio found it two hundred miles apart, in the same years.'),
-     P('we are all in the dark'), P('his only oracle'), P('what other question to ask him'),
-     P('Meanwhile, on the Western Reserve'), P('no more admitted of a proxy'), P('theory outrunning practice'), P('without knowing the blessings'), P('Thirty-four baptisms'),
-     P('The order, as Scott found it'), P('The effort was a failure'), P('that same hour will the Lord receive him'), P('take God at his word'),
-     P('gladly receive the Word'), P('kept shut against Scott'), P('Release. The same father'), P('A boy hears Scott'),
-     P('ghostly sycamores'), P('it is my wish to be a Christian'), P('I thank you for this, Colonel Mason'), P('called it Liberty'),
+     ST('One Sunday in 1822,<br>' + G('Smith stopped in the middle of his sermon.'), 'Spencer&rsquo;s Creek, Kentucky, March 1822. Seven years after the fire.', 'Kentucky'), P('we are all in the dark'), P('his only oracle'), ST('A young man asked to be baptized<br>' + G('with no vision to tell.'), 'Jacob Coons, October 1825. Smith told him to say whatever he pleased to the church.', '1825'), P('what other question to ask him'),
+     P('Meanwhile, on the Western Reserve'), P('no more admitted of a proxy'), ST('Scott read about a church that taught<br>baptism for the forgiveness of sins,<br>' + G('and never offered it.'), 'A small Scotch Baptist church in New York, about 1820. He went to see it for himself.', 'New York'), P('theory outrunning practice'), P('without knowing the blessings'), P('Thirty-four baptisms'),
+     P('The order, as Scott found it'), P('The effort was a failure'), ST('He tried again at New Lisbon.<br>' + G('This time, someone came.'), 'New Lisbon, Ohio, November 18, 1827.', 'New Lisbon &middot; 1827'), P('that same hour will the Lord receive him'), P('take God at his word'),
+     P('gladly receive the Word'), ST('In Warren, the preacher who had shut his doors to Scott<br>' + G('heard him, and was set free.'), 'Adamson Bentley, the father from Part I.', 'Warren'), P('kept shut against Scott'), P('Release. The same father'), P('A boy hears Scott'),
+     ST('Back in Kentucky,<br>' + G('Smith stopped making people wait.'), 'From 1828 he baptized people the night they believed.', 'Kentucky &middot; 1828'), P('ghostly sycamores'), ST('At Slate Creek, a lawyer asked to be baptized<br>' + G('without telling his experience.'), 'Colonel John T. Mason, spring 1828.', 'Slate Creek'), P('it is my wish to be a Christian'), P('I thank you for this, Colonel Mason'), P('called it Liberty'),
      P('one thousand new converts'),
      P('The recovery<br>of assurance'), P('<div class=eyebrow>No waiting</div>'), P('ready and willing to meet and receive'), P('a great way off'), P('the anxious seat does now'),
      P('all my former sins were remitted'), P('the ancients built'), P('engages the will and affections'), P('Nevertheless I am baptized'), P('one Baptism for the remission'),
   SECT('Part IV', 'Priesthood', 'Made priests to God', 'Campbell&rsquo;s explanation of baptism: it makes the believer a priest. The water is the priest&rsquo;s washing; the baptized stand in the sanctuary, and may break the loaf.'),
-     P('Washed, and made priests'), P('The priest&rsquo;s washing'), P('The tabernacle, as Campbell read it'), P('Not in the outer court'), P('kings and priests to God'), P('What the priests may do'),
-     P('Nearly every convert became a preacher'), P('Side path &middot; Nancy'),
+     ST('For Campbell, baptism did more than forgive.<br>' + G('It made you a priest.'), 'The next slides are his explanation.', 'Campbell'), P('Washed, and made priests'), P('The priest&rsquo;s washing'), P('The tabernacle, as Campbell read it'), P('Not in the outer court'), P('kings and priests to God'), P('What the priests may do'),
+     ST('And the new converts<br>' + G('acted like priests.'), 'The Western Reserve, 1828.', 'What happened'), P('Nearly every convert became a preacher'), P('Side path &middot; Nancy'),
      P('The whole church says it too'), P('the right to call me Father'),
      P('The same immediacy, read two ways'), P('abolish the mourners too'), P('Side path &middot; Lunenburg'),
-  P('Choosing the Moment</h1>'), P('wretchedness of hope deferred'), P('I suppose you are right, Johnny'), P('&ldquo;think for yourself&rdquo;'),
-     P('Sir, shall I receive a penny'), P('<div class=eyebrow>Young</div>'), P('For us</h2>'),
+  P('Choosing the Moment</h1>'), ST('In 1831, Smith went home<br>' + G('to the valley where he had waited.'), 'Stockton&rsquo;s Valley, Kentucky, where he had waited ten months in 1804.', 'Stockton&rsquo;s Valley'), P('wretchedness of hope deferred'), P('I suppose you are right, Johnny'), P('&ldquo;think for yourself&rdquo;'),
+     ST('Old and young came forward.', 'Two of them, next.', 'Choosing the moment'), P('Sir, shall I receive a penny'), P('<div class=eyebrow>Young</div>'), P('For us</h2>'),
      P('Today&rsquo;s idea'), P('for discussion &middot; Chapter 10'), P('stone-campbell</span>'), BLACK]
 _d = [re.sub(r'<[^>]+>', ' ', x)[:70] for i, x in enumerate(S) if any(x is y for y in S[:i])]
 assert not _d, _d
