@@ -58,14 +58,20 @@ def HIDE(slide): pass
 # ---------- OPENING ----------
 A(w3b.S[0])   # the class title
 
-# Quiz: from quizzes.md (Micah to confirm the item; none of the remaining items is about baptism).
+# Quiz (Micah, 2026-12-04): "Which image depicts baptism?" Three images, which Micah will supply.
+# Drop them in decks/src/week9/images/ as quiz-baptism-a.jpg, -b.jpg, -c.jpg (or .png/.webp); empty slots show a dashed frame.
+def _quiz_img(letter):
+    for ext in ('jpg', 'png', 'webp'):
+        n = 'quiz-baptism-%s.%s' % (letter, ext)
+        if w9.have(n):
+            return '<img src="%s" alt="" style="max-height:52vh;max-width:28vw;height:auto;border:1px solid rgba(201,162,74,.55)">' % w9.b64(n)
+    return '<div style="width:26vw;height:44vh;border:2px dashed rgba(201,162,74,.5);display:flex;align-items:center;justify-content:center;color:rgba(201,162,74,.6);font-size:clamp(18px,2.6vmin,32px)">image to come</div>'
 A('<section class="slide"><div class=eyebrow>Quiz</div>'
-  '<h2 style="max-width:none;font-size:clamp(40px,7.4vmin,94px)">Where do we meet<br>on Sunday morning?</h2>'
-  '<div class="litany" style="text-align:left;gap:1.6vmin;margin-top:4vmin;font-size:clamp(34px,6.6vmin,84px)">'
-  '<div class=no><span style="color:var(--gold);display:inline-block;width:1.6em">A.</span>In the sanctuary</div>'
-  '<div class=no><span style="color:var(--gold);display:inline-block;width:1.6em">B.</span>In the temple</div>'
-  '<div class=no><span style="color:var(--gold);display:inline-block;width:1.6em">C.</span>In the auditorium</div>'
-  '</div><aside class=notes>From <code>quizzes.md</code> (placeholder: swap if you choose another). Answer: C. A room for hearing, not a holy place: no altar, no priest standing between. Let the room enjoy it.</aside></section>')
+  '<h2 style="max-width:none;font-size:clamp(40px,7.4vmin,94px)">Which image depicts baptism?</h2>'
+  '<div style="display:flex;gap:3vw;justify-content:center;align-items:flex-end;margin-top:4vmin">'
+  + ''.join('<div style="display:flex;flex-direction:column;align-items:center;gap:1.6vmin">%s'
+            '<span style="color:var(--gold);font-size:clamp(34px,6vmin,76px)">%s.</span></div>' % (_quiz_img(l.lower()), l) for l in 'ABC') +
+  '</div><aside class=notes>Quiz (Micah, 2026-12-04). Three images, which Micah supplies. [Answer and what each shows: to come with the images.]</aside></section>')
 
 A(CARD('Last week: the Story<br>' + G('does the work.'),
   'Recap of Chapter 9, &ldquo;The Tale of a Young Universalist.&rdquo; Windham, Ohio, 1828: Aylett Raines came to heckle Walter Scott and could not. Scott read whole chapters as one story, night after night, and the story did the work. When some wanted the Universalist expelled at Warren, Thomas Campbell would sooner put his right arm in the fire; the assembly said no law of Christ condemned him. This morning: the same Scott, the same Reserve, the same year. What Scott offered at the end of the story: baptism, that same hour.', 'Recap'))
@@ -101,17 +107,6 @@ A(QK('&ldquo;The thought that he was, perhaps, one of the reprobate, would somet
 A(TALK('His mother', [('His mother', '&ldquo;you must wait the Lord&rsquo;s time.&rdquo;', 'wil'),
                       ('John', '&ldquo;I do n&rsquo;t believe that the Lord&rsquo;s time will ever come; I shall die and be lost forever!&rdquo;', 'wil')],
   'Two clicks. Williams p. 62. Keep her in mind: she comes back at the end.'))
-A(QK('&ldquo;This assurance he was to receive from those who better understood the work of the Spirit than himself.&rdquo;',
-     WIL + ', p. 61', 'Who decides', 'wil',
-     'Even his relief needed confirming by others.'))
-A(QK('&ldquo;and every hand in the congregation was raised in testimony of his conversion to God.&rdquo;',
-     WIL + ', p. 64', 'December 26, 1804', 'wil',
-     'He told the church his experience; the moderator asked all who believed it &ldquo;a work of grace&rdquo; to raise their right hand. Then, the next day, baptism. The church voted on his soul.'))
-A(QK('&ldquo;he reverently and hopefully left her alone with her God.&rdquo;',
-     WIL + ', p. 77', 'His wife, Anna &middot; c. 1807', 'wil',
-     'Married December 1806. When Anna was seeking, he would not help: &ldquo;no obtrusive human agency, thought he, must interfere with the work of the Spirit.&rdquo; He would not even explain a text to her, lest she &ldquo;improperly take comfort from it.&rdquo; The system made a loving man abandon his wife to her search.'))
-
-# ---------- III. THE FIRE ----------
 A(QK('&ldquo;for Mrs. Smith had a sweet voice, and sang, with pathos, all the melodies of the Church.&rdquo;',
      WIL + ', p. 100', 'January 7, 1815', 'wil',
      'That evening a dying neighbor sent for Anna to sing at her bedside. She took the baby and went, leaving the cabin and the older children with her brother and a younger sister.'))
@@ -422,7 +417,7 @@ def CAN(k):
     return [x for x in _ALL if ('This cannot be.' if k == 1 else 'This cannot be:') in x][0]
 
 S = [_ALL[0],
-     P('Where do we meet'), P('does the work.'), P('<h1>A Church Called Liberty</h1>'),
+     P('Which image depicts baptism?'), P('does the work.'), P('<h1>A Church Called Liberty</h1>'),
   SECT('Part I', 'Infant Damnation', 'Could God damn a child?', 'Five parts this morning: infant damnation, the mourners&rsquo; bench, welcome, priesthood, choosing the moment. The first two are things our people said could not be; the last three are what they found instead.'),
      P('A father rides home'), P('Was it Eli?'), P('our babies are glorified'), P('What he had preached'),
      P('had a sweet voice'), P('fallen asleep in each other'), P('reprobation choked him'), P('predestined her children'),
@@ -430,7 +425,6 @@ S = [_ALL[0],
      P('presumptuous charity'), P('A father in Ohio'), P('on my knee'), P('everlasting burnings'), P('David Purviance</h2>'), P('What he read'), P('I dashed the book'), P('James B. Finley</h2>'), P('If I am one of the elect'), CAN(1),
   SECT('Part II', 'The Mourners&rsquo; Bench', 'Willing to come, and kept waiting', 'The second thing our people said could not be: that those who wish to come to Christ are turned away.'),
      P('come to this?'), P('nineteen years old'), P('one of the reprobate'), P('I shall die and be lost forever'),
-     P('better understood the work of the Spirit'), P('every hand in the congregation'), P('alone with her God'),
      P('Willing to come,<br>'), P('the Anxious Seat of the Presbyterians'), P('Side path &middot; who was waiting'), P('Side path &middot; Wesley'),
      P('according to the doctrine, the Lord was not'), P('Wait and not work'), P('How long?'), P('twenty-six years; but'),
      P('Side path &middot; the trial of experience'), P('God is willing to pardon them'), P('why should the church reject'), P('better men than I am'), P('Now the water.'), P('The gates of admission'), CAN(2), P('fenced his mercies.'),

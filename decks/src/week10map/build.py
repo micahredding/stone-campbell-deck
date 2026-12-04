@@ -18,7 +18,7 @@ SIDE = [
     ('Lunenburg', 'Side path &middot; Lunenburg', 'Side path &middot; Lunenburg'),
 ]
 SECTIONS = [
-    ('Opening', 'Where do we meet'),
+    ('Opening', 'Which image depicts baptism?'),
     ('I. Infant Damnation', 'Infant Damnation</h1>'),
     ('II. The Mourners&rsquo; Bench', 'The Mourners&rsquo; Bench</h1>'),
     ('III. Welcome', 'Welcome</h1>'),
