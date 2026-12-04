@@ -16,7 +16,7 @@ The second slide of each deck is a short quiz drawn from this list (not from the
 - When do we celebrate Easter? (Every Sunday.) — *chosen for Chapter 7 as the second question (Micah, 2026-11-13); dropped from the deck 2026-11-14*
 - What is the anthem of the church of Christ? (728b)
 - Which cornerstone is correct?
-- Where do we meet on Sunday morning? A) in the sanctuary B) in the temple C) in the auditorium — *placeholder in the Chapter 11 deck (2026-12-03); Micah to confirm or swap*
+- Where do we meet on Sunday morning? A) in the sanctuary B) in the temple C) in the auditorium — *placeholder in the Chapter 10 (Baptism) deck (2026-12-03); Micah to confirm or swap*
 - Which of the following is a Restoration Movement publication? A) Christianity Today B) Contending for the Faith C) Charisma Magazine (B) — *used: Chapter 4*
 - Instead of seminaries, we have… A) Sunday schools B) singing schools C) preaching schools (C) — *used: Chapter 6*
 - Finish the song: "This world is not my home, I'm just a-passing through. My treasures are laid up…" (somewhere beyond the blue). Extra points if you can sing the next line. — *chosen for Chapter 7 (Micah, 2026-11-13)*

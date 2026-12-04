@@ -1,7 +1,7 @@
 {
- "deck": "decks/chapter11.html",
- "source": "decks/src/week11/slides.py",
- "built_by": "decks/src/week11map/build.py",
+ "deck": "decks/chapter10.html",
+ "source": "decks/src/week10/slides.py",
+ "built_by": "decks/src/week10map/build.py",
  "slides": [
   {
    "index": 0,
@@ -20,14 +20,14 @@
   {
    "index": 2,
    "n": 3,
-   "title": "Recap Last week: Communion in space.",
+   "title": "Recap Last week: the Story does the work.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 3,
    "n": 4,
-   "title": "Our Wild Democracy Chapter 11 A Church Called Liberty Raccoon John Smith, Walter Scott, an",
+   "title": "Our Wild Democracy Chapter 10 A Church Called Liberty Raccoon John Smith, Walter Scott, an",
    "path": "spine",
    "doc": null
   },
@@ -734,7 +734,7 @@
   {
    "index": 104,
    "n": 105,
-   "title": "for discussion Chapter 11 What is beautiful here? What do we carry forward?",
+   "title": "for discussion Chapter 10 What is beautiful here? What do we carry forward?",
    "path": "spine",
    "doc": null
   },

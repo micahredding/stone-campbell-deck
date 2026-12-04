@@ -1,7 +1,7 @@
-# Chapter 11, "A Church Called Liberty" (Raccoon John Smith, Walter Scott and the recovery of assurance, 1804-1828), as a map deck:
-# the slides in decks/src/week11/slides.py. Same builder as Chapters 4-9 (decks/src/mapdeck.py).
-#   python3 decks/src/week11map/build.py   ->  decks/chapter11.html
-# Quotations: python3 decks/src/week11/check_quotes.py
+# Chapter 10, "A Church Called Liberty" (Raccoon John Smith, Walter Scott and the recovery of assurance, 1804-1828), as a map deck:
+# the slides in decks/src/week10/slides.py. Same builder as Chapters 4-9 (decks/src/mapdeck.py).
+#   python3 decks/src/week10map/build.py   ->  decks/chapter10.html
+# Quotations: python3 decks/src/week10/check_quotes.py
 import os, sys
 _H = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(_H, '..'))
@@ -29,9 +29,9 @@ SECTIONS = [
 def docs(between, clean): return R.docs(between, clean, [])
 
 mapdeck.build({
-    'part': '11', 'key': 'w11', 'chapter': 'Chapter 11', 'title': 'Chapter 11 &middot; A Church Called Liberty',
-    'page_title': 'Chapter 11 &middot; A Church Called Liberty',
-    'out': 'decks/chapter11.html', 'source': 'decks/src/week11/slides.py', 'built_by': 'decks/src/week11map/build.py',
+    'part': '10', 'key': 'w10', 'chapter': 'Chapter 10', 'title': 'Chapter 10 &middot; A Church Called Liberty',
+    'page_title': 'Chapter 10 &middot; A Church Called Liberty',
+    'out': 'decks/chapter10.html', 'source': 'decks/src/week10/slides.py', 'built_by': 'decks/src/week10map/build.py',
     'side': SIDE, 'sections': SECTIONS, 'docs': docs, 'short': R.SHORT, 'doc_doors': [], 'doc_order': R.doc_order,
 })
 
@@ -39,4 +39,4 @@ mapdeck.build({
 src = open(os.path.join(_H, '..', 'week8map', 'build.py')).read()
 i = src.index('def slim('); j = src.index("slim('decks/chapter8.html')")
 exec(src[i:j])
-slim('decks/chapter11.html')
+slim('decks/chapter10.html')

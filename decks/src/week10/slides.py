@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-# Chapter 11: A Church Called Liberty (believers' baptism and the recovery of assurance, 1804-1828).
+# Chapter 10 (Chapter 11 until Micah, 2026-12-04): A Church Called Liberty (believers' baptism and the recovery of assurance, 1804-1828).
 # The shape Micah agreed (2026-12-03): cold open (Smith's ride home, 1815); two things our people said could not be
 # (that infants who die might be damned; that those who wish to come to Christ are turned away); the stories
 # (Smith; the waiting; Smith's turn; Walter Scott); the idea, "The immediacy of baptism is the immediacy of God's
 # welcome"; the homecoming (Luther, the Creed); a current voice (Rowan Williams); candor; Smith's mother; close.
 # Research: stone-campbell-database, 10 Research Projects/One Baptism/ (notes 10, 11, 13, 14).
-# Build:  python3 decks/src/week11map/build.py   ->  decks/chapter11.html
-# Quotations: every quote slide carries data-chk=<source key>; python3 decks/src/week11/check_quotes.py.
+# Build:  python3 decks/src/week10map/build.py   ->  decks/chapter10.html
+# Quotations: every quote slide carries data-chk=<source key>; python3 decks/src/week10/check_quotes.py.
 import importlib.util, os, re
 
 _H = os.path.dirname(os.path.abspath(__file__))
@@ -67,13 +67,13 @@ A('<section class="slide"><div class=eyebrow>Quiz</div>'
   '<div class=no><span style="color:var(--gold);display:inline-block;width:1.6em">C.</span>In the auditorium</div>'
   '</div><aside class=notes>From <code>quizzes.md</code> (placeholder: swap if you choose another). Answer: C. A room for hearing, not a holy place: no altar, no priest standing between. Let the room enjoy it.</aside></section>')
 
-A(CARD('Last week: Communion<br>' + G('in space.'),
-  'Recap (to fit to Chapter 10 as taught). Victor Glover took the Lord&rsquo;s Supper to the International Space Station in 2020; the semester began with Communion at Cane Ridge. The table has no fence. This morning, the water: the same question, asked at the door.', 'Recap'))
+A(CARD('Last week: the Story<br>' + G('does the work.'),
+  'Recap of Chapter 9, &ldquo;The Tale of a Young Universalist.&rdquo; Windham, Ohio, 1828: Aylett Raines came to heckle Walter Scott and could not. Scott read whole chapters as one story, night after night, and the story did the work. When some wanted the Universalist expelled at Warren, Thomas Campbell would sooner put his right arm in the fire; the assembly said no law of Christ condemned him. This morning: the same Scott, the same Reserve, the same year. What Scott offered at the end of the story: baptism, that same hour.', 'Recap'))
 
-A('<section class="slide"><div class=eyebrow>Our Wild Democracy &middot; Chapter 11</div>'
+A('<section class="slide"><div class=eyebrow>Our Wild Democracy &middot; Chapter 10</div>'
   '<h1>A Church Called Liberty</h1><div class=table-line></div>'
   '<div class=sub>Raccoon John Smith, Walter Scott, and the recovery of assurance &middot; 1804&ndash;1828</div>'
-  '<aside class=notes>Chapter 11, Baptism. Two stories, one discovery. Every word of Smith&rsquo;s comes to us through his biographer, J. A. Williams (1870), who heard much of it from Smith; Scott&rsquo;s through Baxter (1874) and Hayden (1875). Sympathetic biographers, reconstructed dialogue.</aside></section>')
+  '<aside class=notes>Chapter 10, Baptism. Two stories, one discovery. Every word of Smith&rsquo;s comes to us through his biographer, J. A. Williams (1870), who heard much of it from Smith; Scott&rsquo;s through Baxter (1874) and Hayden (1875). Sympathetic biographers, reconstructed dialogue.</aside></section>')
 
 # ---------- I. THE RIDE HOME ----------
 A(CARD('A father rides home<br>' + G('to a burned cabin.'),
@@ -328,7 +328,7 @@ A('<section class="slide idea room"><div class=eyebrow>Today&rsquo;s idea</div>'
     'God takes your yes, however small, and makes it a priest&rsquo;s.'))
   + '</div><aside class=notes>Two clicks. Assurance recovered: not a feeling to wait for, but a promise to act on, the same hour. The torches at Slate Creek, the father who ran. Then priesthood: the act is yours, no vote stands over it, and God makes the small step a priest&rsquo;s. Also: God won&rsquo;t force you, and he will not deny you.</aside></section>')
 A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>Prompts: Where do we still ask people for proof of an inner experience before they fully belong? What is the modern mourners&rsquo; bench? When has the church kept someone waiting whom God had already received? Who in your life said &ldquo;think for yourself&rdquo;?</aside>',
-         w3b.pick('&#9670; for discussion', 0), flags=re.S).replace('&#9670; for discussion', '&#9670; for discussion &middot; Chapter 11', 1))
+         w3b.pick('&#9670; for discussion', 0), flags=re.S).replace('&#9670; for discussion', '&#9670; for discussion &middot; Chapter 10', 1))
 A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>The site: stone-campbell.micahredding.com. Today&rsquo;s sources: Williams, <i>Life of Elder John Smith</i> (1870); Baxter, <i>Life of Elder Walter Scott</i> (1874); Hayden, <i>Early History of the Disciples in the Western Reserve</i> (1875); Campbell, <i>Christian Baptist</i> (1827), <i>Millennial Harbinger</i> (1830, 1837), <i>Christian System</i>; Luther, <i>Large Catechism</i>; Rowan Williams, <i>Being Christian</i>.</aside>',
           w3b.pick('stone-campbell.micahredding.com'), flags=re.S).replace('<h2 class=url>stone-campbell.micahredding.com</h2>',
           '<h2 class=url style="letter-spacing:.02em"><span style="color:var(--gold)">stone-campbell</span><span style="color:#ede4d3;opacity:.75">.micahredding.com</span></h2>', 1))
@@ -422,7 +422,7 @@ def CAN(k):
     return [x for x in _ALL if ('This cannot be.' if k == 1 else 'This cannot be:') in x][0]
 
 S = [_ALL[0],
-     P('Where do we meet'), P('in space.'), P('<h1>A Church Called Liberty</h1>'),
+     P('Where do we meet'), P('does the work.'), P('<h1>A Church Called Liberty</h1>'),
   SECT('Part I', 'Infant Damnation', 'Could God damn a child?', 'Five parts this morning: infant damnation, the mourners&rsquo; bench, welcome, priesthood, choosing the moment. The first two are things our people said could not be; the last three are what they found instead.'),
      P('A father rides home'), P('Was it Eli?'), P('our babies are glorified'), P('What he had preached'),
      P('had a sweet voice'), P('fallen asleep in each other'), P('reprobation choked him'), P('predestined her children'),
@@ -450,7 +450,7 @@ S = [_ALL[0],
      P('The same immediacy, read two ways'), P('abolish the mourners too'), P('Side path &middot; Lunenburg'),
   P('Choosing the Moment</h1>'), P('wretchedness of hope deferred'), P('I suppose you are right, Johnny'), P('&ldquo;think for yourself&rdquo;'),
      P('Sir, shall I receive a penny'), P('<div class=eyebrow>Young</div>'), P('For us</h2>'),
-     P('Today&rsquo;s idea'), P('for discussion &middot; Chapter 11'), P('stone-campbell</span>'), BLACK]
+     P('Today&rsquo;s idea'), P('for discussion &middot; Chapter 10'), P('stone-campbell</span>'), BLACK]
 _d = [re.sub(r'<[^>]+>', ' ', x)[:70] for i, x in enumerate(S) if any(x is y for y in S[:i])]
 assert not _d, _d
 _left = [x for x in _ALL if all(x is not y for y in S)]
