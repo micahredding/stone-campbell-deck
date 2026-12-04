@@ -1,6 +1,6 @@
-# Chapter 10 narration (draft): Restoration and Science
+# Chapter 11 narration (draft): Restoration and Science
 
-[← Chapter 10](week10)
+[← Chapter 11](week11)
 
 **Drafted by Claude on 2026-12-02, in Micah's voice. Micah did not dictate this.** It follows the proposed outline for the Chapter 10 deck, which is not built yet. The voice is modeled on `week3b-transcript.md` and `week8-talkthrough-2026-11-22.md`. Every quotation was checked against its source; see the end.
 
