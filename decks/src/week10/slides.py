@@ -41,7 +41,7 @@ def CANNOT(k, note):
     # k = 1 (end of Part I): only "This cannot be." k = 2 (end of Part II): the list, one item per click.
     if k == 1:
         return ('<section class="slide room"><div class=eyebrow>Our people said</div>'
-                '<h1 style="max-width:none;font-size:clamp(64px,14vmin,180px)">This cannot be.</h1>'
+                '<h1 style="max-width:none;font-size:clamp(64px,14vmin,180px);font-style:italic;color:var(--gold)">This cannot be.</h1>'
                 '<aside class=notes>%s</aside></section>' % note)
     items = ['that infants who die might be <span style="color:var(--gold)">damned;</span>',
              'that those who wish to come to Christ are <span style="color:var(--gold)">turned away.</span>']
@@ -96,7 +96,6 @@ A(QK('&ldquo;Some of the more amiable, though less orthodox, ministers, ventured
 A(QK('&ldquo;If I tell her that our babies are glorified, the thought that possibly they were of the non-elect will only aggravate her woe.&rdquo;',
      WIL + ', p. 103', 'What he could not say', 'wil',
      'His thoughts as Williams gives them. In his theology a dying child&rsquo;s fate lay in God&rsquo;s secret decree; baptism had nothing to do with it (he was a Baptist; they did not baptize infants). He had no word of comfort to give.', size='clamp(30px,6vmin,76px)'))
-A(CARD('How does a loving father<br>' + G('come to this?'), 'Back to 1804: the young man who waited.', ''))
 
 # ---------- II. THE YOUNG MAN WHO WAITED ----------
 A(PORTRAIT('smith-sartain-1870.jpg', 'John Smith', 'Stockton&rsquo;s Valley, Kentucky<br>1804 &middot; nineteen years old',
@@ -161,8 +160,6 @@ A(QK('&ldquo;willing to be saved, yet seeking God&rsquo;s favor in vain for thir
 A(QK('&ldquo;he was willing and anxious to be saved, but, according to the doctrine, the Lord was not&rdquo;',
      BAX + ', p. 93', 'Three brothers, Ohio', 'bax',
      'One brother sought for years, told to wait &ldquo;for God&rsquo;s good time and way.&rdquo; A second &ldquo;saw a coffin passing through the air.&rdquo; The third quietly read the Bible. &ldquo;The wonderful experience, however, was generally regarded as the best.&rdquo;', size='clamp(34px,7vmin,88px)'))
-A(QK('&ldquo;&lsquo;Wait and not work&rsquo; seemed to be the favorite motto, and thousands under this delusion waited, alas, too long.&rdquo;',
-     BAX + ', p. 94', 'Baxter', 'bax', 'Baxter&rsquo;s summary of the frontier.'))
 A(LIST('How long?', 'Waiting', [
     '<b>John Smith:</b> ten months',
     '<b>R. L. Coleman:</b> three years at the mourners&rsquo; bench',
@@ -427,10 +424,10 @@ S = [_ALL[0],
      P('ashes of her children'), ST('Riding home to Kentucky,<br>' + G('he began to doubt.'), 'He took his two surviving children back to Kentucky.', 'After the fire'), P('could not accept the doctrine of Infant Damnation'), P('raccoons make their homes'),
      ST('Smith was not the only one.', 'Parents and young people across the frontier lay awake over the same doctrine. Some ministers dared to hope out loud, and were disciplined for it.', 'Not only Smith'), P('presumptuous charity'), P('A father in Ohio'), P('on my knee'), P('everlasting burnings'), ST('A young man at Cane Ridge<br>' + G('went looking for comfort in a book.'), 'Troubled by election, he asked a friend for help, and the friend handed him a book.', 'Cane Ridge, 1792'), P('David Purviance</h2>'), P('What he read'), P('I dashed the book'), P('James B. Finley</h2>'), P('If I am one of the elect'), CAN(1),
   SECT('Part II', 'The Mourners&rsquo; Bench', 'Willing to come, and kept waiting', 'The second thing our people said could not be: that those who wish to come to Christ are turned away.'),
-     P('come to this?'), ST('At nineteen, Smith wanted to come to Christ.<br>' + G('He was told to wait.'), 'Stockton&rsquo;s Valley, Kentucky, 1804. Ten months of waiting for a sign that he was one of the elect.', '1804'), P('nineteen years old'), P('one of the reprobate'), P('I shall die and be lost forever'),
+     P('nineteen years old'), ST('At nineteen, Smith wanted to come to Christ.<br>' + G('He was told to wait.'), 'Stockton&rsquo;s Valley, Kentucky, 1804. Ten months of waiting for a sign that he was one of the elect.', '1804'), P('one of the reprobate'), P('I shall die and be lost forever'),
      P('Many people wanted to come'), P('the Anxious Seat of the Presbyterians'), P('Side path &middot; who was waiting'), P('Side path &middot; Wesley'),
-     P('according to the doctrine, the Lord was not'), P('Wait and not work'), ST('Some waited for years.', 'The numbers on the next slide, one name per click.', 'How long'), P('How long?'), P('twenty-six years; but'),
-     P('Side path &middot; the trial of experience'), ST('Even Barton Stone saw it,<br>' + G('and could not change it.'), 'Millersburg, Kentucky, about 1821, as Samuel Rogers remembered it.', 'Stone'), P('God is willing to pardon them'), ST('When Scott&rsquo;s converts asked to join,<br>' + G('the Baptists said no.'), 'Sharon, Ohio, 1828. They had believed and been baptized, but had told the church no experience.', 'Sharon, Ohio &middot; 1828'), P('why should the church reject'), P('better men than I am'), P('Now the water.'), P('The gates of admission'), CAN(2), P('fenced his mercies.'),
+     P('according to the doctrine, the Lord was not'), ST('Some waited for years.', 'The numbers on the next slide, one name per click.', 'How long'), P('How long?'), P('twenty-six years; but'),
+     P('Side path &middot; the trial of experience'), ST('Even Barton Stone saw it,<br>' + G('and could not change it.'), 'Millersburg, Kentucky, about 1821, as Samuel Rogers remembered it.', 'Stone'), P('God is willing to pardon them'), ST('When Scott&rsquo;s converts asked to join,<br>' + G('the Baptists said no.'), 'Sharon, Ohio, 1828. They had believed and been baptized, but had told the church no experience.', 'Sharon, Ohio &middot; 1828'), P('why should the church reject'), ST('The church refused the new converts,<br>and moved to expel the men who stood with them.<br>' + G('One old man they wanted to keep.'), 'Sharon, Ohio, the June meeting, 1828. Thomas Campbell had pleaded with the church for three weeks. The case of the converts was decided &ldquo;not to receive them&rdquo;; then the men who favored the new teaching (George Bentley, the younger McCleary). They spared the elder McCleary &ldquo;on account of his age and the influence he possessed&rdquo;: &ldquo;we want you to stay with us: we have confidence in you yet&rdquo; (Baxter pp. 163&ndash;164). His answer is next.', 'Sharon, Ohio &middot; June 1828'), P('better men than I am'), CANNOT(1, 'Standalone, after McCleary. Let it sit; then the list.'), CAN(2), P('Now the water.'), P('The gates of admission'), P('fenced his mercies.'),
   SECT('Part III', 'Welcome', 'That same hour', 'What they found: God receives the sinner the moment he comes. Smith in Kentucky and Scott in Ohio found it two hundred miles apart, in the same years.'),
      ST('One Sunday in 1822,<br>' + G('Smith stopped in the middle of his sermon.'), 'Spencer&rsquo;s Creek, Kentucky, March 1822. Seven years after the fire.', 'Kentucky'), P('we are all in the dark'), P('his only oracle'), ST('A young man asked to be baptized<br>' + G('with no vision to tell.'), 'Jacob Coons, October 1825. Smith told him to say whatever he pleased to the church.', '1825'), P('what other question to ask him'),
      P('Meanwhile, on the Western Reserve'), P('no more admitted of a proxy'), ST('Scott read about a church that taught<br>baptism for the forgiveness of sins,<br>' + G('and never offered it.'), 'A small Scotch Baptist church in New York, about 1820. He went to see it for himself.', 'New York'), P('theory outrunning practice'), P('without knowing the blessings'), P('Thirty-four baptisms'),
