@@ -83,7 +83,7 @@ A('<section class="slide"><div class=eyebrow>Our Wild Democracy &middot; Chapter
 
 # ---------- I. THE RIDE HOME ----------
 A(CARD('A father rides home<br>' + G('to a burned cabin.'),
-  'Cold open. Saturday, January 7, 1815: Smith has ridden out to preach to strangers who loved his late father; his wife Anna and the children are at their new cabin near Huntsville, Alabama. A messenger meets him on the road the next day. (Williams pp. 99&ndash;102.)', 'January 8, 1815 &middot; north Alabama'))
+  'That night the cabin burned. Smith had ridden out on Saturday, January 7, to preach to strangers who loved his late father; a messenger met him on the road the next day. The cabin was new, near Huntsville, Alabama. (Williams pp. 99&ndash;102.)', 'January 8, 1815 &middot; north Alabama'))
 A(QK('&ldquo;Was it Eli? Was it my boy? And did Anna have to stand and see it all? O my God! my God!&rdquo;',
      WIL + ', p. 102', 'On the road', 'wil',
      'Eli was in his seventh year; Elvira two years younger. Hold the silence.'))
@@ -110,7 +110,7 @@ A(TALK('His mother', [('His mother', '&ldquo;you must wait the Lord&rsquo;s time
   'Two clicks. Williams p. 62. Keep her in mind: she comes back at the end.'))
 A(QK('&ldquo;for Mrs. Smith had a sweet voice, and sang, with pathos, all the melodies of the Church.&rdquo;',
      WIL + ', p. 100', 'January 7, 1815', 'wil',
-     'That evening a dying neighbor sent for Anna to sing at her bedside. She took the baby and went, leaving the cabin and the older children with her brother and a younger sister.'))
+     'Why the neighbor sent for her. Let the room picture it: a young mother singing hymns at a deathbed.'))
 A(QK('&ldquo;in the very bed where, at twilight, they had fallen asleep in each other&rsquo;s arms&rdquo;',
      WIL + ', p. 101', 'Eli and Elvira', 'wil',
      'The cabin burned in the night. Neighbors gathered the children&rsquo;s bones into a handkerchief.'))
@@ -435,8 +435,8 @@ def CAN(k):
 S = [_ALL[0],
      P('Which image depicts baptism?'), P('does the work.'), P('<h1>A Church Called Liberty</h1>'),
   SECT('Part I', 'Infant Damnation', 'Could God damn a child?', 'Five parts this morning: infant damnation, the mourners&rsquo; bench, welcome, priesthood, choosing the moment. The first two are things our people said could not be; the last three are what they found instead.'),
-     P('Our first story'), P('A father rides home'), P('Was it Eli?'), P('our babies are glorified'), ST('He had preached it himself.', 'Smith had been a Baptist preacher for years, a Calvinist of the Philadelphia Confession. Next: what he preached about children who die.', 'A Baptist preacher'), P('What he had preached'),
-     ST('The night before, Anna had gone out<br>' + G('to sing to a dying neighbor.'), 'Back up one night. She took the baby; the older children stayed home with her brother and a younger sister.', 'January 7, 1815'), P('had a sweet voice'), P('fallen asleep in each other'), P('reprobation choked him'), P('predestined her children'),
+     P('Our first story'), ST('One evening, his wife Anna went out<br>' + G('to sing to a dying neighbor.'), 'Smith was away, riding out to preach. A dying neighbor sent for Anna. She took the baby; the older children stayed home with her brother and a younger sister.', 'January 7, 1815'), P('had a sweet voice'), P('A father rides home'), P('Was it Eli?'), P('our babies are glorified'), ST('He had preached it himself.', 'Smith had been a Baptist preacher for years, a Calvinist of the Philadelphia Confession. Next: what he preached about children who die.', 'A Baptist preacher'), P('What he had preached'),
+     P('fallen asleep in each other'), P('reprobation choked him'), P('predestined her children'),
      P('ashes of her children'), ST('Riding home to Kentucky,<br>' + G('he began to doubt.'), 'He took his two surviving children back to Kentucky.', 'After the fire'), P('could not accept the doctrine of Infant Damnation'), P('raccoons make their homes'),
      ST('Smith was not the only one.', 'Parents and young people across the frontier lay awake over the same doctrine. Some ministers dared to hope out loud, and were disciplined for it.', 'Not only Smith'), P('presumptuous charity'), P('A father in Ohio'), P('on my knee'), P('everlasting burnings'), ST('A young man at Cane Ridge<br>' + G('went looking for comfort in a book.'), 'Troubled by election, he asked a friend for help, and the friend handed him a book.', 'Cane Ridge, 1792'), P('David Purviance</h2>'), P('What he read'), P('I dashed the book'), P('James B. Finley</h2>'), P('If I am one of the elect'), CAN(1),
   SECT('Part II', 'The Mourners&rsquo; Bench', 'Willing to come, and kept waiting', 'The second thing our people said could not be: that those who wish to come to Christ are turned away.'),
