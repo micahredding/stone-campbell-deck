@@ -137,8 +137,8 @@ A(PORTRAIT('james-b-finley-portrait.png', 'James B. Finley', 'A Presbyterian boy
 A(QK('&ldquo;If I am one of the elect, I will be saved in God&rsquo;s good time; and if I am one of the non-elect, praying will do me no good, as Christ did not die for them.&rdquo;',
      'James B. Finley, as a boy, to his father &middot; <i>Autobiography of Rev. James B. Finley</i> (1855), p. 162', 'Finley, as a boy', 'fin',
      'His father asked why he did not pray. A catechism child&rsquo;s logic. Finley: &ldquo;This doctrine had well nigh ruined me.&rdquo; He later found release among the Methodists and became one of their great preachers.'))
-A(PORTRAIT('david-purviance-1848.jpg', 'David Purviance', 'Cane Ridge, Kentucky &middot; 1792 &middot; about twenty-five',
-  'Purviance (1766&ndash;1847): elder at Cane Ridge, one of Stone&rsquo;s Springfield Presbytery, a signer of the Last Will (Chapter 4). The engraving is the old man, the frontispiece of his <i>Biography</i> (1848), signed &ldquo;In the Bonds of Love.&rdquo;', eyebrow='A young man', h='64vh'))
+A(PORTRAIT('david-purviance-rev.png', 'David Purviance', 'Cane Ridge, Kentucky &middot; 1792 &middot; about twenty-five',
+  'Purviance (1766&ndash;1847): elder at Cane Ridge, one of Stone&rsquo;s Springfield Presbytery, a signer of the Last Will (Chapter 4). The portrait, captioned &ldquo;Rev. David Purviance,&rdquo; shows the old man (supplied by Micah; source not recorded).', eyebrow='A young man', h='64vh'))
 A(QK('&ldquo;The salvation of the non-elect must remain as it ever was, an impossibility.&rdquo;',
      'The book he was handed, as Purviance quotes it &middot; Levi Purviance, <i>Biography of Elder David Purviance</i> (1848), p. 138', 'What he read', 'pur',
      'Troubled by election, he asked a friend, Samuel Wilson, who handed him a book he thought would help. Purviance took it home and began reading &ldquo;with eager hope of relief.&rdquo; The writer, unnamed, showed &ldquo;the stability and certainty of every thing contained in the covenant of redemption,&rdquo; and then added this. Let it sit; the next slide is what he did.'))

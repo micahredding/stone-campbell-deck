@@ -33,3 +33,4 @@ Downloaded 2026-11-24. Crops and resizing (to at most 1920 px on the long side) 
 
 - `david-purviance-1848.jpg` (2026-12-03, Chapter 11): engraved frontispiece of Levi Purviance, *The Biography of Elder David Purviance* (Dayton, 1848), signed "In the Bonds of Love, David Purviance". Public domain. 388×567, downloaded from therestorationmovement.com (`images5/purviance01a.jpg`); the same file as Wikimedia Commons `File:DavidPurviance.jpg` (Commons was rate-limited here).
 - `james-b-finley-portrait.png` (2026-12-03, Chapter 11): copied from the research database, `09 Images/james-b-finley-portrait.png` (Image Catalogue: James B. Finley, 1781–1856, public domain; used in Chapter 1).
+- `david-purviance-rev.png` (2026-12-05, Chapter 10): portrait captioned "REV. DAVID PURVIANCE", supplied by Micah (336×526, from a GIF); original source not recorded. Replaces `david-purviance-1848.jpg` on the Chapter 10 slide; the 1848 frontispiece stays in the folder.
