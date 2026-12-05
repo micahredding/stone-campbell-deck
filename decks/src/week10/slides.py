@@ -319,13 +319,26 @@ A('<section class="slide room"><div class=eyebrow>The same immediacy, read two w
   '<div class="no frag" style="font-size:clamp(34px,6.6vmin,84px);opacity:.7">Hurry, before it&rsquo;s too late.</div>'
   '<div class="no frag" style="font-size:clamp(34px,6.6vmin,84px)">Come: <span style="color:var(--gold)">he is already running.</span></div></div>'
   '<aside class=notes>Two clicks. Later, some of us preached the immediacy as danger, as if God were inflexible: what if you die on the way to the water? [Micah&rsquo;s anecdote.] Our predecessors meant the second. Same practice; opposite God.</aside></section>')
-A(QK('&ldquo;We long since abolished them, and we did right in so doing; but I almost fear that we did it in such a way as to abolish the mourners too.&rdquo;',
-     'Samuel Rogers, <i>Autobiography of Elder Samuel Rogers</i> (1880), p. 30', 'An honest worry', 'rog',
-     'Of the mourners&rsquo; benches. Assurance is not indifference: the welcome is for people who are actually grieving their sins.'))
+A(CARD('Years later, the water itself<br>' + G('became a fence.'), 'Side path. The same doctrine later bred its own anxiety: was my baptism valid? Did I understand it rightly? John Thomas re-immersed Baptists who had not known baptism was for remission. In 1837 a woman in Lunenburg County, Virginia, read Campbell saying there were Christians among the Protestant parties, and wrote to ask how.', 'Side path &middot; Lunenburg'))
+A(QK('&ldquo;Does the name of Christ or Christian belong to any but those who believe the gospel, repent, and are buried by baptism into the death of Christ?&rdquo;',
+     'A sister in Lunenburg, Virginia, July 8, 1837 &middot; <i>Millennial Harbinger</i> (1837), p. 411', 'Her question', 'mh37',
+     'Her letter also asks: &ldquo;Will you be so good as to let me know how any one becomes a Christian?&rdquo; Our own logic, turned into a fence: if baptism is the door, are the unimmersed outside?'))
+A(QK('&ldquo;But who is a Christian? I answer, Every one that believes in his heart that Jesus of Nazareth is the Messiah, the Son of God; repents of his sins, and obeys him in all things according to his measure of knowledge of his will.&rdquo;',
+     'Alexander Campbell, the Lunenburg letter &middot; <i>Millennial Harbinger</i> (1837), p. 411', 'His answer', 'mh37',
+     'Just before: if there are no Christians among the sects, there have been none for centuries, &ldquo;and the gates of hell have prevailed against his church! This cannot be; and therefore there are Christians among the sects.&rdquo; (His own &ldquo;This cannot be.&rdquo;) Note &ldquo;according to his measure of knowledge.&rdquo;'))
+A(QK('&ldquo;I cannot, therefore, make any one duty the standard of Christian state or character, not even immersion into the name of the Father, of the Son, and of the Holy Spirit&rdquo;',
+     'Alexander Campbell, the Lunenburg letter &middot; <i>Millennial Harbinger</i> (1837), p. 412', 'Not even immersion', 'mh37',
+     'He goes on: nor &ldquo;in my heart regard all that have been sprinkled in infancy without their own knowledge and consent, as aliens from Christ and the well-grounded hope of heaven.&rdquo; The man who taught baptism for remission refuses to make it a fence.'))
+A(QK('&ldquo;Should I find a Pedobaptist more intelligent in the Christian Scriptures, more spiritually-minded and more devoted to the Lord than a Baptist, or one immersed on a profession of the ancient faith, I could not hesitate a moment in giving the preference of my heart to him that loveth most.&rdquo;',
+     'Alexander Campbell, the Lunenburg letter &middot; <i>Millennial Harbinger</i> (1837), p. 412', 'Him that loveth most', 'mh37',
+     'Pedobaptist: one who baptizes infants. &ldquo;Did I act otherwise, I would be a pure sectarian, a Pharisee among Christians.&rdquo;'))
 A(QK('&ldquo;It is the image of Christ the Christian looks for and loves; and this does not consist in being exact in a few items, but in general devotion to the whole truth as far as known.&rdquo;',
-     'Alexander Campbell, the Lunenburg letter &middot; <i>Millennial Harbinger</i> (1837), p. 412', 'Side path &middot; Lunenburg', 'mh37',
-     'Side path. The same doctrine later bred its own anxiety: was my baptism valid? Did I understand it rightly? (John Thomas re-immersed Baptists.) Campbell refused: he could not &ldquo;make any one duty the standard of Christian state or character, not even immersion.&rdquo; &ldquo;Ignorance is always a crime when it is voluntary; and innocent when it is involuntary.&rdquo;'))
+     'Alexander Campbell, the Lunenburg letter &middot; <i>Millennial Harbinger</i> (1837), p. 412', 'The image of Christ', 'mh37',
+     'The sentence the class has heard all semester; here in its place, the close of his answer. Not exactness in a few items: general devotion to the whole truth as far as known.'))
 
+A(QK('&ldquo;Ignorance is always a crime when it is voluntary; and innocent when it is involuntary.&rdquo;',
+     'Alexander Campbell, the Lunenburg letter &middot; <i>Millennial Harbinger</i> (1837), p. 413', 'Mistakes', 'mh37',
+     'Just before: &ldquo;Many a good man has been mistaken.&rdquo; &ldquo;John Bunyan and John Newton were very different persons, and had very different views of baptism&hellip; yet they were both disposed to obey, and to the extent of their knowledge did obey the Lord in every thing.&rdquo; The same God who will not keep the willing waiting does not condemn the honestly mistaken.'))
 # ---------- XII. HOMECOMING, 1831 ----------
 A(QK('&ldquo;still be waiting the Lord&rsquo;s time in all the wretchedness of hope deferred&rdquo;',
      WIL + ', p. 401', 'Stockton&rsquo;s Valley &middot; 1831', 'wil',
@@ -472,7 +485,7 @@ S = [_ALL[0],
      ST('For Campbell, baptism did more than forgive.<br>' + G('It made you a priest.'), 'The next slides are his explanation.', 'Campbell'), P('Washed, and made priests'), P('The priest&rsquo;s washing'), P('The tabernacle, as Campbell read it'), P('Not in the outer court'), P('kings and priests to God'), P('What the priests may do'),
      ST('And the new converts<br>' + G('acted like priests.'), 'The Western Reserve, 1828.', 'What happened'), P('Nearly every convert became a preacher'), P('Side path &middot; Nancy'),
      P('The whole church says it too'), P('the right to call me Father'),
-     P('The same immediacy, read two ways'), P('abolish the mourners too'), P('Side path &middot; Lunenburg'),
+     P('The same immediacy, read two ways'), P('Side path &middot; Lunenburg'), P('Her question'), P('His answer'), P('Not even immersion'), P('Him that loveth most'), P('The image of Christ'), P('innocent when it is involuntary'),
   P('Choosing the Moment</h1>'), ST('In 1831, Smith went home<br>' + G('to the valley where he had waited.'), 'Stockton&rsquo;s Valley, Kentucky, where he had waited ten months in 1804.', 'Stockton&rsquo;s Valley'), P('wretchedness of hope deferred'), P('I suppose you are right, Johnny'), P('&ldquo;think for yourself&rdquo;'),
      ST('Old and young came forward.', 'Two of them, next.', 'Choosing the moment'), P('Sir, shall I receive a penny'), P('<div class=eyebrow>Young</div>'), P('For us</h2>'),
      P('Today&rsquo;s idea'), P('for discussion &middot; Chapter 10'), P('stone-campbell</span>'), BLACK]

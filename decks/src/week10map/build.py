@@ -15,7 +15,7 @@ SIDE = [
     ('Wesley', 'Side path &middot; Wesley', 'Side path &middot; Wesley'),
     ('The trial of experience', 'Side path &middot; the trial of experience', 'Side path &middot; the trial of experience'),
     ('Nancy', 'Side path &middot; Nancy', 'Side path &middot; Nancy'),
-    ('Lunenburg', 'Side path &middot; Lunenburg', 'Side path &middot; Lunenburg'),
+    ('Lunenburg', 'Side path &middot; Lunenburg', 'innocent when it is involuntary'),
 ]
 SECTIONS = [
     ('Opening', 'Which image depicts baptism?'),
