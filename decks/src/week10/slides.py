@@ -432,14 +432,10 @@ A(QK('&ldquo;they have a right to meet in his name to break the loaf of blessing
 A(QK('&ldquo;By Baptism they share in the priesthood of Christ, in his prophetic and royal mission.&rdquo;',
      '<i>Catechism of the Catholic Church</i>, &sect;1268', 'The whole church says it too', 'none',
      'Also: &ldquo;Baptism gives a share in the common priesthood of all believers.&rdquo; Luther, 1520: whatever issues from baptism may boast that it is consecrated priest. Checked at vatican.va (database, One Baptism note 03). The difference: Rome keeps the altar for the ordained; we opened it.'))
-A(SECT('Part VIII', 'Choosing the Moment', 'Young and old', 'Personal implications. Talk it out. If baptism is the believer&rsquo;s own act, then the person chooses the moment, and receives a commission with it.'))
 A(TALK('Hiram, Ohio &middot; 1828', [
     ('An old soldier, 84', '&ldquo;Sir, shall I receive a penny? it is the eleventh hour.&rdquo;', 'bax'),
     ('Scott', '&ldquo;the Lord commands it, and you shall receive a penny.&rdquo;', 'bax')],
   'Two clicks. Baxter p. 148: a Revolutionary War colonel. He is quoting Jesus&rsquo;s parable of the workers in the vineyard (Matthew 20:1&ndash;16). The workers hired at the eleventh hour, the last hour of the working day, were paid the same as those who worked all day: &ldquo;they received every man a penny&rdquo; (20:9, KJV; a penny = a denarius, a full day&rsquo;s wage). He is asking: am I too old? Is it too late for me to receive the full welcome? Scott: yes, the full wage.'))
-A(QK('&ldquo;Why have I been waiting so long? why has no one ever told me that before?&rdquo;',
-     'A. S. Hayden, age fourteen, 1828 &middot; ' + HAY + ', p. 130', 'Young', 'hay',
-     'Again, from Part V. Fourteen, and already feeling he had waited too long.', size='clamp(36px,7.4vmin,92px)'))
 A(LIST('The through-line', 'The movement would not&hellip;', [
     '&hellip;fence the table.', '&hellip;fence baptism.', '&hellip;believe in a God who ' + G('fenced his mercies.')],
   'Three clicks. The summation, before the ideas. The table: Cane Ridge, Glasgow, Brush Run. Baptism: Slate Creek and New Lisbon. And the third holds both of this morning&rsquo;s cannots: a decree that might damn a child, a door that kept the willing waiting. Next: the three ideas.',
@@ -475,7 +471,7 @@ def CAN(k):
 
 S = [_ALL[0],
      P('Which image depicts baptism?'), P('does the work.'), P('<h1>A Church Called Liberty</h1>'),
-  SECT('Part I', 'Infant Damnation', 'Could God damn a child?', 'Seven parts this morning: infant damnation, waiting, the mourners&rsquo; bench, the discovery of baptism, welcome, assurance, priesthood. Then choosing the moment, and the close.'),
+  SECT('Part I', 'Infant Damnation', 'Could God damn a child?', 'Seven parts this morning: infant damnation, waiting, the mourners&rsquo; bench, the discovery of baptism, welcome, assurance, priesthood. Then the close.'),
      P('Our first story'), ST('One evening, his wife Anna went out<br>' + G('to sing to a dying neighbor.'), 'Smith was away, riding out to preach. A dying neighbor sent for Anna. She took the baby; the older children stayed home with her brother and a younger sister.', 'January 7, 1815'), P('had a sweet voice'), P('fallen asleep in each other'), P('A father rides home'), P('Was it Eli?'), P('our babies are glorified'), ST('He had preached it himself.', 'Smith had been a Baptist preacher for years, a Calvinist of the Philadelphia Confession. Next: what he preached about children who die.', 'A Baptist preacher'), P('What he had preached'),
      P('reprobation choked him'), P('predestined her children'),
      P('ashes of her children'), 
@@ -500,8 +496,8 @@ S = [_ALL[0],
      P('one thousand new converts'),
   SECT('Part V', 'Welcome', 'That same hour', 'The people who had waited, and the welcome they found.'),
      ST('At New Lisbon, a man had waited years<br>' + G('for a preacher who would say it.'), 'William Amend, a Presbyterian. He had read Acts 2 for himself.', 'New Lisbon &middot; November 18, 1827'), P('take God at his word'),
-     ST('In Warren, the preacher who had shut his doors to Scott<br>' + G('heard him, and was set free.'), 'Adamson Bentley, the father from Part I.', 'Warren'), P('kept shut against Scott'), P('Release. The same father'), P('A boy hears Scott'),
-     ST('Back in Kentucky,<br>' + G('Smith stopped making people wait.'), 'From 1828 he baptized people the night they believed.', 'Kentucky &middot; 1828'), P('ghostly sycamores'), ST('At Slate Creek, a lawyer asked to be baptized<br>' + G('without telling his experience.'), 'Colonel John T. Mason, spring 1828.', 'Slate Creek'), P('it is my wish to be a Christian'), P('I thank you for this, Colonel Mason'), P('called it Liberty'),
+     ST('In Warren, the preacher who had shut his doors to Scott<br>' + G('heard him, and was set free.'), 'Adamson Bentley, the father from Part I.', 'Warren'), P('kept shut against Scott'), P('Release. The same father'), P('A boy hears Scott'), ST('Some thought they were too old.', 'Hiram, Ohio, 1828.', 'Hiram, Ohio'), P('Sir, shall I receive a penny'),
+     ST('Back in Kentucky,<br>' + G('Smith stopped making people wait.'), 'From 1828 he baptized people the night they believed.', 'Kentucky &middot; 1828'), P('ghostly sycamores'), ST('At Slate Creek, a lawyer asked to be baptized<br>' + G('without telling his experience.'), 'Colonel John T. Mason, spring 1828.', 'Slate Creek'), P('it is my wish to be a Christian'), P('I thank you for this, Colonel Mason'), P('called it Liberty'), ST('In 1831, Smith went home<br>' + G('to the valley where he had waited.'), 'Stockton&rsquo;s Valley, Kentucky, where he had waited ten months in 1804.', 'Stockton&rsquo;s Valley'), P('wretchedness of hope deferred'),
      P('<div class=eyebrow>No waiting</div>'), P('ready and willing to meet and receive'), P('a great way off'), IDEA(1),
   SECT('Part VI', 'Assurance', 'A promise, not a feeling', 'Not a new doctrine: a lost one found. Luther had it; the Creed confesses it.'),
      P('Nevertheless I am baptized'), P('all my former sins were remitted'), P('the ancients built'), P('engages the will and affections'), P('one Baptism for the remission'), IDEA(2),
@@ -510,7 +506,7 @@ S = [_ALL[0],
      ST('And the new converts<br>' + G('acted like priests.'), 'The Western Reserve, 1828.', 'What happened'), P('Nearly every convert became a preacher'), P('Side path &middot; Nancy'),
      P('The whole church says it too'), P('the right to call me Father'), IDEA(3), 
      P('The same immediacy, read two ways'), P('Side path &middot; Lunenburg'), P('Her question'), P('His answer'), P('Not even immersion'), P('Him that loveth most'), P('The image of Christ'), P('innocent when it is involuntary'),
-  P('Choosing the Moment</h1>'), ST('In 1831, Smith went home<br>' + G('to the valley where he had waited.'), 'Stockton&rsquo;s Valley, Kentucky, where he had waited ten months in 1804.', 'Stockton&rsquo;s Valley'), P('wretchedness of hope deferred'), ST('Old and young came forward.', 'Two of them, next.', 'Choosing the moment'), P('Sir, shall I receive a penny'), P('<div class=eyebrow>Young</div>'), P('For us</h2>'),
+     P('For us</h2>'),
      P('Now the water.'), P('The gates of admission'), P('fenced his mercies.'),
      P('Today&rsquo;s ideas'), P('for discussion &middot; Chapter 10'), P('stone-campbell</span>'), BLACK]
 _d = [re.sub(r'<[^>]+>', ' ', x)[:70] for i, x in enumerate(S) if any(x is y for y in S[:i])]
