@@ -300,63 +300,63 @@
   {
    "index": 42,
    "n": 43,
-   "title": "Cane Ridge, 1792 A young man at Cane Ridge went looking for comfort in a book.",
+   "title": "Who waited, and where Three doors Presbyterian: baptized as an infant; waiting for convers",
    "path": "spine",
    "doc": null
   },
   {
    "index": 43,
    "n": 44,
-   "title": "A young man David Purviance Cane Ridge, Kentucky 1792 about twenty-five",
+   "title": "Cane Ridge, 1792 A young man at Cane Ridge went looking for comfort in a book.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 44,
    "n": 45,
-   "title": "What he read \"The salvation of the non-elect must remain as it ever was, an impossibility.",
+   "title": "A young man David Purviance Cane Ridge, Kentucky 1792 about twenty-five",
    "path": "spine",
-   "doc": "w10oth"
+   "doc": null
   },
   {
    "index": 45,
    "n": 46,
-   "title": "Cane Ridge, 1792 \"I dashed the book across the room and never opened it again.\" David Purv",
+   "title": "What he read \"The salvation of the non-elect must remain as it ever was, an impossibility.",
    "path": "spine",
    "doc": "w10oth"
   },
   {
    "index": 46,
    "n": 47,
+   "title": "Cane Ridge, 1792 \"I dashed the book across the room and never opened it again.\" David Purv",
+   "path": "spine",
+   "doc": "w10oth"
+  },
+  {
+   "index": 47,
+   "n": 48,
    "title": "Side path a Presbyterian boy James B. Finley A Presbyterian boy in Kentucky, later a Metho",
    "path": "A Presbyterian boy",
    "doc": null
   },
   {
-   "index": 47,
-   "n": 48,
+   "index": 48,
+   "n": 49,
    "title": "Finley, as a boy \"If I am one of the elect, I will be saved in God's good time; and if I a",
    "path": "A Presbyterian boy",
    "doc": "w10oth"
   },
   {
-   "index": 48,
-   "n": 49,
-   "title": "Our people said This cannot be.",
-   "path": "spine",
-   "doc": null
-  },
-  {
    "index": 49,
    "n": 50,
-   "title": "Part III The Mourners' Bench Kept at the door",
+   "title": "Our people said This cannot be.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 50,
    "n": 51,
-   "title": "Who waited, and where Three doors Presbyterian: baptized as an infant; waiting for convers",
+   "title": "Part III The Mourners' Bench Kept at the door",
    "path": "spine",
    "doc": null
   },
@@ -1041,7 +1041,7 @@
   43,
   44,
   45,
-  48,
+  46,
   49,
   50,
   51,
@@ -1124,10 +1124,10 @@
  "branches": [
   {
    "label": "A Presbyterian boy",
-   "fork": 45,
+   "fork": 46,
    "slides": [
-    46,
-    47
+    47,
+    48
    ]
   },
   {
@@ -1207,7 +1207,7 @@
   },
   {
    "label": "III. The Mourners&rsquo; Bench",
-   "at": 43
+   "at": 44
   },
   {
    "label": "IV. The Discovery of Baptism",
@@ -1385,17 +1385,17 @@
    "text": "willing to be saved, yet seeking God’s favor in vain for thirteen long years. Was Wesley insincere or God unwilling to save?"
   },
   {
-   "slide": 44,
+   "slide": 45,
    "doc": "w10oth",
    "text": "The salvation of the non-elect must remain as it ever was, an impossibility."
   },
   {
-   "slide": 45,
+   "slide": 46,
    "doc": "w10oth",
    "text": "I dashed the book across the room and never opened it again."
   },
   {
-   "slide": 47,
+   "slide": 48,
    "doc": "w10oth",
    "text": "If I am one of the elect, I will be saved in God’s good time; and if I am one of the non-elect, praying will do me no good, as Christ did not die for them."
   },
