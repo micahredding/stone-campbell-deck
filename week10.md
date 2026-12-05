@@ -20,7 +20,7 @@ And notice what got chosen. Someone can preach at you, decide for you, administe
 
 What those acts produce is more than individual participation. When you sing, you hear that everyone around you has a voice. When you study, you know the person beside you can check the preacher's citation. Each practice performs your own priesthood and witnesses to everyone else's — and everyone knows that everyone knows. That mutual, public, repeated knowledge is the binding. It is what this movement has instead of a hierarchy, and the chapters ahead, with the ones already behind us (ordination in Chapter 6, Scripture in Chapters 8–9), are different ways of doing it.
 
-And the clearest case is the one practice that gets no week of its own, because it gets every week. In Chapter 1 we asked the table's first question — *who may come?* — and watched the test at the door get withdrawn. Here is its second question: *who may preside?* In the Catholic tradition that question is the definition of priesthood itself; the priest is the one who may stand at the altar, and the layman is the one who may not. Which means a church that hands the Supper to a farmer, a teenager, a man who fixes cars all week — and does it every Sunday, as a matter of course, without anyone thinking it remarkable — is not using "priesthood of all believers" as a slogan. It is the most literal enactment of that doctrine anywhere in Protestantism. Nearly everyone else said it and then kept an ordained man at the table for the sake of good order. We said it and meant it, fifty-two times a year, in front of everybody.
+And the clearest case is the one practice that gets no week of its own, because it gets every week. In Chapter 1 we asked the table's first question — *who may come?* — and watched the test at the door get withdrawn. Here is its second question: *who may preside?* In the Catholic tradition that question is the definition of priesthood itself; the priest is the one who may stand at the altar, and the layman is the one who may not. Which means a church that hands the Supper to a farmer, a teenager, a man who fixes cars all week — and does it every Sunday, as a matter of course, without anyone thinking it remarkable — is not using "priesthood of all believers" as a slogan. It is one of the most literal enactments of that doctrine anywhere in Protestantism. Many who said it still kept an ordained man at the table for the sake of good order. We said it and meant it, fifty-two times a year, in front of everybody.
 
 So the hospitality of the early chapters and the priesthood of these later ones are not two themes. They are one table, asked two questions, answered the same way both times: no one stands between you and it.
 
@@ -32,7 +32,7 @@ And one more thing follows, and it is the honest ending rather than a triumphant
 
 **The Story:** On the frontier, thousands sat in agony at the mourner's bench, waiting for a feeling that would prove they were saved. Walter Scott discovered an answer: a gospel you could respond to *today*. This was a liberation. God had provided a path of assurance — you can act, and in acting, know that God has forgiven you.
 
-**The Idea**: Believer's Baptism embodies the Priesthood of All Believers right at the start. God empowers our own agency as the medium to express the assurance of salvation.
+**The Idea** (as taught in the deck): *The immediacy of baptism is the immediacy of God's welcome.* No one is condemned for what they cannot do; no one is kept from what they can do. God takes your yes, however small, and makes it a priest's.
 
 **Connections:**
 - Back to Cane Ridge: the ecstatic experience of Chapter 1 has hardened into a boundary — the required experience as a new fence. Stone overcame the Presbyterian boundary by calling sinners simply to "come"; now that same overcoming is needed again, at the water.
@@ -44,7 +44,7 @@ And one more thing follows, and it is the honest ending rather than a triumphant
 
 ## Narrative
 
-*Draft, worked in from the June 2026 Baptism Storyline. To rework.*
+*Earlier draft, worked in from the June 2026 Baptism Storyline; superseded by the deck's story (Smith and Scott, 1804–1828) as agreed 2026-12-03. Kept for reference: the Lunenburg material survives as a side path in the deck.*
 
 Tell it as one man, two moments, twenty-five years apart: **a creek in 1812** and **a letter in 1837**. The first gives us our conviction about baptism. The second gives us our character.
 
@@ -113,7 +113,7 @@ Tell it as a homecoming, not a victory. A frontier movement that gave up names, 
 ## Ideas
 
 1. **Assurance, not performance.** Baptism is real because God acts in it — a pledge you can stand on, against every mourner's bench, then and now.
-2. **Assurance is agency.** The first experience of conversion is your own choice — your agency validated in the deepest sense. God won't force you, and he will not deny you.
+2. **The immediacy of baptism is the immediacy of God's welcome.** Not a feeling to wait for, but a promise to act on, the same hour. God won't force you, and he will not deny you.
 3. **The gate was opened before the gospel was preached through it.** The movement's first baptismal act removed a man-made barrier between a believer and the water.
 4. **Hold both Campbells together.** No human rule between a believer and the water (1812) — and baptism itself must never become such a rule (1837): "not even immersion… a Pharisee among Christians."
 5. **Most distinctive, most catholic.** "One baptism for the remission of sins" is the Nicene Creed's own confession — reaching for the original, we found ourselves holding the inheritance.

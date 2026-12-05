@@ -280,8 +280,8 @@ A(QK('&ldquo;But when he was yet a great way off, his father saw him, and had co
      'Luke 15:20 (KJV)', 'The father ran', 'none',
      'The God the mourner&rsquo;s bench had hidden. And the jailer, baptized &ldquo;the same hour of the night&rdquo; (Acts 16:33); the eunuch, &ldquo;what doth hinder me to be baptized?&rdquo; (Acts 8:36).'))
 A(QK('&ldquo;It held the precise place that the anxious seat does now, as a public manifestation of their determination to be Christians.&rdquo;',
-     'Charles Finney, <i>Lectures on Revivals of Religion</i> (1835), p. 248', 'A witness from outside: the inventor of the anxious seat', 'none',
-     'Of baptism in the days of the apostles. Checked against the 1835 edition (archive.org), 2026-12-01; not in the local database. Scott reprinted it in 1841.'))
+     'Charles Finney, <i>Lectures on Revivals of Religion</i> (1835), p. 248', 'A witness from outside: the anxious seat&rsquo;s great promoter', 'none',
+     'Of baptism in the days of the apostles. Checked against the 1835 edition (archive.org), 2026-12-01; not in the local database. Scott reprinted it in 1841. Finney popularized the anxious seat; he did not invent it: the mourners&rsquo; bench was already &ldquo;the custom of the times&rdquo; when Stone preached at Concord, c. 1807, and Finney&rsquo;s ministry began in 1824.'))
 
 # ---------- IX. HOMECOMING ----------
 A(QK('&ldquo;Nevertheless I am baptized; but if I am baptized, it is promised me that I shall be saved and have eternal life, both in soul and body.&rdquo;',
