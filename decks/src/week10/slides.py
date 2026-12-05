@@ -87,7 +87,7 @@ A(CARD('A father rides home<br>' + G('to a burned cabin.'),
 A(QK('&ldquo;Was it Eli? Was it my boy? And did Anna have to stand and see it all? O my God! my God!&rdquo;',
      WIL + ', p. 102', 'On the road', 'wil',
      'Eli was in his seventh year; Elvira two years younger. Hold the silence.'))
-A(QK('&ldquo;that elect infants, dying in infancy, will be regenerated and cleansed from Adam&rsquo;s sin and Adam&rsquo;s guilt by the Holy Spirit, and saved&mdash;while non-elect infants will be left to perish in their corruption entailed upon them, and in the guilt imputed to them.&rdquo;',
+A(QK('&ldquo;that elect infants, dying in infancy, will be regenerated and cleansed &hellip; and saved&mdash;while non-elect infants will be left to perish in their corruption entailed upon them, and in the guilt imputed to them.&rdquo;',
      WIL + ', p. 90', 'What he had preached', 'wil',
      'Williams&rsquo;s summary of the Calvinism Smith preached as a young Baptist (not the Confession&rsquo;s own words). Williams goes on: &ldquo;This last doctrine he did not, it is true, love to preach; but neither did he, at that time, venture to call it in question.&rdquo; Now it was his own children.'))
 A(QK('&ldquo;Some of the more amiable, though less orthodox, ministers, ventured to speak a word in behalf of the little ones, causing much dissatisfaction by their presumptuous charity.&rdquo;',
