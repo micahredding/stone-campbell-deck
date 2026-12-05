@@ -169,7 +169,7 @@ A(LIST('The standard practice', 'How the mourners&rsquo; bench worked', [
     'Among Baptists, they then told that experience to the church, and the church voted.',
     'Only then: baptism, membership, the Lord&rsquo;s table.'],
   'One click each. The Presbyterians called it the anxious seat, the Methodists the mourners&rsquo; bench; Baptists added the vote. The feeling might come in an hour, or after years; some never had it. Until it came, they waited. Stone at Concord, c. 1807: &ldquo;Mourners were invited every day to collect before the stand, in order for prayers, (this being the custom of the times.) The brethren were praying daily for the same people, and none seemed to be comforted.&rdquo;', 'clamp(26px,4.4vmin,56px)', '2vmin'))
-A(CARD('Many people wanted to come,<br>but the church ' + G('would not let them.'), 'The second thing. The seekers: willing to come, and kept waiting.', 'The mourners'))
+A(CARD('Many people wanted to come,<br>but the church ' + G('would not accept them.'), 'The second thing. The seekers: willing to come, and kept waiting.', 'The mourners'))
 A(QK('&ldquo;the Anxious Seat of the Presbyterians, the Mourning Bench of the Methodists and the Experience of the Baptists had usurped the place of christian Baptism&rdquo;',
      'Walter Scott, <i>The Evangelist</i>, June 1841', 'Side path &middot; in baptism&rsquo;s place', 'ev41',
      'Three churches, three waiting places. Presbyterians baptized infants, but conversion came later and opened the Lord&rsquo;s Supper (the token, Chapter 1). Methodists held God willing, but the assurance had to be felt. Baptists voted on your experience before the water. In all three, baptism did not settle it; a feeling did.'))
