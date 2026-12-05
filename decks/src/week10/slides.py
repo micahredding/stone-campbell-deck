@@ -192,11 +192,11 @@ A(LIST('How long?', 'Waiting', [
     '<b>R. L. Coleman:</b> three years at the mourners&rsquo; bench',
     '<b>John Applegate:</b> six years',
     '<b>Isaac Reneau:</b> eleven years',
-    '<b>James Mason&rsquo;s brother:</b> twenty-six years'],
-  'One click each. Coleman: Richardson, <i>Memoirs</i> II pp. 314&ndash;316. Applegate: Hayden pp. 276&ndash;278 (&ldquo;I can do nothing but wait; if I am to be lost, I can but fulfill my destined doom&rdquo;). Reneau: Williams p. 409 (&ldquo;had at last begun to despair&rdquo;). Mason: next slide.'))
+    '<b>An elder&rsquo;s brother, Grassy Lick:</b> twenty-six years'],
+  'One click each. Coleman: Richardson, <i>Memoirs</i> II pp. 314&ndash;316. Applegate: Hayden pp. 276&ndash;278 (&ldquo;I can do nothing but wait; if I am to be lost, I can but fulfill my destined doom&rdquo;). Reneau: Williams p. 409 (&ldquo;had at last begun to despair&rdquo;). The elder&rsquo;s brother: next slide.'))
 A(QK('&ldquo;a believer in the Lord Jesus Christ for more than twenty-six years; but, because he could not tell what we have always been in the habit of calling a Christian experience, he has been kept out of the fold of God ever since&rdquo;',
-     'James Mason, of his brother, April 19, 1828 &middot; ' + WIL + ', p. 211', 'Twenty-six years', 'wil',
-     'A believer, not a doubter. Kept out because he could not tell a story the church would vote for. The letter goes on: now baptized, &ldquo;as happy a man as can be found.&rdquo;'))
+     'An elder at Grassy Lick, Kentucky, of his brother, April 19, 1828 &middot; ' + WIL + ', p. 211', 'Twenty-six years', 'wil',
+     'The writer: James Mason, an elder of the church at Grassy Lick, Kentucky, in a letter about Smith&rsquo;s preaching (no known relation to Colonel Mason of Slate Creek, later). His brother is not named. A believer, not a doubter, kept out because he could not tell a story the church would accept. Unaware he was a believer &ldquo;till he heard Brother Smith proclaiming the Ancient Gospel&rdquo;; a few days ago &ldquo;he then went down into the water,&rdquo; and is &ldquo;as happy a man as can be found.&rdquo;'))
 A(QK('&ldquo;She stands as a criminal at the bar in the presence of her judges, who at the end of her confession will pass the verdict of Guilty or Not Guilty.&rdquo;',
      'A Baptist correspondent &middot; ' + CB, 'Side path &middot; the trial of experience', 'cb4',
      'Side path. The same letter: &ldquo;But how much more severe is the trial for the young, the poor, the ignorant.&rdquo; Campbell replied in the same issue: &ldquo;we have no right, no law, nor precedent for putting off an applicant for one single day.&rdquo; (We come back to that line.)'))
