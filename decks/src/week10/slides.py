@@ -313,9 +313,6 @@ A(QK('&ldquo;Ignorance is always a crime when it is voluntary; and innocent when
      'Alexander Campbell, the Lunenburg letter &middot; <i>Millennial Harbinger</i> (1837), p. 413', 'Mistakes', 'mh37',
      'Just before: &ldquo;Many a good man has been mistaken.&rdquo; &ldquo;John Bunyan and John Newton were very different persons, and had very different views of baptism&hellip; yet they were both disposed to obey, and to the extent of their knowledge did obey the Lord in every thing.&rdquo; The same God who will not keep the willing waiting does not condemn the honestly mistaken.'))
 # ---------- XII. HOMECOMING, 1831 ----------
-A(QK('&ldquo;still be waiting the Lord&rsquo;s time in all the wretchedness of hope deferred&rdquo;',
-     WIL + ', p. 401', 'Stockton&rsquo;s Valley &middot; 1831', 'wil',
-     'Why he went home: the thought that old friends &ldquo;might still be waiting&hellip;&rdquo; had cost him many a sleepless night. His old pastor closed a meetinghouse to him; Isaac Reneau, eleven years seeking, was baptized weeks later.'))
 # Today's ideas (Micah, 2026-12-05): welcome, assurance, priesthood. Chapter 9's format: "Idea k of 3" where each lands, then all three.
 IDEAS = [
     ('The immediacy of baptism<br>' + G('is the immediacy of God&rsquo;s welcome.'),
@@ -379,12 +376,7 @@ A(QK('&ldquo;I can do nothing but wait; if I am to be lost, I can but fulfill my
      'Hayden&rsquo;s rendering of his answer when someone spoke to him of Jesus&rsquo; invitation: &ldquo;Yes, but I know not the way&mdash;&hellip;&rdquo; He believed the invitation was &ldquo;for the elect alone; I may not be one; I dare not stir to go.&rdquo; At last, in March 1818, &ldquo;He gave in his experience, was received by the vote of the church,&rdquo; and was baptized. Hayden: &ldquo;Yet how much of needless torture might have been saved him.&rdquo; (pp. 276&ndash;277)'))
 A(QK('&ldquo;While sitting under a tree and reflecting upon this subject, the question presented itself to him&mdash;Why am I not saved?&rdquo;',
      'Richardson, of R. L. Coleman &middot; ' + RICH + ', p. 315', 'Under a tree', 'rich2',
-     'He believed Jesus was the Christ, and was willing to be saved: &ldquo;He that is willing to come unto me, I will in no wise cast out.&rdquo; But &ldquo;he had no assurance that he was saved, and remained unable to give any reason why.&rdquo; His answer comes later, in Assurance.'))
-A(QK('&ldquo;he was no sooner buried in baptism than he arose from the water with entirely new views and feelings&rdquo;',
-     'Richardson, of R. L. Coleman &middot; ' + RICH + ', p. 316', 'Coleman, at the water', 'rich2',
-     'After three years he offered himself to the Baptist church without any assurance, and was judged fit. The next morning, going down to the water, &ldquo;his mind remained still dark and gloomy.&rdquo; Then this. Richardson: he &ldquo;had received, in baptism, the assurance he had so long sought in vain.&rdquo; Baptism itself was the assurance.'))
-
-# ---------- ADDED 2026-12-05 (Micah: Bentley at Warren, in context; his children again) ----------
+     'He believed Jesus was the Christ, and was willing to be saved: &ldquo;He that is willing to come unto me, I will in no wise cast out.&rdquo; But &ldquo;he had no assurance that he was saved, and remained unable to give any reason why.&rdquo; When he was finally baptized, Richardson says, &ldquo;he was no sooner buried in baptism than he arose from the water with entirely new views and feelings&rdquo; (p. 316).'))
 A(QK('&ldquo;I have,&rdquo; said he, &ldquo;got the saw by the handle, and I expect to saw you all asunder&rdquo;',
      'Walter Scott to Adamson Bentley, as Baxter gives it &middot; ' + BAX + ', p. 130', 'Scott, arriving at Warren', 'bax',
      'Baxter: meaning that &ldquo;their creed and church articles must give way before the truth of God.&rdquo; Bentley had held these views about baptism since Braceville, &ldquo;but he never had thought of making them practical or operative&rdquo; (p. 129). Scott&rsquo;s doings at New Lisbon had reached Warren first; Bentley regarded him &ldquo;with suspicion.&rdquo;'))
@@ -399,7 +391,7 @@ def QLIST(eyebrow, items, cite, note, size='clamp(28px,5vmin,62px)', title=''):
     t = '<h2 style="max-width:none;margin-bottom:3vmin">%s</h2>' % title if title else ''
     return ('<section class="slide"><div class=eyebrow>%s</div>%s<div style="max-width:88vw">%s</div><div class=cite style="margin-top:2vmin">%s</div>'
             '<aside class=notes>%s</aside></section>' % (eyebrow, t, rows, cite, note))
-A(QLIST('The tabernacle, as Campbell read it', [
+A(QLIST('Side path &middot; the tabernacle, as Campbell read it', [
     ('Altar', '&ldquo;Faith in the sacrifice of Christ, the antitype of the altar&rdquo;', 'cb5'),
     ('Laver', '&ldquo;Immersion, or the bath of regeneration, the antitype of the loutron, or the bath of purification&rdquo;', 'cb5'),
     ('Holy place', '&ldquo;Prayer, praise, and vocal worship, the antitype of the priests approaching the holiest of all&rdquo;', 'cb5')],
@@ -464,12 +456,11 @@ S = [_ALL[0],
      P('that same hour will the Lord receive him'),
      ST('At New Lisbon, a man had waited years<br>' + G('for a preacher who would say it.'), 'William Amend, a Presbyterian. He had read Acts 2 for himself.', 'New Lisbon &middot; November 18, 1827'), P('take God at his word'),
      ST('Scott came to Warren expecting a welcome.<br>' + G('Its pastor would not open the meetinghouse.'), 'Warren, Ohio, winter 1827&ndash;28. The pastor was Adamson Bentley, the father from Part I, who had talked through baptism for remission with Scott at Braceville. Scott expected &ldquo;a warm welcome&rdquo; and &ldquo;the earnest co-operation of its pastor&rdquo; (Baxter p. 129). When Scott had the preaching announced anyway, Bentley &ldquo;gave orders that the meeting-house should not be opened that night&rdquo; (p. 130).', 'Warren, Ohio &middot; winter 1827&ndash;28'), P('got the saw by the handle'), ST('Scott preached in the courthouse.<br>' + G('The next night, Bentley opened the church.'), 'Baxter pp. 130&ndash;131: an audience &ldquo;mainly of young people&rdquo; at the courthouse; Scott promised to tell them the next night &ldquo;something they had never heard before.&rdquo; The next day Bentley &ldquo;withdrew his opposition,&rdquo; and the meeting moved to the church. &ldquo;The prejudices of Bentley gave way&hellip; and he soon embraced heartily the truth which Scott presented.&rdquo; In five months the church at Warren doubled (p. 135).', 'Warren'), P('kept shut against Scott'), P('Bentley, remembering'), P('Release. The same father'), P('A boy hears Scott'), ST('Some thought they were too old.', 'Hiram, Ohio, 1828.', 'Hiram, Ohio'), P('Sir, shall I receive a penny'),
-     ST('Back in Kentucky,<br>' + G('Smith stopped making people wait.'), 'From 1828 he baptized people the night they believed.', 'Kentucky &middot; 1828'), P('ghostly sycamores'), P('called it Liberty'), ST('In 1831, Smith went home<br>' + G('to the valley where he had waited.'), 'Stockton&rsquo;s Valley, Kentucky, where he had waited ten months in 1804.', 'Stockton&rsquo;s Valley'), P('wretchedness of hope deferred'),
-     P('<div class=eyebrow>No waiting</div>'), P('ready and willing to meet and receive'), P('a great way off'), IDEA(1),
+     ST('Back in Kentucky,<br>' + G('Smith stopped making people wait.'), 'From 1828 he baptized people the night they believed.', 'Kentucky &middot; 1828'), P('ghostly sycamores'), P('called it Liberty'), P('<div class=eyebrow>No waiting</div>'), P('ready and willing to meet and receive'), P('a great way off'), IDEA(1),
   SECT('Part VI', 'Assurance', 'A promise, not a feeling', 'Not a new doctrine: a lost one found. Luther had it; the Creed confesses it.'),
-     P('Nevertheless I am baptized'), P('Coleman, at the water'), P('all my former sins were remitted'), P('the ancients built'), P('engages the will and affections'), P('one Baptism for the remission'), IDEA(2),
+     P('Nevertheless I am baptized'), P('all my former sins were remitted'), P('the ancients built'), P('engages the will and affections'), P('one Baptism for the remission'), IDEA(2),
   SECT('Part VII', 'Priesthood', 'Made priests to God', 'Campbell&rsquo;s explanation of baptism: it makes the believer a priest.'),
-     P('The priest&rsquo;s washing'), P('The tabernacle, as Campbell read it'), P('Not in the outer court'), P('kings and priests to God'), P('What the priests may do'),
+     P('The priest&rsquo;s washing'), P('Side path &middot; the tabernacle'), P('Not in the outer court'), P('kings and priests to God'), P('What the priests may do'),
      ST('And the new converts<br>' + G('acted like priests.'), 'The Western Reserve, 1828.', 'What happened'), P('Nearly every convert became a preacher'), P('Side path &middot; Nancy'),
      P('The whole church says it too'), P('the right to call me Father'), IDEA(3), 
      P('The same immediacy, read two ways'), P('Side path &middot; Lunenburg'), P('Her question'), P('His answer'), P('Not even immersion'), P('Him that loveth most'), P('The image of Christ'), P('innocent when it is involuntary'),
