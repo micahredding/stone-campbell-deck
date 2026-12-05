@@ -170,9 +170,9 @@ A(QK('&ldquo;the Anxious Seat of the Presbyterians, the Mourning Bench of the Me
      'Three churches, three waiting places. Presbyterians baptized infants, but conversion came later and opened the Lord&rsquo;s Supper (the token, Chapter 1). Methodists held God willing, but the assurance had to be felt. Baptists voted on your experience before the water. In all three, baptism did not settle it; a feeling did.'))
 A(LIST('Who waited, and where', 'Three doors', [
     '<b>Presbyterian:</b> baptized as an infant; waiting for conversion, and the Lord&rsquo;s table',
-    '<b>Methodist:</b> God is willing; waiting to <i>feel</i> it',
+    '<b>Methodist:</b> baptized as an infant; God is willing; waiting to <i>feel</i> it',
     '<b>Baptist:</b> waiting for an experience the church would approve, and the water'],
-  'Three churches, three waiting places. Two problems: the decree (God might not want you) and the feeling (you cannot know until you feel it). Scott&rsquo;s gospel met both.'))
+  'Three churches, three waiting places. Presbyterians and Methodists both baptized infants (Methodist Articles of Religion, 1784, Art. XVII: &ldquo;The Baptism of young children is to be retained in the Church&rdquo;), so most of their mourners were already baptized, and baptism settled nothing; Baptists kept the unbaptized waiting for the water itself. Two problems: the decree (God might not want you) and the feeling (you cannot know until you feel it). Scott&rsquo;s gospel met both.'))
 A(QK('&ldquo;willing to be saved, yet seeking God&rsquo;s favor in vain for thirteen long years. Was Wesley insincere or God unwilling to save?&rdquo;',
      BAX + ', p. 123', 'Wesley&rsquo;s thirteen years', 'bax',
      'Baxter uses John Wesley before Aldersgate (1738): Peter B&ouml;hler told him pardon is given &ldquo;the moment he trusts in Christ&rdquo;; Wesley: &ldquo;Impossible!&rdquo; Baxter&rsquo;s answer: &ldquo;Neither.&rdquo; Not a villain; a seeker the system failed.'))
