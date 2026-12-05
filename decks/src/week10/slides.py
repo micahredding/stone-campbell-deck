@@ -440,15 +440,6 @@ A(LIST('The through-line', 'The movement would not&hellip;', [
     '&hellip;fence the table.', '&hellip;fence baptism.', '&hellip;believe in a God who ' + G('fenced his mercies.')],
   'Three clicks. The summation, before the ideas. The table: Cane Ridge, Glasgow, Brush Run. Baptism: Slate Creek and New Lisbon. And the third holds both of this morning&rsquo;s cannots: a decree that might damn a child, a door that kept the willing waiting. Next: the three ideas.',
   'clamp(38px,7vmin,90px)', '3vmin'))
-A(LIST('Choosing the moment', 'For us', [
-    'When a child asks to be baptized, do we say <span style="color:var(--gold)">&ldquo;wait&rdquo;?</span>',
-    'When someone old asks, do we make it <span style="color:var(--gold)">a small thing?</span>',
-    'Whose decision is it, and how do we <span style="color:var(--gold)">honor it?</span>',
-    'What commission do we lay on <span style="color:var(--gold)">the newly baptized?</span>'],
-  'One click each. Talk it out. The person&rsquo;s own act, in relationship to God, received by the church as the making of a priest. What would that look like here: in how we answer a child, how we baptize an old man, what we say to someone coming up out of the water?', size='clamp(28px,5.2vmin,64px)'))
-
-
-# ---------- ADDED 2026-12-03 (Micah: the bench churches fenced baptism, and the whole church, as the table had been fenced) ----------
 A(WITHBG(CARD('First the table.<br>' + G('Now the water.'),
   'The same fence. At Cane Ridge (Chapter 1) the elders examined you and handed you a token before you could come to the table; Alexander gave his token back in Glasgow (Chapter 5). The mourners&rsquo; bench churches put the same examination at the water: no approved experience, no baptism; no baptism, no table, no membership. They fenced baptism, and with it the whole church. Stone had taken the fence down at the table by calling sinners simply to come; Smith and Scott took it down at the water. A Scottish communion token, 1750.', 'The same fence'),
   'recap-communion-token-1750.jpg', .3))
@@ -506,7 +497,6 @@ S = [_ALL[0],
      ST('And the new converts<br>' + G('acted like priests.'), 'The Western Reserve, 1828.', 'What happened'), P('Nearly every convert became a preacher'), P('Side path &middot; Nancy'),
      P('The whole church says it too'), P('the right to call me Father'), IDEA(3), 
      P('The same immediacy, read two ways'), P('Side path &middot; Lunenburg'), P('Her question'), P('His answer'), P('Not even immersion'), P('Him that loveth most'), P('The image of Christ'), P('innocent when it is involuntary'),
-     P('For us</h2>'),
      P('Now the water.'), P('The gates of admission'), P('fenced his mercies.'),
      P('Today&rsquo;s ideas'), P('for discussion &middot; Chapter 10'), P('stone-campbell</span>'), BLACK]
 _d = [re.sub(r'<[^>]+>', ' ', x)[:70] for i, x in enumerate(S) if any(x is y for y in S[:i])]

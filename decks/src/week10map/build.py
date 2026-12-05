@@ -27,7 +27,7 @@ SECTIONS = [
     ('V. Welcome', 'Welcome</h1>'),
     ('VI. Assurance', 'Assurance</h1>'),
     ('VII. Priesthood', 'Priesthood</h1>'),
-    ('Close', 'For us</h2>'),
+    ('Close', 'Now the water.'),
 ]
 # Chapter 10's own documents: the passages around each quotation, built by decks/src/week10/build_sources.py
 import importlib.util as _u
