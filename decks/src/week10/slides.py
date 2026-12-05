@@ -402,9 +402,6 @@ def QLIST(eyebrow, items, cite, note, size='clamp(28px,5vmin,62px)', title=''):
     t = '<h2 style="max-width:none;margin-bottom:3vmin">%s</h2>' % title if title else ''
     return ('<section class="slide"><div class=eyebrow>%s</div>%s<div style="max-width:88vw">%s</div><div class=cite style="margin-top:2vmin">%s</div>'
             '<aside class=notes>%s</aside></section>' % (eyebrow, t, rows, cite, note))
-A(QK('&ldquo;Unto him that loved us, and washed us from our sins in his own blood, And hath made us kings and priests unto God and his Father&rdquo;',
-     'Revelation 1:5&ndash;6 (KJV)', 'Washed, and made priests', 'none',
-     'Campbell&rsquo;s &ldquo;kings and priests&rdquo; is this verse. Also 1 Peter 2:9, &ldquo;a royal priesthood.&rdquo; Washing and priesthood go together.'))
 A(QLIST('The tabernacle, as Campbell read it', [
     ('Altar', '&ldquo;Faith in the sacrifice of Christ, the antitype of the altar&rdquo;', 'cb5'),
     ('Laver', '&ldquo;Immersion, or the bath of regeneration, the antitype of the loutron, or the bath of purification&rdquo;', 'cb5'),
@@ -481,8 +478,7 @@ S = [_ALL[0],
      P('one thousand new converts'),
      P('The recovery<br>of assurance'), P('<div class=eyebrow>No waiting</div>'), P('ready and willing to meet and receive'), P('a great way off'), IDEA(1), P('the anxious seat does now'),
      P('all my former sins were remitted'), P('the ancients built'), P('engages the will and affections'), P('Nevertheless I am baptized'), P('one Baptism for the remission'), IDEA(2), 
-  SECT('Part IV', 'Priesthood', 'Made priests to God', 'Campbell&rsquo;s explanation of baptism: it makes the believer a priest. The water is the priest&rsquo;s washing; the baptized stand in the sanctuary, and may break the loaf.'),
-     ST('For Campbell, baptism did more than forgive.<br>' + G('It made you a priest.'), 'The next slides are his explanation.', 'Campbell'), P('Washed, and made priests'), P('The priest&rsquo;s washing'), P('The tabernacle, as Campbell read it'), P('Not in the outer court'), P('kings and priests to God'), P('What the priests may do'),
+     P('The priest&rsquo;s washing'), P('The tabernacle, as Campbell read it'), P('Not in the outer court'), P('kings and priests to God'), P('What the priests may do'),
      ST('And the new converts<br>' + G('acted like priests.'), 'The Western Reserve, 1828.', 'What happened'), P('Nearly every convert became a preacher'), P('Side path &middot; Nancy'),
      P('The whole church says it too'), P('the right to call me Father'), IDEA(3), 
      P('The same immediacy, read two ways'), P('Side path &middot; Lunenburg'), P('Her question'), P('His answer'), P('Not even immersion'), P('Him that loveth most'), P('The image of Christ'), P('innocent when it is involuntary'),

@@ -22,7 +22,7 @@ SECTIONS = [
     ('I. Infant Damnation', 'Infant Damnation</h1>'),
     ('II. The Mourners&rsquo; Bench', 'The Mourners&rsquo; Bench</h1>'),
     ('III. Welcome', 'Welcome</h1>'),
-    ('IV. Priesthood', 'Priesthood</h1>'),
+    ('IV. Priesthood', 'The priest&rsquo;s washing'),
     ('V. Choosing the Moment', 'Choosing the Moment</h1>'),
     ('Close', 'Today&rsquo;s ideas'),
 ]
