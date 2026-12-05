@@ -174,7 +174,7 @@ A(QK('&ldquo;Mourners were invited every day to collect before the stand, in ord
      'A great meeting at Concord, Kentucky, a few years after Cane Ridge. The stand: the preachers&rsquo; platform. Stone goes on: &ldquo;I was considering in my mind, what could be the cause.&rdquo; Peter&rsquo;s words at Pentecost came to him, and he urged the mourners to be baptized. &ldquo;Into the spirit of the doctrine I was never fully led&rdquo; until Campbell revived it years later. We meet Stone at the bench again in a few slides.'))
 A(CARD('Many people wanted to come,<br>but the church ' + G('turned them away.'), 'The second thing. The seekers: willing to come, and kept waiting.', 'The mourners'))
 A(QK('&ldquo;the Anxious Seat of the Presbyterians, the Mourning Bench of the Methodists and the Experience of the Baptists had usurped the place of christian Baptism&rdquo;',
-     'Walter Scott, <i>The Evangelist</i>, June 1841', 'Three seats', 'ev41',
+     'Walter Scott, <i>The Evangelist</i>, June 1841', 'Side path &middot; in baptism&rsquo;s place', 'ev41',
      'Three churches, three waiting places. Presbyterians baptized infants, but conversion came later and opened the Lord&rsquo;s Supper (the token, Chapter 1). Methodists held God willing, but the assurance had to be felt. Baptists voted on your experience before the water. In all three, baptism did not settle it; a feeling did.'))
 A(LIST('Side path &middot; who was waiting, and where', 'Three doors', [
     '<b>Presbyterian:</b> baptized as an infant; waiting for conversion, and the Lord&rsquo;s table',
@@ -182,8 +182,8 @@ A(LIST('Side path &middot; who was waiting, and where', 'Three doors', [
     '<b>Baptist:</b> waiting for an experience the church would approve, and the water'],
   'Side path. Two problems: the decree (God might not want you) and the feeling (you cannot know until you feel it). Scott&rsquo;s gospel met both.'))
 A(QK('&ldquo;willing to be saved, yet seeking God&rsquo;s favor in vain for thirteen long years. Was Wesley insincere or God unwilling to save?&rdquo;',
-     BAX + ', p. 123', 'Side path &middot; Wesley&rsquo;s thirteen years', 'bax',
-     'Side path. Baxter uses John Wesley before Aldersgate (1738): Peter B&ouml;hler told him pardon is given &ldquo;the moment he trusts in Christ&rdquo;; Wesley: &ldquo;Impossible!&rdquo; Baxter&rsquo;s answer: &ldquo;Neither.&rdquo; Not a villain; a seeker the system failed.'))
+     BAX + ', p. 123', 'Wesley&rsquo;s thirteen years', 'bax',
+     'Baxter uses John Wesley before Aldersgate (1738): Peter B&ouml;hler told him pardon is given &ldquo;the moment he trusts in Christ&rdquo;; Wesley: &ldquo;Impossible!&rdquo; Baxter&rsquo;s answer: &ldquo;Neither.&rdquo; Not a villain; a seeker the system failed.'))
 A(QK('&ldquo;he was willing and anxious to be saved, but, according to the doctrine, the Lord was not&rdquo;',
      BAX + ', p. 93', 'Three brothers, Ohio', 'bax',
      'One brother sought for years, told to wait &ldquo;for God&rsquo;s good time and way.&rdquo; A second &ldquo;saw a coffin passing through the air.&rdquo; The third quietly read the Bible. &ldquo;The wonderful experience, however, was generally regarded as the best.&rdquo;', size='clamp(34px,7vmin,88px)'))
@@ -442,7 +442,7 @@ A(QK('&ldquo;Why have I been waiting so long? why has no one ever told me that b
      'Again, from Part V. Fourteen, and already feeling he had waited too long.', size='clamp(36px,7.4vmin,92px)'))
 A(LIST('The through-line', 'The movement would not&hellip;', [
     '&hellip;fence the table.', '&hellip;fence baptism.', '&hellip;believe in a God who ' + G('fenced his mercies.')],
-  'Three clicks. Micah&rsquo;s summary of Parts I and II. The table: Cane Ridge, Glasgow, Brush Run. Baptism: Slate Creek and New Lisbon. And the third holds both of this morning&rsquo;s cannots: a decree that might damn a child, a door that kept the willing waiting. Next: what they found instead.',
+  'Three clicks. The summation, before the ideas. The table: Cane Ridge, Glasgow, Brush Run. Baptism: Slate Creek and New Lisbon. And the third holds both of this morning&rsquo;s cannots: a decree that might damn a child, a door that kept the willing waiting. Next: the three ideas.',
   'clamp(38px,7vmin,90px)', '3vmin'))
 A(LIST('Choosing the moment', 'For us', [
     'When a child asks to be baptized, do we say <span style="color:var(--gold)">&ldquo;wait&rdquo;?</span>',
@@ -486,10 +486,10 @@ S = [_ALL[0],
      ST('A young man at Cane Ridge<br>' + G('went looking for comfort in a book.'), 'Troubled by election, he asked a friend for help, and the friend handed him a book.', 'Cane Ridge, 1792'), P('David Purviance</h2>'), P('What he read'), P('I dashed the book'), P('James B. Finley</h2>'), P('If I am one of the elect'), CANNOT(1, 'The second time. Waiting for a decree no one could read: this cannot be.'),
   SECT('Part III', 'The Mourners&rsquo; Bench', 'Kept at the door', 'The practice that kept them waiting, and the church that turned them away.'),
      P('Many people wanted to come'), P('How the mourners&rsquo; bench worked'), P('Side path &middot; the trial of experience'), P('custom of the times'), P('A prayer at the altar'),
-     P('the Anxious Seat of the Presbyterians'), P('Side path &middot; who was waiting'), P('Side path &middot; Wesley'), P('the anxious seat does now'), P('Scott&rsquo;s verdict'),
+     P('Wesley&rsquo;s thirteen years'), P('the Anxious Seat of the Presbyterians'), P('Side path &middot; who was waiting'), P('the anxious seat does now'), P('Scott&rsquo;s verdict'),
      ST('Even Barton Stone saw it,<br>' + G('and could not change it.'), 'Millersburg, Kentucky, about 1821, as Samuel Rogers remembered it.', 'Stone'), P('God is willing to pardon them'),
      ST('When Scott&rsquo;s converts asked to join,<br>' + G('the Baptists said no.'), 'Sharon, Ohio, 1828. They had believed and been baptized, but had told the church no experience.', 'Sharon, Ohio &middot; 1828'), P('why should the church reject'), ST('The church refused the new converts,<br>and moved to expel the men who stood with them.<br>' + G('One old man they wanted to keep.'), 'Sharon, Ohio, the June meeting, 1828. Thomas Campbell had pleaded with the church for three weeks. The case of the converts was decided &ldquo;not to receive them&rdquo;; then the men who favored the new teaching (George Bentley, the younger McCleary). They spared the elder McCleary &ldquo;on account of his age and the influence he possessed&rdquo;: &ldquo;we want you to stay with us: we have confidence in you yet&rdquo; (Baxter pp. 163&ndash;164). His answer is next.', 'Sharon, Ohio &middot; June 1828'), P('better men than I am'), 
-     P('Now the water.'), P('The gates of admission'), P('fenced his mercies.'), CAN(2),
+     CAN(2),
   SECT('Part IV', 'The Discovery of Baptism', 'Theory, then practice', 'Smith in Kentucky and Scott in Ohio, two hundred miles apart, in the same years.'),
      ST('One Sunday in 1822,<br>' + G('Smith stopped in the middle of his sermon.'), 'Spencer&rsquo;s Creek, Kentucky, March 1822. Seven years after the fire.', 'Kentucky'), P('we are all in the dark'), P('his only oracle'), ST('A young man asked to be baptized<br>' + G('with no vision to tell.'), 'Jacob Coons, October 1825. Smith told him to say whatever he pleased to the church.', '1825'), P('what other question to ask him'), P('without knowing the blessings'),
      P('Meanwhile, on the Western Reserve'), P('no more admitted of a proxy'), P('Pittsburgh, 1820'),
@@ -511,6 +511,7 @@ S = [_ALL[0],
      P('The whole church says it too'), P('the right to call me Father'), IDEA(3), 
      P('The same immediacy, read two ways'), P('Side path &middot; Lunenburg'), P('Her question'), P('His answer'), P('Not even immersion'), P('Him that loveth most'), P('The image of Christ'), P('innocent when it is involuntary'),
   P('Choosing the Moment</h1>'), ST('In 1831, Smith went home<br>' + G('to the valley where he had waited.'), 'Stockton&rsquo;s Valley, Kentucky, where he had waited ten months in 1804.', 'Stockton&rsquo;s Valley'), P('wretchedness of hope deferred'), ST('Old and young came forward.', 'Two of them, next.', 'Choosing the moment'), P('Sir, shall I receive a penny'), P('<div class=eyebrow>Young</div>'), P('For us</h2>'),
+     P('Now the water.'), P('The gates of admission'), P('fenced his mercies.'),
      P('Today&rsquo;s ideas'), P('for discussion &middot; Chapter 10'), P('stone-campbell</span>'), BLACK]
 _d = [re.sub(r'<[^>]+>', ' ', x)[:70] for i, x in enumerate(S) if any(x is y for y in S[:i])]
 assert not _d, _d
