@@ -573,37 +573,37 @@
   {
    "index": 81,
    "n": 82,
-   "title": "New Lisbon, Ohio November 18, 1827 \"that at any hour when a sinner yields and obeys the Lo",
-   "path": "spine",
-   "doc": "w10hay"
-  },
-  {
-   "index": 82,
-   "n": 83,
    "title": "The practical use What New York had missed: the practical use.",
    "path": "spine",
    "doc": null
   },
   {
+   "index": 82,
+   "n": 83,
+   "title": "The practical use \"all who felt as did the multitude who on Pentecost cried out, 'Men and ",
+   "path": "spine",
+   "doc": "w10bax"
+  },
+  {
    "index": 83,
    "n": 84,
-   "title": "The practical use \"all who felt as did the multitude who on Pentecost cried out, 'Men and ",
+   "title": "Warren August 1828 \"Not far from one thousand new converts had been made\" William Baxter, ",
    "path": "spine",
    "doc": "w10bax"
   },
   {
    "index": 84,
    "n": 85,
-   "title": "Warren August 1828 \"Not far from one thousand new converts had been made\" William Baxter, ",
+   "title": "Part V Welcome That same hour",
    "path": "spine",
-   "doc": "w10bax"
+   "doc": null
   },
   {
    "index": 85,
    "n": 86,
-   "title": "Part V Welcome That same hour",
+   "title": "New Lisbon, Ohio November 18, 1827 \"that at any hour when a sinner yields and obeys the Lo",
    "path": "spine",
-   "doc": null
+   "doc": "w10hay"
   },
   {
    "index": 86,
@@ -1207,7 +1207,7 @@
   },
   {
    "label": "V. Welcome",
-   "at": 72
+   "at": 71
   },
   {
    "label": "VI. Assurance",
@@ -1462,24 +1462,24 @@
    "text": "Yet who in those days, having discovered this established scriptural connection, had ventured to apply this truth to the relief of mourning sinners?"
   },
   {
-   "slide": 81,
-   "doc": "w10hay",
-   "text": "that at any hour when a sinner yields and obeys the Lord Jesus, that same hour will the Lord receive him into favor and forgive his sins"
-  },
-  {
-   "slide": 83,
+   "slide": 82,
    "doc": "w10bax",
    "text": "all who felt as did the multitude who on Pentecost cried out, ‘Men and brethren, what shall we do?’"
   },
   {
-   "slide": 83,
+   "slide": 82,
    "doc": "w10bax",
    "text": "might, like them, ‘gladly receive the Word,’ and feel an assurance that the promise was fulfilled to the joy of their hearts."
   },
   {
-   "slide": 84,
+   "slide": 83,
    "doc": "w10bax",
    "text": "Not far from one thousand new converts had been made"
+  },
+  {
+   "slide": 85,
+   "doc": "w10hay",
+   "text": "that at any hour when a sinner yields and obeys the Lord Jesus, that same hour will the Lord receive him into favor and forgive his sins"
   },
   {
    "slide": 87,
