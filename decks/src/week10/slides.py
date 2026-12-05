@@ -189,8 +189,9 @@ A(LIST('How long?', 'Waiting', [
     '<b>R. L. Coleman:</b> three years at the mourners&rsquo; bench',
     '<b>John Applegate:</b> six years',
     '<b>Isaac Reneau:</b> eleven years',
+    '<b>John Wesley:</b> thirteen years',
     '<b>An elder&rsquo;s brother, Grassy Lick:</b> twenty-six years'],
-  'One click each. Coleman: Richardson, <i>Memoirs</i> II pp. 314&ndash;316. Applegate: Hayden pp. 276&ndash;278 (&ldquo;I can do nothing but wait; if I am to be lost, I can but fulfill my destined doom&rdquo;). Reneau: Williams p. 409 (&ldquo;had at last begun to despair&rdquo;). The elder&rsquo;s brother: next slide.'))
+  'One click each. Coleman: Richardson, <i>Memoirs</i> II pp. 314&ndash;316. Applegate: Hayden pp. 276&ndash;278 (&ldquo;I can do nothing but wait; if I am to be lost, I can but fulfill my destined doom&rdquo;). Reneau: Williams p. 409 (&ldquo;had at last begun to despair&rdquo;). Wesley: Baxter p. 123 (before Aldersgate, 1738). The elder&rsquo;s brother: next slide.'))
 A(QK('&ldquo;a believer in the Lord Jesus Christ for more than twenty-six years; but, because he could not tell what we have always been in the habit of calling a Christian experience, he has been kept out of the fold of God ever since&rdquo;',
      'An elder at Grassy Lick, Kentucky, of his brother, April 19, 1828 &middot; ' + WIL + ', p. 211', 'Twenty-six years', 'wil',
      'The writer: James Mason, an elder of the church at Grassy Lick, Kentucky, in a letter about Smith&rsquo;s preaching (no known relation to Colonel Mason of Slate Creek, later). His brother is not named. A believer, not a doubter, kept out because he could not tell a story the church would accept. Unaware he was a believer &ldquo;till he heard Brother Smith proclaiming the Ancient Gospel&rdquo;; a few days ago &ldquo;he then went down into the water,&rdquo; and is &ldquo;as happy a man as can be found.&rdquo;'))
