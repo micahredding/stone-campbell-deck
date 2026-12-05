@@ -21,7 +21,7 @@ SIDE = [
 ]
 SECTIONS = [
     ('Opening', 'Which image depicts baptism?'),
-    ('I. Infant Damnation', 'Infant Damnation</h1>'),
+    ('I. Infant Damnation', 'Our first story'),
     ('II. Waiting', 'Waiting</h1>'),
     ('III. The Mourners&rsquo; Bench', 'The Mourners&rsquo; Bench</h1>'),
     ('IV. The Discovery of Baptism', 'The Discovery of Baptism</h1>'),

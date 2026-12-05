@@ -73,8 +73,17 @@ A('<section class="slide"><div class=eyebrow>Quiz</div>'
             '<span style="color:var(--gold);font-size:clamp(34px,6vmin,76px)">%s.</span></div>' % (_quiz_img(l.lower()), l) for l in 'ABC') +
   '</div><aside class=notes>Quiz (Micah, 2026-12-04). A: an infant, water poured from a pitcher at a font. B: John the Baptist pouring water over Jesus in the Jordan. C: an adult immersed in a river. Answer: C, as our tradition reads the word (Greek <i>baptizo</i>, to dip or immerse); notice that B, the Jordan itself, is painted with pouring. All three are AI-generated illustrations, not photographs (supplied by Micah).</aside></section>')
 
-A(CARD('Last week: the Story<br>' + G('does the work.'),
-  'Recap of Chapter 9, &ldquo;The Tale of a Young Universalist.&rdquo; Windham, Ohio, 1828: Aylett Raines came to heckle Walter Scott and could not. Scott read whole chapters as one story, night after night, and the story did the work. When some wanted the Universalist expelled at Warren, Thomas Campbell would sooner put his right arm in the fire; the assembly said no law of Christ condemned him. This morning: the same Scott, the same Reserve, the same year. What Scott offered at the end of the story: baptism, that same hour.', 'Recap'))
+def _recap_img(name, cap):
+    return ('<figure style="margin:0;display:flex;flex-direction:column;align-items:center;gap:1.2vmin">'
+            '<img src="%s" alt="" style="height:46vh;max-width:40vw;object-fit:contain;filter:sepia(.15)">'
+            '<figcaption style="font-size:clamp(14px,2vmin,24px);color:rgba(236,226,206,.6)">%s</figcaption></figure>' % (w9.b64(name), cap))
+A('<section class="slide room"><div class=eyebrow>Recap</div>'
+  '<div style="display:flex;gap:4vw;justify-content:center;align-items:flex-end;margin-top:1vmin">'
+  + _recap_img('cane-ridge-window-lexington-handshake.jpg', 'Lexington, 1832: the handshake over the Bible')
+  + _recap_img('raines-1828-reconstruction.png', 'Aylett Raines, the young Universalist (a reconstruction)') +
+  '</div><h2 style="max-width:none;margin-top:3vmin">Bible is Story.<br>' + G('Story does the work.') + '</h2>'
+  '<aside class=notes>Recap of Chapters 8 and 9. Left: the Cane Ridge window of the Lexington handshake (Stone and Smith, 1832), uniting on the Bible, not on readings of it. Right: Aylett Raines as he might have looked in 1828, a modern reconstruction, not a period likeness. &ldquo;The Tale of a Young Universalist.&rdquo; Windham, Ohio, 1828: Aylett Raines came to heckle Walter Scott and could not. Scott read whole chapters as one story, night after night, and the story did the work. When some wanted the Universalist expelled at Warren, Thomas Campbell would sooner put his right arm in the fire; the assembly said no law of Christ condemned him. This morning: the same Scott, the same Reserve, the same year. What Scott offered at the end of the story: baptism, that same hour.</aside></section>')
+A(CARD(G('NoCreedButChrist.org'), 'From this week&rsquo;s email: a modern meditation on our forgotten and controversial slogan, &ldquo;No Creed but Christ.&rdquo;', 'A modern meditation on the slogan', ';font-size:clamp(48px,10vmin,128px)'))
 
 A('<section class="slide"><div class=eyebrow>Our Wild Democracy &middot; Chapter 10</div>'
   '<h1>A Church Called Liberty</h1><div class=table-line></div>'
@@ -434,8 +443,7 @@ def CAN(k):
     return [x for x in _ALL if ('This cannot be.' if k == 1 else 'This cannot be:') in x][0]
 
 S = [_ALL[0],
-     P('Which image depicts baptism?'), P('does the work.'), P('<h1>A Church Called Liberty</h1>'),
-  SECT('Part I', 'Infant Damnation', 'Could God damn a child?', 'Seven parts this morning: infant damnation, waiting, the mourners&rsquo; bench, the discovery of baptism, welcome, assurance, priesthood. Then the close.'),
+     P('Which image depicts baptism?'), P('Story does the work.'), P('NoCreedButChrist.org'), P('<h1>A Church Called Liberty</h1>'),
      P('Our first story'), ST('One evening, his wife Anna went out<br>' + G('to sing to a dying neighbor.'), 'Smith was away, riding out to preach. A dying neighbor sent for Anna. She took the baby; the older children stayed home with her brother and a younger sister.', 'January 7, 1815'), P('had a sweet voice'), P('fallen asleep in each other'), P('A father rides home'), P('Was it Eli?'), P('our babies are glorified'), ST('He had preached it himself.', 'Smith had been a Baptist preacher for years, a Calvinist of the Philadelphia Confession. Next: what he preached about children who die.', 'A Baptist preacher'), P('What he had preached'),
      P('reprobation choked him'), P('ashes of her children'), 
      P('A father in Ohio'), P('Adamson Bentley, before'), P('everlasting burnings'), P('could not accept the doctrine of Infant Damnation'), P('raccoons make their homes'), CAN(1),
