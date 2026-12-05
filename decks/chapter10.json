@@ -937,69 +937,55 @@
   {
    "index": 133,
    "n": 134,
-   "title": "His mother His mother: \"why didn't you wait till your poor old mother was dead and gone?\" ",
-   "path": "spine",
-   "doc": "w10wil"
-  },
-  {
-   "index": 134,
-   "n": 135,
-   "title": "\"Wait the Lord's time\" \"think for yourself\"",
-   "path": "spine",
-   "doc": "w10wil"
-  },
-  {
-   "index": 135,
-   "n": 136,
    "title": "Choosing the moment Old and young came forward.",
    "path": "spine",
    "doc": null
   },
   {
-   "index": 136,
-   "n": 137,
+   "index": 134,
+   "n": 135,
    "title": "Hiram, Ohio 1828 An old soldier, 84: \"Sir, shall I receive a penny? it is the eleventh hou",
    "path": "spine",
    "doc": "w10bax"
   },
   {
-   "index": 137,
-   "n": 138,
+   "index": 135,
+   "n": 136,
    "title": "Young \"Why have I been waiting so long? why has no one ever told me that before?\" A. S. Ha",
    "path": "spine",
    "doc": "w10hay"
   },
   {
+   "index": 136,
+   "n": 137,
+   "title": "Choosing the moment For us When a child asks to be baptized, do we say \"wait\"? When someon",
+   "path": "spine",
+   "doc": null
+  },
+  {
+   "index": 137,
+   "n": 138,
+   "title": "Today's idea The immediacy of baptism is the immediacy of God's welcome. No one is condemn",
+   "path": "spine",
+   "doc": null
+  },
+  {
    "index": 138,
    "n": 139,
-   "title": "Choosing the moment For us When a child asks to be baptized, do we say \"wait\"? When someon",
+   "title": "for discussion Chapter 10 What is beautiful here? What do we carry forward?",
    "path": "spine",
    "doc": null
   },
   {
    "index": 139,
    "n": 140,
-   "title": "Today's idea The immediacy of baptism is the immediacy of God's welcome. No one is condemn",
+   "title": "Online stone-campbell .micahredding.com Home Timeline Exhibits People Exhibits Timeline Pe",
    "path": "spine",
    "doc": null
   },
   {
    "index": 140,
    "n": 141,
-   "title": "for discussion Chapter 10 What is beautiful here? What do we carry forward?",
-   "path": "spine",
-   "doc": null
-  },
-  {
-   "index": 141,
-   "n": 142,
-   "title": "Online stone-campbell .micahredding.com Home Timeline Exhibits People Exhibits Timeline Pe",
-   "path": "spine",
-   "doc": null
-  },
-  {
-   "index": 142,
-   "n": 143,
    "title": "(black)",
    "path": "spine",
    "doc": null
@@ -1132,9 +1118,7 @@
   137,
   138,
   139,
-  140,
-  141,
-  142
+  140
  ],
  "branches": [
   {
@@ -1221,7 +1205,7 @@
   },
   {
    "label": "Close",
-   "at": 125
+   "at": 123
   }
  ],
  "docs": [
@@ -1659,42 +1643,17 @@
    "text": "still be waiting the Lord’s time in all the wretchedness of hope deferred"
   },
   {
-   "slide": 133,
-   "doc": "w10wil",
-   "text": "why didn’t you wait till your poor old mother was dead and gone?"
-  },
-  {
-   "slide": 133,
-   "doc": "w10wil",
-   "text": "if I must answer for myself then, do you not think, mother, that I ought to believe and act for myself now?"
-  },
-  {
-   "slide": 133,
-   "doc": "w10wil",
-   "text": "I suppose you are right, Johnny; you ought to think for yourself."
-  },
-  {
    "slide": 134,
-   "doc": "w10wil",
-   "text": "Wait the Lord’s time"
-  },
-  {
-   "slide": 134,
-   "doc": "w10wil",
-   "text": "think for yourself"
-  },
-  {
-   "slide": 136,
    "doc": "w10bax",
    "text": "Sir, shall I receive a penny? it is the eleventh hour."
   },
   {
-   "slide": 136,
+   "slide": 134,
    "doc": "w10bax",
    "text": "the Lord commands it, and you shall receive a penny."
   },
   {
-   "slide": 137,
+   "slide": 135,
    "doc": "w10hay",
    "text": "Why have I been waiting so long? why has no one ever told me that before?"
   }

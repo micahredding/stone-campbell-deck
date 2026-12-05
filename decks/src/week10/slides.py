@@ -122,7 +122,7 @@ A(QK('&ldquo;The thought that he was, perhaps, one of the reprobate, would somet
      'The reprobate: the non-elect, passed over by God&rsquo;s decree. He was willing; the question was whether God was.'))
 A(TALK('His mother', [('His mother', '&ldquo;you must wait the Lord&rsquo;s time.&rdquo;', 'wil'),
                       ('John', '&ldquo;I do n&rsquo;t believe that the Lord&rsquo;s time will ever come; I shall die and be lost forever!&rdquo;', 'wil')],
-  'Two clicks. Williams p. 62. Keep her in mind: she comes back at the end.'))
+  'Two clicks. Williams p. 62.'))
 A(QK('&ldquo;for Mrs. Smith had a sweet voice, and sang, with pathos, all the melodies of the Church.&rdquo;',
      WIL + ', p. 100', 'January 7, 1815', 'wil',
      'Why the neighbor sent for her. Let the room picture it: a young mother singing hymns at a deathbed.'))
@@ -342,16 +342,7 @@ A(QK('&ldquo;Ignorance is always a crime when it is voluntary; and innocent when
 # ---------- XII. HOMECOMING, 1831 ----------
 A(QK('&ldquo;still be waiting the Lord&rsquo;s time in all the wretchedness of hope deferred&rdquo;',
      WIL + ', p. 401', 'Stockton&rsquo;s Valley &middot; 1831', 'wil',
-     'Why he went home: the thought that old friends &ldquo;might still be waiting&hellip;&rdquo; had cost him many a sleepless night. His old pastor closed a meetinghouse to him; Isaac Reneau, eleven years seeking, was baptized weeks later. And his mother was there.'))
-A(TALK('His mother', [
-    ('His mother', '&ldquo;why didn&rsquo;t you wait till your poor old mother was dead and gone?&rdquo;', 'wil'),
-    ('John', '&ldquo;if I must answer for myself then, do you not think, mother, that I ought to believe and act for myself now?&rdquo;', 'wil'),
-    ('His mother', '&ldquo;I suppose you are right, Johnny; you ought to think for yourself.&rdquo;', 'wil')],
-  'Three clicks. Williams pp. 410&ndash;411. She had heard he denied the Spirit; he offered to preach Calvinism again if she would answer for him at the judgment; she could not. Her line ends: &ldquo;But you will have to account for it in the great day.&rdquo; The woman who told him to wait the Lord&rsquo;s time.'))
-A(CARD('&ldquo;Wait the Lord&rsquo;s time&rdquo;<br>' + G('&ldquo;think for yourself&rdquo;'),
-  'Twenty-seven years between the two lines, from the same mother. That is the distance the movement traveled.', ''))
-
-# ---------- CLOSE ----------
+     'Why he went home: the thought that old friends &ldquo;might still be waiting&hellip;&rdquo; had cost him many a sleepless night. His old pastor closed a meetinghouse to him; Isaac Reneau, eleven years seeking, was baptized weeks later.'))
 A('<section class="slide idea room"><div class=eyebrow>Today&rsquo;s idea</div>'
   '<h2 style="max-width:none">The immediacy of baptism<br>' + G('is the immediacy of God&rsquo;s welcome.') + '</h2>'
   '<div class=litany style="text-align:left;gap:2.6vmin;max-width:90vw;margin-top:6vmin">'
@@ -359,7 +350,7 @@ A('<section class="slide idea room"><div class=eyebrow>Today&rsquo;s idea</div>'
     'No one is condemned for what they cannot do; no one is kept from what they can do.',
     'God takes your yes, however small, and makes it a priest&rsquo;s.'))
   + '</div><aside class=notes>Two clicks. Assurance recovered: not a feeling to wait for, but a promise to act on, the same hour. The torches at Slate Creek, the father who ran. Then priesthood: the act is yours, no vote stands over it, and God makes the small step a priest&rsquo;s. Also: God won&rsquo;t force you, and he will not deny you.</aside></section>')
-A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>Prompts: Where do we still ask people for proof of an inner experience before they fully belong? What is the modern mourners&rsquo; bench? When has the church kept someone waiting whom God had already received? Who in your life said &ldquo;think for yourself&rdquo;?</aside>',
+A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>Prompts: Where do we still ask people for proof of an inner experience before they fully belong? What is the modern mourners&rsquo; bench? When has the church kept someone waiting whom God had already received?</aside>',
          w3b.pick('&#9670; for discussion', 0), flags=re.S).replace('&#9670; for discussion', '&#9670; for discussion &middot; Chapter 10', 1))
 A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>The site: stone-campbell.micahredding.com. Today&rsquo;s sources: Williams, <i>Life of Elder John Smith</i> (1870); Baxter, <i>Life of Elder Walter Scott</i> (1874); Hayden, <i>Early History of the Disciples in the Western Reserve</i> (1875); Campbell, <i>Christian Baptist</i> (1827), <i>Millennial Harbinger</i> (1830, 1837), <i>Christian System</i>; Luther, <i>Large Catechism</i>; Rowan Williams, <i>Being Christian</i>.</aside>',
           w3b.pick('stone-campbell.micahredding.com'), flags=re.S).replace('<h2 class=url>stone-campbell.micahredding.com</h2>',
@@ -486,8 +477,7 @@ S = [_ALL[0],
      ST('And the new converts<br>' + G('acted like priests.'), 'The Western Reserve, 1828.', 'What happened'), P('Nearly every convert became a preacher'), P('Side path &middot; Nancy'),
      P('The whole church says it too'), P('the right to call me Father'),
      P('The same immediacy, read two ways'), P('Side path &middot; Lunenburg'), P('Her question'), P('His answer'), P('Not even immersion'), P('Him that loveth most'), P('The image of Christ'), P('innocent when it is involuntary'),
-  P('Choosing the Moment</h1>'), ST('In 1831, Smith went home<br>' + G('to the valley where he had waited.'), 'Stockton&rsquo;s Valley, Kentucky, where he had waited ten months in 1804.', 'Stockton&rsquo;s Valley'), P('wretchedness of hope deferred'), P('I suppose you are right, Johnny'), P('&ldquo;think for yourself&rdquo;'),
-     ST('Old and young came forward.', 'Two of them, next.', 'Choosing the moment'), P('Sir, shall I receive a penny'), P('<div class=eyebrow>Young</div>'), P('For us</h2>'),
+  P('Choosing the Moment</h1>'), ST('In 1831, Smith went home<br>' + G('to the valley where he had waited.'), 'Stockton&rsquo;s Valley, Kentucky, where he had waited ten months in 1804.', 'Stockton&rsquo;s Valley'), P('wretchedness of hope deferred'), ST('Old and young came forward.', 'Two of them, next.', 'Choosing the moment'), P('Sir, shall I receive a penny'), P('<div class=eyebrow>Young</div>'), P('For us</h2>'),
      P('Today&rsquo;s idea'), P('for discussion &middot; Chapter 10'), P('stone-campbell</span>'), BLACK]
 _d = [re.sub(r'<[^>]+>', ' ', x)[:70] for i, x in enumerate(S) if any(x is y for y in S[:i])]
 assert not _d, _d
