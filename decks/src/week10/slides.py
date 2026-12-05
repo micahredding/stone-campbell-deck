@@ -343,13 +343,22 @@ A(QK('&ldquo;Ignorance is always a crime when it is voluntary; and innocent when
 A(QK('&ldquo;still be waiting the Lord&rsquo;s time in all the wretchedness of hope deferred&rdquo;',
      WIL + ', p. 401', 'Stockton&rsquo;s Valley &middot; 1831', 'wil',
      'Why he went home: the thought that old friends &ldquo;might still be waiting&hellip;&rdquo; had cost him many a sleepless night. His old pastor closed a meetinghouse to him; Isaac Reneau, eleven years seeking, was baptized weeks later.'))
-A('<section class="slide idea room"><div class=eyebrow>Today&rsquo;s idea</div>'
-  '<h2 style="max-width:none">The immediacy of baptism<br>' + G('is the immediacy of God&rsquo;s welcome.') + '</h2>'
-  '<div class=litany style="text-align:left;gap:2.6vmin;max-width:90vw;margin-top:6vmin">'
-  + ''.join('<div class="no frag" style="font-size:clamp(32px,6vmin,74px)">%s</div>' % t for t in (
-    'No one is condemned for what they cannot do; no one is kept from what they can do.',
-    'God takes your yes, however small, and makes it a priest&rsquo;s.'))
-  + '</div><aside class=notes>Two clicks. Assurance recovered: not a feeling to wait for, but a promise to act on, the same hour. The torches at Slate Creek, the father who ran. Then priesthood: the act is yours, no vote stands over it, and God makes the small step a priest&rsquo;s. Also: God won&rsquo;t force you, and he will not deny you.</aside></section>')
+# Today's ideas (Micah, 2026-12-05): welcome, assurance, priesthood. Chapter 9's format: "Idea k of 3" where each lands, then all three.
+IDEAS = [
+    ('The immediacy of baptism<br>' + G('is the immediacy of God&rsquo;s welcome.'),
+     'Not hurry because God is strict; now, because God is ready. The father who ran; Scott&rsquo;s &ldquo;that same hour&rdquo;; the torches at Slate Creek. No one is kept from what they can do.'),
+    ('Baptism is God&rsquo;s assurance:<br>' + G('a promise to act on, not a feeling to wait for.'),
+     'Campbell: &ldquo;as certain as I am that Jesus is the Messiah, so certain am I that all my former sins were remitted in immersion.&rdquo; Luther: &ldquo;Nevertheless I am baptized.&rdquo; The Creed: one baptism for the remission of sins.'),
+    ('Baptism<br>' + G('confers priesthood.'),
+     'Campbell: the water is the priest&rsquo;s washing; the baptized are &ldquo;kings and priests to God,&rdquo; with a right to break the loaf. God takes your yes, however small, and makes it a priest&rsquo;s.'),
+]
+def IDEA(k):
+    h, n = IDEAS[k - 1]
+    return ('<section class="slide idea room"><div class=eyebrow>Idea %d of %d</div><h2 style="max-width:none">%s</h2><aside class=notes>%s</aside></section>' % (k, len(IDEAS), h, n))
+A('<section class="slide room"><div class=eyebrow>Today&rsquo;s ideas</div>'
+  '<div class="litany ideasum" style="text-align:left;gap:1vmin;margin-top:2vmin">'
+  + ''.join('<div class=no style="font-size:clamp(30px,5.6vmin,70px)"><span style="color:var(--gold);display:inline-block;width:1.6em">%d.</span>%s</div>' % (n, h.replace('<br>', ' ')) for n, (h, _) in enumerate(IDEAS, 1))
+  + '</div><aside class=notes>All three together. No one is condemned for what they cannot do; no one is kept from what they can do. God won&rsquo;t force you, and he will not deny you. God takes your yes, however small, and makes it a priest&rsquo;s.</aside></section>')
 A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>Prompts: Where do we still ask people for proof of an inner experience before they fully belong? What is the modern mourners&rsquo; bench? When has the church kept someone waiting whom God had already received?</aside>',
          w3b.pick('&#9670; for discussion', 0), flags=re.S).replace('&#9670; for discussion', '&#9670; for discussion &middot; Chapter 10', 1))
 A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>The site: stone-campbell.micahredding.com. Today&rsquo;s sources: Williams, <i>Life of Elder John Smith</i> (1870); Baxter, <i>Life of Elder Walter Scott</i> (1874); Hayden, <i>Early History of the Disciples in the Western Reserve</i> (1875); Campbell, <i>Christian Baptist</i> (1827), <i>Millennial Harbinger</i> (1830, 1837), <i>Christian System</i>; Luther, <i>Large Catechism</i>; Rowan Williams, <i>Being Christian</i>.</aside>',
@@ -470,15 +479,15 @@ S = [_ALL[0],
      ST('What New York had missed:<br>' + G('the practical use.'), 'The pamphlet described what baptism meant. Scott offered it, that same hour, to the person asking what to do.', 'The practical use'), P('gladly receive the Word'), ST('In Warren, the preacher who had shut his doors to Scott<br>' + G('heard him, and was set free.'), 'Adamson Bentley, the father from Part I.', 'Warren'), P('kept shut against Scott'), P('Release. The same father'), P('A boy hears Scott'),
      ST('Back in Kentucky,<br>' + G('Smith stopped making people wait.'), 'From 1828 he baptized people the night they believed.', 'Kentucky &middot; 1828'), P('ghostly sycamores'), ST('At Slate Creek, a lawyer asked to be baptized<br>' + G('without telling his experience.'), 'Colonel John T. Mason, spring 1828.', 'Slate Creek'), P('it is my wish to be a Christian'), P('I thank you for this, Colonel Mason'), P('called it Liberty'),
      P('one thousand new converts'),
-     P('The recovery<br>of assurance'), P('<div class=eyebrow>No waiting</div>'), P('ready and willing to meet and receive'), P('a great way off'), P('the anxious seat does now'),
-     P('all my former sins were remitted'), P('the ancients built'), P('engages the will and affections'), P('Nevertheless I am baptized'), P('one Baptism for the remission'),
+     P('The recovery<br>of assurance'), P('<div class=eyebrow>No waiting</div>'), P('ready and willing to meet and receive'), P('a great way off'), IDEA(1), P('the anxious seat does now'),
+     P('all my former sins were remitted'), P('the ancients built'), P('engages the will and affections'), P('Nevertheless I am baptized'), P('one Baptism for the remission'), IDEA(2), 
   SECT('Part IV', 'Priesthood', 'Made priests to God', 'Campbell&rsquo;s explanation of baptism: it makes the believer a priest. The water is the priest&rsquo;s washing; the baptized stand in the sanctuary, and may break the loaf.'),
      ST('For Campbell, baptism did more than forgive.<br>' + G('It made you a priest.'), 'The next slides are his explanation.', 'Campbell'), P('Washed, and made priests'), P('The priest&rsquo;s washing'), P('The tabernacle, as Campbell read it'), P('Not in the outer court'), P('kings and priests to God'), P('What the priests may do'),
      ST('And the new converts<br>' + G('acted like priests.'), 'The Western Reserve, 1828.', 'What happened'), P('Nearly every convert became a preacher'), P('Side path &middot; Nancy'),
-     P('The whole church says it too'), P('the right to call me Father'),
+     P('The whole church says it too'), P('the right to call me Father'), IDEA(3), 
      P('The same immediacy, read two ways'), P('Side path &middot; Lunenburg'), P('Her question'), P('His answer'), P('Not even immersion'), P('Him that loveth most'), P('The image of Christ'), P('innocent when it is involuntary'),
   P('Choosing the Moment</h1>'), ST('In 1831, Smith went home<br>' + G('to the valley where he had waited.'), 'Stockton&rsquo;s Valley, Kentucky, where he had waited ten months in 1804.', 'Stockton&rsquo;s Valley'), P('wretchedness of hope deferred'), ST('Old and young came forward.', 'Two of them, next.', 'Choosing the moment'), P('Sir, shall I receive a penny'), P('<div class=eyebrow>Young</div>'), P('For us</h2>'),
-     P('Today&rsquo;s idea'), P('for discussion &middot; Chapter 10'), P('stone-campbell</span>'), BLACK]
+     P('Today&rsquo;s ideas'), P('for discussion &middot; Chapter 10'), P('stone-campbell</span>'), BLACK]
 _d = [re.sub(r'<[^>]+>', ' ', x)[:70] for i, x in enumerate(S) if any(x is y for y in S[:i])]
 assert not _d, _d
 _left = [x for x in _ALL if all(x is not y for y in S)]
