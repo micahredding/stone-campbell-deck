@@ -199,9 +199,9 @@ A(QK('&ldquo;After laboring with the mourners until a late hour of the night, wi
 A(CANNOT(2, 'The list: two clicks, one per item. The first we met in Part I; the second is Parts II and III. Same root: a hidden decree, or a feeling, that no one could read. Next: how Smith and Scott each found the way out.'))
 
 # ---------- VI. SMITH'S TURN ----------
-A(QK('&ldquo;Brethren,&rdquo; said he, &ldquo;something is wrong&mdash;I am in the dark&mdash;we are all in the dark; but how to lead you to the light, or to find the way myself, before God, I know not.&rdquo;',
+A(QK('&ldquo;Brethren,&rdquo; said he, &ldquo;something is wrong&mdash;I am in the dark&mdash;we are all in the dark&rdquo;',
      WIL + ', p. 146', 'Spencer&rsquo;s Creek &middot; March 1822', 'wil',
-     'Mid-sermon he saw it: if the elect don&rsquo;t believe, his preaching is false; if the non-elect believe, their faith is false. He could no longer honestly say &ldquo;come.&rdquo; He sat down. &ldquo;The song hardly arose from the lips of the congregation.&rdquo;'))
+     'He goes on: &ldquo;but how to lead you to the light, or to find the way myself, before God, I know not.&rdquo; Mid-sermon he saw it: if the elect don&rsquo;t believe, his preaching is false; if the non-elect believe, their faith is false. He could no longer honestly say &ldquo;come.&rdquo; He sat down. &ldquo;The song hardly arose from the lips of the congregation.&rdquo;'))
 A(QK('&ldquo;Brethren, with the Bible in my hand, if I were to die for it, I do not know what other question to ask him!&rdquo;',
      WIL + ', p. 194', 'Jacob Coons &middot; October 1825', 'wil',
      'Smith told Coons to &ldquo;go on in his own way, and say to the church whatever he pleased.&rdquo; Coons &ldquo;had seen no strange sights and had heard no strange sounds&rdquo;; he believed Jesus was the Christ and wished to obey him. The first free confession. But elsewhere Smith went along with the custom for three more years.'))
