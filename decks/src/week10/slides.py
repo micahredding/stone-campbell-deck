@@ -104,8 +104,8 @@ A(QK('&ldquo;If I tell her that our babies are glorified, the thought that possi
      'His thoughts as Williams gives them. In his theology a dying child&rsquo;s fate lay in God&rsquo;s secret decree; baptism had nothing to do with it (he was a Baptist; they did not baptize infants). He had no word of comfort to give.', size='clamp(30px,6vmin,76px)'))
 
 # ---------- II. THE YOUNG MAN WHO WAITED ----------
-A(PORTRAIT('smith-sartain-1870.jpg', '&ldquo;Raccoon&rdquo; John Smith', 'Baptist preacher<br>Kentucky and Alabama &middot; 1784&ndash;1868',
-  'Our first story. Born 1784 on the Tennessee frontier, raised a Baptist under the Philadelphia Confession, and a Baptist preacher. In 1815 he is thirty, with a young family, in a new cabin near Huntsville, Alabama. Sartain&rsquo;s engraving (1870) shows him old. How he got the name is a side path, coming up.', eyebrow='Our first story', h='60vh'))
+A(PORTRAIT('smith-sartain-oval.png', '&ldquo;Raccoon&rdquo; John Smith', 'Baptist preacher<br>Kentucky and Alabama &middot; 1784&ndash;1868',
+  'Our first story. Born 1784 on the Tennessee frontier, raised a Baptist under the Philadelphia Confession, and a Baptist preacher. In 1815 he is thirty, with a young family, in a new cabin near Huntsville, Alabama. Sartain&rsquo;s engraving (1870) shows him old. How he got the name is a side path, coming up.', eyebrow='Our first story', h='66vh', frame=False))
 A(QK('&ldquo;the fact would be made known to him by an audible voice&mdash;a significant vision&mdash;a well-defined feeling or mental change&rdquo;',
      WIL + ', p. 59', 'What he waited for', 'wil',
      'The sign that God had forgiven him: &ldquo;should it ever please God to grant it, he was persuaded that the fact would be made known to him by&hellip;&rdquo; He believed faith itself was &ldquo;the gift of God, which the sinner could neither reject nor accept at will.&rdquo; So he could only wait.'))
