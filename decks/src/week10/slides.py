@@ -231,9 +231,6 @@ A(WITHBG(QK('&ldquo;he organized a church of one hundred members, and called it 
 # ---------- VII. WALTER SCOTT ----------
 A(PORTRAIT('walter-scott-oval.png', 'Walter Scott', 'Edinburgh-educated schoolmaster<br>Pittsburgh &middot; 1819',
   'Meanwhile, two hundred miles north. Scott (1796&ndash;1861), raised Presbyterian, came to America in 1818 and walked west. Engraving from Baxter (1874).', eyebrow='Meanwhile, on the Western Reserve', frame=False))
-A(QK('&ldquo;a matter that no more admitted of a proxy than faith, repentance, or any other act of obedience&rdquo;',
-     BAX + ', p. 38', 'Pittsburgh, 1819', 'bax',
-     'Baxter on what Scott found, studying with George Forrester: baptism is &ldquo;a personal, and not a relative duty.&rdquo; His infant sprinkling had been done to him; &ldquo;he had not obeyed the command, &lsquo;be baptized.&rsquo;&rdquo; Forrester immersed him. Then a pamphlet from New York on baptism for remission, a truth its own authors did not practice.'))
 A(CARD('Fifteen churches.<br>' + G('Thirty-four baptisms.'),
   'The Mahoning Baptist Association, eastern Ohio, 1827 (Baxter p. 89). In August it chose Scott, not even a member, as its evangelist. He left home &ldquo;dropping the bitterest tears he ever shed over his infant household&rdquo; (p. 102).', 'August 1827'))
 A(LIST('Side path &middot; the five fingers', 'The order, as Scott found it', ['Faith', 'Repentance', 'Baptism', 'Remission of sins', 'The Holy Spirit', 'Eternal life'],
@@ -480,7 +477,7 @@ S = [_ALL[0],
      CAN(2),
   SECT('Part IV', 'The Discovery of Baptism', 'Theory, then practice', 'Smith in Kentucky and Scott in Ohio, two hundred miles apart, in the same years.'),
      ST('One Sunday in 1822,<br>' + G('Smith stopped in the middle of his sermon.'), 'Spencer&rsquo;s Creek, Kentucky, March 1822. Seven years after the fire.', 'Kentucky'), P('we are all in the dark'), P('his only oracle'), ST('A young man asked to be baptized<br>' + G('with no vision to tell.'), 'Jacob Coons, October 1825. Smith told him to say whatever he pleased to the church.', '1825'), P('what other question to ask him'), P('without knowing the blessings'),
-     P('Meanwhile, on the Western Reserve'), P('no more admitted of a proxy'), P('Pittsburgh, 1820'),
+     P('Meanwhile, on the Western Reserve'), P('Pittsburgh, 1820'),
      ST('A small church in New York published a pamphlet:<br>' + G('baptism for the remission of sins.'), 'New York, 1820. A small congregation of Scotch Baptists, holding many of the Haldanes&rsquo; views (Chapter 5), &ldquo;in many respects, far in advance&rdquo; of the other churches (Baxter p. 46). The pamphlet reached Scott while he was teaching school in Pittsburgh.', 'New York &middot; 1820'), ST('Scott closed his school<br>' + G('and went to New York to learn from them.'), 'He had come to believe it from the New Testament himself. Here was a church that had said it in print.', 'Pittsburgh to New York'), P('Scott goes to see'), ST('For them, it was ' + G('only a theory.'), 'Baxter: &ldquo;We know of no more strongly marked instance of theory outrunning practice&rdquo; (p. 53). They believed baptism was for the remission of sins, and still made seekers wait; they could not see it as practical &ldquo;in the face of almost universal custom to the contrary.&rdquo;', 'What he found'), P('What they missed'), 
      P('Who had ventured?'), P('Thirty-four baptisms'), P('Side path &middot; the five fingers'), P('The effort was a failure'),
      ST('He tried again at New Lisbon.<br>' + G('This time, someone came.'), 'New Lisbon, Ohio, November 18, 1827.', 'New Lisbon &middot; 1827'), P('that same hour will the Lord receive him'),
