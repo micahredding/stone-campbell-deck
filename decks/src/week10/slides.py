@@ -381,9 +381,9 @@ A(QK('&ldquo;Yet who in those days, having discovered this established scriptura
      'Hayden&rsquo;s question, before the meeting at Braceville, Ohio, in 1827: after the services Scott, Adamson Bentley, William Osborne and Atwater walked out together, and Osborne asked Scott &ldquo;if he had ever thought that baptism in the name of the Lord was for the remission of sins?&rdquo; &ldquo;Theory before practice: yet practice is often tardy and tremulous.&rdquo;'))
 
 # ---------- ADDED 2026-12-05 (Micah: tighten Waiting and the Mourners' Bench; Applegate and Coleman) ----------
-A(QK('&ldquo;Yes, but I know not the way&mdash;I can do nothing but wait; if I am to be lost, I can but fulfill my destined doom.&rdquo;',
+A(QK('&ldquo;I can do nothing but wait; if I am to be lost, I can but fulfill my destined doom.&rdquo;',
      'John Applegate, as Hayden gives it &middot; ' + HAY + ', p. 276', 'Applegate', 'hay',
-     'Hayden&rsquo;s rendering of his answer when someone spoke to him of Jesus&rsquo; invitation. He believed the invitation was &ldquo;for the elect alone; I may not be one; I dare not stir to go.&rdquo; At last, in March 1818, &ldquo;He gave in his experience, was received by the vote of the church,&rdquo; and was baptized. Hayden: &ldquo;Yet how much of needless torture might have been saved him.&rdquo; (pp. 276&ndash;277)'))
+     'Hayden&rsquo;s rendering of his answer when someone spoke to him of Jesus&rsquo; invitation: &ldquo;Yes, but I know not the way&mdash;&hellip;&rdquo; He believed the invitation was &ldquo;for the elect alone; I may not be one; I dare not stir to go.&rdquo; At last, in March 1818, &ldquo;He gave in his experience, was received by the vote of the church,&rdquo; and was baptized. Hayden: &ldquo;Yet how much of needless torture might have been saved him.&rdquo; (pp. 276&ndash;277)'))
 A(QK('&ldquo;While sitting under a tree and reflecting upon this subject, the question presented itself to him&mdash;Why am I not saved?&rdquo;',
      'Richardson, of R. L. Coleman &middot; ' + RICH + ', p. 315', 'Under a tree', 'rich2',
      'He believed Jesus was the Christ, and was willing to be saved: &ldquo;He that is willing to come unto me, I will in no wise cast out.&rdquo; But &ldquo;he had no assurance that he was saved, and remained unable to give any reason why.&rdquo; His answer comes later, in Assurance.'))
