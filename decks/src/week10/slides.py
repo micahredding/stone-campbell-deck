@@ -207,9 +207,9 @@ A(QK('&ldquo;Brethren, with the Bible in my hand, if I were to die for it, I do 
      'Smith told Coons to &ldquo;go on in his own way, and say to the church whatever he pleased.&rdquo; Coons &ldquo;had seen no strange sights and had heard no strange sounds&rdquo;; he believed Jesus was the Christ and wished to obey him. The first free confession. But elsewhere Smith went along with the custom for three more years.'))
 A(CARD('She laid the baby under the elder bushes<br>' + G('and weeded the corn alone.'),
   'Williams pp. 239&ndash;240. Another time her grain stood ripe with no reapers; she woke one moonlit night to find the field reaped and every sheaf shocked: young converts had come by night to do it. The cost of the work was paid at home.', 'Side path &middot; Nancy'))
-A(QK('&ldquo;the torches and lanterns of the multitudes flared on the ghostly sycamores&rdquo;',
+A(QK('&ldquo;the torches and lanterns of the multitudes flared on the ghostly sycamores <span style="display:block;font-size:.5em;line-height:1.4;margin-top:2.4vmin;opacity:.85">that grew along the streams, while soul-stirring songs, from hundreds of voices, rolled over the waters, and died away in the dark and distant forests.&rdquo;</span>',
      WIL + ', p. 200', 'Night baptisms &middot; 1828', 'wil',
-     '&ldquo;he did not think it right to postpone obedience.&rdquo; People were baptized the night they believed. Hold this picture: it is the first idea.'))
+     'Williams, just before: &ldquo;Many a night, in that memorable year,&rdquo; and &ldquo;he did not think it right to postpone obedience.&rdquo; People were baptized the night they believed. Hold this picture: it is the first idea.'))
 A(WITHBG(QK('&ldquo;he organized a church of one hundred members, and called it Liberty.&rdquo;',
      WIL + ', p. 219', 'On the banks of the Slate', 'wil',
      'The whole sentence: &ldquo;On the banks of the Slate, where he had liberated himself and so many of his brethren from the thraldom of an unauthorized custom, he organized a church of one hundred members, and called it Liberty.&rdquo; Today&rsquo;s title.', size='clamp(40px,8.4vmin,104px)'), 'bg-baptism.jpg', .32))
