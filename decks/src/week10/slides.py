@@ -301,9 +301,9 @@ A(QK('&ldquo;It held the precise place that the anxious seat does now, as a publ
      'Of baptism in the days of the apostles. Checked against the 1835 edition (archive.org), 2026-12-01; not in the local database. Scott reprinted it in 1841. Finney popularized the anxious seat; he did not invent it: the mourners&rsquo; bench was already &ldquo;the custom of the times&rdquo; when Stone preached at Concord, c. 1807, and Finney&rsquo;s ministry began in 1824.'))
 
 # ---------- IX. HOMECOMING ----------
-A(QK('&ldquo;Nevertheless I am baptized; but if I am baptized, it is promised me that I shall be saved and have eternal life, both in soul and body.&rdquo;',
+A(WITHBG(QK('&ldquo;Nevertheless I am baptized; but if I am baptized, it is promised me that I shall be saved and have eternal life, both in soul and body.&rdquo;',
      'Martin Luther, <i>Large Catechism</i> (1529), IV, &sect;44 (tr. Bente and Dau)', 'Luther', 'none',
-     '&ldquo;when our sins and conscience oppress us, we strengthen ourselves and take comfort and say&rdquo;&hellip; For Luther, baptism was assurance. Two centuries of revival piety moved assurance from the font to the feelings; Smith and Scott moved it back, and made it the person&rsquo;s own act. Checked at bookofconcord.org, 2026-12-01.'))
+     '&ldquo;when our sins and conscience oppress us, we strengthen ourselves and take comfort and say&rdquo;&hellip; For Luther, baptism was assurance. Two centuries of revival piety moved assurance from the font to the feelings; Smith and Scott moved it back, and made it the person&rsquo;s own act. Checked at bookofconcord.org, 2026-12-01. Behind it: Lucas Cranach the Elder, <i>Martin Luther</i> (1526), public domain.'), 'luther-cranach-1526.jpg', .32, 'center 28%'))
 A(QK('&ldquo;I acknowledge one Baptism for the remission of sins.&rdquo;',
      'The Nicene Creed (381), as said at Orthodox baptisms &middot; Isabel Hapgood, <i>Service Book of the Holy Orthodox-Catholic Apostolic Church</i> (1906), p. 276', 'The whole church', 'hap',
      'Acts 2:38&rsquo;s own phrase, the text Scott preached at New Lisbon. Confessed by Orthodox, Catholic, Anglican and Lutheran Christians for sixteen centuries. Reaching for the original, we found ourselves holding the inheritance.', size='clamp(40px,8vmin,100px)'))
@@ -477,7 +477,7 @@ S = [_ALL[0],
      ST('Back in Kentucky,<br>' + G('Smith stopped making people wait.'), 'From 1828 he baptized people the night they believed.', 'Kentucky &middot; 1828'), P('ghostly sycamores'), ST('At Slate Creek, a lawyer asked to be baptized<br>' + G('without telling his experience.'), 'Colonel John T. Mason, spring 1828.', 'Slate Creek'), P('it is my wish to be a Christian'), P('I thank you for this, Colonel Mason'), P('called it Liberty'),
      P('one thousand new converts'),
      P('The recovery<br>of assurance'), P('<div class=eyebrow>No waiting</div>'), P('ready and willing to meet and receive'), P('a great way off'), IDEA(1), P('the anxious seat does now'),
-     P('all my former sins were remitted'), P('the ancients built'), P('engages the will and affections'), P('Nevertheless I am baptized'), P('one Baptism for the remission'), IDEA(2), 
+     P('Nevertheless I am baptized'), P('all my former sins were remitted'), P('the ancients built'), P('engages the will and affections'), P('one Baptism for the remission'), IDEA(2), 
      P('The priest&rsquo;s washing'), P('The tabernacle, as Campbell read it'), P('Not in the outer court'), P('kings and priests to God'), P('What the priests may do'),
      ST('And the new converts<br>' + G('acted like priests.'), 'The Western Reserve, 1828.', 'What happened'), P('Nearly every convert became a preacher'), P('Side path &middot; Nancy'),
      P('The whole church says it too'), P('the right to call me Father'), IDEA(3), 
