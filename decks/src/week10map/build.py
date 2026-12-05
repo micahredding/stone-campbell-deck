@@ -26,13 +26,22 @@ SECTIONS = [
     ('V. Choosing the Moment', 'Choosing the Moment</h1>'),
     ('Close', 'Today&rsquo;s idea'),
 ]
-def docs(between, clean): return R.docs(between, clean, [])
+# Chapter 10's own documents: the passages around each quotation, built by decks/src/week10/build_sources.py
+import importlib.util as _u
+_spec = _u.spec_from_file_location('bs10', os.path.join(_H, '..', 'week10', 'build_sources.py'))
+_src = open(os.path.join(_H, '..', 'week10', 'build_sources.py')).read()
+GROUPS = eval(_src[_src.index('GROUPS = [') + len('GROUPS = '):_src.index(']\nNAMES')] + ']')
+SHORT = dict(R.SHORT, w10wil='Williams, <i>Life of Smith</i>', w10bax='Baxter, <i>Life of Scott</i>', w10hay='Hayden, <i>Western Reserve</i>',
+             w10ac='Campbell and Richardson', w10oth='Other witnesses')
+def docs(between, clean):
+    return [{'key': k, 'title': t, 'sub': sub, 'html': clean(open(os.path.join(_H, '..', 'week10', 'sources', k + '.html')).read())}
+            for k, t, sub, _ in GROUPS]
 
 mapdeck.build({
     'part': '10', 'key': 'w10', 'chapter': 'Chapter 10', 'title': 'Chapter 10 &middot; A Church Called Liberty',
     'page_title': 'Chapter 10 &middot; A Church Called Liberty',
     'out': 'decks/chapter10.html', 'source': 'decks/src/week10/slides.py', 'built_by': 'decks/src/week10map/build.py',
-    'side': SIDE, 'sections': SECTIONS, 'docs': docs, 'short': R.SHORT, 'doc_doors': [], 'doc_order': R.doc_order,
+    'side': SIDE, 'sections': SECTIONS, 'docs': docs, 'short': SHORT, 'doc_doors': [], 'doc_order': R.doc_order,
 })
 
 # slim the embedded images, as Chapter 9 does (reuse Chapter 8's slim())
