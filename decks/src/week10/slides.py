@@ -127,10 +127,7 @@ A(QK('&ldquo;The thought that he was, perhaps, one of the reprobate, would somet
 A(TALK('His mother', [('His mother', '&ldquo;you must wait the Lord&rsquo;s time.&rdquo;', 'wil'),
                       ('John', '&ldquo;I do n&rsquo;t believe that the Lord&rsquo;s time will ever come; I shall die and be lost forever!&rdquo;', 'wil')],
   'Two clicks. Williams p. 62.'))
-A(QK('&ldquo;for Mrs. Smith had a sweet voice, and sang, with pathos, all the melodies of the Church.&rdquo;',
-     WIL + ', p. 100', 'January 7, 1815', 'wil',
-     'Why the neighbor sent for her. Let the room picture it: a young mother singing hymns at a deathbed.'))
-A(QK('&ldquo;in the very bed where, at twilight, they had fallen asleep in each other&rsquo;s arms&rdquo;',
+A(QK('&ldquo;Brother and sister perished there that night together, in the very bed where, at twilight, they had fallen asleep in each other&rsquo;s arms&rdquo;',
      WIL + ', p. 101', 'Eli and Elvira', 'wil',
      'The cabin burned in the night. Neighbors gathered the children&rsquo;s bones into a handkerchief.'))
 A(QK('&ldquo;He tried to say something to her; but the thought of reprobation choked him.&rdquo;',
@@ -444,7 +441,7 @@ def CAN(k):
 
 S = [_ALL[0],
      P('Which image depicts baptism?'), P('Story does the work.'), P('NoCreedButChrist.org'), P('<h1>A Church Called Liberty</h1>'),
-     P('Our first story'), ST('One evening, his wife Anna went out<br>' + G('to sing to a dying neighbor.'), 'Smith was away, riding out to preach. A dying neighbor sent for Anna. She took the baby; the older children stayed home with her brother and a younger sister.', 'January 7, 1815'), P('had a sweet voice'), P('fallen asleep in each other'), P('A father rides home'), P('Was it Eli?'), P('our babies are glorified'), ST('He had preached it himself.', 'Smith had been a Baptist preacher for years, a Calvinist of the Philadelphia Confession. Next: what he preached about children who die.', 'A Baptist preacher'), P('What he had preached'),
+     P('Our first story'), ST('One evening, his wife Anna went out<br>' + G('to sing to a dying neighbor.'), 'Smith was away, riding out to preach. A dying neighbor sent for Anna, &ldquo;for Mrs. Smith had a sweet voice, and sang, with pathos, all the melodies of the Church&rdquo; (Williams p. 100). She took the baby; the older children stayed home with her brother and a younger sister.', 'January 7, 1815'), P('fallen asleep in each other'), P('Was it Eli?'), P('A father rides home'), P('our babies are glorified'), ST('He had preached it himself.', 'Smith had been a Baptist preacher for years, a Calvinist of the Philadelphia Confession. Next: what he preached about children who die.', 'A Baptist preacher'), P('What he had preached'),
      P('reprobation choked him'), P('ashes of her children'), 
      P('A father in Ohio'), P('Adamson Bentley, before'), P('everlasting burnings'), P('could not accept the doctrine of Infant Damnation'), P('raccoons make their homes'), CAN(1),
   SECT('Part II', 'Waiting', 'Willing to come, and told to wait', 'Smith&rsquo;s own ten months, then the others who waited, some for years.'),
