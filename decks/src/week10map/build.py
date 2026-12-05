@@ -21,10 +21,13 @@ SIDE = [
 SECTIONS = [
     ('Opening', 'Which image depicts baptism?'),
     ('I. Infant Damnation', 'Infant Damnation</h1>'),
-    ('II. The Mourners&rsquo; Bench', 'The Mourners&rsquo; Bench</h1>'),
-    ('III. Welcome', 'Welcome</h1>'),
-    ('IV. Priesthood', 'The priest&rsquo;s washing'),
-    ('V. Choosing the Moment', 'Choosing the Moment</h1>'),
+    ('II. Waiting', 'Waiting</h1>'),
+    ('III. The Mourners&rsquo; Bench', 'The Mourners&rsquo; Bench</h1>'),
+    ('IV. The Discovery of Baptism', 'The Discovery of Baptism</h1>'),
+    ('V. Welcome', 'Welcome</h1>'),
+    ('VI. Assurance', 'Assurance</h1>'),
+    ('VII. Priesthood', 'Priesthood</h1>'),
+    ('VIII. Choosing the Moment', 'Choosing the Moment</h1>'),
     ('Close', 'Today&rsquo;s ideas'),
 ]
 # Chapter 10's own documents: the passages around each quotation, built by decks/src/week10/build_sources.py

@@ -18,6 +18,7 @@ SRC = {
     'rog': os.path.join(X, 'Eschatology Sources (2026-11-09)', 'autobiographyofe00roge.md'),
     'cb4': os.path.join(P, 'Christian Baptist', 'Christian Baptist Volume 4.md'),
     'cb5': os.path.join(P, 'Christian Baptist', 'Christian Baptist Volume 5.md'),
+    'ev34': os.path.join(P, 'The Evangelist', 'Issues 1832-1842', 'ev_1834-04-07_3_4.md'),
     'ev41': os.path.join(P, 'The Evangelist', 'Issues 1832-1842', 'ev_1841-06-01_9_6.md'),
     'mh30': os.path.join(P, 'Millennial Harbinger', 'Millennial Harbinger 1830.md'),
     'mh37': os.path.join(P, 'Millennial Harbinger', 'Millennial Harbinger 1837.md'),

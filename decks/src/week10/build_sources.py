@@ -18,13 +18,13 @@ GROUPS = [   # (doc key, title, sub, source keys)
     ('w10bax', 'William Baxter, <i>Life of Elder Walter Scott</i> (1874)', 'The passages quoted this morning, in their context &middot; machine-read from the scan', ['bax']),
     ('w10hay', 'A. S. Hayden, <i>Early History of the Disciples in the Western Reserve</i> (1875)', 'The passages quoted this morning, in their context &middot; machine-read from the scan', ['hay']),
     ('w10ac', 'Alexander Campbell and Richardson', '<i>Christian Baptist</i> (1827&ndash;28), <i>Millennial Harbinger</i> (1830, 1837), <i>The Christian System</i>, Richardson&rsquo;s <i>Memoirs</i> &middot; machine-read', ['cb4', 'cb5', 'mh30', 'mh37', 'cs', 'rich2']),
-    ('w10oth', 'Other witnesses', 'Stone, Purviance, Finley, Rogers, Scott&rsquo;s <i>Evangelist</i>, the Orthodox service book &middot; machine-read', ['sto', 'pur', 'fin', 'rog', 'ev41', 'hap']),
+    ('w10oth', 'Other witnesses', 'Stone, Purviance, Finley, Rogers, Scott&rsquo;s <i>Evangelist</i>, the Orthodox service book &middot; machine-read', ['sto', 'pur', 'fin', 'rog', 'ev34', 'ev41', 'hap']),
 ]
 NAMES = {'cb4': '<i>Christian Baptist</i>, vol. 4 (1827)', 'cb5': '<i>Christian Baptist</i>, vol. 5 (1828)', 'mh30': '<i>Millennial Harbinger</i> (1830)',
          'mh37': '<i>Millennial Harbinger</i> (1837)', 'cs': '<i>The Christian System</i> (1839)', 'rich2': 'Richardson, <i>Memoirs of Alexander Campbell</i>',
          'sto': 'Barton W. Stone, <i>Biography</i> (1847)', 'pur': 'Levi Purviance, <i>Biography of Elder David Purviance</i> (1848)',
          'fin': '<i>Autobiography of Rev. James B. Finley</i> (1855)', 'rog': '<i>Autobiography of Elder Samuel Rogers</i> (1880)',
-         'ev41': 'Walter Scott, <i>The Evangelist</i>, June 1841', 'hap': 'Hapgood, <i>Service Book</i> (1906)'}
+         'ev34': 'Walter Scott, <i>The Evangelist</i>, April 1834', 'ev41': 'Walter Scott, <i>The Evangelist</i>, June 1841', 'hap': 'Hapgood, <i>Service Book</i> (1906)'}
 
 def items(s):
     pairs = re.findall(r'<span class=q data-chk="([^"]+)">(.*?)</span></p>', s, re.S)
