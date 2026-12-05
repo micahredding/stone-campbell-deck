@@ -307,114 +307,114 @@
   {
    "index": 43,
    "n": 44,
-   "title": "Cane Ridge, 1792 A young man at Cane Ridge went looking for comfort in a book.",
+   "title": "Wesley's thirteen years \"willing to be saved, yet seeking God's favor in vain for thirteen",
    "path": "spine",
-   "doc": null
+   "doc": "w10bax"
   },
   {
    "index": 44,
    "n": 45,
-   "title": "A young man David Purviance Cane Ridge, Kentucky 1792 about twenty-five",
+   "title": "Cane Ridge, 1792 A young man at Cane Ridge went looking for comfort in a book.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 45,
    "n": 46,
-   "title": "What he read \"The salvation of the non-elect must remain as it ever was, an impossibility.",
+   "title": "A young man David Purviance Cane Ridge, Kentucky 1792 about twenty-five",
    "path": "spine",
-   "doc": "w10oth"
+   "doc": null
   },
   {
    "index": 46,
    "n": 47,
-   "title": "Cane Ridge, 1792 \"I dashed the book across the room and never opened it again.\" David Purv",
+   "title": "What he read \"The salvation of the non-elect must remain as it ever was, an impossibility.",
    "path": "spine",
    "doc": "w10oth"
   },
   {
    "index": 47,
    "n": 48,
+   "title": "Cane Ridge, 1792 \"I dashed the book across the room and never opened it again.\" David Purv",
+   "path": "spine",
+   "doc": "w10oth"
+  },
+  {
+   "index": 48,
+   "n": 49,
    "title": "Side path a Presbyterian boy James B. Finley A Presbyterian boy in Kentucky, later a Metho",
    "path": "A Presbyterian boy",
    "doc": null
   },
   {
-   "index": 48,
-   "n": 49,
+   "index": 49,
+   "n": 50,
    "title": "Finley, as a boy \"If I am one of the elect, I will be saved in God's good time; and if I a",
    "path": "A Presbyterian boy",
    "doc": "w10oth"
   },
   {
-   "index": 49,
-   "n": 50,
-   "title": "Our people said This cannot be.",
-   "path": "spine",
-   "doc": null
-  },
-  {
    "index": 50,
    "n": 51,
-   "title": "Part III The Mourners' Bench Kept at the door",
+   "title": "Our people said This cannot be.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 51,
    "n": 52,
-   "title": "The mourners Many people wanted to come, but the church turned them away.",
+   "title": "Part III The Mourners' Bench Kept at the door",
    "path": "spine",
    "doc": null
   },
   {
    "index": 52,
    "n": 53,
-   "title": "The standard practice How the mourners' bench worked At a revival, those under conviction ",
+   "title": "Who waited, and where Three doors Presbyterian: baptized as an infant; waiting for convers",
    "path": "spine",
    "doc": null
   },
   {
    "index": 53,
    "n": 54,
+   "title": "The mourners Many people wanted to come, but the church would not let them.",
+   "path": "spine",
+   "doc": null
+  },
+  {
+   "index": 54,
+   "n": 55,
+   "title": "The standard practice How the mourners' bench worked At a revival, those under conviction ",
+   "path": "spine",
+   "doc": null
+  },
+  {
+   "index": 55,
+   "n": 56,
    "title": "Side path the trial of experience \"She stands as a criminal at the bar in the presence of ",
    "path": "The trial of experience",
    "doc": "w10ac"
   },
   {
-   "index": 54,
-   "n": 55,
+   "index": 56,
+   "n": 57,
    "title": "Stone, at Concord c. 1807 \"Mourners were invited every day to collect before the stand, in",
    "path": "spine",
    "doc": "w10oth"
   },
   {
-   "index": 55,
-   "n": 56,
+   "index": 57,
+   "n": 58,
    "title": "A prayer at the altar \"O Lord! here are sinners desiring to be converted; Lord, they can n",
    "path": "spine",
    "doc": "w10bax"
   },
   {
-   "index": 56,
-   "n": 57,
-   "title": "Wesley's thirteen years \"willing to be saved, yet seeking God's favor in vain for thirteen",
-   "path": "spine",
-   "doc": "w10bax"
-  },
-  {
-   "index": 57,
-   "n": 58,
+   "index": 58,
+   "n": 59,
    "title": "Side path in baptism's place \"the Anxious Seat of the Presbyterians, the Mourning Bench of",
    "path": "In baptism&rsquo;s place",
    "doc": "w10oth"
-  },
-  {
-   "index": 58,
-   "n": 59,
-   "title": "Side path who was waiting, and where Three doors Presbyterian: baptized as an infant; wait",
-   "path": "In baptism&rsquo;s place",
-   "doc": null
   },
   {
    "index": 59,
@@ -1070,13 +1070,14 @@
   44,
   45,
   46,
-  49,
+  47,
   50,
   51,
   52,
+  53,
   54,
-  55,
   56,
+  57,
   60,
   61,
   62,
@@ -1158,10 +1159,10 @@
  "branches": [
   {
    "label": "A Presbyterian boy",
-   "fork": 46,
+   "fork": 47,
    "slides": [
-    47,
-    48
+    48,
+    49
    ]
   },
   {
@@ -1189,18 +1190,17 @@
   },
   {
    "label": "In baptism&rsquo;s place",
-   "fork": 56,
+   "fork": 57,
    "slides": [
-    57,
     58,
     59
    ]
   },
   {
    "label": "The trial of experience",
-   "fork": 52,
+   "fork": 54,
    "slides": [
-    53
+    55
    ]
   },
   {
@@ -1239,27 +1239,27 @@
   },
   {
    "label": "III. The Mourners&rsquo; Bench",
-   "at": 44
+   "at": 45
   },
   {
    "label": "IV. The Discovery of Baptism",
-   "at": 57
+   "at": 58
   },
   {
    "label": "V. Welcome",
-   "at": 80
+   "at": 81
   },
   {
    "label": "VI. Assurance",
-   "at": 101
+   "at": 102
   },
   {
    "label": "VII. Priesthood",
-   "at": 108
+   "at": 109
   },
   {
    "label": "Close",
-   "at": 120
+   "at": 121
   }
  ],
  "docs": [
@@ -1417,47 +1417,47 @@
    "text": "he was willing and anxious to be saved, but, according to the doctrine, the Lord was not"
   },
   {
-   "slide": 45,
-   "doc": "w10oth",
-   "text": "The salvation of the non-elect must remain as it ever was, an impossibility."
-  },
-  {
-   "slide": 46,
-   "doc": "w10oth",
-   "text": "I dashed the book across the room and never opened it again."
-  },
-  {
-   "slide": 48,
-   "doc": "w10oth",
-   "text": "If I am one of the elect, I will be saved in God’s good time; and if I am one of the non-elect, praying will do me no good, as Christ did not die for them."
-  },
-  {
-   "slide": 53,
-   "doc": "w10ac",
-   "text": "She stands as a criminal at the bar in the presence of her judges, who at the end of her confession will pass the verdict of Guilty or Not Guilty."
-  },
-  {
-   "slide": 54,
-   "doc": "w10oth",
-   "text": "Mourners were invited every day to collect before the stand, in order for prayers, (this being the custom of the times.) The brethren were praying daily for the same people, and none seemed to be comforted."
-  },
-  {
-   "slide": 55,
-   "doc": "w10bax",
-   "text": "O Lord! here are sinners desiring to be converted; Lord, they can not convert themselves; O Lord, we can not convert them. No one, O Lord, can convert them but thyself;"
-  },
-  {
-   "slide": 55,
-   "doc": "w10bax",
-   "text": "and now, Lord, why don’t you do it?"
-  },
-  {
-   "slide": 56,
+   "slide": 43,
    "doc": "w10bax",
    "text": "willing to be saved, yet seeking God’s favor in vain for thirteen long years. Was Wesley insincere or God unwilling to save?"
   },
   {
+   "slide": 46,
+   "doc": "w10oth",
+   "text": "The salvation of the non-elect must remain as it ever was, an impossibility."
+  },
+  {
+   "slide": 47,
+   "doc": "w10oth",
+   "text": "I dashed the book across the room and never opened it again."
+  },
+  {
+   "slide": 49,
+   "doc": "w10oth",
+   "text": "If I am one of the elect, I will be saved in God’s good time; and if I am one of the non-elect, praying will do me no good, as Christ did not die for them."
+  },
+  {
+   "slide": 55,
+   "doc": "w10ac",
+   "text": "She stands as a criminal at the bar in the presence of her judges, who at the end of her confession will pass the verdict of Guilty or Not Guilty."
+  },
+  {
+   "slide": 56,
+   "doc": "w10oth",
+   "text": "Mourners were invited every day to collect before the stand, in order for prayers, (this being the custom of the times.) The brethren were praying daily for the same people, and none seemed to be comforted."
+  },
+  {
    "slide": 57,
+   "doc": "w10bax",
+   "text": "O Lord! here are sinners desiring to be converted; Lord, they can not convert themselves; O Lord, we can not convert them. No one, O Lord, can convert them but thyself;"
+  },
+  {
+   "slide": 57,
+   "doc": "w10bax",
+   "text": "and now, Lord, why don’t you do it?"
+  },
+  {
+   "slide": 58,
    "doc": "w10oth",
    "text": "the Anxious Seat of the Presbyterians, the Mourning Bench of the Methodists and the Experience of the Baptists had usurped the place of christian Baptism"
   },
