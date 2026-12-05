@@ -293,22 +293,22 @@
   {
    "index": 41,
    "n": 42,
-   "title": "Clear Fork To learn what the church wanted to hear, he listened to others tell their exper",
-   "path": "spine",
+   "title": "Side path Clear Fork To learn what the church wanted to hear, he listened to others tell t",
+   "path": "The man who saw the devil",
    "doc": null
   },
   {
    "index": 42,
    "n": 43,
    "title": "Clear Fork church 1804 The elder: \"Do you begin, my brother, where the Lord began with you",
-   "path": "spine",
+   "path": "The man who saw the devil",
    "doc": "w10wil"
   },
   {
    "index": 43,
    "n": 44,
    "title": "Outside, at the crack in the logs \"Young Smith turned away from the house with sorrow and ",
-   "path": "spine",
+   "path": "The man who saw the devil",
    "doc": "w10wil"
   },
   {
@@ -1030,9 +1030,6 @@
   38,
   39,
   40,
-  41,
-  42,
-  43,
   44,
   45,
   46,
@@ -1137,6 +1134,15 @@
    ]
   },
   {
+   "label": "The man who saw the devil",
+   "fork": 40,
+   "slides": [
+    41,
+    42,
+    43
+   ]
+  },
+  {
    "label": "Three doors",
    "fork": 47,
    "slides": [
@@ -1193,19 +1199,19 @@
   },
   {
    "label": "III. Welcome",
-   "at": 60
+   "at": 57
   },
   {
    "label": "IV. Priesthood",
-   "at": 105
+   "at": 102
   },
   {
    "label": "V. Choosing the Moment",
-   "at": 116
+   "at": 113
   },
   {
    "label": "Close",
-   "at": 123
+   "at": 120
   }
  ],
  "docs": [

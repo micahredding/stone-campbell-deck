@@ -11,6 +11,7 @@ SIDE = [
     # (label, first-slide anchor, last-slide anchor)
     ('A Presbyterian boy', 'Side path &middot; a Presbyterian boy', 'If I am one of the elect'),
     ('How he got the name', 'Side path &middot; how he got the name', 'Side path &middot; how he got the name'),
+    ('The man who saw the devil', 'Side path &middot; Clear Fork', 'sorrow and disgust'),
     ('Three doors', 'Side path &middot; who was waiting, and where', 'Side path &middot; who was waiting, and where'),
     ('Wesley', 'Side path &middot; Wesley', 'Side path &middot; Wesley'),
     ('The trial of experience', 'Side path &middot; the trial of experience', 'Side path &middot; the trial of experience'),
