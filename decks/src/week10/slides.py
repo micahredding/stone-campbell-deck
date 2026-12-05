@@ -129,9 +129,6 @@ A(QK('&ldquo;in the very bed where, at twilight, they had fallen asleep in each 
 A(QK('&ldquo;He tried to say something to her; but the thought of reprobation choked him.&rdquo;',
      WIL + ', p. 103', 'Anna', 'wil',
      'She asked him: &ldquo;Can you ever forgive me&hellip; for leaving home as I did last night?&rdquo;'))
-A(QK('&ldquo;A mother&rsquo;s heart had already predestined her children to glory&rdquo;',
-     WIL + ', p. 104', 'Williams', 'wil',
-     'Williams: &ldquo;That phantom was born of his own theology.&rdquo; Anna never had the fear; it was his.'))
 A(QK('&ldquo;the good woman sickened and died, and they buried her by the ashes of her children.&rdquo;',
      WIL + ', p. 105', 'That year', 'wil',
      '&ldquo;the pale, melancholy face of that wife never brightened again.&rdquo; Then Smith caught the &ldquo;cold plague&rdquo; and prayed to die; neighbors took his two surviving children.'))
@@ -449,8 +446,7 @@ S = [_ALL[0],
      P('Which image depicts baptism?'), P('does the work.'), P('<h1>A Church Called Liberty</h1>'),
   SECT('Part I', 'Infant Damnation', 'Could God damn a child?', 'Seven parts this morning: infant damnation, waiting, the mourners&rsquo; bench, the discovery of baptism, welcome, assurance, priesthood. Then the close.'),
      P('Our first story'), ST('One evening, his wife Anna went out<br>' + G('to sing to a dying neighbor.'), 'Smith was away, riding out to preach. A dying neighbor sent for Anna. She took the baby; the older children stayed home with her brother and a younger sister.', 'January 7, 1815'), P('had a sweet voice'), P('fallen asleep in each other'), P('A father rides home'), P('Was it Eli?'), P('our babies are glorified'), ST('He had preached it himself.', 'Smith had been a Baptist preacher for years, a Calvinist of the Philadelphia Confession. Next: what he preached about children who die.', 'A Baptist preacher'), P('What he had preached'),
-     P('reprobation choked him'), P('predestined her children'),
-     P('ashes of her children'), 
+     P('reprobation choked him'), P('ashes of her children'), 
      P('A father in Ohio'), P('on my knee'), P('everlasting burnings'), P('could not accept the doctrine of Infant Damnation'), P('raccoons make their homes'), CAN(1),
   SECT('Part II', 'Waiting', 'Willing to come, and told to wait', 'Smith&rsquo;s own ten months, then the others who waited, some for years.'),
      P('nineteen years old'), ST('At nineteen, Smith wanted to come to Christ.<br>' + G('He prayed alone in a thicket, waiting for a sign.'), 'Williams pp. 58&ndash;59: &ldquo;he fled like a stricken deer to a dense thicket of spice-wood that grew near the house; there, with his face in the dust&hellip; he besought his father&rsquo;s God to save him.&rdquo; No bench here: a Baptist boy alone in the woods. The same waiting.', 'Stockton&rsquo;s Valley &middot; 1804'), P('What he waited for'), ST('One morning he felt it.<br>' + G('The next morning it was gone.'), 'Next: Williams on the day after.', 'In the thicket'), P('The next morning'), P('I shall die and be lost forever'), P('one of the reprobate'), ST('To learn what the church wanted to hear,<br>' + G('he listened to others tell their experiences.'), 'Side path. Clear Fork church, a Saturday meeting.', 'Side path &middot; Clear Fork'), P('Clear Fork church'), P('Outside, at the crack in the logs'),
