@@ -64,14 +64,14 @@ def _quiz_img(letter):
     for ext in ('jpg', 'png', 'webp'):
         n = 'quiz-baptism-%s.%s' % (letter, ext)
         if w9.have(n):
-            return '<img src="%s" alt="" style="max-height:52vh;max-width:28vw;height:auto;border:1px solid rgba(201,162,74,.55)">' % w9.b64(n)
+            return '<img src="%s" alt="" style="width:29vw;height:44vh;object-fit:cover;border:1px solid rgba(201,162,74,.55)">' % w9.b64(n)
     return '<div style="width:26vw;height:44vh;border:2px dashed rgba(201,162,74,.5);display:flex;align-items:center;justify-content:center;color:rgba(201,162,74,.6);font-size:clamp(18px,2.6vmin,32px)">image to come</div>'
 A('<section class="slide"><div class=eyebrow>Quiz</div>'
   '<h2 style="max-width:none;font-size:clamp(40px,7.4vmin,94px)">Which image depicts baptism?</h2>'
   '<div style="display:flex;gap:3vw;justify-content:center;align-items:flex-end;margin-top:4vmin">'
   + ''.join('<div style="display:flex;flex-direction:column;align-items:center;gap:1.6vmin">%s'
             '<span style="color:var(--gold);font-size:clamp(34px,6vmin,76px)">%s.</span></div>' % (_quiz_img(l.lower()), l) for l in 'ABC') +
-  '</div><aside class=notes>Quiz (Micah, 2026-12-04). Three images, which Micah supplies. [Answer and what each shows: to come with the images.]</aside></section>')
+  '</div><aside class=notes>Quiz (Micah, 2026-12-04). A: an infant, water poured from a pitcher at a font. B: John the Baptist pouring water over Jesus in the Jordan. C: an adult immersed in a river. Answer: C, as our tradition reads the word (Greek <i>baptizo</i>, to dip or immerse); notice that B, the Jordan itself, is painted with pouring. All three are AI-generated illustrations, not photographs (supplied by Micah).</aside></section>')
 
 A(CARD('Last week: the Story<br>' + G('does the work.'),
   'Recap of Chapter 9, &ldquo;The Tale of a Young Universalist.&rdquo; Windham, Ohio, 1828: Aylett Raines came to heckle Walter Scott and could not. Scott read whole chapters as one story, night after night, and the story did the work. When some wanted the Universalist expelled at Warren, Thomas Campbell would sooner put his right arm in the fire; the assembly said no law of Christ condemned him. This morning: the same Scott, the same Reserve, the same year. What Scott offered at the end of the story: baptism, that same hour.', 'Recap'))
