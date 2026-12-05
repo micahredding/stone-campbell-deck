@@ -14,7 +14,7 @@ SIDE = [
     ('The man who saw the devil', 'Side path &middot; Clear Fork', 'sorrow and disgust'),
     ('The five fingers', 'Side path &middot; the five fingers', 'Side path &middot; the five fingers'),
     ('In baptism&rsquo;s place', 'Side path &middot; in baptism&rsquo;s place', 'the anxious seat does now'),
-    ('The trial of experience', 'Side path &middot; the trial of experience', 'Side path &middot; the trial of experience'),
+    ('Sharon', 'Side path &middot; Sharon, Ohio, 1828', 'better men than I am'),
     ('Nancy', 'Side path &middot; Nancy', 'Side path &middot; Nancy'),
     ('Lunenburg', 'Side path &middot; Lunenburg', 'innocent when it is involuntary'),
 ]
