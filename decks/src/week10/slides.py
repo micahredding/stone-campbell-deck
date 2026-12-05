@@ -219,7 +219,7 @@ A(CARD('She laid the baby under the elder bushes<br>' + G('and weeded the corn a
   'Williams pp. 239&ndash;240. Another time her grain stood ripe with no reapers; she woke one moonlit night to find the field reaped and every sheaf shocked: young converts had come by night to do it. The cost of the work was paid at home.', 'Side path &middot; Nancy'))
 A(QK('&ldquo;the torches and lanterns of the multitudes flared on the ghostly sycamores&rdquo;',
      WIL + ', p. 200', 'Night baptisms &middot; 1828', 'wil',
-     '&ldquo;he did not think it right to postpone obedience.&rdquo; People were baptized the night they believed. Hold this picture: it is today&rsquo;s idea.'))
+     '&ldquo;he did not think it right to postpone obedience.&rdquo; People were baptized the night they believed. Hold this picture: it is the first idea.'))
 A(TALK('Slate Creek &middot; spring 1828', [
     ('Colonel Mason', '&ldquo;Mr. Smith, it is my wish to be a Christian, and I now present myself for that purpose.&rdquo;', 'wil'),
     ('Colonel Mason', '&ldquo;I believe, with all my heart, that Jesus is the Christ, the Son of God; and upon this simple declaration I wish to be immersed.&rdquo;', 'wil')],
