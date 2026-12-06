@@ -32,7 +32,7 @@ On the frontier, people who wanted to come to Christ were told to wait: for a si
 **III. The Mourners' Bench**
 - How the bench worked: wait for a feeling, tell it, the church votes
 - The trial of telling one's experience
-- Something must be wrong: a minister's prayer, Barton Stone, Smith "in the dark"
+- Something is wrong: a minister's prayer, Barton Stone, Smith "in the dark"
 - *This cannot be:* that infants who die might be damned; that those who wish to come are turned away
 
 **IV. The Discovery of Baptism**
