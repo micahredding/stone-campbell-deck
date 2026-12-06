@@ -314,6 +314,10 @@ IDEAS = [
 def IDEA(k):
     h, n = IDEAS[k - 1]
     return ('<section class="slide idea room"><div class=eyebrow>Idea %d of %d</div><h2 style="max-width:none">%s</h2><aside class=notes>%s</aside></section>' % (k, len(IDEAS), h, n))
+A('<section class="slide room"><div class=eyebrow>Three ideas</div>'
+  '<div class="litany ideasum" style="text-align:left;gap:1vmin;margin-top:2vmin">'
+  + ''.join('<div class="no frag" style="font-size:clamp(30px,5.6vmin,70px)"><span style="color:var(--gold);display:inline-block;width:1.6em">%d.</span>%s</div>' % (n, h.replace('<br>', ' ')) for n, (h, _) in enumerate(IDEAS, 1))
+  + '</div><aside class=notes>Three clicks. The map of what follows: three things the water meant. Welcome, assurance, priesthood; we take them one at a time.</aside></section>')
 A('<section class="slide room"><div class=eyebrow>Today&rsquo;s ideas</div>'
   '<div class="litany ideasum" style="text-align:left;gap:1vmin;margin-top:2vmin">'
   + ''.join('<div class=no style="font-size:clamp(30px,5.6vmin,70px)"><span style="color:var(--gold);display:inline-block;width:1.6em">%d.</span>%s</div>' % (n, h.replace('<br>', ' ')) for n, (h, _) in enumerate(IDEAS, 1))
@@ -421,7 +425,9 @@ S = [_ALL[0],
      ST('Scott came to Warren expecting a welcome.<br>' + G('Its pastor would not open the meetinghouse.'), 'Warren, Ohio, winter 1827&ndash;28. The pastor was Adamson Bentley, the father from Part I, who had talked through baptism for remission with Scott at Braceville. Scott expected &ldquo;a warm welcome&rdquo; and &ldquo;the earnest co-operation of its pastor&rdquo; (Baxter p. 129). When Scott had the preaching announced anyway, Bentley &ldquo;gave orders that the meeting-house should not be opened that night&rdquo; (p. 130). Scott, arriving: &ldquo;&lsquo;I have,&rsquo; said he, &lsquo;got the saw by the handle, and I expect to saw you all asunder&rsquo;&rdquo; (p. 130); Baxter: meaning that &ldquo;their creed and church articles must give way before the truth of God.&rdquo;', 'Warren, Ohio &middot; winter 1827&ndash;28'), ST('Scott preached in the courthouse.<br>' + G('The next night, Bentley opened the church.'), 'Baxter pp. 130&ndash;131: an audience &ldquo;mainly of young people&rdquo; at the courthouse; Scott promised to tell them the next night &ldquo;something they had never heard before.&rdquo; The next day Bentley &ldquo;withdrew his opposition,&rdquo; and the meeting moved to the church. &ldquo;The prejudices of Bentley gave way&hellip; and he soon embraced heartily the truth which Scott presented.&rdquo; In five months the church at Warren doubled (p. 135).', 'Warren'), P('kept shut against Scott'), P('Bentley, remembering'), P('Release. The same father'), P('A boy hears Scott'),
      P('Thirty-four baptisms'), P('one thousand new converts'),
      ST('Back in Kentucky,<br>' + G('Smith stopped making people wait.'), 'From 1828 he baptized people the night they believed.', 'Kentucky &middot; 1828'), P('ghostly sycamores'), P('called it Liberty'),
+     P('Now the water.'), P('The gates of admission'), P('fenced his mercies.'),
   SECT('Part VI', 'What It Meant', 'Welcome &middot; Assurance &middot; Priesthood', 'Three things the water meant, one at a time; each ends in one of today&rsquo;s ideas.'),
+     P('<div class=eyebrow>Three ideas</div>'),
   SECT('What It Meant', 'Welcome', '', 'First: God receives the sinner the moment he comes.'),
      P('that same hour will the Lord receive him'), P('<div class=eyebrow>No waiting</div>'), P('a great way off'), IDEA(1),
   SECT('What It Meant', 'Assurance', '', 'Second: a promise, not a feeling. Not a new doctrine: a lost one found. Luther had it; the Creed confesses it.'),
@@ -431,7 +437,6 @@ S = [_ALL[0],
      ST('And the new converts<br>' + G('acted like priests.'), 'The Western Reserve, 1828.', 'What happened'), P('Nearly every convert became a preacher'), P('Side path &middot; Nancy'),
      P('The whole church says it too'), P('the right to call me Father'), IDEA(3), 
      P('Side path &middot; Lunenburg'), P('Her question'), P('His answer'), P('Not even immersion'), P('Him that loveth most'), P('The image of Christ'), P('innocent when it is involuntary'),
-     P('Now the water.'), P('The gates of admission'), P('fenced his mercies.'),
      P('Today&rsquo;s ideas'), P('for discussion &middot; Chapter 10'), P('stone-campbell</span>'), BLACK]
 _d = [re.sub(r'<[^>]+>', ' ', x)[:70] for i, x in enumerate(S) if any(x is y for y in S[:i])]
 assert not _d, _d

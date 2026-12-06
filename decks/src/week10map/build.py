@@ -31,7 +31,7 @@ SECTIONS = [
     ('&nbsp;&nbsp;Welcome', 'Welcome</h1>'),
     ('&nbsp;&nbsp;Assurance', 'Assurance</h1>'),
     ('&nbsp;&nbsp;Priesthood', 'Priesthood</h1>'),
-    ('Close', 'Now the water.'),
+    ('Close', 'Today&rsquo;s ideas'),
 ]
 # Chapter 10's own documents: the passages around each quotation, built by decks/src/week10/build_sources.py
 import importlib.util as _u
