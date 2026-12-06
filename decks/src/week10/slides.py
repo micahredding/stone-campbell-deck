@@ -144,7 +144,7 @@ A(QK('&ldquo;the heart of the father could not accept the doctrine of Infant Dam
 A(QK('&ldquo;I am John Smith, from Stockton&rsquo;s Valley. In more recent years, I have lived in Wayne, among the rocks and hills of the Cumberland. Down there, saltpeter caves abound, and raccoons make their homes.&rdquo;',
      WIL + ', p. 115', 'Side path &middot; how he got the name', 'wil',
      'Side path. Crab Orchard, Kentucky, 1815, at the Tate&rsquo;s Creek Association: he arrived ragged, his white cravat buried with his wife; a young minister asked, &ldquo;Why does that dirty fellow follow us?&rdquo; This was his introduction. The name stuck.'))
-A(CANNOT(1, 'Say it plainly: that a child who dies might be damned. Our people said, this cannot be. The list comes at the end of Part III, the mournersThe list comes at the end of Part II, with the second thingrsquo; bench, with the second thing. (Micah&rsquo;s frame; no quotation marks.)'))
+A(CANNOT(1, 'Say it plainly: that a child who dies might be damned. Our people said, this cannot be. The list comes at the end of Part III, the mourners&rsquo; bench. (Micah&rsquo;s frame; no quotation marks.)'))
 
 # ---------- IV. NOT ONLY SMITH ----------
 A(PORTRAIT('james-b-finley-portrait.png', 'James B. Finley', 'A Presbyterian boy in Kentucky, later a Methodist preacher',
