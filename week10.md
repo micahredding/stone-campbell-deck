@@ -4,7 +4,7 @@
 
 [← All chapters](.) · [slides](decks/chapter10.html)
 
-On the frontier, people who wanted to come to Christ were told to wait: for a sign, a feeling, or a church's vote on their experience. Some waited months, some for decades, and parents buried children with no word of comfort their theology would allow. In 1827 Walter Scott began offering baptism "that same hour" to anyone who asked what to do, and in Kentucky Raccoon John Smith was soon baptizing people by torchlight the night they believed. Three ideas come out of it:
+On the frontier, people who wanted to come to Christ were told to wait: for a sign, a feeling, or a church's vote on their experience. Some waited months, some for decades, and parents buried children with no word of comfort their theology would allow. Then came relief. In 1827 Walter Scott began offering baptism "that same hour" to anyone who asked what to do, and in Kentucky Raccoon John Smith was soon baptizing people by torchlight the night they believed. Believers' baptism set them free: from the mourners' bench, from waiting on a feeling, from a God who might have passed them over. Smith named the church he founded Liberty. Three ideas come out of it:
 
 1. *The immediacy of baptism is the immediacy of God's welcome.*
 2. *Baptism is God's assurance: a promise to act on, not a feeling to wait for.*
@@ -12,13 +12,50 @@ On the frontier, people who wanted to come to Christ were told to wait: for a si
 
 ## Outline
 
-- **I. Infant Damnation.** Raccoon John Smith: Anna goes out to sing to a dying neighbor; the fire ("Brother and sister perished there that night together…"); "Was it Eli?"; what he could not say; what he had preached (Williams p. 90); "the thought of reprobation choked him." Adamson Bentley, a father in Ohio: "which of them was to be finally and forever lost"; "which of my children were to dwell in everlasting burnings." Smith: "the heart of the father could not accept the doctrine of Infant Damnation." → **This cannot be.** Side path: how he got the name.
-- **II. Waiting** ("Willing to come, and told to wait"). Smith at nineteen in the thicket; what he waited for; one morning he felt it, the next it was gone; his mother, "wait the Lord's time" / "I shall die and be lost forever!"; "a touch of death." Some waited for years: Applegate ("I can but fulfill my destined doom"), Coleman at the bench, the elder's brother kept out twenty-six years; the How long? list (Smith, Coleman, Applegate, Reneau, Wesley, twenty-six years). Purviance throws the book across the room. → **This cannot be.** Side paths: the man who saw the devil (Clear Fork), three doors (Presbyterian, Methodist, Baptist; checked against Methodist primary sources, notes), a Presbyterian boy (Finley).
-- **III. The Mourners' Bench** ("Kept at the door"). How the bench worked; "a criminal at the bar"; "men of strong nerves… the young, the poor, the ignorant" (*Christian Baptist*, 1827). Section card **Something must be wrong**: the minister's prayer ("why don't you do it?"); Stone at Millersburg ("why have they not found relief?"); Smith at Spencer's Creek, "we are all in the dark." → **This cannot be:** that infants who die might be damned; that those who wish to come to Christ are turned away. Side paths: in baptism's place (Scott 1841, Finney), Sharon.
-- **IV. The Discovery of Baptism** ("Theory, then practice"). Walter Scott: the walk west, Forrester, Forrester's drowning, the New York pamphlet, "only a theory", "Who had ventured…?", New Lisbon: "Scott preached it, and offered it on the spot", the practical use. Side path: the five fingers.
-- **V. Liberty** ("Set free"). Amend at New Lisbon: "Glory to God! I have found the man"; Warren: the shut meetinghouse, the courthouse, Bentley opens the church, "Now I can have hope of every one for eternal happiness!"; the boy Hayden, "Why have I been waiting so long?"; Before / After (fifteen churches, thirty-four baptisms → "not far from one thousand new converts"); Smith in Kentucky, night baptisms by torchlight, "called it Liberty." **First ending:** "First the table. Now the water."; "the gates of admission… as wide as the gates of heaven"; "The movement would not fence the table / fence baptism / believe in a God who fenced his mercies."
-- **VI. What It Meant**. **Welcome:** "that same hour" (Hayden), "no right… for one single day" (Campbell 1827), the father ran → Idea 1. **Assurance:** Luther, "Nevertheless I am baptized"; Campbell, "as certain as I am that Jesus is the Messiah…"; God's command "puts it in their power to have an assurance" (*Christian System*); the Creed → Idea 2. **Priesthood:** the priest's washing; not in the outer court; break the loaf (*MH* 1830); the converts acted like priests, "Nearly every convert became a preacher"; the *Catechism* §1268; Rowan Williams → Idea 3. Side paths: the tabernacle, Nancy, Lunenburg (seven slides).
-- **Close:** Today's ideas, discussion, site.
+**Opening**
+- Quiz: which image depicts baptism?
+- Recap of Chapters 8–9: the Bible is story; story does the work
+
+**I. Infant Damnation**
+- The fire: Raccoon John Smith loses two children, 1815
+- He had preached that non-elect infants perish, and cannot comfort his wife
+- Adamson Bentley wonders which of his children are lost
+- Smith's heart cannot accept the doctrine
+- *This cannot be.*
+
+**II. Waiting**
+- Smith at nineteen: told to wait for a sign; ten months of waiting
+- Others waited years: Applegate, Coleman, a believer kept out twenty-six years
+- Purviance throws the book across the room
+- *This cannot be.*
+
+**III. The Mourners' Bench**
+- How the bench worked: wait for a feeling, tell it, the church votes
+- The trial of telling one's experience
+- Something must be wrong: a minister's prayer, Barton Stone, Smith "in the dark"
+- *This cannot be:* that infants who die might be damned; that those who wish to come are turned away
+
+**IV. The Discovery of Baptism**
+- Walter Scott comes to Pittsburgh and is immersed
+- A New York church's pamphlet: baptism for the remission of sins, but only a theory
+- New Lisbon, 1827: Scott offers it on the spot
+
+**V. Liberty**
+- William Amend: "I have found the man whom I have long sought for"
+- Warren: Bentley shuts his meetinghouse, then opens it, and hopes for every child
+- A boy asks, "Why has no one ever told me that before?"
+- From thirty-four baptisms to nearly a thousand
+- Smith's night baptisms; a church called Liberty
+- The movement would not fence the table, would not fence baptism, would not believe in a God who fenced his mercies
+
+**VI. What It Meant**
+- Welcome: "that same hour" → Idea 1
+- Assurance: a promise, not a feeling (Luther, Campbell, the Creed) → Idea 2
+- Priesthood: the priest's washing; every convert a preacher → Idea 3
+
+**Close**
+- Today's ideas
+- Discussion
 
 ## Narrative
 
