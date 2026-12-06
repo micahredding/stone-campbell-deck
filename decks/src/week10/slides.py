@@ -81,6 +81,9 @@ def HIDE(slide): pass
 # ---------- OPENING ----------
 A(w3b.S[0])   # the class title
 
+# The public copy (CH10_PUBLIC=1, built for the class site; Micah, 2026-12-06: "It is as taught... ship the version without side paths"):
+# labels the AI quiz images and drops the Nicaea-icon crop behind the Creed (rights unverified).
+PUBLIC = os.environ.get('CH10_PUBLIC') == '1'
 # Quiz (Micah, 2026-12-04): "Which image depicts baptism?" Three images, which Micah will supply.
 # Drop them in decks/src/week9/images/ as quiz-baptism-a.jpg, -b.jpg, -c.jpg (or .png/.webp); empty slots show a dashed frame.
 def _quiz_img(letter):
@@ -94,7 +97,7 @@ A('<section class="slide"><div class=eyebrow>Quiz</div>'
   '<div style="display:flex;gap:3vw;justify-content:center;align-items:flex-end;margin-top:4vmin">'
   + ''.join('<div style="display:flex;flex-direction:column;align-items:center;gap:1.6vmin">%s'
             '<span style="color:var(--gold);font-size:clamp(34px,6vmin,76px)">%s.</span></div>' % (_quiz_img(l.lower()), l) for l in 'ABC') +
-  '</div><aside class=notes>Quiz (Micah, 2026-12-04). A: an infant, water poured from a pitcher at a font. B: John the Baptist pouring water over Jesus in the Jordan. C: an adult immersed in a river. Answer: C, as our tradition reads the word (Greek <i>baptizo</i>, to dip or immerse); notice that B, the Jordan itself, is painted with pouring. All three are AI-generated illustrations, not photographs (supplied by Micah).</aside></section>')
+  '</div>' + ('<div class=cite style="margin-top:1.4vmin">AI-generated illustrations</div>' if PUBLIC else '') + '<aside class=notes>Quiz (Micah, 2026-12-04). A: an infant, water poured from a pitcher at a font. B: John the Baptist pouring water over Jesus in the Jordan. C: an adult immersed in a river. Answer: C, as our tradition reads the word (Greek <i>baptizo</i>, to dip or immerse); notice that B, the Jordan itself, is painted with pouring. All three are AI-generated illustrations, not photographs (supplied by Micah).</aside></section>')
 
 def _recap_img(name, cap):
     return ('<figure style="margin:0;display:flex;flex-direction:column;align-items:center;gap:1.2vmin">'
@@ -302,9 +305,9 @@ A(QK('&ldquo;It held the precise place that the anxious seat does now, as a publ
 A(SIDEBG(QK('&ldquo;Nevertheless I am baptized; but if I am baptized, it is promised me that I shall be saved and have eternal life, both in soul and body.&rdquo;',
      'Martin Luther, <i>Large Catechism</i> (1529), IV, &sect;44 (tr. Bente and Dau)', 'Luther', 'none',
      '&ldquo;when our sins and conscience oppress us, we strengthen ourselves and take comfort and say&rdquo;&hellip; For Luther, baptism was assurance. Two centuries of revival piety moved assurance from the font to the feelings; Smith and Scott moved it back, and made it the person&rsquo;s own act. Checked at bookofconcord.org, 2026-12-01. Behind it: Lucas Cranach the Elder, <i>Martin Luther</i> (1526), public domain.'), 'luther-cranach-1526.jpg', .6, left='0vw'))
-A(WITHBG(QK('&ldquo;I acknowledge one Baptism for the remission of sins.&rdquo;',
+A((lambda x: x if PUBLIC else WITHBG(x, 'nicene-creed-scroll.jpg', .26))(QK('&ldquo;I acknowledge one Baptism for the remission of sins.&rdquo;',
      'The Nicene Creed (381), as said at Orthodox baptisms &middot; Isabel Hapgood, <i>Service Book of the Holy Orthodox-Catholic Apostolic Church</i> (1906), p. 276', 'The whole church', 'hap',
-     'Acts 2:38&rsquo;s own phrase, the text Scott preached at New Lisbon. Confessed by Orthodox, Catholic, Anglican and Lutheran Christians for sixteen centuries. Reaching for the original, we found ourselves holding the inheritance.', size='clamp(40px,8vmin,100px)'), 'nicene-creed-scroll.jpg', .26))
+     'Acts 2:38&rsquo;s own phrase, the text Scott preached at New Lisbon. Confessed by Orthodox, Catholic, Anglican and Lutheran Christians for sixteen centuries. Reaching for the original, we found ourselves holding the inheritance.', size='clamp(40px,8vmin,100px)')))
 
 # ---------- X. A CURRENT VOICE ----------
 A(QK('&ldquo;as we come up out of the waters of baptism with Jesus, we hear what he hears: &lsquo;This is my son, this is my daughter, this is the one who has the right to call me Father.&rsquo;&rdquo;',

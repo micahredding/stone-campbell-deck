@@ -1,6 +1,6 @@
 # Chapter 10 — The Story of Believer's Baptism
 
-*Sunday, December 6, 2026.*
+*Taught Sunday, December 6, 2026. Published on the class site as `/decks/week-10.html` (the spine, without side paths or notes).*
 
 [← All chapters](.) · [slides](decks/chapter10.html)
 

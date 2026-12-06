@@ -58,3 +58,18 @@ src = open(os.path.join(_H, '..', 'week8map', 'build.py')).read()
 i = src.index('def slim('); j = src.index("slim('decks/chapter8.html')")
 exec(src[i:j])
 slim('decks/chapter10.html')
+
+# The taught Chapter 10 for the public site (Micah, 2026-12-06: "It is as taught. Save it, ship the version without side paths to the live site."):
+# the spine only, images slimmed to 960 px; CH10_PUBLIC labels the AI quiz images and drops the Nicaea-icon crop behind the Creed. Not committed here.
+# Publish with stone-campbell's scripts/strip-deck-notes.mjs decks/chapter10-taught.html site/decks/week-10.html.
+os.environ['CH10_PUBLIC'] = '1'
+sys.modules.pop('slides', None)
+mapdeck.build({
+    'part': '10', 'key': 'w10t', 'chapter': 'Chapter 10', 'title': 'Chapter 10 &middot; A Church Called Liberty',
+    'page_title': 'Chapter 10 &middot; A Church Called Liberty',
+    'out': 'decks/chapter10-taught.html', 'source': 'decks/src/week10/slides.py', 'built_by': 'decks/src/week10map/build.py',
+    'side': SIDE, 'sections': SECTIONS, 'docs': docs, 'short': SHORT, 'doc_doors': [], 'doc_order': R.doc_order,
+    'drop_side': True,
+})
+del os.environ['CH10_PUBLIC']; sys.modules.pop('slides', None)
+slim('decks/chapter10-taught.html', max_side=960)
