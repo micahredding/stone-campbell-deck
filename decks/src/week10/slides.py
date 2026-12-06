@@ -36,6 +36,11 @@ def TALK(eyebrow, lines, note, size='clamp(34px,6.2vmin,78px)'):
     return ('<section class="slide"><div class=eyebrow>%s</div><div style="max-width:86vw">%s</div>'
             '<aside class=notes>%s</aside></section>' % (eyebrow, rows, note))
 
+def BIGLABEL(slide, word):
+    # a large word above the slide's content ("Before" / "After"; Micah, 2026-12-06)
+    i = slide.index('<section'); j = slide.index('>', i) + 1
+    return slide[:j] + '<div style="font-size:clamp(64px,14vmin,176px);line-height:1;color:var(--gold);font-style:italic;margin-bottom:2vmin">%s</div>' % word + slide[j:]
+
 def CANNOT(k, note):
     # Micah's frame (2026-12-03): two things our people said could not be.
     # k = 1 (end of Part I): only "This cannot be." k = 2 (end of Part II): the list, one item per click.
@@ -214,8 +219,8 @@ A(WITHBG(QK('&ldquo;he organized a church of one hundred members, and called it 
 # ---------- VII. WALTER SCOTT ----------
 A(PORTRAIT('walter-scott-oval.png', 'Walter Scott', 'A young Scottish schoolteacher<br>Pittsburgh &middot; 1819',
   'Our second story. Born in Moffat, Scotland, October 31, 1796; educated at Edinburgh; raised Presbyterian. In 1819 nobody has heard of him. The engraving (Baxter, 1874) shows him later.', eyebrow='Our second story', frame=False))
-A(CARD('Fifteen churches.<br>' + G('Thirty-four baptisms.'),
-  'Before: the Mahoning Baptist Association, eastern Ohio, in its report of 1827 (Baxter p. 89). That August it had chosen Scott, not even a member, as its evangelist; he left home &ldquo;dropping the bitterest tears he ever shed over his infant household&rdquo; (p. 102). After: next slide.', 'The Mahoning Association &middot; 1827'))
+A(BIGLABEL(CARD('Fifteen churches.<br>' + G('Thirty-four baptisms.'),
+  'Before: the Mahoning Baptist Association, eastern Ohio, in its report of 1827 (Baxter p. 89). That August it had chosen Scott, not even a member, as its evangelist; he left home &ldquo;dropping the bitterest tears he ever shed over his infant household&rdquo; (p. 102). After: next slide.', 'The Mahoning Association &middot; 1827'), 'Before'))
 A(LIST('Side path &middot; the five fingers', 'The order, as Scott found it', ['Faith', 'Repentance', 'Baptism', 'Remission of sins', 'The Holy Spirit', 'Eternal life'],
   'Side path. One click each. Autumn 1827. Hayden pp. 70&ndash;71: &ldquo;Scott was transported with the discovery.&rdquo; Worked out with local preachers (Bentley, Osborne): &ldquo;impossible to tell, whether Mr. Scott was leading them, or they him.&rdquo; He taught it to children on the five fingers of the left hand, &ldquo;so plain, that little boys could carry it home&rdquo; (Hayden p. 143).', size='clamp(30px,5.6vmin,70px)', gap='1vmin'))
 A(QK('&ldquo;that at any hour when a sinner yields and obeys the Lord Jesus, that same hour will the Lord receive him into favor and forgive his sins&rdquo;',
@@ -246,9 +251,9 @@ A(QK('&ldquo;Brethren, I can not accept your offer; if you reject my brethren I 
 A(QK('&ldquo;Why have I been waiting so long? why has no one ever told me that before?&rdquo;',
      'A. S. Hayden, age fourteen, Austintown, March 1828 &middot; ' + HAY + ', p. 130', 'A boy hears Scott', 'hay',
      'Scott had preached that &ldquo;all things are now ready, and had been ready for eighteen hundred years.&rdquo; The boy grew up to write the history we are reading.', size='clamp(36px,7.4vmin,92px)'))
-A(QK('&ldquo;Not far from one thousand new converts had been made&rdquo;',
+A(BIGLABEL(QK('&ldquo;Not far from one thousand new converts had been made&rdquo;',
      BAX + ', p. 188', 'Warren &middot; August 1828', 'bax',
-     'More than the Association&rsquo;s whole membership at the start of the year. &ldquo;Nearly every convert became a preacher either in public or private&rdquo; (p. 183). Night baptisms &ldquo;by the blaze of torches or the moon&rsquo;s pale beams&rdquo; (p. 182).'))
+     'More than the Association&rsquo;s whole membership at the start of the year. &ldquo;Nearly every convert became a preacher either in public or private&rdquo; (p. 183). Night baptisms &ldquo;by the blaze of torches or the moon&rsquo;s pale beams&rdquo; (p. 182).'), 'After'))
 
 # ---------- VIII. THE IDEA ----------
 A(QK('&ldquo;as certain as I am that Jesus is the Messiah, so certain am I that all my former sins were remitted in immersion.&rdquo;',
