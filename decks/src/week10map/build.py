@@ -26,9 +26,11 @@ SECTIONS = [
     ('II. Waiting', 'Waiting</h1>'),
     ('III. The Mourners&rsquo; Bench', 'The Mourners&rsquo; Bench</h1>'),
     ('IV. The Discovery of Baptism', 'The Discovery of Baptism</h1>'),
-    ('V. Welcome', 'Welcome</h1>'),
-    ('VI. Assurance', 'Assurance</h1>'),
-    ('VII. Priesthood', 'Priesthood</h1>'),
+    ('V. Liberty', '<h1>Liberty</h1>'),
+    ('VI. What It Meant', 'What It Meant</h1>'),
+    ('&nbsp;&nbsp;Welcome', 'Welcome</h1>'),
+    ('&nbsp;&nbsp;Assurance', 'Assurance</h1>'),
+    ('&nbsp;&nbsp;Priesthood', 'Priesthood</h1>'),
     ('Close', 'Now the water.'),
 ]
 # Chapter 10's own documents: the passages around each quotation, built by decks/src/week10/build_sources.py
