@@ -41,15 +41,15 @@ def BIGLABEL(slide, word):
     i = slide.index('<section'); j = slide.index('>', i) + 1
     return slide[:j] + '<div style="font-size:clamp(64px,14vmin,176px);line-height:1;color:var(--gold);font-style:italic;margin-bottom:2vmin">%s</div>' % word + slide[j:]
 
-def SIDEBG(slide, img, dim=.42):
+def SIDEBG(slide, img, dim=.42, left='-9vw'):
     # a portrait at the left edge, fading into the dark, the text moved right (Micah, 2026-12-06: Bentley "more to the side")
     i = slide.index('<section'); j = slide.index('>', i)
     tag = slide[i:j]
     tag = tag.replace('class="slide', 'class="slide withbg', 1) if 'class="slide' in tag else tag.replace('class=slide', 'class="slide withbg"', 1)
     tag = tag + ' style="padding-left:37vw;padding-right:3vw"' if 'style=' not in tag else tag
-    layer = ('<img class=bgl src="%s" alt="" style="position:absolute;left:-9vw;top:0;height:100%%;width:auto;max-width:48vw;object-fit:cover;object-position:center 20%%;'
+    layer = ('<img class=bgl src="%s" alt="" style="position:absolute;left:%s;top:0;height:100%%;width:auto;max-width:48vw;object-fit:cover;object-position:center 20%%;'
              'filter:sepia(.35) brightness(%s);z-index:0;-webkit-mask-image:linear-gradient(to left,transparent 0%%,rgba(0,0,0,.6) 40%%,#000 75%%);mask-image:linear-gradient(to left,transparent 0%%,rgba(0,0,0,.6) 40%%,#000 75%%)">'
-             '<style>.withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px #000}</style>') % (w9.b64(img), dim)
+             '<style>.withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px #000}</style>') % (w9.b64(img), left, dim)
     return slide[:i] + tag + slide[j:j + 1] + layer + slide[j + 1:]
 
 def CANNOT(k, note):
@@ -281,7 +281,7 @@ A(QK('&ldquo;It held the precise place that the anxious seat does now, as a publ
 # ---------- IX. HOMECOMING ----------
 A(SIDEBG(QK('&ldquo;Nevertheless I am baptized; but if I am baptized, it is promised me that I shall be saved and have eternal life, both in soul and body.&rdquo;',
      'Martin Luther, <i>Large Catechism</i> (1529), IV, &sect;44 (tr. Bente and Dau)', 'Luther', 'none',
-     '&ldquo;when our sins and conscience oppress us, we strengthen ourselves and take comfort and say&rdquo;&hellip; For Luther, baptism was assurance. Two centuries of revival piety moved assurance from the font to the feelings; Smith and Scott moved it back, and made it the person&rsquo;s own act. Checked at bookofconcord.org, 2026-12-01. Behind it: Lucas Cranach the Elder, <i>Martin Luther</i> (1526), public domain.'), 'luther-cranach-1526.jpg', .6))
+     '&ldquo;when our sins and conscience oppress us, we strengthen ourselves and take comfort and say&rdquo;&hellip; For Luther, baptism was assurance. Two centuries of revival piety moved assurance from the font to the feelings; Smith and Scott moved it back, and made it the person&rsquo;s own act. Checked at bookofconcord.org, 2026-12-01. Behind it: Lucas Cranach the Elder, <i>Martin Luther</i> (1526), public domain.'), 'luther-cranach-1526.jpg', .6, left='0vw'))
 A(QK('&ldquo;I acknowledge one Baptism for the remission of sins.&rdquo;',
      'The Nicene Creed (381), as said at Orthodox baptisms &middot; Isabel Hapgood, <i>Service Book of the Holy Orthodox-Catholic Apostolic Church</i> (1906), p. 276', 'The whole church', 'hap',
      'Acts 2:38&rsquo;s own phrase, the text Scott preached at New Lisbon. Confessed by Orthodox, Catholic, Anglican and Lutheran Christians for sixteen centuries. Reaching for the original, we found ourselves holding the inheritance.', size='clamp(40px,8vmin,100px)'))
