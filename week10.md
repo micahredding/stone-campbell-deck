@@ -48,6 +48,7 @@ On the frontier, people who wanted to come to Christ were told to wait: for a si
 - From thirty-four baptisms to nearly a thousand
 - Smith's night baptisms
 - The believer kept out twenty-six years goes down into the water: "as happy a man as can be found"
+- R. L. Coleman, after three years at the bench: "From that moment his former anxieties and fears for ever disappeared"
 - The old churches will not receive his converts, so he gathers them into new churches; one he calls Liberty
 - The movement would not fence the table, would not fence baptism, would not believe in a God who fenced his mercies
 
