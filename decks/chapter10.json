@@ -601,23 +601,23 @@
   {
    "index": 85,
    "n": 86,
-   "title": "Night baptisms 1828 \"the torches and lanterns of the multitudes flared on the ghostly syca",
+   "title": "The brother who waited twenty-six years \"he then went down into the water... Like the eunu",
    "path": "spine",
    "doc": "w10wil"
   },
   {
    "index": 86,
    "n": 87,
-   "title": "The brother who waited twenty-six years \"he then went down into the water... Like the eunu",
+   "title": "R. L. Coleman, at last \"he was no sooner buried in baptism than he arose from the water wi",
    "path": "spine",
-   "doc": "w10wil"
+   "doc": "w10ac"
   },
   {
    "index": 87,
    "n": 88,
-   "title": "R. L. Coleman, at last \"he was no sooner buried in baptism than he arose from the water wi",
+   "title": "Night baptisms 1828 \"the torches and lanterns of the multitudes flared on the ghostly syca",
    "path": "spine",
-   "doc": "w10ac"
+   "doc": "w10wil"
   },
   {
    "index": 88,
@@ -685,8 +685,8 @@
   {
    "index": 97,
    "n": 98,
-   "title": "No waiting \"We must remember that we have no right, no law, nor precedent for putting off ",
-   "path": "spine",
+   "title": "Side path no waiting \"We must remember that we have no right, no law, nor precedent for pu",
+   "path": "No waiting",
    "doc": "w10ac"
   },
   {
@@ -727,8 +727,8 @@
   {
    "index": 103,
    "n": 104,
-   "title": "Campbell, on assurance God's command \"engages the will and affections of men, and puts it ",
-   "path": "spine",
+   "title": "Side path Campbell, on assurance God's command \"engages the will and affections of men, an",
+   "path": "Campbell, on assurance",
    "doc": "w10ac"
   },
   {
@@ -984,13 +984,11 @@
   94,
   95,
   96,
-  97,
   98,
   99,
   100,
   101,
   102,
-  103,
   104,
   105,
   106,
@@ -1065,6 +1063,20 @@
    ]
   },
   {
+   "label": "No waiting",
+   "fork": 96,
+   "slides": [
+    97
+   ]
+  },
+  {
+   "label": "Campbell, on assurance",
+   "fork": 102,
+   "slides": [
+    103
+   ]
+  },
+  {
    "label": "The tabernacle",
    "fork": 107,
    "slides": [
@@ -1127,15 +1139,15 @@
   },
   {
    "label": "&nbsp;&nbsp;Assurance",
-   "at": 86
+   "at": 85
   },
   {
    "label": "&nbsp;&nbsp;Priesthood",
-   "at": 92
+   "at": 90
   },
   {
    "label": "Close",
-   "at": 101
+   "at": 99
   }
  ],
  "docs": [
@@ -1400,27 +1412,27 @@
   {
    "slide": 85,
    "doc": "w10wil",
-   "text": "the torches and lanterns of the multitudes flared on the ghostly sycamores"
-  },
-  {
-   "slide": 86,
-   "doc": "w10wil",
    "text": "he then went down into the water"
   },
   {
-   "slide": 86,
+   "slide": 85,
    "doc": "w10wil",
    "text": "Like the eunuch of old, he is now going on his way rejoicing, as happy a man as can be found."
   },
   {
-   "slide": 87,
+   "slide": 86,
    "doc": "w10ac",
    "text": "he was no sooner buried in baptism than he arose from the water with entirely new views and feelings"
   },
   {
-   "slide": 87,
+   "slide": 86,
    "doc": "w10ac",
    "text": "From that moment his former anxieties and fears for ever disappeared."
+  },
+  {
+   "slide": 87,
+   "doc": "w10wil",
+   "text": "the torches and lanterns of the multitudes flared on the ghostly sycamores"
   },
   {
    "slide": 89,

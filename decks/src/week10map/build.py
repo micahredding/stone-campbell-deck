@@ -16,6 +16,8 @@ SIDE = [
     ('The five fingers', 'Side path &middot; the five fingers', 'Side path &middot; the five fingers'),
     ('In baptism&rsquo;s place', 'Side path &middot; in baptism&rsquo;s place', 'the anxious seat does now'),
     ('Sharon', 'Side path &middot; Sharon, Ohio, 1828', 'better men than I am'),
+    ('No waiting', 'Side path &middot; no waiting', 'Side path &middot; no waiting'),
+    ('Campbell, on assurance', 'Side path &middot; Campbell, on assurance', 'Side path &middot; Campbell, on assurance'),
     ('The tabernacle', 'Side path &middot; the tabernacle', 'Side path &middot; the tabernacle'),
     ('Nancy', 'Side path &middot; Nancy', 'Side path &middot; Nancy'),
     ('Lunenburg', 'Side path &middot; Lunenburg', 'innocent when it is involuntary'),
