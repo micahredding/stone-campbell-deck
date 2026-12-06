@@ -306,7 +306,7 @@ A(QK('&ldquo;Ignorance is always a crime when it is voluntary; and innocent when
 IDEAS = [
     ('The immediacy of baptism<br>' + G('is the immediacy of God&rsquo;s welcome.'),
      'Not hurry because God is strict; now, because God is ready. The father who ran; Scott&rsquo;s &ldquo;that same hour&rdquo;; the torches at Slate Creek. No one is kept from what they can do.'),
-    ('Baptism is God&rsquo;s assurance:<br>' + G('a promise to act on, not a feeling to wait for.'),
+    ('Baptism is God&rsquo;s assurance:<br>' + G('a promise to rest on.'),
      'Campbell: &ldquo;as certain as I am that Jesus is the Messiah, so certain am I that all my former sins were remitted in immersion.&rdquo; Luther: &ldquo;Nevertheless I am baptized.&rdquo; The Creed: one baptism for the remission of sins.'),
     ('Baptism<br>' + G('confers priesthood.'),
      'Campbell: the water is the priest&rsquo;s washing; the baptized are &ldquo;kings and priests to God,&rdquo; with a right to break the loaf. God takes your yes, however small, and makes it a priest&rsquo;s.'),

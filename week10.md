@@ -7,7 +7,7 @@
 On the frontier, people who wanted to come to Christ were told to wait: for a sign, a feeling, or a church's vote on their experience. Some waited months, some for decades, and parents buried children with no word of comfort their theology would allow. Then came relief. In 1827 Walter Scott began offering baptism "that same hour" to anyone who asked what to do, and in Kentucky Raccoon John Smith was soon baptizing people by torchlight the night they believed. Believers' baptism set them free: from the mourners' bench, from waiting on a feeling, from a God who might have passed them over. Smith named the church he founded Liberty. Three ideas come out of it:
 
 1. *The immediacy of baptism is the immediacy of God's welcome.*
-2. *Baptism is God's assurance: a promise to act on, not a feeling to wait for.*
+2. *Baptism is God's assurance: a promise to rest on.*
 3. *Baptism confers priesthood.*
 
 ## Outline
