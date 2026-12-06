@@ -122,9 +122,9 @@ A(QK('&ldquo;Was it Eli? Was it my boy? And did Anna have to stand and see it al
 A(QK('&ldquo;that elect infants, dying in infancy, will be &hellip; saved&mdash;while non-elect infants will be left to perish in their corruption &hellip; and in the guilt imputed to them.&rdquo;',
      WIL + ', p. 90', 'What he had preached', 'wil',
      'Williams&rsquo;s summary of the Calvinism Smith preached as a young Baptist (not the Confession&rsquo;s own words). Williams goes on: &ldquo;This last doctrine he did not, it is true, love to preach; but neither did he, at that time, venture to call it in question.&rdquo; Now it was his own children.', size='clamp(36px,7.4vmin,92px)', width='36ch'))
-A(QK('&ldquo;If I tell her that our babies are glorified, the thought that possibly they were of the <span style="white-space:nowrap">non-elect</span> will only aggravate her woe.&rdquo;',
+A(QK('&ldquo;If I tell her that our babies are glorified, the thought that possibly they were&hellip; <span style="white-space:nowrap">non-elect</span> will only aggravate her woe.&rdquo;',
      WIL + ', p. 103', 'What he could not say', 'wil',
-     'His thoughts as Williams gives them. In his theology a dying child&rsquo;s fate lay in God&rsquo;s secret decree; baptism had nothing to do with it (he was a Baptist; they did not baptize infants). He had no word of comfort to give.', size='clamp(38px,8vmin,100px)', width='34ch'))
+     'His thoughts as Williams gives them. In his theology a dying child&rsquo;s fate lay in God&rsquo;s secret decree; baptism had nothing to do with it (he was a Baptist; they did not baptize infants). He had no word of comfort to give. Williams: &ldquo;they were of the non-elect&rdquo;; &ldquo;of the&rdquo; cut on the slide.', size='clamp(38px,8vmin,100px)', width='34ch'))
 
 # ---------- II. THE YOUNG MAN WHO WAITED ----------
 A(PORTRAIT('smith-sartain-oval.png', '&ldquo;Raccoon&rdquo; John Smith', 'Baptist preacher<br>Kentucky and Alabama &middot; 1784&ndash;1868',
