@@ -79,6 +79,8 @@ for i, s in enumerate(m.S, 1):
         n, mp = norm_index(text); t = nz(seg)
         j = n.find(t)
         if j < 0: j = n.find(t[:30])
+        if j < 0:                                     # a page break inside the opening words: find the end instead
+            e = n.find(t[-30:]); j = max(0, e - len(t) + 30) if e >= 0 else -1
         if j < 0: print('  not found:', k, q[:60]); continue
         line = text.count('\n', 0, mp[j])
         endc = mp[min(len(mp) - 1, j + len(t) - 1)] if n.find(t) >= 0 else mp[j]
