@@ -266,7 +266,7 @@ A(QK('&ldquo;Brethren, I can not accept your offer; if you reject my brethren I 
      'Offered membership himself. Afterward, over the door: &ldquo;Let no Campbellite put his foot over this threshhold!&rdquo; The excluded met in a barn.'))
 A(SIDEBG(QK('&ldquo;Why have I been waiting so long? why has no one ever told me that before?&rdquo;',
      'A. S. Hayden, age fourteen, Austintown, March 1828 &middot; ' + HAY + ', p. 130', 'Austintown &middot; March 1828', 'hay',
-     'Scott had preached that &ldquo;all things are now ready, and had been ready for eighteen hundred years.&rdquo; The boy grew up to write the history we are reading. Beside him: A. S. Hayden as an old man, an engraved portrait (via therestorationmovement.com).', size='clamp(36px,7.4vmin,92px)'), 'as-hayden-engraving.png', .44))
+     'Scott had preached that &ldquo;all things are now ready, and had been ready for eighteen hundred years.&rdquo; The boy grew up to write the history we are reading. Beside him: A. S. Hayden as a young man, from a daguerreotype of four young people (supplied by Micah; source not recorded).', size='clamp(36px,7.4vmin,92px)'), 'as-hayden-young.jpg', .55, left='0vw', h=84))
 A(BIGLABEL(QK('&ldquo;Not far from one thousand new converts had been made&rdquo;',
      BAX + ', p. 188', 'Warren &middot; August 1828', 'bax',
      'More than the Association&rsquo;s whole membership at the start of the year. &ldquo;Nearly every convert became a preacher either in public or private&rdquo; (p. 183). Night baptisms &ldquo;by the blaze of torches or the moon&rsquo;s pale beams&rdquo; (p. 182).'), 'After'))
