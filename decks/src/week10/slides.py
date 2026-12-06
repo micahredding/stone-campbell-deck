@@ -216,7 +216,7 @@ A(SIDEBG(QK('&ldquo;Brethren, something must be wrong; we have been laboring wit
 A(CANNOT(2, 'The list: two clicks, one per item. The first we met in Part I; the second is Parts II and III. Same root: a hidden decree, or a feeling, that no one could read. Next: how Smith and Scott each found the way out.'))
 
 # ---------- VI. SMITH'S TURN ----------
-A(QK('&ldquo;Brethren,&rdquo; said he, &ldquo;something is wrong&mdash;I am in the dark&mdash;we are all in the dark&rdquo;',
+A(QK('&ldquo;Brethren&hellip; something is wrong&mdash;I am in the dark&mdash;we are all in the dark&rdquo;',
      WIL + ', p. 146', 'Spencer&rsquo;s Creek &middot; March 1822', 'wil',
      'He goes on: &ldquo;but how to lead you to the light, or to find the way myself, before God, I know not.&rdquo; Mid-sermon he saw it: if the elect don&rsquo;t believe, his preaching is false; if the non-elect believe, their faith is false. He could no longer honestly say &ldquo;come.&rdquo; He sat down. &ldquo;The song hardly arose from the lips of the congregation.&rdquo;'))
 A(CARD('She laid the baby under the elder bushes<br>' + G('and weeded the corn alone.'),
