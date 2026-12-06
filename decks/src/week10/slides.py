@@ -178,12 +178,12 @@ A(SIDEBG(QK('<span style="font-style:italic;color:var(--gold)">&ldquo;I dashed t
 
 # ---------- V. THE SECOND: WAITING ----------
 A(LIST('The standard practice', 'How the mourners&rsquo; bench worked', [
-    'At a revival, those under conviction were called to the front: the &ldquo;mourners.&rdquo;',
-    'They sat on a bench before the preacher, and the church prayed over them.',
-    'They waited for a feeling: the sign that God had pardoned them.',
-    'Among Baptists, they then told that experience to the church, and the church voted.',
-    'Only then: baptism, membership, the Lord&rsquo;s table.'],
-  'One click each. The Presbyterians called it the anxious seat, the Methodists the mourners&rsquo; bench; Baptists added the vote. Presbyterians had it from the start: the benches at the front began in the Presbyterian revivals of the Cumberland country, Kentucky, about 1800 (Conkin, <i>Cane Ridge</i>, p. 168: &ldquo;these places were called mourner&rsquo;s benches in the Cumberland revivals, and later made famous as the &lsquo;anxious bench&rsquo; by Charles Finney&rdquo;), and Finney was a Presbyterian minister when he made the anxious seat famous in the 1830s. Scott, 1841: &ldquo;the Anxious Seat of the Presbyterians&rdquo; (next on the side path). Presbyterian mourners were already baptized as infants, so the bench led to membership and the table, not the water. The feeling might come in an hour, or after years; some never had it. Until it came, they waited. Stone at Concord, c. 1807: &ldquo;Mourners were invited every day to collect before the stand, in order for prayers, (this being the custom of the times.) The brethren were praying daily for the same people, and none seemed to be comforted.&rdquo;', 'clamp(26px,4.4vmin,56px)', '2vmin'))
+    'The &ldquo;mourners&rdquo; come to the front.',
+    'They sit on a bench; the church prays over them.',
+    'They wait to <i>feel</i> pardoned.',
+    'Baptists: tell it to the church, and the church votes.',
+    'Only then: baptism, membership, the table.'],
+  'One click each. The Presbyterians called it the anxious seat, the Methodists the mourners&rsquo; bench; Baptists added the vote. Presbyterians had it from the start: the benches at the front began in the Presbyterian revivals of the Cumberland country, Kentucky, about 1800 (Conkin, <i>Cane Ridge</i>, p. 168: &ldquo;these places were called mourner&rsquo;s benches in the Cumberland revivals, and later made famous as the &lsquo;anxious bench&rsquo; by Charles Finney&rdquo;), and Finney was a Presbyterian minister when he made the anxious seat famous in the 1830s. Scott, 1841: &ldquo;the Anxious Seat of the Presbyterians&rdquo; (next on the side path). Presbyterian mourners were already baptized as infants, so the bench led to membership and the table, not the water. The feeling might come in an hour, or after years; some never had it. Until it came, they waited. Stone at Concord, c. 1807: &ldquo;Mourners were invited every day to collect before the stand, in order for prayers, (this being the custom of the times.) The brethren were praying daily for the same people, and none seemed to be comforted.&rdquo;', 'clamp(34px,6.4vmin,80px)', '2.2vmin'))
 A(CARD('Many people wanted to come,<br>but the church ' + G('would not accept them.'), 'The second thing. The seekers: willing to come, and kept waiting.', 'The mourners'))
 A(QK('&ldquo;the Anxious Seat of the Presbyterians, the Mourning Bench of the Methodists and the Experience of the Baptists had usurped the place of christian Baptism&rdquo;',
      'Walter Scott, <i>The Evangelist</i>, June 1841', 'Side path &middot; in baptism&rsquo;s place', 'ev41',
