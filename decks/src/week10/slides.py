@@ -52,7 +52,7 @@ def CANNOT(k, note):
              'that those who wish to come to Christ are <span style="color:var(--gold)">turned away.</span>']
     rows = ''.join('<div class="no frag" style="font-size:clamp(38px,7.4vmin,94px);line-height:1.2">%s</div>' % t for t in items)
     return ('<section class="slide room"><div class=eyebrow>Our people said</div>'
-            '<h2 style="max-width:none;font-size:clamp(48px,10vmin,128px)">This cannot be:</h2>'
+            '<h2 style="max-width:none;font-size:clamp(48px,10vmin,128px);font-style:italic;color:var(--gold)">This cannot be:</h2>'
             '<div class=litany style="text-align:left;gap:2.4vmin;max-width:88vw;margin-top:3vmin">%s</div>'
             '<aside class=notes>%s</aside></section>' % (rows, note))
 
