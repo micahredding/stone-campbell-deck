@@ -1,6 +1,60 @@
-# Carry forward (from Chapter 6 to Chapter 7)
+# Carry forward
 
-Written 2026-11-08, after Chapter 6 was taught and published. Read this before starting Chapter 7.
+Read this before starting any chapter. The lessons from Chapter 10 (2026-12-06) come first; the rest was written 2026-11-08, after Chapter 6 was taught and published.
+
+## Lessons from Chapter 10 (Micah, 2026-12-06): read before building any chapter
+
+Chapter 10, "A Church Called Liberty", was rebuilt many times before it was taught. These are the lessons. Micah: "The visual conventions are a good standard, and the story shape is absolutely central."
+
+### Story shape (central)
+- **Story first, meaning after.** Tell the stories in their own part, with no idea to prove. Then state the ideas as reflection: a part title, the ideas previewed in one list, then one sub-section each, each ending in its "Idea k of 3".
+  - Chapter 10's arc: tension → "This cannot be" → discovery → relief (Liberty) → a first ending (the fence summation) → What It Meant → Today's ideas.
+- **Keep sections thematically whole.** No back-and-forth between threads, even when chronology would allow it; in the room it reads as confusing. Each section clear, succinct, powerful.
+  - Anecdote-less extras (a doctrine explained, a second witness, an argument) go on side paths.
+- **Every story needs a lead-in that sets the stakes.** Before a deck is shown, check that each anecdote answers who, where, why here, and what's at stake. Micah's most frequent note was some form of "who is this?" or "why?":
+  - James Mason's brother
+  - William Amend
+  - why Scott was in New Lisbon, Warren and Austintown
+  - why Smith had to start new churches
+  - Usually one plain story card, or a short exchange (Amend and his wife), does it.
+- **Set up, then pay off.** A waiting story planted early should get its release later, in the same person's words:
+  - the brother kept out twenty-six years → "as happy a man as can be found"
+  - Coleman at the bench → "From that moment his former anxieties and fears for ever disappeared"
+  - Bentley's children, Part I → "Now I can have hope of every one," Part V
+- **Story cards, not just quotes.** Plain-language cards carry the narrative between quotations ("Many people wanted to come, but the church would not accept them.").
+- **Shorter is stronger.**
+  - Cut quotations to their emotional core ("the torches and lanterns of the multitudes flared on the ghostly sycamores…").
+  - Put the turning phrase in gold ("and now, Lord, why don't you do it?").
+  - Make text as large as the slide allows.
+  - Write list slides as one short line each.
+- **Check provenance before grouping.** Putting a story inside another person's run implies a connection. Coleman sat in Smith's Kentucky run, but he was a Virginian who knew nothing of Smith or Campbell.
+
+### Accuracy
+- **Every cut inside a quotation is marked with an ellipsis**, including a narrator's "said he" between two pieces of speech. The omitted words go in the slide's notes.
+  - Spacing-only modernizations ("do n't" → "don't") are fine, noted.
+- **Check the reading, not only the words.** Amend's "God has accepted my condition" means the condition he himself had set, not God accepting him. The notes must say so.
+- **Who is speaking:** Richardson of Coleman is Richardson; Baxter's rendering of Bentley is "as Baxter gives it". Name the voice in the citation.
+
+### Visual conventions (the standard)
+- **Portrait at the side (`SIDEBG` in `decks/src/week10/slides.py`).**
+  - The person's portrait fades in from the left edge, the printed caption cropped off.
+  - The text moves right, over the dark.
+  - Use it on every slide of a person's own words, and on the story cards in their run.
+  - A small or low-resolution image goes shorter than full height (`h=74`), with top and bottom faded too.
+  - Keep "p. 59" and hyphenated words ("non-elect") from breaking across lines.
+- **Name slide in the same layout** (Bentley at Warren): the portrait at the side, name large, one gold line, instead of a framed picture.
+- **Backgrounds tied to the place or the text:** Howe's New Lisbon square behind the Amend scenes; the Creed's own scroll behind "one Baptism".
+  - Soften (blur, lower contrast) and dim until the citation reads cleanly.
+- **Labels:** "This cannot be" in gold italic wherever it appears.
+- **Record every image** in `decks/src/week9/images/SOURCES.md` (source, crop, where used). Use the research database's Image Catalogue for anything reusable.
+
+### Process
+- **Teacher page (`weekN.md`):** at most a summary paragraph (naming the relief, not only the problem), a real outline (headings and one-line bullets, no side paths), and a narrative. No build notes, file paths or dated process tags on the page. Earlier drafts move to `research/`.
+- **Public copy:** a `CHn_PUBLIC` switch in the slides (as in Chapters 9 and 10) labels AI images and leaves out images whose rights aren't verified. The taught build (`drop_side`) goes to the class site per "Publishing a taught chapter" below.
+- **Tooling:**
+  - Changing a slide's visible text can break its `P('…')` anchor in the order list; update the anchor in the same edit.
+  - Chain commit commands with `&&` so a failed edit can't be committed.
+  - After slide edits, run `build_sources.py` before the map build, so the document view (z) finds every quote.
 
 ## Chapter 7: where it starts
 
