@@ -818,104 +818,97 @@
   {
    "index": 116,
    "n": 117,
-   "title": "The same immediacy, read two ways Hurry, before it's too late. Come: he is already running",
-   "path": "spine",
-   "doc": null
-  },
-  {
-   "index": 117,
-   "n": 118,
    "title": "Side path Lunenburg Years later, the water itself became a fence.",
    "path": "Lunenburg",
    "doc": null
   },
   {
+   "index": 117,
+   "n": 118,
+   "title": "Her question \"Does the name of Christ or Christian belong to any but those who believe the",
+   "path": "Lunenburg",
+   "doc": "w10ac"
+  },
+  {
    "index": 118,
    "n": 119,
-   "title": "Her question \"Does the name of Christ or Christian belong to any but those who believe the",
+   "title": "His answer \"But who is a Christian? I answer, Every one that believes in his heart that Je",
    "path": "Lunenburg",
    "doc": "w10ac"
   },
   {
    "index": 119,
    "n": 120,
-   "title": "His answer \"But who is a Christian? I answer, Every one that believes in his heart that Je",
+   "title": "Not even immersion \"I cannot, therefore, make any one duty the standard of Christian state",
    "path": "Lunenburg",
    "doc": "w10ac"
   },
   {
    "index": 120,
    "n": 121,
-   "title": "Not even immersion \"I cannot, therefore, make any one duty the standard of Christian state",
+   "title": "Him that loveth most \"Should I find a Pedobaptist more intelligent in the Christian Script",
    "path": "Lunenburg",
    "doc": "w10ac"
   },
   {
    "index": 121,
    "n": 122,
-   "title": "Him that loveth most \"Should I find a Pedobaptist more intelligent in the Christian Script",
+   "title": "The image of Christ \"It is the image of Christ the Christian looks for and loves; and this",
    "path": "Lunenburg",
    "doc": "w10ac"
   },
   {
    "index": 122,
    "n": 123,
-   "title": "The image of Christ \"It is the image of Christ the Christian looks for and loves; and this",
+   "title": "Mistakes \"Ignorance is always a crime when it is voluntary; and innocent when it is involu",
    "path": "Lunenburg",
    "doc": "w10ac"
   },
   {
    "index": 123,
    "n": 124,
-   "title": "Mistakes \"Ignorance is always a crime when it is voluntary; and innocent when it is involu",
-   "path": "Lunenburg",
-   "doc": "w10ac"
-  },
-  {
-   "index": 124,
-   "n": 125,
    "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
    "path": "spine",
    "doc": null
   },
   {
-   "index": 125,
-   "n": 126,
+   "index": 124,
+   "n": 125,
    "title": "The gates of admission \"to open the gates of admission into the Church as wide as the gate",
    "path": "spine",
    "doc": "w10ac"
   },
   {
+   "index": 125,
+   "n": 126,
+   "title": "The through-line The movement would not... ...fence the table. ...fence baptism. ...believ",
+   "path": "spine",
+   "doc": null
+  },
+  {
    "index": 126,
    "n": 127,
-   "title": "The through-line The movement would not... ...fence the table. ...fence baptism. ...believ",
+   "title": "Today's ideas 1. The immediacy of baptism is the immediacy of God's welcome. 2. Baptism is",
    "path": "spine",
    "doc": null
   },
   {
    "index": 127,
    "n": 128,
-   "title": "Today's ideas 1. The immediacy of baptism is the immediacy of God's welcome. 2. Baptism is",
+   "title": "for discussion Chapter 10 What is beautiful here? What do we carry forward?",
    "path": "spine",
    "doc": null
   },
   {
    "index": 128,
    "n": 129,
-   "title": "for discussion Chapter 10 What is beautiful here? What do we carry forward?",
+   "title": "Online stone-campbell .micahredding.com Home Timeline Exhibits People Exhibits Timeline Pe",
    "path": "spine",
    "doc": null
   },
   {
    "index": 129,
    "n": 130,
-   "title": "Online stone-campbell .micahredding.com Home Timeline Exhibits People Exhibits Timeline Pe",
-   "path": "spine",
-   "doc": null
-  },
-  {
-   "index": 130,
-   "n": 131,
    "title": "(black)",
    "path": "spine",
    "doc": null
@@ -1023,14 +1016,13 @@
   113,
   114,
   115,
-  116,
+  123,
   124,
   125,
   126,
   127,
   128,
-  129,
-  130
+  129
  ],
  "branches": [
   {
@@ -1098,15 +1090,15 @@
   },
   {
    "label": "Lunenburg",
-   "fork": 116,
+   "fork": 115,
    "slides": [
+    116,
     117,
     118,
     119,
     120,
     121,
-    122,
-    123
+    122
    ]
   }
  ],
@@ -1145,7 +1137,7 @@
   },
   {
    "label": "Close",
-   "at": 102
+   "at": 101
   }
  ],
  "docs": [
@@ -1523,37 +1515,37 @@
    "text": "Nearly every convert became a preacher either in public or private"
   },
   {
-   "slide": 118,
+   "slide": 117,
    "doc": "w10ac",
    "text": "Does the name of Christ or Christian belong to any but those who believe the gospel, repent, and are buried by baptism into the death of Christ?"
   },
   {
-   "slide": 119,
+   "slide": 118,
    "doc": "w10ac",
    "text": "But who is a Christian? I answer, Every one that believes in his heart that Jesus of Nazareth is the Messiah, the Son of God; repents of his sins, and obeys him in all things according to his measure of knowledge of his will."
   },
   {
-   "slide": 120,
+   "slide": 119,
    "doc": "w10ac",
    "text": "I cannot, therefore, make any one duty the standard of Christian state or character, not even immersion into the name of the Father, of the Son, and of the Holy Spirit"
   },
   {
-   "slide": 121,
+   "slide": 120,
    "doc": "w10ac",
    "text": "Should I find a Pedobaptist more intelligent in the Christian Scriptures, more spiritually-minded and more devoted to the Lord than a Baptist, or one immersed on a profession of the ancient faith, I could not hesitate a moment in giving the preference of my heart to him that loveth most."
   },
   {
-   "slide": 122,
+   "slide": 121,
    "doc": "w10ac",
    "text": "It is the image of Christ the Christian looks for and loves; and this does not consist in being exact in a few items, but in general devotion to the whole truth as far as known."
   },
   {
-   "slide": 123,
+   "slide": 122,
    "doc": "w10ac",
    "text": "Ignorance is always a crime when it is voluntary; and innocent when it is involuntary."
   },
   {
-   "slide": 125,
+   "slide": 124,
    "doc": "w10ac",
    "text": "to open the gates of admission into the Church as wide as the gates of heaven"
   }

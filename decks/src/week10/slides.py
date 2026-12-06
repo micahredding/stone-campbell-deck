@@ -292,11 +292,6 @@ A(QK('&ldquo;as we come up out of the waters of baptism with Jesus, we hear what
      'Archbishop of Canterbury, 2002&ndash;2012. Baptism as the Father&rsquo;s welcome spoken to you. Checked against the SPCK preview, 2026-12-01. Learning from Christians beyond our walls is itself our tradition (Lunenburg).'))
 
 # ---------- XI. CANDOR ----------
-A('<section class="slide room"><div class=eyebrow>The same immediacy, read two ways</div>'
-  '<div class=litany style="text-align:left;gap:3vmin;max-width:88vw;margin-top:2vmin">'
-  '<div class="no frag" style="font-size:clamp(34px,6.6vmin,84px);opacity:.7">Hurry, before it&rsquo;s too late.</div>'
-  '<div class="no frag" style="font-size:clamp(34px,6.6vmin,84px)">Come: <span style="color:var(--gold)">he is already running.</span></div></div>'
-  '<aside class=notes>Two clicks. Later, some of us preached the immediacy as danger, as if God were inflexible: what if you die on the way to the water? [Micah&rsquo;s anecdote.] Our predecessors meant the second. Same practice; opposite God.</aside></section>')
 A(CARD('Years later, the water itself<br>' + G('became a fence.'), 'Side path. The same doctrine later bred its own anxiety: was my baptism valid? Did I understand it rightly? John Thomas re-immersed Baptists who had not known baptism was for remission. In 1837 a woman in Lunenburg County, Virginia, read Campbell saying there were Christians among the Protestant parties, and wrote to ask how.', 'Side path &middot; Lunenburg'))
 A(QK('&ldquo;Does the name of Christ or Christian belong to any but those who believe the gospel, repent, and are buried by baptism into the death of Christ?&rdquo;',
      'A sister in Lunenburg, Virginia, July 8, 1837 &middot; <i>Millennial Harbinger</i> (1837), p. 411', 'Her question', 'mh37',
@@ -462,7 +457,7 @@ S = [_ALL[0],
      P('The priest&rsquo;s washing'), P('Side path &middot; the tabernacle'), P('Not in the outer court'), P('kings and priests to God'), P('What the priests may do'),
      ST('And the new converts<br>' + G('acted like priests.'), 'The Western Reserve, 1828.', 'What happened'), P('Nearly every convert became a preacher'), P('Side path &middot; Nancy'),
      P('The whole church says it too'), P('the right to call me Father'), IDEA(3), 
-     P('The same immediacy, read two ways'), P('Side path &middot; Lunenburg'), P('Her question'), P('His answer'), P('Not even immersion'), P('Him that loveth most'), P('The image of Christ'), P('innocent when it is involuntary'),
+     P('Side path &middot; Lunenburg'), P('Her question'), P('His answer'), P('Not even immersion'), P('Him that loveth most'), P('The image of Christ'), P('innocent when it is involuntary'),
      P('Now the water.'), P('The gates of admission'), P('fenced his mercies.'),
      P('Today&rsquo;s ideas'), P('for discussion &middot; Chapter 10'), P('stone-campbell</span>'), BLACK]
 _d = [re.sub(r'<[^>]+>', ' ', x)[:70] for i, x in enumerate(S) if any(x is y for y in S[:i])]
