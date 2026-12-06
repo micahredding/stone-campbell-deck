@@ -43,6 +43,7 @@ def BIGLABEL(slide, word):
 
 def SIDEBG(slide, img, dim=.42, left='-9vw'):
     # a portrait at the left edge, fading into the dark, the text moved right (Micah, 2026-12-06: Bentley "more to the side")
+    slide = re.sub(r'(<div class=cite[^>]*>.*?</div>)', lambda m: re.sub(r'(pp?\.) ', r'\1&nbsp;', m.group(1)), slide, flags=re.S)   # keep 'p. 59' together
     i = slide.index('<section'); j = slide.index('>', i)
     tag = slide[i:j]
     tag = tag.replace('class="slide', 'class="slide withbg', 1) if 'class="slide' in tag else tag.replace('class=slide', 'class="slide withbg"', 1)
@@ -122,9 +123,9 @@ A(QK('&ldquo;If I tell her that our babies are glorified, the thought that possi
 # ---------- II. THE YOUNG MAN WHO WAITED ----------
 A(PORTRAIT('smith-sartain-oval.png', '&ldquo;Raccoon&rdquo; John Smith', 'Baptist preacher<br>Kentucky and Alabama &middot; 1784&ndash;1868',
   'Our first story. Born 1784 on the Tennessee frontier, raised a Baptist under the Philadelphia Confession, and a Baptist preacher. In 1815 he is thirty, with a young family, in a new cabin near Huntsville, Alabama. Sartain&rsquo;s engraving (1870) shows him old. How he got the name is a side path, coming up.', eyebrow='Our first story', h='66vh', frame=False))
-A(QK('&ldquo;the fact would be made known to him by an audible voice&mdash;a significant vision&mdash;a well-defined feeling or mental change&rdquo;',
+A(SIDEBG(QK('&ldquo;the fact would be made known to him by an audible voice&mdash;a significant vision&mdash;a well-defined feeling or mental change&rdquo;',
      WIL + ', p. 59', 'What he waited for', 'wil',
-     'The sign that God had forgiven him: &ldquo;should it ever please God to grant it, he was persuaded that the fact would be made known to him by&hellip;&rdquo; He believed faith itself was &ldquo;the gift of God, which the sinner could neither reject nor accept at will.&rdquo; So he could only wait.'))
+     'The sign that God had forgiven him: &ldquo;should it ever please God to grant it, he was persuaded that the fact would be made known to him by&hellip;&rdquo; He believed faith itself was &ldquo;the gift of God, which the sinner could neither reject nor accept at will.&rdquo; So he could only wait.'), 'smith-sartain-bg.jpg', .5))
 A(TALK('Clear Fork church &middot; 1804', [
     ('The elder', '&ldquo;Do you begin, my brother, where the Lord began with you.&rdquo;', 'wil'),
     ('An old man', '&ldquo;One morning, I went out into my woods to pray, and I saw the devil!&rdquo;', 'wil'),
@@ -134,12 +135,12 @@ A(TALK('Clear Fork church &middot; 1804', [
 A(QK('&ldquo;Young Smith turned away from the house with sorrow and disgust.&rdquo;',
      WIL + ', p. 64', 'Outside, at the crack in the logs', 'wil',
      'He prayed &ldquo;to keep his poor heart from error.&rdquo; In the end, on December 26, he told his own experience to the church; every hand was raised, and he was baptized the next day (p. 64).'))
-A(QK('&ldquo;The thought that he was, perhaps, one of the reprobate, would sometimes paralyze his heart like a touch of death.&rdquo;',
+A(SIDEBG(QK('&ldquo;The thought that he was, perhaps, one of the reprobate, would sometimes paralyze his heart like a touch of death.&rdquo;',
      WIL + ', p. 62', 'Ten months', 'wil',
-     'The reprobate: the non-elect, passed over by God&rsquo;s decree. He was willing; the question was whether God was.'))
-A(TALK('His mother', [('His mother', '&ldquo;you must wait the Lord&rsquo;s time.&rdquo;', 'wil'),
+     'The reprobate: the non-elect, passed over by God&rsquo;s decree. He was willing; the question was whether God was.'), 'smith-sartain-bg.jpg', .5))
+A(SIDEBG(TALK('His mother', [('His mother', '&ldquo;you must wait the Lord&rsquo;s time.&rdquo;', 'wil'),
                       ('John', '&ldquo;I don&rsquo;t believe that the Lord&rsquo;s time will ever come; I shall die and be lost forever!&rdquo;', 'wil')],
-  'Two clicks. Williams p. 62. Williams prints &ldquo;do n&rsquo;t,&rdquo; the period&rsquo;s spacing of the contraction; closed up here, as with modernized type.'))
+  'Two clicks. Williams p. 62. Williams prints &ldquo;do n&rsquo;t,&rdquo; the period&rsquo;s spacing of the contraction; closed up here, as with modernized type.'), 'smith-sartain-bg.jpg', .5))
 A(QK('&ldquo;Brother and sister perished there that night together, in the very bed where, at twilight, they had fallen asleep in each other&rsquo;s arms&rdquo;',
      WIL + ', p. 101', 'Eli and Elvira', 'wil',
      'The cabin burned in the night. Neighbors gathered the children&rsquo;s bones into a handkerchief.'))
