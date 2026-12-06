@@ -293,9 +293,9 @@ A(QK('&ldquo;It held the precise place that the anxious seat does now, as a publ
 A(SIDEBG(QK('&ldquo;Nevertheless I am baptized; but if I am baptized, it is promised me that I shall be saved and have eternal life, both in soul and body.&rdquo;',
      'Martin Luther, <i>Large Catechism</i> (1529), IV, &sect;44 (tr. Bente and Dau)', 'Luther', 'none',
      '&ldquo;when our sins and conscience oppress us, we strengthen ourselves and take comfort and say&rdquo;&hellip; For Luther, baptism was assurance. Two centuries of revival piety moved assurance from the font to the feelings; Smith and Scott moved it back, and made it the person&rsquo;s own act. Checked at bookofconcord.org, 2026-12-01. Behind it: Lucas Cranach the Elder, <i>Martin Luther</i> (1526), public domain.'), 'luther-cranach-1526.jpg', .6, left='0vw'))
-A(QK('&ldquo;I acknowledge one Baptism for the remission of sins.&rdquo;',
+A(WITHBG(QK('&ldquo;I acknowledge one Baptism for the remission of sins.&rdquo;',
      'The Nicene Creed (381), as said at Orthodox baptisms &middot; Isabel Hapgood, <i>Service Book of the Holy Orthodox-Catholic Apostolic Church</i> (1906), p. 276', 'The whole church', 'hap',
-     'Acts 2:38&rsquo;s own phrase, the text Scott preached at New Lisbon. Confessed by Orthodox, Catholic, Anglican and Lutheran Christians for sixteen centuries. Reaching for the original, we found ourselves holding the inheritance.', size='clamp(40px,8vmin,100px)'))
+     'Acts 2:38&rsquo;s own phrase, the text Scott preached at New Lisbon. Confessed by Orthodox, Catholic, Anglican and Lutheran Christians for sixteen centuries. Reaching for the original, we found ourselves holding the inheritance.', size='clamp(40px,8vmin,100px)'), 'nicene-creed-scroll.jpg', .26))
 
 # ---------- X. A CURRENT VOICE ----------
 A(QK('&ldquo;as we come up out of the waters of baptism with Jesus, we hear what he hears: &lsquo;This is my son, this is my daughter, this is the one who has the right to call me Father.&rsquo;&rdquo;',
