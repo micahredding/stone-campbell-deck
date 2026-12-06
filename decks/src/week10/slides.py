@@ -138,8 +138,8 @@ A(QK('&ldquo;The thought that he was, perhaps, one of the reprobate, would somet
      WIL + ', p. 62', 'Ten months', 'wil',
      'The reprobate: the non-elect, passed over by God&rsquo;s decree. He was willing; the question was whether God was.'))
 A(TALK('His mother', [('His mother', '&ldquo;you must wait the Lord&rsquo;s time.&rdquo;', 'wil'),
-                      ('John', '&ldquo;I do n&rsquo;t believe that the Lord&rsquo;s time will ever come; I shall die and be lost forever!&rdquo;', 'wil')],
-  'Two clicks. Williams p. 62.'))
+                      ('John', '&ldquo;I don&rsquo;t believe that the Lord&rsquo;s time will ever come; I shall die and be lost forever!&rdquo;', 'wil')],
+  'Two clicks. Williams p. 62. Williams prints &ldquo;do n&rsquo;t,&rdquo; the period&rsquo;s spacing of the contraction; closed up here, as with modernized type.'))
 A(QK('&ldquo;Brother and sister perished there that night together, in the very bed where, at twilight, they had fallen asleep in each other&rsquo;s arms&rdquo;',
      WIL + ', p. 101', 'Eli and Elvira', 'wil',
      'The cabin burned in the night. Neighbors gathered the children&rsquo;s bones into a handkerchief.'))
