@@ -42,13 +42,13 @@ def BIGLABEL(slide, word):
     return slide[:j] + '<div style="font-size:clamp(64px,14vmin,176px);line-height:1;color:var(--gold);font-style:italic;margin-bottom:2vmin">%s</div>' % word + slide[j:]
 
 def SIDEBG(slide, img, dim=.42):
-    # a portrait at the right edge, fading into the dark, the text moved left (Micah, 2026-12-06: Bentley "more to the side")
+    # a portrait at the left edge, fading into the dark, the text moved right (Micah, 2026-12-06: Bentley "more to the side")
     i = slide.index('<section'); j = slide.index('>', i)
     tag = slide[i:j]
     tag = tag.replace('class="slide', 'class="slide withbg', 1) if 'class="slide' in tag else tag.replace('class=slide', 'class="slide withbg"', 1)
-    tag = tag + ' style="padding-right:34vw;padding-left:5vw"' if 'style=' not in tag else tag
-    layer = ('<img class=bgl src="%s" alt="" style="position:absolute;right:0;top:0;height:100%%;width:auto;max-width:48vw;object-fit:cover;object-position:center 20%%;'
-             'filter:sepia(.35) brightness(%s);z-index:0;-webkit-mask-image:linear-gradient(to right,transparent 0%%,rgba(0,0,0,.6) 40%%,#000 75%%);mask-image:linear-gradient(to right,transparent 0%%,rgba(0,0,0,.6) 40%%,#000 75%%)">'
+    tag = tag + ' style="padding-left:34vw;padding-right:5vw"' if 'style=' not in tag else tag
+    layer = ('<img class=bgl src="%s" alt="" style="position:absolute;left:0;top:0;height:100%%;width:auto;max-width:48vw;object-fit:cover;object-position:center 20%%;'
+             'filter:sepia(.35) brightness(%s);z-index:0;-webkit-mask-image:linear-gradient(to left,transparent 0%%,rgba(0,0,0,.6) 40%%,#000 75%%);mask-image:linear-gradient(to left,transparent 0%%,rgba(0,0,0,.6) 40%%,#000 75%%)">'
              '<style>.withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px #000}</style>') % (w9.b64(img), dim)
     return slide[:i] + tag + slide[j:j + 1] + layer + slide[j + 1:]
 
