@@ -366,7 +366,7 @@ def SECT(n, title, sub, note):
 A(QK('&ldquo;O Lord! here are sinners desiring to be converted; Lord, they can not convert themselves; O Lord, we can not convert them. No one, O Lord, can convert them but thyself;&rdquo; &hellip; &ldquo;and now, Lord, why don&rsquo;t you do it?&rdquo;',
      'A minister praying over the mourners, as Baxter heard him &middot; ' + BAX + ', p. 19', 'A prayer at the altar', 'bax',
      'Baxter saw it himself at a revival: &ldquo;the penitents were evidently willing to be saved, but the blessing they were seeking, and which their spiritual guides taught them to expect, was denied.&rdquo; Between the two parts: &ldquo;and then, changing his tone of voice, added.&rdquo; Baxter: such endings were uncommon, but the feeling behind them &ldquo;was almost universal.&rdquo;'))
-A(QK('&ldquo;Yet who in those days, having discovered this established scriptural connection, had ventured to apply this truth to the relief of mourning sinners?&rdquo;',
+A(QK('&ldquo;Yet who in those days, having discovered this &hellip; had ventured to apply this truth to the relief of mourning sinners?&rdquo;',
      HAY + ', p. 69', 'Who had ventured?', 'hay',
      'Hayden&rsquo;s question, before the meeting at Braceville, Ohio, in 1827: after the services Scott, Adamson Bentley, William Osborne and Atwater walked out together, and Osborne asked Scott &ldquo;if he had ever thought that baptism in the name of the Lord was for the remission of sins?&rdquo; &ldquo;Theory before practice: yet practice is often tardy and tremulous.&rdquo;'))
 

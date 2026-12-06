@@ -510,7 +510,7 @@
   {
    "index": 72,
    "n": 73,
-   "title": "Who had ventured? \"Yet who in those days, having discovered this established scriptural co",
+   "title": "Who had ventured? \"Yet who in those days, having discovered this ... had ventured to apply",
    "path": "spine",
    "doc": "w10hay"
   },
@@ -1386,7 +1386,12 @@
   {
    "slide": 72,
    "doc": "w10hay",
-   "text": "Yet who in those days, having discovered this established scriptural connection, had ventured to apply this truth to the relief of mourning sinners?"
+   "text": "Yet who in those days, having discovered this"
+  },
+  {
+   "slide": 72,
+   "doc": "w10hay",
+   "text": "had ventured to apply this truth to the relief of mourning sinners?"
   },
   {
    "slide": 76,
