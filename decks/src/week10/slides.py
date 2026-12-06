@@ -228,14 +228,14 @@ A(PORTRAIT('wilcox-adamson-bentley.jpg', 'Adamson Bentley', 'Baptist preacher at
   'He had first ordered the meetinghouse kept shut against Scott. Then twenty-nine were baptized in eight days. Drawing from Wilcox (1918).', eyebrow='Warren &middot; winter 1827&ndash;28', h='60vh'))
 A(PORTRAIT('wilcox-adamson-bentley.jpg', 'Adamson Bentley', 'Baptist preacher at Warren, Ohio',
   'A Baptist father on the Western Reserve, a Calvinist of the Philadelphia Confession, his &ldquo;feelings and practice thus often getting the better of his theology&rdquo; (Baxter p. 136). We meet him again in Part V, Liberty. Drawing from Wilcox (1918).', eyebrow='A father in Ohio', h='60vh'))
-A(QK('&ldquo;to take my little children on my knee, and to look upon them as they played in harmless innocence about me, and wonder which of them was to be finally and forever lost!&rdquo;',
+A(WITHBG(QK('&ldquo;to take my little children on my knee, and to look upon them as they played in harmless innocence about me, and wonder which of them was to be finally and forever lost!&rdquo;',
      'Adamson Bentley, as Baxter gives it &middot; ' + BAX + ', p. 137', 'Adamson Bentley, before', 'bax',
-     'Baptist preacher at Warren, Ohio, remembering his Calvinist years: &ldquo;I used,&rdquo; said he, &ldquo;to take&hellip;&rdquo; He goes on: &ldquo;It can not be that God has been so good to me as to elect all my children&hellip; Some of these little ones are, then, of the non-elect.&rdquo;'))
-A(QK('&ldquo;if I only knew which of my children were to dwell in everlasting burnings, Oh how kind and tender would I be to them, knowing that all the comfort they would ever experience would be here in this world!&rdquo;',
+     'Baptist preacher at Warren, Ohio, remembering his Calvinist years: &ldquo;I used,&rdquo; said he, &ldquo;to take&hellip;&rdquo; He goes on: &ldquo;It can not be that God has been so good to me as to elect all my children&hellip; Some of these little ones are, then, of the non-elect.&rdquo;'), 'wilcox-adamson-bentley.jpg', .3, 'center 30%'))
+A(WITHBG(QK('&ldquo;if I only knew which of my children were to dwell in everlasting burnings, Oh how kind and tender would I be to them, knowing that all the comfort they would ever experience would be here in this world!&rdquo;',
      'Adamson Bentley, as Baxter gives it &middot; ' + BAX + ', p. 137', 'Which of my children', 'bax',
-     'The same speech, the next breath. Baxter: &ldquo;his paternal heart swelling with unutterable emotions.&rdquo; His release comes in Part V, Liberty, in the same speech: &ldquo;But now I see the gospel admits all to salvation!&rdquo;'))
-A(QK('&ldquo;But now I see the gospel admits all to salvation! Now I can have hope of every one for eternal happiness!&rdquo;',
-     'Adamson Bentley &middot; ' + BAX + ', p. 137', 'Bentley, after', 'bax', 'Release. The same father as in the first section.'))
+     'The same speech, the next breath. Baxter: &ldquo;his paternal heart swelling with unutterable emotions.&rdquo; His release comes in Part V, Liberty, in the same speech: &ldquo;But now I see the gospel admits all to salvation!&rdquo;'), 'wilcox-adamson-bentley.jpg', .3, 'center 30%'))
+A(WITHBG(QK('&ldquo;But now I see the gospel admits all to salvation! Now I can have hope of every one for eternal happiness!&rdquo;',
+     'Adamson Bentley &middot; ' + BAX + ', p. 137', 'Bentley, after', 'bax', 'Release. The same father as in the first section.'), 'wilcox-adamson-bentley.jpg', .3, 'center 30%'))
 A(QK('&ldquo;if the Lord, as they believed, had received them, why should the church reject whom he had accepted?&rdquo;',
      BAX + ', p. 162', 'Sharon, Ohio &middot; 1828', 'bax',
      'The Baptists refused Scott&rsquo;s converts: &ldquo;they had given in no experience.&rdquo; Thomas Campbell pleaded for three weeks.'))
@@ -355,9 +355,9 @@ A(QK('&ldquo;Yet who in those days, having discovered this &hellip; had ventured
 A(QK('&ldquo;I can do nothing but wait; if I am to be lost, I can but fulfill my destined doom.&rdquo;',
      'John Applegate, as Hayden gives it &middot; ' + HAY + ', p. 276', 'Applegate', 'hay',
      'Hayden&rsquo;s rendering of his answer when someone spoke to him of Jesus&rsquo; invitation: &ldquo;Yes, but I know not the way&mdash;&hellip;&rdquo; He believed the invitation was &ldquo;for the elect alone; I may not be one; I dare not stir to go.&rdquo; At last, in March 1818, &ldquo;He gave in his experience, was received by the vote of the church,&rdquo; and was baptized. Hayden: &ldquo;Yet how much of needless torture might have been saved him.&rdquo; (pp. 276&ndash;277)'))
-A(QK('&ldquo;to take my little children on my knee, and to look upon them as they played in harmless innocence about me, and wonder which of them was to be finally and forever lost!&rdquo;',
+A(WITHBG(QK('&ldquo;to take my little children on my knee, and to look upon them as they played in harmless innocence about me, and wonder which of them was to be finally and forever lost!&rdquo;',
      'Adamson Bentley, as Baxter gives it &middot; ' + BAX + ', p. 137', 'Bentley, remembering', 'bax',
-     'Again, from Part I: the same father. His release is next, in the same speech.'))
+     'Again, from Part I: the same father. His release is next, in the same speech.'), 'wilcox-adamson-bentley.jpg', .3, 'center 30%'))
 
 def QLIST(eyebrow, items, cite, note, size='clamp(28px,5vmin,62px)', title=''):
     # quoted items, one per click: (label, words, key)
