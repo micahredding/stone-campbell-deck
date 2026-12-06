@@ -1,14 +1,12 @@
 # Chapter 10 — The Story of Believer's Baptism
 
-*Sunday, December 6, 2026. Was Chapter 11 until Micah, 2026-12-04.*
+*Sunday, December 6, 2026.*
 
 [← All chapters](.) · [slides](decks/chapter10.html)
 
-**Story cards (Micah, 2026-12-04):** plain-language cards carry the narrative between the quotations ("Many people wanted to come, but the church turned them away."); helper `ST()` in the slides.
+**The deck, "A Church Called Liberty."** It opens with the quiz ("Which image depicts baptism?"), a recap of Chapters 8–9 ("Bible is Story. Story does the work."), NoCreedButChrist.org and the title. Then six parts and a close:
 
-**Deck: `decks/chapter10.html`, "A Church Called Liberty"** (as of 2026-12-06), from `decks/src/week10/slides.py`. Build: `python3 decks/src/week10map/build.py`; after slide edits run `python3 decks/src/week10/build_sources.py` first (the document view: press z on a quote slide to read it in context). Quotations: `python3 decks/src/week10/check_quotes.py`. Opening: quiz ("Which image depicts baptism?", three images), recap of Chapters 8–9 ("Bible is Story. Story does the work."), NoCreedButChrist.org, title. Then six parts and a close (Micah, 2026-12-05/06: each section thematically whole, story cards between quotations, anecdote-less extras on side paths):
-
-- **I. Infant Damnation** (no title card; starts at "Our first story"). Raccoon John Smith: Anna goes out to sing to a dying neighbor; the fire ("Brother and sister perished there that night together…"); "Was it Eli?"; what he could not say; what he had preached (Williams p. 90); "the thought of reprobation choked him." Adamson Bentley, a father in Ohio: "which of them was to be finally and forever lost"; "which of my children were to dwell in everlasting burnings." Smith: "the heart of the father could not accept the doctrine of Infant Damnation." → **This cannot be.** Side path: how he got the name.
+- **I. Infant Damnation**. Raccoon John Smith: Anna goes out to sing to a dying neighbor; the fire ("Brother and sister perished there that night together…"); "Was it Eli?"; what he could not say; what he had preached (Williams p. 90); "the thought of reprobation choked him." Adamson Bentley, a father in Ohio: "which of them was to be finally and forever lost"; "which of my children were to dwell in everlasting burnings." Smith: "the heart of the father could not accept the doctrine of Infant Damnation." → **This cannot be.** Side path: how he got the name.
 - **II. Waiting** ("Willing to come, and told to wait"). Smith at nineteen in the thicket; what he waited for; one morning he felt it, the next it was gone; his mother, "wait the Lord's time" / "I shall die and be lost forever!"; "a touch of death." Some waited for years: Applegate ("I can but fulfill my destined doom"), Coleman at the bench, the elder's brother kept out twenty-six years; the How long? list (Smith, Coleman, Applegate, Reneau, Wesley, twenty-six years). Purviance throws the book across the room. → **This cannot be.** Side paths: the man who saw the devil (Clear Fork), three doors (Presbyterian, Methodist, Baptist; checked against Methodist primary sources, notes), a Presbyterian boy (Finley).
 - **III. The Mourners' Bench** ("Kept at the door"). How the bench worked; "a criminal at the bar"; "men of strong nerves… the young, the poor, the ignorant" (*Christian Baptist*, 1827). Section card **Something must be wrong**: the minister's prayer ("why don't you do it?"); Stone at Millersburg ("why have they not found relief?", his portrait behind); Smith at Spencer's Creek, "we are all in the dark." → **This cannot be:** that infants who die might be damned; that those who wish to come to Christ are turned away. Side paths: in baptism's place (Scott 1841, Finney), Sharon.
 - **IV. The Discovery of Baptism** ("Theory, then practice"). Walter Scott: the walk west, Forrester, Forrester's drowning, the New York pamphlet, "only a theory", "Who had ventured…?", New Lisbon: "Scott preached it, and offered it on the spot", the practical use. Side path: the five fingers.
@@ -16,9 +14,7 @@
 - **VI. What It Meant** (the three ideas previewed, then one sub-section each). **Welcome:** "that same hour" (Hayden), "no right… for one single day" (Campbell 1827), the father ran → Idea 1. **Assurance:** Luther, "Nevertheless I am baptized" (Cranach behind); Campbell, "as certain as I am that Jesus is the Messiah…"; God's command "puts it in their power to have an assurance" (*Christian System*); the Creed → Idea 2. **Priesthood:** the priest's washing; not in the outer court; break the loaf (*MH* 1830); the converts acted like priests, "Nearly every convert became a preacher"; the *Catechism* §1268; Rowan Williams → Idea 3. Side paths: the tabernacle, Nancy, Lunenburg (seven slides).
 - **Close:** Today's ideas, discussion, site.
 
-Research: database `10 Research Projects/One Baptism/` (notes 10, 11, 13, 14). Image sources: `decks/src/week9/images/SOURCES.md`.
-
-**Emphasis (Micah, 2026-12-01):** believers' baptism as progressive and liberating: relief from the mourner's bench and an empowerment of the person. Starting material: Raccoon John Smith ("wait the Lord's time"; the hand vote on his experience; Slate Creek 1828; "anxious seats and mourning-benches"), database `Facts and Story (Campbell and Wright)/README.md`; Campbell 1832 (*MH* p. 194); Garfield 1850 ("Determined to investigate"); Lunenburg 1837; dossier `One Baptism/`.
+**Emphasis:** believers' baptism as progressive and liberating: relief from the mourner's bench and an empowerment of the person.
 
 ## Entering the Practices (Chapters 11–12)
 
@@ -42,7 +38,7 @@ And one more thing follows, and it is the honest ending rather than a triumphant
 
 **The Story:** On the frontier, thousands sat in agony at the mourner's bench, waiting for a feeling that would prove they were saved. Walter Scott discovered an answer: a gospel you could respond to *today*. This was a liberation. God had provided a path of assurance — you can act, and in acting, know that God has forgiven you.
 
-**The Ideas** (as taught in the deck; Micah, 2026-12-05):
+**The Ideas:**
 1. *The immediacy of baptism is the immediacy of God's welcome.*
 2. *Baptism is God's assurance: a promise to act on, not a feeling to wait for.*
 3. *Baptism confers priesthood.*
