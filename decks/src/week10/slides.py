@@ -41,6 +41,17 @@ def BIGLABEL(slide, word):
     i = slide.index('<section'); j = slide.index('>', i) + 1
     return slide[:j] + '<div style="font-size:clamp(64px,14vmin,176px);line-height:1;color:var(--gold);font-style:italic;margin-bottom:2vmin">%s</div>' % word + slide[j:]
 
+def SIDEBG(slide, img, dim=.42):
+    # a portrait at the right edge, fading into the dark, the text moved left (Micah, 2026-12-06: Bentley "more to the side")
+    i = slide.index('<section'); j = slide.index('>', i)
+    tag = slide[i:j]
+    tag = tag.replace('class="slide', 'class="slide withbg', 1) if 'class="slide' in tag else tag.replace('class=slide', 'class="slide withbg"', 1)
+    tag = tag + ' style="padding-right:34vw;padding-left:5vw"' if 'style=' not in tag else tag
+    layer = ('<img class=bgl src="%s" alt="" style="position:absolute;right:0;top:0;height:100%%;width:auto;max-width:48vw;object-fit:cover;object-position:center 20%%;'
+             'filter:sepia(.35) brightness(%s);z-index:0;-webkit-mask-image:linear-gradient(to right,transparent 0%%,rgba(0,0,0,.6) 40%%,#000 75%%);mask-image:linear-gradient(to right,transparent 0%%,rgba(0,0,0,.6) 40%%,#000 75%%)">'
+             '<style>.withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px #000}</style>') % (w9.b64(img), dim)
+    return slide[:i] + tag + slide[j:j + 1] + layer + slide[j + 1:]
+
 def CANNOT(k, note):
     # Micah's frame (2026-12-03): two things our people said could not be.
     # k = 1 (end of Part I): only "This cannot be." k = 2 (end of Part II): the list, one item per click.
@@ -228,14 +239,14 @@ A(PORTRAIT('wilcox-adamson-bentley.jpg', 'Adamson Bentley', 'Baptist preacher at
   'He had first ordered the meetinghouse kept shut against Scott. Then twenty-nine were baptized in eight days. Drawing from Wilcox (1918).', eyebrow='Warren &middot; winter 1827&ndash;28', h='60vh'))
 A(PORTRAIT('wilcox-adamson-bentley.jpg', 'Adamson Bentley', 'Baptist preacher at Warren, Ohio',
   'A Baptist father on the Western Reserve, a Calvinist of the Philadelphia Confession, his &ldquo;feelings and practice thus often getting the better of his theology&rdquo; (Baxter p. 136). We meet him again in Part V, Liberty. Drawing from Wilcox (1918).', eyebrow='A father in Ohio', h='60vh'))
-A(WITHBG(QK('&ldquo;to take my little children on my knee, and to look upon them as they played in harmless innocence about me, and wonder which of them was to be finally and forever lost!&rdquo;',
+A(SIDEBG(QK('&ldquo;to take my little children on my knee, and to look upon them as they played in harmless innocence about me, and wonder which of them was to be finally and forever lost!&rdquo;',
      'Adamson Bentley, as Baxter gives it &middot; ' + BAX + ', p. 137', 'Adamson Bentley, before', 'bax',
-     'Baptist preacher at Warren, Ohio, remembering his Calvinist years: &ldquo;I used,&rdquo; said he, &ldquo;to take&hellip;&rdquo; He goes on: &ldquo;It can not be that God has been so good to me as to elect all my children&hellip; Some of these little ones are, then, of the non-elect.&rdquo;'), 'wilcox-adamson-bentley.jpg', .3, 'center 30%'))
-A(WITHBG(QK('&ldquo;if I only knew which of my children were to dwell in everlasting burnings, Oh how kind and tender would I be to them, knowing that all the comfort they would ever experience would be here in this world!&rdquo;',
+     'Baptist preacher at Warren, Ohio, remembering his Calvinist years: &ldquo;I used,&rdquo; said he, &ldquo;to take&hellip;&rdquo; He goes on: &ldquo;It can not be that God has been so good to me as to elect all my children&hellip; Some of these little ones are, then, of the non-elect.&rdquo;'), 'wilcox-adamson-bentley-nocap.jpg'))
+A(SIDEBG(QK('&ldquo;if I only knew which of my children were to dwell in everlasting burnings, Oh how kind and tender would I be to them, knowing that all the comfort they would ever experience would be here in this world!&rdquo;',
      'Adamson Bentley, as Baxter gives it &middot; ' + BAX + ', p. 137', 'Which of my children', 'bax',
-     'The same speech, the next breath. Baxter: &ldquo;his paternal heart swelling with unutterable emotions.&rdquo; His release comes in Part V, Liberty, in the same speech: &ldquo;But now I see the gospel admits all to salvation!&rdquo;'), 'wilcox-adamson-bentley.jpg', .3, 'center 30%'))
-A(WITHBG(QK('&ldquo;But now I see the gospel admits all to salvation! Now I can have hope of every one for eternal happiness!&rdquo;',
-     'Adamson Bentley &middot; ' + BAX + ', p. 137', 'Bentley, after', 'bax', 'Release. The same father as in the first section.'), 'wilcox-adamson-bentley.jpg', .3, 'center 30%'))
+     'The same speech, the next breath. Baxter: &ldquo;his paternal heart swelling with unutterable emotions.&rdquo; His release comes in Part V, Liberty, in the same speech: &ldquo;But now I see the gospel admits all to salvation!&rdquo;'), 'wilcox-adamson-bentley-nocap.jpg'))
+A(SIDEBG(QK('&ldquo;But now I see the gospel admits all to salvation! Now I can have hope of every one for eternal happiness!&rdquo;',
+     'Adamson Bentley &middot; ' + BAX + ', p. 137', 'Bentley, after', 'bax', 'Release. The same father as in the first section.'), 'wilcox-adamson-bentley-nocap.jpg'))
 A(QK('&ldquo;if the Lord, as they believed, had received them, why should the church reject whom he had accepted?&rdquo;',
      BAX + ', p. 162', 'Sharon, Ohio &middot; 1828', 'bax',
      'The Baptists refused Scott&rsquo;s converts: &ldquo;they had given in no experience.&rdquo; Thomas Campbell pleaded for three weeks.'))
@@ -355,9 +366,9 @@ A(QK('&ldquo;Yet who in those days, having discovered this &hellip; had ventured
 A(QK('&ldquo;I can do nothing but wait; if I am to be lost, I can but fulfill my destined doom.&rdquo;',
      'John Applegate, as Hayden gives it &middot; ' + HAY + ', p. 276', 'Applegate', 'hay',
      'Hayden&rsquo;s rendering of his answer when someone spoke to him of Jesus&rsquo; invitation: &ldquo;Yes, but I know not the way&mdash;&hellip;&rdquo; He believed the invitation was &ldquo;for the elect alone; I may not be one; I dare not stir to go.&rdquo; At last, in March 1818, &ldquo;He gave in his experience, was received by the vote of the church,&rdquo; and was baptized. Hayden: &ldquo;Yet how much of needless torture might have been saved him.&rdquo; (pp. 276&ndash;277)'))
-A(WITHBG(QK('&ldquo;to take my little children on my knee, and to look upon them as they played in harmless innocence about me, and wonder which of them was to be finally and forever lost!&rdquo;',
+A(SIDEBG(QK('&ldquo;to take my little children on my knee, and to look upon them as they played in harmless innocence about me, and wonder which of them was to be finally and forever lost!&rdquo;',
      'Adamson Bentley, as Baxter gives it &middot; ' + BAX + ', p. 137', 'Bentley, remembering', 'bax',
-     'Again, from Part I: the same father. His release is next, in the same speech.'), 'wilcox-adamson-bentley.jpg', .3, 'center 30%'))
+     'Again, from Part I: the same father. His release is next, in the same speech.'), 'wilcox-adamson-bentley-nocap.jpg'))
 
 def QLIST(eyebrow, items, cite, note, size='clamp(28px,5vmin,62px)', title=''):
     # quoted items, one per click: (label, words, key)
@@ -422,7 +433,7 @@ S = [_ALL[0],
      P('Who had ventured?'), ST('At New Lisbon, Scott preached it,<br>' + G('and offered it on the spot.'), 'New Lisbon, Ohio, November 18, 1827.', 'New Lisbon &middot; 1827'), P('Side path &middot; the five fingers'), ST('What New York had missed:<br>' + G('the practical use.'), 'The pamphlet described what baptism meant. Scott offered it, that same hour, to the person asking what to do. Baxter: the pamphlet set forth the design of baptism, &ldquo;the practical value of which even its authors did not seem to realize&rdquo; (p. 47). Scott&rsquo;s own phrase: &ldquo;a new advocacy, namely, immediate obedience.&rdquo;', 'The practical use'),
   SECT('Part V', 'Liberty', 'Set free', 'The people who had waited, and what it was like to be set free. Just the stories; what it meant comes after.'),
      WITHBG(ST('At New Lisbon, a man had waited years<br>' + G('for a preacher who would say it.'), 'William Amend, a Presbyterian. He had read Acts 2 for himself. Behind: the public square of New Lisbon, Henry Howe&rsquo;s engraving in <i>Historical Collections of Ohio</i> (1847), drawn about twenty years after Scott preached there; the courthouse on the left.', 'New Lisbon &middot; November 18, 1827'), 'new-lisbon-howe-1847.jpg', .3, 'center 60%'), P('take God at his word'), P('A boy hears Scott'),
-     ST('Scott came to Warren expecting a welcome.<br>' + G('Its pastor would not open the meetinghouse.'), 'Warren, Ohio, winter 1827&ndash;28. The pastor was Adamson Bentley, the father from Part I, who had talked through baptism for remission with Scott at Braceville. Scott expected &ldquo;a warm welcome&rdquo; and &ldquo;the earnest co-operation of its pastor&rdquo; (Baxter p. 129). When Scott had the preaching announced anyway, Bentley &ldquo;gave orders that the meeting-house should not be opened that night&rdquo; (p. 130). Scott, arriving: &ldquo;&lsquo;I have,&rsquo; said he, &lsquo;got the saw by the handle, and I expect to saw you all asunder&rsquo;&rdquo; (p. 130); Baxter: meaning that &ldquo;their creed and church articles must give way before the truth of God.&rdquo;', 'Warren, Ohio &middot; winter 1827&ndash;28'), ST('Scott preached in the courthouse.<br>' + G('The next night, Bentley opened the church.'), 'Baxter pp. 130&ndash;131: an audience &ldquo;mainly of young people&rdquo; at the courthouse; Scott promised to tell them the next night &ldquo;something they had never heard before.&rdquo; The next day Bentley &ldquo;withdrew his opposition,&rdquo; and the meeting moved to the church. &ldquo;The prejudices of Bentley gave way&hellip; and he soon embraced heartily the truth which Scott presented.&rdquo; In five months the church at Warren doubled (p. 135).', 'Warren'), P('kept shut against Scott'), P('Bentley, remembering'), P('Release. The same father'),
+     ST('Scott preached in the courthouse.<br>' + G('The next night, Bentley opened the church.'), 'Warren, Ohio, winter 1827&ndash;28. The pastor was Adamson Bentley, the father from Part I, who had talked through baptism for remission with Scott at Braceville. Scott expected &ldquo;a warm welcome&rdquo; and &ldquo;the earnest co-operation of its pastor&rdquo; (Baxter p. 129). When Scott had the preaching announced anyway, Bentley &ldquo;gave orders that the meeting-house should not be opened that night&rdquo; (p. 130). Scott, arriving: &ldquo;&lsquo;I have,&rsquo; said he, &lsquo;got the saw by the handle, and I expect to saw you all asunder&rsquo;&rdquo; (p. 130); Baxter: meaning that &ldquo;their creed and church articles must give way before the truth of God.&rdquo; Baxter pp. 130&ndash;131: an audience &ldquo;mainly of young people&rdquo; at the courthouse; Scott promised to tell them the next night &ldquo;something they had never heard before.&rdquo; The next day Bentley &ldquo;withdrew his opposition,&rdquo; and the meeting moved to the church. &ldquo;The prejudices of Bentley gave way&hellip; and he soon embraced heartily the truth which Scott presented.&rdquo; In five months the church at Warren doubled (p. 135).', 'Warren'), P('kept shut against Scott'), P('Bentley, remembering'), P('Release. The same father'),
      P('Thirty-four baptisms'), P('one thousand new converts'),
      ST('Back in Kentucky,<br>' + G('Smith stopped making people wait.'), 'From 1828 he baptized people the night they believed.', 'Kentucky &middot; 1828'), P('ghostly sycamores'), P('called it Liberty'),
      P('Now the water.'), P('The gates of admission'), P('fenced his mercies.'),
