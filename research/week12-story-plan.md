@@ -71,3 +71,7 @@ New candidates, grouped. Each line: the story, why it might be powerful, the lea
 - Dec 11–12: Micah picks; shape agreed.
 - Dec 13–16: rebuild; quotations checked; images.
 - Dec 17–19: review and polish. (Chapter 11 is Dec 13; its recap slide is written after.)
+
+## Status
+
+- 2026-12-07: research done (six groups). Scored shortlist: database `10 Research Projects/The Whole Church Sings/12 Story Candidates.md`, with full reports in its folder `12 Story Candidates/`. Waiting on Micah's pick of the central story.
