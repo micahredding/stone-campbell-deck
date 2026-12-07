@@ -4,6 +4,25 @@
 
 *Planned for Sunday, December 13, 2026. Was Chapter 10 (December 6) until Micah, 2026-12-04, when Baptism moved up to Chapter 10.*
 
+**Outline (Micah, 2026-12-07):**
+- 728b
+  - background story (physicist)
+  - it's about natural religion (consider lyrics)
+  - CoC has always been deeply interested in science
+- S-C grouped among the deists (like early Christians as "atheists"?)
+- Science & Religion: One Reformation
+  - Benedict on Enlightenment
+  - Luther on science
+  - Protestant Reformers & Scientific Revolution
+  - Bacon & Royal Society
+  - Campbell, Scott, and others, and how the scientific revolution informed their thinking
+  - Campbell, Garfield and fossils, age of earth, etc
+- Through Today
+  - Freed-Hardeman futurism: Sky Rocket, etc
+  - Glover & communion
+
+Research for each part: database `10 Research Projects/Restoration and Science/`, notes 09–16 and the quote `07 Quotes/The Book of God Published Both Sides.md`.
+
 **Emphasis (Micah, 2026-12-01):** Enlightenment rationality and science as the property of the church: validating the Churches of Christ's Enlightenment roots and the natural theology of 728b. Current voices: Peter Harrison (Protestant Bible-reading and the birth of science), Benedict XVI ("the Enlightenment is of Christian origin"), Marilynne Robinson. Verified quotations: database `10 Research Projects/The Great Tradition on Reason and the Assembly/`.
 
 *Planned for Sunday, December 6, 2026.* Set up in Chapter 7 (the *Millennial Harbinger*: "Sets up Restoration & Science theme") and in Chapter 9's last words on facts ("God's own Book of books is a book of facts, and not at all a book of theories," with its jab at Robert Owen).
