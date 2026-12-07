@@ -21,7 +21,7 @@
   - Freed-Hardeman futurism: Sky Rocket, etc
   - Glover & communion
 
-Research for each part: database `10 Research Projects/Restoration and Science/`, notes 09–16 and the quote `07 Quotes/The Book of God Published Both Sides.md`.
+**Start here:** database `10 Research Projects/Restoration and Science/18 Session Handoff 2026-12-07.md` (what's done, gathered and sought). Research for each part: notes 09–17 and the quote `07 Quotes/The Book of God Published Both Sides.md`.
 
 **Emphasis (Micah, 2026-12-01):** Enlightenment rationality and science as the property of the church: validating the Churches of Christ's Enlightenment roots and the natural theology of 728b. Current voices: Peter Harrison (Protestant Bible-reading and the birth of science), Benedict XVI ("the Enlightenment is of Christian origin"), Marilynne Robinson. Verified quotations: database `10 Research Projects/The Great Tradition on Reason and the Assembly/`.
 
