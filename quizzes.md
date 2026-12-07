@@ -2,7 +2,7 @@
 
 The second slide of each deck is a short quiz drawn from this list (not from the slideshow material). Mark each item when used.
 
-- What are these? Extra points if you can sing this.
+- What are these? Extra points if you can sing this. (The shape notes.) — *used: Chapter 12*
 - Finish this sentence: We speak (where the Bible speaks) and we are silent (where the Bible is silent). — *planned for Chapter 4, replaced; used: Chapter 3b (with "No creed…")*
 - We believe in doing Bible things (the Bible way). — *used: Chapter 3*
 - OR: We call Bible things (by Bible names). — *used: Chapter 3*
