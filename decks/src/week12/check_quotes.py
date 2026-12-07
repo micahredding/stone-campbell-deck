@@ -1,0 +1,54 @@
+# Check every on-screen quotation in Chapter 12 against its source text, with the quote standard's tool
+# (agent-framework/tools/quote_check.py; agent-framework/QUOTES.md). Each quote slide carries data-chk=<key>.
+#   python3 decks/src/week9/check_quotes.py [DB] [QUOTE_CHECK]
+import html, os, re, subprocess, sys, importlib.util
+H = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(H, '..', '..', '..'))
+DB = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, '..', 'stone-campbell-database')
+QC = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, '..', 'agent-framework', 'tools', 'quote_check.py')
+X = os.path.join(DB, '91 Extracted Text'); P = os.path.join(X, 'Primary Periodicals'); U = os.path.join(X, 'Universalism Sources (2026-11-24)')
+W = os.path.join(X, 'Worship Kept from the People (2026-12-02)'); T = os.path.join(H, 'texts')
+SRC = {
+    'hay': os.path.join(X, 'Early History of the Disciples in the Western Reserve (A. S. Hayden 1875).txt'),
+    'lam1': os.path.join(X, 'Memoirs of Isaac Errett vol 1 (J. S. Lamar 1893).md'),
+    'lam2': os.path.join(X, 'Memoirs of Isaac Errett vol 2 (J. S. Lamar 1893).md'),
+    'davi': os.path.join(X, 'History of the Presbyterian Church in Kentucky (Robert Davidson 1847) RAW OCR.txt'),
+    'keach': os.path.join(W, "Keach, The Breach Repaired in God's Worship (1691, EEBO-TCP A47407).txt"),
+    'marl': os.path.join(W, 'Marlow, Prelimited Forms of Praising God (1691, EEBO-TCP B04474).txt'),
+    'wd': os.path.join(T, 'westminster-1645-singing.txt'),
+    'walt': os.path.join(T, 'walter-1721-preface.txt'),
+    'pius': os.path.join(W, 'Pius X, Tra le sollecitudini (1903, English, Adoremus).txt'),
+    'mh30': os.path.join(P, 'Millennial Harbinger', 'Millennial Harbinger 1830.md'),
+    'mh44': os.path.join(P, 'Millennial Harbinger', 'Millennial Harbinger 1844.md'),
+    'mh64': os.path.join(P, 'Millennial Harbinger', 'Millennial Harbinger 1864.md'),
+    'cm28': os.path.join(P, 'Christian Messenger', 'Christian Messenger Volume 3 (1828).md'),
+    'mh61': os.path.join(T, 'errett-mh1861-p559.txt'),
+    'w07': os.path.join(T, 'watts1707.txt'),
+    'w19': os.path.join(T, 'watts1719.txt'),
+    'laod': os.path.join(T, 'laod15.txt'),
+    'thur': os.path.join(T, 'thurston-elevation-1909.txt'),
+    'ivi': os.path.join(T, 'ivimey-1814-vol2-maze-pond.txt'),
+    'usccb': os.path.join(T, 'usccb-sing-to-the-lord-2007.txt'),
+}
+spec = importlib.util.spec_from_file_location('w12', os.path.join(H, 'slides.py')); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+bad = 0
+def items(s):
+    # a quote slide (data-chk on the section), or a paired slide (data-chk on each quotation)
+    pairs = re.findall(r'<span class=q data-chk="([^"]+)">(.*?)</span></p>', s, re.S)
+    if pairs: return pairs
+    k = re.search(r'data-chk="([^"]+)"', s)
+    if not k: return []
+    return [(k.group(1), re.search(r'<span class=q>(.*?)</span></p>', s, re.S).group(1))]
+for i, s in enumerate(m.S, 1):
+  for k, q in items(s):
+      q = html.unescape(re.sub(r'<[^>]+>', '', q)).strip().strip('“”"').replace('…', '...')
+      if k == 'none':
+          print('%3d  SKIP  (checked by eye; see notes)  %s' % (i, q[:70])); continue
+      r = subprocess.run([sys.executable, QC, q, SRC[k], '--context', '8'], capture_output=True, text=True)
+      v = (r.stdout.strip().split('\n') or [''])[0].split(':')[0]
+      ok = v in ('EXACT', 'ELLIPSIS')
+      diff = [l.strip() for l in r.stdout.split('\n') if 'DIFFERENCE' in l]
+      bad += not ok
+      print('%3d  %-9s %-7s %s' % (i, v, k, q[:70]))
+      for d in ([] if ok else diff): print('            ' + d[:150])
+print('\n%d not exact' % bad)
