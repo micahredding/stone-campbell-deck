@@ -121,7 +121,8 @@ status: draft
 54a. **Card, SIDEBG Campbell** (added 2026-12-07). "Lexington, Kentucky, November 15, 1843. Campbell's last public debate, against the Presbyterian N. L. Rice: sixteen days, Henry Clay presiding. The subject was baptism. Campbell opened with the Reformation." Source: Richardson, *Memoirs* II, pp. 501–503.
 54b. **Q** C33, *MH* 1843, p. 529 (of Luther's motto, "the Bible, the whole Bible, and nothing but the Bible"): "No one anticipated the mighty impetus which it was about to impart to the human mind, to the cause of human improvement, to the advancement of civilization…"
 54c. **Q, Gold** C34, p. 530: "From that moment to the present, the march of mind has been onward and upward… learning awoke from the slumber of centuries; science assumed her proper rank…" Gold: "science assumed her proper rank". Notes: the omitted words are "The mighty spell that had for ages held all Christendom in abject slavery to kings and priests… began to be broken. Opinions held sacred from times immemorial, began to be discussed;". Candor: the speech goes on to "the leaven of popery" (p. 530); Allen calls it "profoundly modern and profoundly optimistic" (p. 105).
-54d. **Q** p. 531 (*cut candidate*), the next stage: Bible societies and better biblical scholarship "have already elevated the present century as much above the last as the sixteenth excelled the fifteenth". Notes: then back to baptism, where "the fortunes of America" may be at stake (p. 532).
+54d. **Q, SIDEBG Rice** (added 2026-12-07) C36, *A Debate between Rev. A. Campbell and Rev. N. L. Rice* (1844), p. 63, Rice's first reply: "With regard to the reformation of the sixteenth century and its glorious results, I perfectly agree with my friend, whose address you have just heard." Gold: "I perfectly agree with my friend". Lead-in: "His opponent agreed." Notes: shared Protestant ground before the fight; Rice then grants that "in the Reformation all error was not detected and repudiated" (C37, same page) and turns it against Campbell: enough truth was found to save souls, so the Reformers can't have been unbaptized. Rice agrees with the Reformation "and its glorious results" generally, not with the science line by name. Printed text, revised by the debaters. Portrait: none in the deck yet; needs a sourced Rice image.
+54e. **Q** p. 531 (*cut candidate*), the next stage: Bible societies and better biblical scholarship "have already elevated the present century as much above the last as the sixteenth excelled the fifteenth". Notes: then back to baptism, where "the fortunes of America" may be at stake (p. 532).
 55. **Q** C28, Scott: "in our religion facts are the heralds of reason, and reason the herald of faith." (*Cut candidate.*)
 56. **Q, Gold** C29, Garfield 1869: "It is a part of that great reform which Bacon applied to science…"
 57. **Card, SIDEBG Benedict (the payoff to 37).** "In 1837 a bishop said the Reformation bred infidelity. In 2005, Cardinal Ratzinger, soon to be Pope Benedict XVI, said:"
@@ -185,7 +186,7 @@ status: draft
 
 ## Open for you
 
-- **The 1843 speech (54a–d)** could replace the Cincinnati 1836 opener of Part III or sit beside it; as placed, Cincinnati opens the part and 1843 is Campbell's own statement among the heirs.
+- **The 1843 speech (54a–e)** could replace the Cincinnati 1836 opener of Part III or sit beside it; as placed, Cincinnati opens the part and 1843 is Campbell's own statement among the heirs.
 - **Order.** Your order (as above), or the alternative from the handoff: 728b → deists → fossils and Garfield → one reformation → today.
 - **The three ideas'** wording, and whether 728b's "natural religion" is an idea or only the hook.
 - **The current voice:** Collins, Robinson or Polkinghorne.
