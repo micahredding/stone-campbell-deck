@@ -1,76 +1,80 @@
-# Chapter 12 — The Story of Congregational Singing
+# Chapter 12 — The People's Song
 
 *Planned for Sunday, December 20, 2026: probably the last session, the Sunday before Christmas. We end by singing together.*
 
 [← All chapters](.) · [slides](decks/chapter12.html)
 
-Christians have always fought about singing, and almost always over one question: whose voice? For centuries the song belonged to the clergy and the choir; the Reformers gave it back, and then argued over what the people might sing and how. In Kentucky a Presbyterian minister barred from the Lord's table anyone who liked Isaac Watts's hymns; in London a Baptist church split over whether to sing at all, and the church that left stayed silent for forty years. Our own people sang: at Austintown in 1828, 110 new disciples stood hand in hand in a ring, each able to "see all the rest," and sang "with raptures of joy." But a generation later many had fallen silent. Isaac Errett, whose mother as a girl was refused the singing school, watched the churches fight over song leaders and then over organs, and said the real problem was silence: "see to it that all who can sing are taught to sing." The a cappella churches did, and taught every farmer to read four parts. Our fight over instruments is the latest chapter of a very old argument, and the founders cared most that everyone sang. Three ideas come out of it:
+In 1560 a bishop in London watched six thousand people, "old and young, of both sexes, all singing together" at Paul's Cross, and wrote that the priests' "kingdom is weakened and shaken at almost every note." That crowd stands at the end of three gifts the Reformation handed to ordinary Christians. First the Book: Tyndale translated the Bible so it would lie "plainly… before their eyes in their mother-tongue," and in 1538 an English Bible was set up in every parish church. Then the Prayer: the 1549 Book of Common Prayer put the whole service in English, because for years it had been "read in Latin to the people, whiche they understoode not." Then the Song: Luther wrote German hymns "for the common people," a beggar in Magdeburg was jailed for singing them until six or eight hundred people broke him out, and in time Watts and the Wesleys gave the people hymns of their own. In America the people took the song: Kentucky Methodists cut their few hymnbooks into leaves so everyone could learn them; at Austintown 110 new disciples sang in a ring, each able to "see all the rest"; Walter Scott wrote that the command to sing cannot be obeyed "unless we are first taught to sing"; and the singing schools taught everyone. We are the tail end of this story, and in our unaccompanied congregational singing, perhaps the keepers of its song. Three ideas:
 
-1. *Christians have always fought about singing, and always over whose voice.*
-2. *Congregational singing is the priesthood of all believers, embodied.*
-3. *Everyone can be taught. No one has to stand in for us.*
+1. *The Reformation gave the people the Book, the Prayer, and the Song.*
+2. *Singing is the priesthood of all believers, embodied: no one sings for you.*
+3. *We are the tail end of this story, and the keepers of its song.*
 
 ## Outline
 
 **Opening**
-- Quiz: what are these? (the shape notes; sing them)
-- Recap of Chapter 11: "Our God, He Is Alive"
+- Quiz: what are these? (the shape notes)
+- Recap of Chapter 11
+- Cold open, London, 1560: six thousand singing at Paul's Cross; "shaken at almost every note"
+- Three gifts: the Book, the Prayer, the Song
 
-**I. Who May Sing?**
-- For centuries the song belonged to the clergy and the choir
-- Laodicea: "No others shall sing in the Church, save only the canonical singers"
-- The medieval Mass: the people's part was to watch
-- Luther: "originally all the people sang these which now only the choir sings"
-- Pius X, 1903: the people's "active part"; women "cannot be admitted to form part of the choir"
+**I. The Book**
+- For a thousand years the Bible in church was in Latin
+- Tyndale: Scripture "plainly laid before their eyes in their mother-tongue"
+- 1538: an English Bible in every parish church
 
-**II. What, and How?**
-- Lining out: the leader reads a line, the people sing it back (1645)
-- How slow it became: "twice in one Note paused to take Breath"
-- Isaac Watts: the part of worship "nearest a-kin to Heaven… performed the worst upon Earth"; teaching David "to speak like a Christian"
-- Lexington, 1789: Adam Rankin bars "all the admirers of Watts" from the Lord's table; five hundred families follow him
+**II. The Prayer**
+- 1549 Prayer Book: the service had been "read in Latin to the people, whiche they understoode not"
+- We went further: no prayer book at all; any brother prays
 
-**III. Whether to Sing at All**
-- English Baptists who did not sing
-- Benjamin Keach's church sings one hymn, after the Lord's Supper, through the persecution
-- The vote: "almost every ones Hand was up for it"; "Helpers of each others Joy"
-- Marlow: women may not sing, "Singing is Teaching"; Keach: "'tis a Moral Duty"; "the whole Church is that spiritual Priesthood"
-- Maze Pond, "singing only excepted," silent for forty years
+**III. The Song**
+- For centuries the singing belonged to the clergy and the choir
+- Luther, 1523: German psalms "for the common people"
+- Magdeburg, 1524: a beggar jailed for singing; six or eight hundred free him; the songs sung "every day in all the churches"
+- Calvin: "as if he himself were singing in us"
+- London, 1560: the six thousand again
+- But slowly: lining out (1645)
+- Watts: worship "nearest a-kin to Heaven… performed the worst upon Earth"
+- The Kingswood colliers: "In hymns we now our voices raise"
+- John Wesley: "Sing all"; the hymnbook as "a little body of experimental and practical divinity"
 
-**IV. Our People Sang**
-- Austintown, 1828: a ring of 110, hand in hand, each could "see all the rest"; "raptures of joy"
-- Salt Run: "I think the people here must be afflicted—let us pray!"
-- Stone, 1828: dividing over an organ is "the extreme of fo[lly]"
-- Campbell, 1844: "every Christian man, woman, and child… should open his mouth"; "singing dumb"
+**IV. The People Take the Song**
+- Kentucky, 1800: hymnbooks "cut up, and the leaves distributed"
+- Hatch: "people wrested singing from churchly control"
+- Austintown, 1828: a ring of 110, each could "see all the rest"
+- Campbell, 1844: "every Christian man, woman, and child… should open his mouth"
+- Scott, 1839: "taught to read… taught to sing"
+- Smith, 1832: "read the Book and sing"
+- Errett, 1870: "not one in ten joins in the singing"
+- The singing schools; P. E. Davis raises a church "out of my singing school"
+- A sister asks to lead; Lipscomb: "If they will not, I think a sister may"
 
-**V. The People Who Stopped Singing**
-- Isaac Errett's mother: "She longed to go," but the singing school was "wicked"
-- Thomas Campbell in Pittsburgh: "Let every one pitch it to suit himself"
-- Warren, 1851: two song leaders race for the tune, until a sister sings
-- Errett, 1861: singing is the "privilege and right of the saints"
-- The 1860s: the instruments come; "shivered into a thousand splinters"
-- Errett, 1870: "not one in ten joins in the singing"; "see to it that all who can sing are taught to sing"; for peace, against division
-- The singing schools taught everyone to sing
+**V. The Song Goes On**
+- King: the freedom songs, "the soul of the movement"
+- Bernice Johnson Reagon: "I would start a song and everybody would join in"
+- Lü Xiaomin: "a grassroot filled with the Holy Spirit"
 
 **VI. What It Meant**
-- Whose voice: every fight was over the people's voice → Idea 1
-- Priesthood: Campbell's church rises from the table to sing "And made us priests to God"; Augustine; the Catholic bishops, 2007; Kristyn Getty; hearts in step → Idea 2
-- Taught to sing: the girl who could not go; her son asks that everyone be taught → Idea 3
+- The three gifts → Idea 1
+- "every one of you hath a psalm"; Campbell's church rises from the table to sing "And made us priests to God" → Idea 2
+- The keepers → Idea 3
 
 **Close**
-- Today's ideas
-- Discussion
-- We sing: Isaac Errett's "A Morning Hymn" (1865), to Old Hundredth
+- Today's ideas; discussion
+- We sing
 
 ## Narrative
 
-**Who may sing.** The first Christians sang; Pliny heard of them singing "a hymn to Christ as to a god." But over the centuries the song moved to the clergy and the choir. A fourth-century council ruled that "no others shall sing in the Church, save only the canonical singers," probably meaning only who should lead, though the line tells us leading was already an office. By the Middle Ages the people's part at Mass was to watch: the Host was raised "so that it can be seen by all," and a bell rang so that those in the fields could kneel. Luther asked, "who doubts that originally all the people sang these which now only the choir sings?" Four centuries later Rome itself wanted the people singing again: Pius X in 1903 called for the chant to be restored "so that the faithful may again take a more active part," and in the same document said women, "being incapable of exercising such office, cannot be admitted to form part of the choir."
+**Cold open.** In March 1560 Bishop John Jewel wrote to a friend in Zurich about something new in London. Singing had begun "in only one little church," and spread to the churches around it and to distant towns. "You may now sometimes see at Paul's cross, after the service, six thousand persons, old and young, of both sexes, all singing together and praising God. This sadly annoys the mass-priests, and the devil," for "their kingdom is weakened and shaken at almost every note." How did it come to this? The Reformation gave ordinary Christians three gifts.
 
-**What, and how.** The Reformed churches gave the people the psalms. Because many could not read, the Westminster Directory of 1645 had a leader "read the Psalme, line by line, before the singing thereof," for the present; it lasted generations, and the singing grew so slow that a Boston minister in 1721 "twice in one Note paused to take Breath." Isaac Watts called singing the part of worship "nearest a-kin to Heaven," and grieved that it was "performed the worst upon Earth." He rewrote David's psalms "to teach my Author to speak like a Christian," so congregations could sing of Christ by name. Not everyone would. In Lexington, Kentucky, in 1789, the Presbyterian minister Adam Rankin barred "all the admirers of Watts" from the Lord's table. When his presbytery tried him in 1792, he walked out, and "a hundred of the spectators promptly stepped forward" to stand with him; five hundred families followed. It was Stone's Kentucky, a few years before he came.
+**The Book.** For a thousand years the Bible in church was in Latin. William Tyndale translated the New Testament into English because "it was impossible to establish the lay-people in any truth, except the scripture were plainly laid before their eyes in their mother-tongue"; he was burned for it in 1536. Two years later the king ordered "one book of the whole Bible of the largest volume, in English" set up in every parish church, where the people "may most commodiously resort to the same, and read it."
 
-**Whether to sing at all.** In seventeenth-century London many Baptist churches did not sing at all. Benjamin Keach's church at Horsley-down sang one hymn, at the close of the Lord's Supper, as Jesus and the disciples did, and kept singing it through years of persecution when coming to the table could mean prison. In 1691 the church voted to sing every Lord's Day: "almost every ones Hand was up for it," with "5 or 6 at most" against, and those who could not stay "might freely go forth… for we are not Lords over one anothers Faith, but Helpers of each others Joy." Isaac Marlow answered that women must not sing, because "Singing is Teaching." Keach replied that a woman needs no special warrant, "'tis a Moral Duty," because "the whole Church is that spiritual Priesthood." The objectors left and founded Maze Pond, a church "on the same principles, singing only excepted," and it stayed silent until 1733, when a new pastor would not come unless they sang.
+**The Prayer.** In 1549 Thomas Cranmer's Book of Common Prayer put the whole service in English, because for years it had been "read in Latin to the people, whiche they understoode not; so that they have heard with theyr eares onely." Our own movement went further: no prayer book at all, any brother may pray, any may serve the table.
 
-**Our people sang.** In 1828, after Walter Scott's preaching on the Western Reserve, the new disciples at Austintown, Ohio, were called out onto the green, "one hundred and ten in number," in a ring, "each member, with his right hand clasping the left of the one next him, so stood, that he could see all the rest." Then "Lo! he comes, with clouds descending" (a Methodist hymn) "was sung with raptures of joy. So began the church of Austintown." Scott chose William Hayden as his companion "for his powers of music." Not every church could raise a tune: at Salt Run no one would, and the preacher said, "I think the people here must be afflicted—let us pray!" The same year Stone read that thousands of English Methodists had divided over an organ, and called it "the extreme of fo[lly]." In 1844 Campbell voted "that every Christian man, woman, and child… should open his mouth," and would rather his tongue cleave to the roof of his mouth than acquire "the habit of singing dumb."
+**The Song.** For centuries the singing had belonged to the clergy and the choir. In 1523 Luther set out to "compose for the common people German psalms… so that the Word of God may remain among the people in the form of song also." The next spring in Magdeburg a beggar sold Luther's songs in the market and sang them, teaching "men and women, young women and journeymen"; the council jailed him, and "six or eight hundred people came together in no time and brought the prisoner out by force… This was the first uprising." Soon "the common people" sang the songs "every day in all the churches." Calvin's psalter told Geneva that when we sing God puts the words in our mouths "as if he himself were singing in us." By 1560 London had its six thousand. But it came slowly: where many could not read, the Westminster Directory had the psalm read "line by line, before the singing thereof," and only David's psalms could be sung. Isaac Watts called singing the part of worship "nearest a-kin to Heaven," and grieved that it was "performed the worst upon Earth"; he wrote the hymns that taught the English-speaking church to sing of Christ. George Whitefield preached in the fields to the coal miners of Kingswood, and Charles Wesley gave them a hymn in their own voice: "But, O the power of grace divine! In hymns we now our voices raise." John Wesley told the Methodists to "Sing all," and called their hymnbook "a little body of experimental and practical divinity."
 
-**The people who stopped singing.** Isaac Errett's mother, Sophia, was a girl "full of fun and frolic and song." When a singing school opened in her New York neighborhood, "She longed to go," but her stepfather's house said it was "wicked to use God's tunes for the purpose of worldly instruction." Her son became a preacher. In Pittsburgh the old Thomas Campbell rebuked the choir with its note books: "Let every one pitch it to suit himself." At Warren, Ohio, in 1851, two song leaders raced for every hymn; when they started together on different tunes, "the agony of the hearers was complete," until a sister "led off in a clear, sweet confident voice—and thereby gave both parties mortal offense!" In 1861 Errett called singing "the only part of worship in which the great mass of Christians can personally participate," the "privilege and right of the saints." In the 1860s the instruments came, and some said they would see the church "shivered into a thousand splinters." Errett, by 1870 editor of the *Christian Standard*, said the deeper problem was silence: "not one in ten joins in the singing." His remedy was the school his mother was refused: "see to it that all who can sing are taught to sing." He counseled giving up instruments for peace and refused division; the division came anyway. But the churches that kept singing a cappella did what he asked, and with shape notes and singing schools taught every farmer to read four parts.
+**The people take the song.** The hymn revolution reached Kentucky with the Great Revival, where "as books were scarce, the few that were attainable were cut up, and the leaves distributed, so that all in turn might learn them by heart." Historian Nathan Hatch writes that in the early republic "people wrested singing from churchly control." At Austintown, Ohio, in 1828, 110 new disciples stood in a ring, "each member, with his right hand clasping the left of the one next him, so stood, that he could see all the rest," and sang "with raptures of joy." Campbell voted "that every Christian man, woman, and child… should open his mouth." Walter Scott: "as the command to read cannot be obeyed unless we are first taught to read, even so the command to sing cannot be obeyed unless we are first taught to sing." Raccoon John Smith told a few disciples with no preacher, "read the Book and sing," and soon one of them "began to speak in public." Then many churches went quiet: in 1870 Isaac Errett counted churches where "not one in ten joins in the singing," and asked that "all who can sing are taught to sing." The singing schools did it. In Antioch, Florida, P. E. Davis found a church that had not met for five years, "converted it into a singing school," and built a congregation of twenty-three "out of my singing school." In 1899 a sister in Tennessee asked whether she might lead the singing; David Lipscomb answered, "If they will not, I think a sister may."
 
-**What it meant.** *Whose voice:* who may sing, what may be sung, how, whether at all, and lastly instruments; every fight was over the people's voice. *Priesthood:* Campbell's model church rose from the table and sang "And made us priests to God." Augustine: "the singer himself is the praise of the song." The U.S. Catholic bishops in 2007, a century after Pius X: the human voice is "the primary liturgical instrument." Kristyn Getty: "We share the same breath, the same melody line, the same text." *Taught to sing:* the girl who could not go to the singing school, and her son who asked that everyone be taught. Then we sing his hymn: "I praise thy name, O God of Light."
+**The song goes on.** In the civil rights movement the mass meetings sang church songs; King wrote, "In a sense the freedom songs are the soul of the movement." Bernice Johnson Reagon remembered jail in Albany, Georgia: "I would start a song and everybody would join in… making a song required an expression of that which was common to us all." In China, Lü Xiaomin, a farm girl who learned her characters herding sheep, has written more than two thousand songs for the house churches: "I am a grassroot, a grassroot filled with the Holy Spirit."
+
+**What it meant.** The Reformation gave the people the Book, the Prayer, and the Song; that is our wild democracy in one sentence. Paul said it first: "when ye come together, every one of you hath a psalm." Campbell's model church rose from the table and sang "And made us priests to God." Singing is the priesthood of all believers, embodied: no one sings for you. And we are the tail end of this story: our unaccompanied singing, with everyone singing and anyone able to lead, keeps the oldest form of the people's song. Then we sing.

@@ -14,17 +14,14 @@ SRC = cq['SRC']
 spec = importlib.util.spec_from_file_location('w12', os.path.join(H, 'slides.py')); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
 
 GROUPS = [   # (doc key, title, sub, source keys)
-    ('w12errett', 'J. S. Lamar, <i>Memoirs of Isaac Errett</i> (1893), and Errett in the <i>Harbinger</i>', 'The passages quoted this morning, in their context &middot; machine-read from the scans', ['lam1', 'lam2', 'mh61']),
-    ('w12ours', 'Our people: Hayden, Campbell, Pendleton, Stone', 'Hayden, <i>Early History</i> (1875); <i>Millennial Harbinger</i> (1830, 1844, 1864); <i>Christian Messenger</i> (1828) &middot; machine-read', ['hay', 'mh30', 'mh44', 'mh64', 'cm28']),
-    ('w12baptists', 'Keach, Marlow, and Maze Pond', 'Keach, <i>The Breach Repaired</i> (1691); Marlow, <i>A Brief Discourse</i> (1690); Ivimey (1814) &middot; EEBO-TCP transcriptions and machine-read text', ['keach', 'marl', 'ivi']),
-    ('w12psalm', 'The psalm: Westminster, Walter, Watts, Rankin', 'Westminster <i>Directory</i> (1645); Walter (1721); Watts&rsquo;s prefaces (1707, 1719); Davidson (1847) &middot; machine-read', ['wd', 'walt', 'w07', 'w19', 'davi']),
-    ('w12church', 'The wider church', 'Laodicea; Thurston on the Elevation; Pius X (1903); the U.S. Catholic bishops (2007)', ['laod', 'thur', 'pius', 'usccb']),
+    ('w12reform', 'The Reformation and the hymn: Tyndale, the 1538 Injunctions, the Prayer Book, Luther, Jewel, Watts, the Wesleys', 'The passages quoted this morning, in their context &middot; machine-read and transcribed texts', ['tyn', 'inj', 'bcp', 'luth', 'jew', 'wd', 'w07', 'kw', 'wes']),
+    ('w12ours', 'Our people: Davidson, Hayden, Campbell, Scott, Williams, Errett, the <i>Gospel Advocate</i>', 'The passages quoted this morning, in their context &middot; machine-read', ['davi', 'hay', 'mh44', 'scott39', 'wil', 'lam2', 'ga09', 'ga99', 'mh30', 'keach']),
+    ('w12church', 'Historians and voices beyond our walls', 'Hatch (1989), King (1964), Reagon (1977), <i>Christianity Today</i> (2025), Scripture &middot; short excerpts', ['hatch', 'king', 'reag', 'ct25', 'scr']),
 ]
-NAMES = {'lam1': 'Lamar, <i>Memoirs of Isaac Errett</i>, vol. 1', 'lam2': 'Lamar, <i>Memoirs of Isaac Errett</i>, vol. 2', 'mh61': 'Errett, &ldquo;Church Music,&rdquo; <i>Millennial Harbinger</i> (1861)',
-         'hay': 'Hayden, <i>Early History</i> (1875)', 'mh30': '<i>Millennial Harbinger</i> (1830)', 'mh44': '<i>Millennial Harbinger</i> (1844)', 'mh64': 'Pendleton, <i>Millennial Harbinger</i> (1864)',
-         'cm28': 'Stone, <i>Christian Messenger</i> (1828)', 'keach': 'Keach, <i>The Breach Repaired</i> (1691)', 'marl': 'Marlow (1690/1691)', 'ivi': 'Ivimey, <i>History</i>, vol. 2 (1814)',
-         'wd': 'Westminster <i>Directory</i> (1645)', 'walt': 'Walter (1721)', 'w07': 'Watts (1707)', 'w19': 'Watts (1719)', 'davi': 'Davidson (1847)',
-         'laod': 'Laodicea, Canon 15 (NPNF)', 'thur': 'Thurston, &ldquo;The Elevation&rdquo; (1909)', 'pius': 'Pius X (1903)', 'usccb': '<i>Sing to the Lord</i> (2007)'}
+NAMES = {'tyn': 'Tyndale (1530)', 'inj': 'Royal Injunctions (1538)', 'bcp': 'Book of Common Prayer (1549)', 'luth': 'Luther&rsquo;s letters', 'jew': 'Jewel to Peter Martyr (1560)',
+         'wd': 'Westminster <i>Directory</i> (1645)', 'w07': 'Watts (1707)', 'kw': 'Charles Wesley (1740)', 'wes': 'John Wesley (1780)', 'davi': 'Davidson (1847)', 'hay': 'Hayden (1875)',
+         'mh44': 'Campbell (1844)', 'scott39': 'Scott (1839)', 'wil': 'Williams (1870)', 'lam2': 'Lamar (1893)', 'ga09': '<i>Gospel Advocate</i> (1909)', 'ga99': '<i>Gospel Advocate</i> (1899)',
+         'mh30': 'Campbell (1830)', 'keach': 'Keach (1691)', 'hatch': 'Hatch (1989)', 'king': 'King (1964)', 'reag': 'Reagon (1977)', 'ct25': '<i>Christianity Today</i> (2025)', 'scr': 'Scripture (KJV, ASV)'}
 
 def items(s):
     pairs = re.findall(r'<span class=q data-chk="([^"]+)">(.*?)</span></p>', s, re.S)

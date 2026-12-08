@@ -8,6 +8,7 @@ DB = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, '..', 'stone-campb
 QC = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, '..', 'agent-framework', 'tools', 'quote_check.py')
 X = os.path.join(DB, '91 Extracted Text'); P = os.path.join(X, 'Primary Periodicals'); U = os.path.join(X, 'Universalism Sources (2026-11-24)')
 W = os.path.join(X, 'Worship Kept from the People (2026-12-02)'); T = os.path.join(H, 'texts')
+SC = os.path.join(X, 'Story Candidates (2026-12-07)'); TD = os.path.join(SC, 'Three Democratizations')
 SRC = {
     'hay': os.path.join(X, 'Early History of the Disciples in the Western Reserve (A. S. Hayden 1875).txt'),
     'lam1': os.path.join(X, 'Memoirs of Isaac Errett vol 1 (J. S. Lamar 1893).md'),
@@ -18,6 +19,22 @@ SRC = {
     'wd': os.path.join(T, 'westminster-1645-singing.txt'),
     'walt': os.path.join(T, 'walter-1721-preface.txt'),
     'pius': os.path.join(W, 'Pius X, Tra le sollecitudini (1903, English, Adoremus).txt'),
+    'jew': os.path.join(TD, '12 Jewel to Peter Martyr 5 March 1560 (Zurich Letters 1st series p71).txt'),
+    'tyn': os.path.join(TD, '02 Tyndale, Preface to the Five Books of Moses 1530 (Parker Soc Doctrinal Treatises p392-394).txt'),
+    'inj': os.path.join(TD, '03 Royal Injunctions 1538, 1547, 1559 (Gee and Hardy 1896).txt'),
+    'bcp': os.path.join(TD, '04 Book of Common Prayer 1549 - Preface and Matins rubrics (justus).txt'),
+    'luth': os.path.join(TD, '07 Luther to Lang 1521 and to Spalatin 1523-24 (Smith and Jacobs vol 2).txt'),
+    'wes': os.path.join(TD, '15 Wesley, Collection of Hymns 1780 Preface and Directions for Singing (Select Hymns 1770).txt'),
+    'hatch': os.path.join(TD, '22 Hatch, Democratization of American Christianity 1989 - short excerpts (archive.org search-inside snippets).txt'),
+    'king': os.path.join(TD, "24 King, Why We Can't Wait 1964 - freedom songs, ch 4 p 61 (excerpt).txt"),
+    'reag': os.path.join(TD, '25 Reagon, Black Music in Our Hands 1977 (excerpt).txt'),
+    'scr': os.path.join(TD, '27 Scripture - Eph 5.19, Col 3.16, 1 Cor 14.26 (KJV and ASV).txt'),
+    'kw': os.path.join(SC, 'Hymn for the Kingswood Colliers (Wesley, Hymns and Sacred Poems 1740, pp. 104-107) excerpt.txt'),
+    'scott39': os.path.join(SC, 'Walter Scott, Hymn Book Preface (1839).txt'),
+    'ct25': os.path.join(SC, 'CT 2025 Lu Xiaomin Canaan Hymns (excerpts).txt'),
+    'wil': os.path.join(X, 'Life of Elder John Smith (Williams 1870, archive.org text).md'),
+    'ga09': os.path.join(P, 'Gospel Advocate', 'Gospel Advocate 1909.md'),
+    'ga99': os.path.join(P, 'Gospel Advocate', 'Gospel Advocate 1899.md'),
     'mh30': os.path.join(P, 'Millennial Harbinger', 'Millennial Harbinger 1830.md'),
     'mh44': os.path.join(P, 'Millennial Harbinger', 'Millennial Harbinger 1844.md'),
     'mh64': os.path.join(P, 'Millennial Harbinger', 'Millennial Harbinger 1864.md'),
