@@ -35,6 +35,7 @@ SRC = {
     'wil': os.path.join(X, 'Life of Elder John Smith (Williams 1870, archive.org text).md'),
     'ga09': os.path.join(P, 'Gospel Advocate', 'Gospel Advocate 1909.md'),
     'ga99': os.path.join(P, 'Gospel Advocate', 'Gospel Advocate 1899.md'),
+    'ps100': os.path.join(TD, '34 Hawaiian Hymnal 1862 - All people that on earth do dwell, No 133, standard 19th-c form with doxology.txt'),
     'mh30': os.path.join(P, 'Millennial Harbinger', 'Millennial Harbinger 1830.md'),
     'mh44': os.path.join(P, 'Millennial Harbinger', 'Millennial Harbinger 1844.md'),
     'mh64': os.path.join(P, 'Millennial Harbinger', 'Millennial Harbinger 1864.md'),

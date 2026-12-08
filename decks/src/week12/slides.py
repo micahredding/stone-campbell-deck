@@ -244,6 +244,20 @@ A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>The site: stone-
           '<h2 class=url style="letter-spacing:.02em"><span style="color:var(--gold)">stone-campbell</span><span style="color:#ede4d3;opacity:.75">.micahredding.com</span></h2>', 1))
 
 # We sing (closing song: see CLOSING below; set after the hymn check, 2026-12-08)
-CLOSING = []
+PS100 = [
+    ('All people that on earth do dwell,', 'Sing to the Lord with cheerful voice;', 'Him serve with fear, his praise forth tell,', 'Come ye before him and rejoice.'),
+    ('The Lord, ye know, is God indeed;', 'Without our aid he did us make;', 'We are his flock, he doth us feed,', 'And for his sheep he doth us take.'),
+    ('O enter then his gates with praise,', 'Approach with joy his courts unto;', 'Praise, laud, and bless his name always,', 'For it is seemly so to do.'),
+    ('For why? the Lord our God is good,', 'His mercy is for ever sure;', 'His truth at all times firmly stood,', 'And shall from age to age endure.'),
+]
+def _verse(lines, eyebrow, note, key):
+    return K('<section class="slide room"><div class=eyebrow>%s</div>'
+             '<p class=bigquote style="font-size:clamp(40px,8vmin,104px);line-height:1.3;max-width:none;text-align:left"><span class=q>%s</span></p>'
+             '<aside class=notes>%s</aside></section>' % (eyebrow, ' <br>'.join(lines), note), key)
+CLOSING = [BG(ST('We sing<br>' + G('the people&rsquo;s song.'),
+  'William Kethe&rsquo;s Psalm 100, first printed in the London and Geneva psalters of 1560&ndash;61 (Julian, <i>Dictionary of Hymnology</i>, pp. 43&ndash;44): the kind of song the six thousand sang at Paul&rsquo;s Cross that year. The tune, Old Hundredth, came from the Genevan Psalter of 1551 (Louis Bourgeois). Then the Doxology, which ends the Kingswood colliers&rsquo; hymn, to the same tune. Text as in a standard nineteenth-century form (<i>The Hawaiian Hymnal</i>, 1862): &ldquo;flock&rdquo; began as a printer&rsquo;s slip for Kethe&rsquo;s &ldquo;folk&rdquo;; some books read &ldquo;mirth&rdquo; for &ldquo;fear&rdquo; (Scottish Psalter, 1650). Alternative: Isaac Errett&rsquo;s &ldquo;A Morning Hymn&rdquo; (1865), also long metre (in the first draft); it does not borrow from Ken.', 'We sing'), 'geneva-psalter-1562.jpg', .25)] + \
+    [_verse(v, 'Psalm 100 &middot; William Kethe, 1561 &middot; Old Hundredth', 'Stanza %d of 4.' % (i + 1), 'ps100') for i, v in enumerate(PS100)] + \
+    [_verse(('Praise God, from whom all blessings flow,', 'Praise him all creatures here below,', 'Praise him above, ye heavenly host,', 'Praise Father, Son, and Holy Ghost.'),
+            'The Doxology &middot; Old Hundredth', 'Thomas Ken (1695/1709), the last stanza of his morning and evening hymns; it ends Charles Wesley&rsquo;s hymn for the Kingswood colliers (1740), the text checked there. Sing, and end.', 'kw')]
 for _s in CLOSING: A(_s)
 A(BLACK)
