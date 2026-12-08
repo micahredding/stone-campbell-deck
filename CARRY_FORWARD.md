@@ -56,6 +56,14 @@ Chapter 10, "A Church Called Liberty", was rebuilt many times before it was taug
   - Chain commit commands with `&&` so a failed edit can't be committed.
   - After slide edits, run `build_sources.py` before the map build, so the document view (z) finds every quote.
 
+## From the Chapter 10–12 planning session (Nov. 30 – Dec. 1, 2026)
+
+The three chapters were planned in one session, then split into their own deck sessions (Dec. 1). What that session did outside any one chapter:
+- **Public site** (`micahredding/stone-campbell`): the exhibit "Restoration and Science" (`/exhibits/restoration-and-science/`), with Russell framed as the opinion rule applied consistently (Micah: "that's the whole thing") and Lipscomb's move from 1879 to 1899; people pages for James A. Garfield (Brady-Handy portrait, LOC, public domain) and Walter Scott Russell. Update them if Chapter 11 finds better material.
+- **Sessions archived:** "sc deck" (its four reader artifacts are linked from the database's `Restoration and Science/README.md`) and "Restoration & Science (toward 728b)" (its ideas folded into the science teacher page).
+- **Cross-chapter research in the database:** `The Great Tradition on Reason and the Assembly/` (Benedict, Schmemann, *Lumen Gentium*; more voices; Micah's roster of outside voices and the meta-point that reading them is our tradition); `Restoration and Science/08 Lipscomb the Radical.md`; `23 Richardson, Fanning and Locke.md`; *Gospel Advocate* volumes (1866–68, 1873–74, 1878–79, 1899, 1907–09) and Lamar's *Memoirs of Isaac Errett* in `91 Extracted Text/`.
+- **Still open (Micah has not answered):** where Lipscomb goes; whether the Raines reconstruction and therestorationmovement.com images may stay public; the class audio link for Chapter 9; where John Behr fits Micah's second line. Unverified and paraphrase-only so far: Ratzinger's *Introduction to Christianity* and *Spirit of the Liturgy*, Afanasiev, Habermas, Charles Taylor, McKnight's *It Takes a Church to Baptize*, Bonhoeffer's *Life Together* on singing.
+
 ## Chapter 7: where it starts
 
 - Teacher page: `week7.md` (Story, Idea, Connections and three draft Ideas; the Narrative is still empty).
