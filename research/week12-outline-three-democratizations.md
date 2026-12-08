@@ -6,7 +6,9 @@ Research behind every line: database `10 Research Projects/The Whole Church Sing
 
 **Order of events (checked):** in England the Bible came first (1538 order: an English Bible in every parish church; Great Bible 1539), then the whole service in English (Book of Common Prayer 1549), then the people's song (metrical psalms at Paul's Cross, 1560). The Prayer Book did come before the Bibles people owned at home (Geneva 1560, King James 1611). Germany: Scripture 1522, song 1524, liturgy 1526. Geneva: Bible 1535, prayers and psalms together 1542.
 
-**Thesis:** Over five centuries the Reformation handed three things to ordinary Christians: the Book, the Prayer, and the Song. Our movement is the tail end of that story, and in singing, perhaps its keeper.
+**The frame, sharpened (Micah, 2026-12-08):** "The recovery of the people's voice, from Luther through the Catholic Church itself. In the larger context of the democratization of scripture and liturgy." Luther (1523): the chants "were once the voices of the whole people, which now the choir alone sings"; Rome affirms all three gifts at Vatican II (*Dei Verbum* 22; *Sacrosanctum Concilium* 14, 36, 118; database note 13). The close: Rome and Otter Creek saying the same thing.
+
+**Thesis (2026-12-07):** Over five centuries the Reformation handed three things to ordinary Christians: the Book, the Prayer, and the Song. Our movement is the tail end of that story, and in singing, perhaps its keeper.
 
 ---
 
