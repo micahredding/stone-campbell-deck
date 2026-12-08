@@ -24,6 +24,7 @@ Not scheduled (2026-11-29): [Studying Scripture](unscheduled-studying-scripture)
 ## For co-teachers
 
 - [The Practices We Hold](decks/practices-we-hold.html): the ecumenical case for each practice, with early church, Catholic, Orthodox, Protestant and ecumenical voices labeled by tradition
+- [J. H. Garrison, "Lessons from Our Past Experience" (1891)](research/garrison-1891-lessons-from-our-past): the whole closing chapter of *The Old Faith Restated*, a reading copy from the scan; the movement's mistakes and its fifteen contributions, ending "facing the future, not the past" (Chapter 11)
 - [N. T. Wright as Restorationist](research/wright-working-model): Wright's own words on the church as a taste of new creation; its unity, made visible (against denominations, division and drab uniformity; for freedom of conscience); practiced at the table, in baptism, singing and scripture; the testimony to the powers that draws the world · [slides](decks/wright-and-the-founders-map.html)
 
 ## Visuals
