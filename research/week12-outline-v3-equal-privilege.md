@@ -10,6 +10,8 @@
 
 **The counterpoint:** *privilege*, the word for what was granted or withheld: 1801, "equal privilege to minister" (McNemar); 1854, "the unspeakable privilege of being permitted to learn to read the word of God" (Jane Campbell McKeever). The story's answer: it was never a privilege to grant or withhold; it was their priesthood. Rome, 1963: "their right and duty by reason of their baptism."
 
+**Why a cappella, in these terms:** not the argument from silence but the priesthood: participation, the singer as instrument, the sacrifice of praise, unity (database note 18; slide 53a).
+
 **The priesthood line, voice by voice** (database note 17; all checked):
 - Luther, 1523: "the voices of the whole people, which now the choir alone sings" ~†.
 - Keach, 1691: "the whole Church is that spiritual Priesthood" †.
@@ -112,6 +114,7 @@ Marks: † checked against the source with `quote_check.py` (OCR-only difference
 51. 1 Corinthians 14:26 †: "every one of you hath a psalm." Campbell 1830 †: the church rises from the table and sings "And made us priests to God."
 52. **Idea 2:** *Singing is not a privilege granted to the people; it is the priesthood exercised: no one sings for you.* Notes: Campbell, "their songs, their praises, are incense"; Vatican II, "right and duty by reason of their baptism"; Hicks (2026), a cappella's "beauty of the human voice as a sacrificial offering."
 53. **Idea 3:** *The privilege keeps widening, and we are its keepers.* Notes: a cappella keeps the people's song; keep it by teaching it (Scott, Williams); extend it, as Jane wanted.
+53a. **Card + quote, why we sing without instruments: not silence, but the priesthood** (database note 18, "A Cappella Beyond the Argument from Silence"). †: John Mark Hicks (2026): the "primary defense of this practice was a blueprint patternism based upon the Puritan regulative principle of worship (which many now reject)", but it "also stressed congregational participation, the beauty of the human voice as a sacrificial offering, and the unitive harmony of those voices." Notes: the three grounds are this morning's spine: participation (Campbell 1846–1855, "not by proxy, but in person"; Pendleton 1864, "The controlling idea was, that all should sing"), the singer as the instrument (Clement, c. 200, "Our body He calls an organ"; Augustine on Psalm 150, "You are trumpet, psaltery, harp… All these are you," by his own account "by similitudes"), and the voice as the priest's offering (Heb 13:15; Campbell 1828, 1833; Stone 1840). McKinnon's corrective: the early church kept the synagogue's voice-only worship as an inheritance, not a prohibition. Honest: these commend the voice; only the temple-typology argument excludes (Calvin, Aquinas), and it carries anti-Jewish freight.
 54. Today's ideas; discussion (prompts: who among us does not yet sing, read, pray aloud? whom have we kept out of the room?).
 
 ## We sing (6 slides)
