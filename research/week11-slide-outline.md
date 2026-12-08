@@ -81,6 +81,8 @@ status: draft
 *Side paths:*
 - **"Who makes infidels?"** off 30: Campbell B11, B12; Stone B13.
 - **"Whom the clergy call a Deist"** off 30: Girard B8.
+- **"Stone's side"** off 30 (added 2026-12-07, note 20): Stone doubts science-teaching converts anyone, B17 (Duff and Bengal, 1835); a deist converted by Locke's five senses, B18 (1832); the "false philosophy" of a God who never interposes, B19 (1833).
+- **"Ingersoll's boast"** off 30 (added 2026-12-07): Lipscomb, "they adopt the theories because of their infidelity," B20 (1873); A. N. Gilbert's "religio-scientific lectures," B22 (1879); the walk up to the Lick Observatory to poll the astronomers, B21 (1907).
 
 ## III. One Reformation
 
@@ -125,6 +127,8 @@ status: draft
 54e. **Q** p. 531 (*cut candidate*), the next stage: Bible societies and better biblical scholarship "have already elevated the present century as much above the last as the sixteenth excelled the fifteenth". Notes: then back to baptism, where "the fortunes of America" may be at stake (p. 532).
 55. **Q** C28, Scott: "in our religion facts are the heralds of reason, and reason the herald of faith." (*Cut candidate.*)
 56. **Q, Gold** C29, Garfield 1869: "It is a part of that great reform which Bacon applied to science…"
+56a. **Q** C38 (added 2026-12-07), B. U. Watkins, *Gospel Advocate*, Sept. 3, 1868: "…we owe to the Baconian system of reasoning, all the progress and improvements of the 19th century." Notes: the next sentences: Baconian logic applied to mechanics "brought out the steam-engine, railroad, and telegraph"; applied to the Bible, it "has developed the great Reformation" of the 19th century (pieced from interleaved OCR columns; read the page image before quoting). The claim, in the Nashville paper, a year before Garfield. ⟳ (scan)
+56b. **Q** C40 (*cut candidate*; author inferred, probably Lipscomb), *GA* Dec. 28, 1899: "The inductive system of reasoning, usually attributed to Lord Bacon, really is given to the world by Jesus…" ⟳ (page image for the author)
 57. **Card, SIDEBG Benedict (the payoff to 37).** "In 1837 a bishop said the Reformation bred infidelity. In 2005, Cardinal Ratzinger, soon to be Pope Benedict XVI, said:"
 58. **Q, Gold** C1: "…the Enlightenment is of Christian origin…"
 
@@ -142,6 +146,20 @@ status: draft
 63. **Q** D6, London, 1847, in the British Museum's fossil rooms: "we cannot but assent to the revelations of geology… the long series of ages" (*Cut candidate.*)
 64. **Card, SIDEBG Garfield.** "December 1858, Chagrin Falls, Ohio. A young Disciple teacher, James Garfield, debates the geologist William Denton for five days, before crowds of 700 to 1,000."
 65. **Q, Gold** D7: "…Denton said & I admitted that the world had existed millions of years. I am astonished at the ignorance of the masses on these subjects." Notes: both sides claimed victory (note 03).
+
+**Nashville, 1876: Huxley, Lipscomb and a country doctor** (added 2026-12-07; note 21. *Lead-in: the most famous scientist in the English-speaking world comes to Lipscomb's town.*)
+
+65a. **Card, SIDEBG Huxley.** "Thursday, September 7, 1876. Thomas Henry Huxley, Darwin's great defender, speaks at the Masonic Hall in Nashville. He is visiting his sister; he is staying with his niece, whose husband edits the Nashville *American*." Notes: the visit details are from Sims, *Nashville Scene* 1997 (no notes; verify before the slide). Huxley's text: the *New York Tribune* report.
+65b. **Q** D9, Huxley: "That which justifies us in our belief in conclusions drawn from historical evidence is, if you can sift it, but at the bottom the uniformity of nature." Notes: then Niagara, which "has cut its way back… for some six miles", and a past "almost absolutely infinite."
+65c. **Card, SIDEBG Lipscomb.** "That month the *American*, the same paper, printed a reply. Twenty-two years later, David Lipscomb said he wrote it."
+65d. **Q, Gold** D10: "Much that our honored visitor said is assuredly true." Gold: the whole line. Notes: he accepts Huxley's tests of history and the sea bottom under Tennessee ("no doubt truly").
+65e. **Q** D11: "…until we are assured that scientific investigators will themselves agree and maintain this new theory through at least one revolution of the earth around the sun." Notes: his answer to Niagara and uniformity: a man gaining half a pound a year "must be three hundred and twenty years old."
+65f. **Q, Gold** D12: "True science is modest, is patient, is retiring, is persistent in testing and verifying, and slow in announcing, conclusions." Notes: "We have no opposition to make to the investigations of nature." This is Campbell's Baconian rule (facts first) in Lipscomb's voice.
+65g. **Card.** "Martin, Tennessee. Dr. G. W. Dibrell, a country doctor, had been reading 'the speculations and theories of our modern scientists.' He read the reply. On November 22, 1876, he was baptized." Notes: in the 1878 yellow fever his daughter Forest died and he fell sick himself (the 1878 letter is badly scanned; check the page); he practised in the county for over forty years; died Jan. 23, 1899.
+65h. **Q** D13, Lipscomb, 1899, telling the story at Dibrell's death: "…that review had put him to thinking and had changed his course of thought, and he had become a Christian."
+65i. **Q, Gold** D14: "Of course I had enough of humanity or human vanity about me to tell him I wrote the article…" Gold: "human vanity". Notes: their last talk was about life rising through "lower orders… to make ready for the higher order of beings."
+65j. **Card.** "January 1899, the month Dibrell died: Lipscomb runs a series in the *Advocate*, 'Evolution and the Bible.'"
+65k. **Q, Gold** D18 then D19 (two clicks): "Education and evolution mean much the same thing." / "As thus defined, evolution carries no infidel tendencies; it is the order of God." Notes: his sense is Lamarckian unfolding and improvement, not Darwin's; within weeks J. T. Showalter answered him for six literal days (D20).
 
 ## IV. Through Today
 
@@ -183,6 +201,9 @@ status: draft
 | 58 | Benedict, in full | C2, C3 ⟳, F3 *Spe Salvi* on Bacon ⟳, his candor |
 | 77 | The critics | F1, F2 (Allen; F2's page image not yet checked), note 04 objections O1–O9 |
 | 61 | Faith versus Philosophy | W. S. Russell, Fanning, Richardson, the Bethany fire (README Scene 3; notes 04–05) |
+| 30 | Stone's side | B17, B18, B19 (note 20) |
+| 30 | Ingersoll's boast | B20, B22, B21 (note 20) |
+| 65k | The *Advocate* on Genesis, 1867–1909 | Fanning on Winchell D8 (1867); Lipscomb "Hell" D15 (1878); Joshua's long day D16 (1878); Chenault's gap D17 (1879); Showalter D20 (1899); the lava rock (note 20, L10, 1909); critics F5 (Poe, 1879), F6 ("hotbeds of infidelity", 1909) |
 
 ## Open for you
 
@@ -190,10 +211,11 @@ status: draft
 - **Order.** Your order (as above), or the alternative from the handoff: 728b → deists → fossils and Garfield → one reformation → today.
 - **The three ideas'** wording, and whether 728b's "natural religion" is an idea or only the hook.
 - **The current voice:** Collins, Robinson or Polkinghorne.
-- **Cuts** if long: 25, 26, 44, 55, 63, 69 are marked.
+- **Cuts** if long: 25, 26, 44, 55, 63, 69 are marked. The Nashville run (65a–65k, eleven slides) can shrink to 65a, 65d, 65f, 65g, 65i, 65k.
 - **Before building:**
   - Re-open the ⟳ rows (web pages and scans).
   - Confirm "1966, the genetic code" (slide 8).
   - Find a Dicus portrait (and record it in `SOURCES.md`).
+  - For 65a–65k (added 2026-12-07): a public-domain Huxley portrait and a Lipscomb portrait; Dibrell has a photo on the Weakley County TNGenWeb site (provenance unknown, so check it first). Check the Sims details against the 1876 *American*, and find the original 1876 printing of Lipscomb's reply.
   - Download the Freed-Hardeman scans ("Download Now" on `~/Documents/2/FHU/`).
 - **Out:** the Lanning story (your call, 2026-12-07); "God gets bigger" (dropped 2026-12-02).
