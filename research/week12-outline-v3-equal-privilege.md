@@ -1,4 +1,4 @@
-# Chapter 12 outline, third pass: "Equal Privilege" (2026-12-08)
+# Chapter 12 outline, third pass, revised: the embodied priesthood (2026-12-08)
 
 [ai] draft for Micah, strengthening the shape he approved ("this seems good. First, a pass over the outline to strengthen it, to flesh out each core element"). Earlier outlines: `week12-outline-three-democratizations.md` (the Book, the Prayer, the Song) and the first draft (`week12-draft1-teacher-page.md`). The deck (`decks/chapter12.html`) has not yet been rebuilt to this shape.
 
@@ -6,7 +6,22 @@
 
 **The frame:** a schoolroom in Burlington, Kentucky, 1819 (opened, then closed by the law, then answered by Jane).
 
-**The thread:** one word that keeps widening: *privilege.* 1801, "equal privilege" (McNemar); 1854, "the unspeakable privilege of being permitted to learn to read the word of God" (Jane Campbell McKeever); 1861, "this privilege and right of the saints" (Errett); 1963, "their right and duty by reason of their baptism" (Vatican II). A privilege becoming a right, for more and more people.
+**The spine (Micah, 2026-12-08):** "It's not just a privilege, it is actually part of the function of their priesthood is to engage as active participants in worship… the recovery of active participation in worship, particularly as the story of congregational singing, is the recovery of the embodied priesthood itself. And the Catholic Church is making this argument just as the Reformers made the argument." Laity (*laos*, the people) and clergy (*kleros*, God's lot) both name all Christians (Campbell, 1810).
+
+**The counterpoint:** *privilege*, the word for what was granted or withheld: 1801, "equal privilege to minister" (McNemar); 1854, "the unspeakable privilege of being permitted to learn to read the word of God" (Jane Campbell McKeever). The story's answer: it was never a privilege to grant or withhold; it was their priesthood. Rome, 1963: "their right and duty by reason of their baptism."
+
+**The priesthood line, voice by voice** (database note 17; all checked):
+- Luther, 1523: "the voices of the whole people, which now the choir alone sings" ~†.
+- Keach, 1691: "the whole Church is that spiritual Priesthood" †.
+- Elias Smith, 1804 hymnbook: "hast made us unto our God kings and priests" †.
+- Campbell, 1810: "The clergy are the opposite to the laity. Both these terms are used in Scripture to denote God's people" †.
+- Campbell, 1828: "Prayer, praise, and vocal worship, the antitype of the priests approaching the holiest of all. Now all christians being made priests to God…" †.
+- Campbell, 1833: "their songs, their praises, are incense ascending to heaven" †.
+- Campbell, 1835: "the prayers, thanksgivings, and spiritual sacrifices of sister Phebe, are as acceptable to God as those of 'His Grace' the Archbishop of Canterbury" †.
+- Stone, 1840: "If they are priests they must have somewhat to offer… praise and thanksgiving, the calves of our lips" †.
+- Lipscomb, 1868: "Every child of God is a Priest… an officiating priest, to offer to God his own sacrifices" ‡ (read the scan).
+- Ketcherside, 1969: "A priest under the old covenant did not act by proxy. He was not a mere onlooker but an active sharer" †.
+- Vatican II, 1963–64: "a royal priesthood… right and duty by reason of their baptism"; not "silent spectators"; "acclamations, responses, psalmody, antiphons, and songs, as well as by actions, gestures, and bodily attitudes"; the faithful "exercise that priesthood… in prayer and thanksgiving" †.
 
 **Micah's frames, kept:** the three gifts (the Book, the Prayer, the Song: "locating singing within this story makes it communicate the whole Wild Democracy thesis"); the recovery of the people's voice "from Luther through the Catholic Church itself"; we are the tail end, and the keepers.
 
@@ -68,6 +83,9 @@ Marks: † checked against the source with `quote_check.py` (OCR-only difference
 34. **Quote** †: McNemar, *The Kentucky Revival* (1807): "old and young, male and female, black and white, had equal privilege to minister the light which they received." Notes: the line before: anyone in the light "was welcome to sing, pray, or call sinners to repentance." McNemar later joined the Shakers; this is his memory of the revival. **The thread's first word: privilege.**
 35. **Quote** †: Austintown, 1828: "each member, with his right hand clasping the left of the one next him, so stood, that he could see all the rest" (Hayden). Notes: 110 in a ring; "Lo! he comes" "sung with raptures of joy."
 36. **Quote** †: Scott (1839): "the command to sing cannot be obeyed unless we are first taught to sing." Notes: "as the command to read cannot be obeyed unless we are first taught to read, even so…": the Book and the Song in one sentence.
+36a. **Quote** †: Campbell, *Christian System* (1839; *MH* 1833): "Are they priests?—Jesus is their High Priest; the church, their temple; the Saviour is their altar; their songs, their praises, are incense ascending to heaven…" Notes: and 1828, "Prayer, praise, and vocal worship, the antitype of the priests approaching the holiest of all. Now all christians being made priests to God…" The founders' own claim: singing is what priests do.
+36b. **Quote** †: Campbell, *MH* 1846, "A Lord's Day in Buffalo": a choir of eleven "not only led, but performed by proxy, the praises of the listening assembly… silent as the dead." Notes: *MH* 1855: "We do not meet… to hear a choir… nor… an organ—by proxy expressing our grateful hosannas… a miserable substitute"; "worship him in soul, body, and spirit." Embodied, and in person.
+36c. **Quote** †: Campbell, 1835: "the prayers, thanksgivings, and spiritual sacrifices of sister Phebe, are as acceptable to God as those of 'His Grace' the Archbishop of Canterbury." Notes: his example of a priest is a woman; Stone, 1840, "If they are priests they must have somewhat to offer… praise and thanksgiving, the calves of our lips."
 37. **Quote** †: John R. Williams, West Tennessee (*Gospel Advocate*, 1907): "So act like the old lark—do it yourselves." Notes: "one vocal-music teacher in all this country"; each church to send members to learn and come home and teach; 1909: "The singing is strictly fine." Back to the quiz: the shape notes taught everyone to read music.
 38. **Card:** "But the equal privilege had a boundary." Notes: by 1819 it was Kentucky law.
 
@@ -83,7 +101,8 @@ Marks: † checked against the source with `quote_check.py` (OCR-only difference
 *Purpose:* the people's voice recovered "from Luther through the Catholic Church itself"; the song carried by those it was denied.
 44. **Quote** ‡: King (1964), p. 61: "In a sense the freedom songs are the soul of the movement." Notes: a century on, in Black churches; Reagon on singing in jail: "I would start a song and everybody would join in" ‡. They did not wait for the privilege; they raised the song.
 45. **Quote** †: Pius X (1903): the chant restored "so that the faithful may again take a more active part… as was the case in ancient times." Notes: same document bars women from the choir: honest.
-46. **Quote** †: Vatican II (1963), *SC* 14: participation by "a royal priesthood… is their right and duty by reason of their baptism." Notes: "this full and active participation by all the people is the aim to be considered before all else." **The thread: privilege has become right.**
+46. **Quote** †: Vatican II (1963), *SC* 14 (the hinge of the morning): participation by "a royal priesthood… is their right and duty by reason of their baptism." Notes: "this full and active participation by all the people is the aim to be considered before all else." **The thread: privilege has become right.**
+46a. **Quote** †: *SC* 48: the faithful "should not be there as strangers or silent spectators." Notes: *SC* 30, participation "by means of acclamations, responses, psalmody, antiphons, and songs, as well as by actions, gestures, and bodily attitudes" (the embodied priesthood); *Lumen Gentium* 10 (1964), the faithful "exercise that priesthood… in prayer and thanksgiving." Ketcherside (1969), from inside our own churches: "spectators rather than participants… A priest under the old covenant did not act by proxy." Rome and Otter Creek saying the same thing. Honest limit: *LG* 10 keeps the ordained priesthood different "in essence"; we went further.
 47. **Quote** †: *SC* 118: "Religious singing by the people is to be intelligently fostered so that… the voices of the faithful may ring out." Notes: and the Book: *Dei Verbum* 22 (1965), "Easy access to Sacred Scripture should be provided for all the Christian faithful" †; the Prayer: *SC* 36, the mother tongue †. Luther's question answered by Rome.
 48. **Quote** ‡ (optional, current): Lü Xiaomin: "I am a grassroot, a grassroot filled with the Holy Spirit."
 
@@ -91,7 +110,7 @@ Marks: † checked against the source with `quote_check.py` (OCR-only difference
 49. Three ideas, previewed.
 50. **Idea 1:** *The Reformation gave the people the Book, the Prayer, and the Song, and in the end the whole church agreed.*
 51. 1 Corinthians 14:26 †: "every one of you hath a psalm." Campbell 1830 †: the church rises from the table and sings "And made us priests to God."
-52. **Idea 2:** *Singing is the priesthood of all believers, embodied: no one sings for you.*
+52. **Idea 2:** *Singing is not a privilege granted to the people; it is the priesthood exercised: no one sings for you.* Notes: Campbell, "their songs, their praises, are incense"; Vatican II, "right and duty by reason of their baptism"; Hicks (2026), a cappella's "beauty of the human voice as a sacrificial offering."
 53. **Idea 3:** *The privilege keeps widening, and we are its keepers.* Notes: a cappella keeps the people's song; keep it by teaching it (Scott, Williams); extend it, as Jane wanted.
 54. Today's ideas; discussion (prompts: who among us does not yet sing, read, pray aloud? whom have we kept out of the room?).
 
@@ -106,7 +125,7 @@ Marks: † checked against the source with `quote_check.py` (OCR-only difference
 - Zurich's silence (22); the Moravians and "Sing All" (30); Keach's church votes to sing, "Helpers of each others Joy" (off 27); the 1835 union hymn-book quarrel, Stone: "I am sorry that dear brethren… prefer the names Disciple, and Reformer, to the name Christian" (off 33); Smith, "read the Book and sing" (off 36); Lipscomb and the sister who asked to lead (off 37); Errett 1861, "this privilege and right of the saints" and 1870, "not one in ten" (off 37, the thread); the Midway melodeon (database note 15: legend and record).
 
 ## Choices for Micah
-1. **Title:** "Equal Privilege" (the thread; McNemar's phrase) or keep "The People's Song."
+1. **Title:** "The People's Song", "A Royal Priesthood", or "Not by Proxy" (Campbell's word; Ketcherside's).
 2. **Burlington's weight:** a frame (open and pay off, as here) or a single scene in Act IV.
 3. **Rome as the end of the story** (Act V before the ideas) or as the current voice after them.
 4. **Length:** about 60 slides with the song; the shortest cuts are 12–13, 17, 22, 27, 30, 48.
