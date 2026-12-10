@@ -75,21 +75,32 @@
     if(!edits.length){leave();return}
     var slides=[].slice.call(document.querySelectorAll('#deck .slide')),n=slides.indexOf(sec)+1;
     var title=(sec.querySelector('h1,h2,.bigquote')||sec).innerText.replace(/\s+/g,' ').trim().slice(0,80);
-    busy=true;show('<b>Saving and rebuilding&hellip;</b> (a few seconds)');
-    fetch('/__edit/save',{method:'POST',headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({chapter:window.EDIT_CHAPTER,slide:n,title:title,edits:edits,ctx:recs.map(function(r){return r.t}).filter(function(t){return t.trim().length>=12})})})
+    post({chapter:window.EDIT_CHAPTER,slide:n,title:title,edits:edits,ctx:recs.map(function(r){return r.t}).filter(function(t){return t.trim().length>=12})});
+  }
+  var lastReq=null,asks=[];
+  function post(req){
+    lastReq=req;busy=true;show('<b>Saving and rebuilding&hellip;</b> (a few seconds)');
+    fetch('/__edit/save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(req)})
     .then(function(r){return r.json()}).then(function(r){
-      busy=false;var h='';
+      busy=false;var h='';asks=r.ask||[];
       if(r.error)h+='<b>Not saved.</b> '+esc(r.error)+'<br>';
       else if(r.saved)h+='<b>Saved '+r.saved+' change'+(r.saved>1?'s':'')+'.</b> '+esc(r.commit||'')+'<br>';
       if(r.held&&r.held.length)h+='<b>On the review list instead</b> (EDITS_PENDING.md):<ul>'+
         r.held.map(function(x){return '<li>&ldquo;'+esc(x.text)+'&rdquo;: '+x.why+'</li>'}).join('')+'</ul>';
-      var sticky=!!(r.error||(r.held&&r.held.length));
+      asks.forEach(function(a,k){   // the same words in more than one place: which one did you mean?
+        h+='<div style="margin-top:8px"><b>&ldquo;'+esc(a.text)+'&rdquo;:</b> these words appear in '+a.choices.length+' places in the slide file. Which one is this slide?'+
+          a.choices.map(function(c,i){return '<div><button class=pick data-k="'+k+'" data-i="'+i+'" style="margin:4px 0;text-align:left;font:13px -apple-system,system-ui,sans-serif;'+
+            'background:#fff;border:1px solid #c9a24a;border-radius:4px;padding:4px 8px;cursor:pointer;max-width:100%">line '+c.line+': '+esc(c.snippet)+'</button></div>'}).join('')+'</div>'});
+      if(asks.length)h+='<div class=x>Closing this drops the edit above</div>';
+      var sticky=!!(r.error||(r.held&&r.held.length)||asks.length);
       if(r.reload&&!sticky){show(h);setTimeout(function(){location.reload()},700);return}
-      leave();show(h,sticky);
-      msg.dataset.reload=r.reload||r.error||(r.held&&r.held.length)?'1':'';
+      leave();show(h,sticky&&!asks.length);
+      msg.dataset.reload=r.reload||r.error||(r.held&&r.held.length)||asks.length?'1':'';
     }).catch(function(e){busy=false;show('<b>Could not reach the edit server.</b> Is <code>python3 decks/edit.py</code> still running? Your edits are still on the page; press Esc to try again.',true)});
   }
+  msg.addEventListener('click',function(e){var b=e.target.closest('button.pick');if(!b)return;e.stopPropagation();
+    var a=asks[+b.dataset.k],c=a.choices[+b.dataset.i];
+    post({chapter:lastReq.chapter,slide:lastReq.slide,title:lastReq.title,ctx:lastReq.ctx,edits:[Object.assign({},a.edit,{pick:c.pick})]})});
   function closeMsg(){if(msg.style.display==='block'&&!busy){hide();if(msg.dataset.reload){msg.dataset.reload='';location.reload()}return true}return false}
 
   window.addEventListener('keydown',function(e){
@@ -104,7 +115,7 @@
   },true);
   ['click','touchend','touchstart','mousedown'].forEach(function(t){
     window.addEventListener(t,function(e){
-      if(!on&&t==='click'&&closeMsg()){e.stopImmediatePropagation();return}
+      if(!on&&t==='click'&&!e.target.closest('#editmsg button')&&closeMsg()){e.stopImmediatePropagation();return}
       if(on&&!e.target.closest('#editbar'))e.stopImmediatePropagation()},true)});
   document.addEventListener('paste',function(e){if(!on)return;e.preventDefault();
     document.execCommand('insertText',false,(e.clipboardData||window.clipboardData).getData('text/plain').replace(/\s*\n\s*/g,' '))},true);

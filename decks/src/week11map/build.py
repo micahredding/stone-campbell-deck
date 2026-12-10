@@ -11,7 +11,8 @@ SIDE = [
     # (label, first-slide anchor, last-slide anchor)
 ]
 SECTIONS = [
-    ('Opening', 'Restoration and Science</h1>'),
+    # anchors: a data-a marker on the slide, not its words, so editing the words (decks/edit.py) never breaks the build
+    ('Opening', 'data-a=title'),
 ]
 def docs(between, clean):
     return []   # the source documents for the document view (z), once the chapter quotes them

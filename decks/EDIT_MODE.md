@@ -22,9 +22,15 @@ Some edits are not applied. They go to the chapter's `EDITS_PENDING.md` (for exa
 
 - **Quotations.** This covers text in a quote, a citation, or inside “…”, on the slide or in the notes. The quote standard says a quotation must be checked against its source before it changes.
 - **Borrowed slides.** Some slides come from another chapter's file, such as the class title from `week2/slides.py`. The other file is never changed. To change the slide here, copy it into this chapter's file first.
-- **Text the server can't place with certainty.** This includes text a helper builds (such as "Idea 2 of 3") and a phrase that appears more than once in the file without the rest of the slide to tell which one is meant.
+- **Text the server can't place with certainty**, such as text a helper builds ("Idea 2 of 3").
 
 Apply these by hand, or ask Claude to, then delete the entry.
+
+Only text inside the slide file's strings counts, never its comments. When the same words appear in more than one slide, the server picks the one nearest the slide's other words. If that doesn't settle it, the page asks which one, listing each with its line in the file; click the right one.
+
+## Anchors
+
+A chapter's map build finds slides by anchors (`SECTIONS`, `SIDE` in `weekNmap/build.py`). An anchor that quotes a slide's words breaks when those words are edited: the build fails and the edit is undone. Give the slide a marker instead, `<section class="slide" data-a=title>`, and anchor on `data-a=title`, as Chapter 11's title slide does.
 
 ## The two locks
 

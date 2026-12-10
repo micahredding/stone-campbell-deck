@@ -51,24 +51,52 @@ def changed_part(old, new):
     while s < min(len(old), len(new)) - p and old[-1 - s] == new[-1 - s]: s += 1
     return p, s
 
-def locate(text, old, new, ctx=()):
-    """where in the decoded file the change goes: (start, end) of the old changed part, or a reason it cannot be placed.
-    Starts with the whole old text as context and trims both ends (a helper may add a bullet or a label around it),
-    keeping at least 6 characters of context, until it is found exactly once."""
+def string_ranges(src):
+    """the source spans of the file's string literals: slide text lives there, never in comments or code"""
+    import io, tokenize
+    starts = [0]
+    for line in src.splitlines(keepends=True): starts.append(starts[-1] + len(line))
+    kinds = {tokenize.STRING} | ({tokenize.FSTRING_MIDDLE} if hasattr(tokenize, 'FSTRING_MIDDLE') else set())
+    out = []
+    for t in tokenize.generate_tokens(io.StringIO(src).readline):
+        if t.type in kinds:
+            out.append((starts[t.start[0] - 1] + t.start[1], starts[t.end[0] - 1] + t.end[1]))
+    return out
+
+def locate(text, old, new, ctx=(), instr=lambda a, b: True, pick=None):
+    """where in the decoded file the change goes: (start, end) of the old changed part, or a reason it cannot be placed,
+    or ('choose', [starts]) when it is in more than one place and the slide's other words do not settle which.
+    Only text inside string literals counts. Starts with the whole old text as context and trims both ends (a helper
+    may add a bullet or a label around it), keeping at least 6 characters of context, until it is found."""
     p, s = changed_part(old, new)
     L = len(old); a, b = p, L - s
     lo, hi = 0, L
     while True:
-        h = hits(text, old[lo:hi]) if hi > lo else []
+        w = old[lo:hi]
+        h = [x for x in hits(text, w) if instr(x, x + len(w))] if hi > lo else []
         if len(h) == 1: return h[0] + (a - lo), h[0] + (b - lo)
-        if len(h) > 1:   # more than once: take the one among the slide's other words, if exactly one is
-            score = [sum(1 for c in ctx if len(c) >= 12 and c in text[max(0, x - 3000):x + 3000]) for x in h]
-            best = max(score)
-            if best and score.count(best) == 1:
-                x = h[score.index(best)]; return x + (a - lo), x + (b - lo)
-            return 'appears more than once in the slide file; say which one'
+        if len(h) > 1:
+            starts = [x + (a - lo) for x in h]
+            if pick in starts: return pick, pick + (b - a)
+            # the slide's other words: the occurrence nearest them, if one is clearly nearest
+            near = [y for c in ctx if len(c) >= 12 and c not in old and old not in c
+                    for y in hits(text, c) if instr(y, y + len(c))]
+            if near:
+                d = [min(abs(y - x) for y in near) for x in h]
+                best = min(d)
+                if d.count(best) == 1 and best < 6000:
+                    x = h[d.index(best)]; return x + (a - lo), x + (b - lo)
+            return ('choose', starts)
         if (lo, hi) == (a, b) or (a - lo) + (hi - b) <= 6: return None
         lo, hi = min(a, lo + 1), max(b, hi - 1)
+
+def choice(src, spans, x, n):
+    """one place an ambiguous text occurs: its line number and the line, for the page to show"""
+    s0 = spans[x][0]
+    line = src.count('\n', 0, s0) + 1
+    ls = src.rfind('\n', 0, s0) + 1; le = src.find('\n', s0); le = len(src) if le < 0 else le
+    t = H.unescape(re.sub(r'<[^>]+>', ' ', src[ls:le])).strip()
+    return {'pick': x, 'line': line, 'snippet': re.sub(r'\s+', ' ', t)[:110]}
 
 def inside_quote(old, new):
     p, s = changed_part(old, new)
@@ -145,7 +173,12 @@ def save(req):
     slide, title = req.get('slide'), (req.get('title') or '')[:80]
     src = open(CH['src'], encoding='utf-8').read()
     text, spans = decode(src)
-    plan, held = [], []
+    rng = string_ranges(src)
+    def instr(da, db):
+        if db <= da or db > len(spans): return False
+        s0, s1 = spans[da][0], spans[db - 1][1]
+        return any(r0 <= s0 and s1 <= r1 for r0, r1 in rng)
+    plan, held, ask = [], [], []
     ctx = [norm(c) for c in req.get('ctx', []) if len(c.strip()) >= 12]
     borrowed = None
     if ctx and not any(c in text for c in ctx):   # none of this slide's words are in this chapter's file: a borrowed slide
@@ -159,7 +192,9 @@ def save(req):
             held.append((e, 'a quotation; check it against its source first')); continue
         if '%' in new and '%' not in old:
             held.append((e, 'a % sign can break the slide code')); continue
-        r = locate(text, old, new, ctx)
+        r = locate(text, old, new, ctx, instr, e.get('pick'))
+        if isinstance(r, tuple) and r[0] == 'choose':   # ask in the page which one (not queued: the page waits for the answer)
+            ask.append({'edit': e, 'text': e['new'][:80], 'choices': [choice(src, spans, x, len(old)) for x in r[1]]}); continue
         if not isinstance(r, tuple):
             home = None if r else other_home(old)
             held.append((e, r or ('it lives in %s, another chapter&rsquo;s file, which edit mode never changes' % home if home
@@ -176,7 +211,7 @@ def save(req):
         ok.append((s0, s1, t)); last = s0
     for s0, s1, t in ok: src = src[:s0] + t + src[s1:]
 
-    msg = {'saved': len(ok), 'held': [{'text': e['new'][:80], 'why': w} for e, w in held], 'reload': False}
+    msg = {'saved': len(ok), 'held': [{'text': e['new'][:80], 'why': w} for e, w in held], 'ask': ask, 'reload': False}
     if not ok:
         queue(slide, title, held); return msg
     try: compile(src, CH['src'], 'exec')
@@ -191,7 +226,9 @@ def save(req):
     err = build()
     if err:
         put_back(saved)
-        return dict(msg, saved=0, error='The build failed; nothing saved. ' + ' / '.join(err))
+        hint = (' This slide’s words are used as an anchor in the chapter’s map build; give the slide a data-a marker '
+                '(see decks/EDIT_MODE.md) and edit again.' if any('anchor not found' in x for x in err) else '')
+        return dict(msg, saved=0, error='The build failed; nothing saved.' + hint + ' ' + ' / '.join(err))
     shown = on_slide(slide)   # the new words must now be on that slide, or the edit landed somewhere else
     missing = [e for s0, s1, t, e in plan if (s0, s1, t) in ok and e['_w'].strip() and e['_w'] not in shown]
     if missing:
