@@ -27,7 +27,7 @@ A(w3b.S[0])   # the class title (Chapter 3b's slide, borrowed: edit mode will no
 
 A('<section class="slide"><div class=eyebrow>Our Wild Democracy &middot; Chapter 11</div>'
   '<h1>Restoration and Science</h1><div class=table-line></div>'
-  '<div class=sub>Draft subtitle</div>'
+  '<div class=sub>Placeholder subtitle</div>'
   '<aside class=notes>Placeholder notes for the title slide.</aside></section>')
 
 A(CARD('Placeholder:<br>' + G('the chapter&rsquo;s slides go here.'),
