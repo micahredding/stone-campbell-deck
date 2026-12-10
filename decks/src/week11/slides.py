@@ -26,7 +26,7 @@ def HIDE(slide): pass
 A(w3b.S[0])   # the class title (Chapter 3b's slide, borrowed: edit mode will not change it here)
 
 A('<section class="slide" data-a=title><div class=eyebrow>Our Wild Democracy &middot; Chapter 11</div>'
-  '<h1>The Science of Restoration</h1><div class=table-line></div>'
+  '<h1>Science &amp; Restoration</h1><div class=table-line></div>'
   '<div class=sub>Even more real subtitle</div>'
   '<aside class=notes>Placeholder notes for the title slide. And some more notes too.</aside></section>')
 
