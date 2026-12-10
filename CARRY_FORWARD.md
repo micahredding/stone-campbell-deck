@@ -88,6 +88,16 @@ The three chapters were planned in one session, then split into their own deck s
 - "[Protestants]" in *Unitatis Redintegratio* 22 could read "[the separated Western communities]".
 - Hagia Sophia background is a 960px copy. Swap in the full-size file (Wikimedia rate-limited us).
 
+## Edit mode and building (Dec. 10, 2026)
+
+- **Edit mode:** run `python3 decks/edit.py 11`. In the page, Esc or e edits the slide's text and notes, and Esc saves. The server writes the chapter's own `slides.py`, rebuilds, reloads and commits. It does not push. Guide: `decks/EDIT_MODE.md`.
+  - **Notes to Claude:** the "Note to Claude" button saves requests in words to `decks/src/weekN/NOTES_FOR_CLAUDE.md`. When Micah says "do the deck notes", carry out the open notes, then mark each one done in place.
+  - **The review list:** quotations, borrowed slides and text the server can't place go to `EDITS_PENDING.md` instead of the slide file.
+  - **Lists to keep current:** only chapters not yet taught are listed in `CHAPTERS` in `decks/edit.py`. Add a new chapter there, and take a chapter out once it is taught.
+- **Anchor on markers, not words.** Map-build anchors that quote a slide's words break when Micah edits those words. Use a marker instead: `<section class="slide" data-a=title>`, anchored as `'data-a=title'` (Chapter 11 does this). Chapter 12's section anchors still quote words.
+- **New chapter decks:** add the chapter's `PART` to the five tables in `decks/src/week3/build.py` (copy Chapter 11's entries), then a `weekNmap/build.py` modeled on `week11map`.
+- **Build needs:** the Chapter 8–12 builds import Pillow and numpy. Install them with `python3 -m pip install --user --break-system-packages Pillow numpy`.
+
 ## How things work now (learned this round)
 
 **Slide helpers** (`decks/src/week5/slides.py`):
