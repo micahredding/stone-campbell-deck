@@ -1,0 +1,272 @@
+#!/usr/bin/env python3
+# Edit mode: change a chapter's slide text by clicking on it in the page.
+#   python3 decks/edit.py 11        -> opens http://localhost:8011/decks/chapter11.html
+# In the page: Esc (or e) starts editing the slide on screen; Esc again saves; the deck rebuilds and reloads.
+# How it works and what it will not do: decks/EDIT_MODE.md.
+#
+# Two locks keep every other deck safe:
+#   1. Only the chapter's own slide file can be written (CHAPTERS below). Taught chapters are not listed, and
+#      text that lives in another chapter's file (a borrowed slide) is never changed; it goes to the review list.
+#   2. After each save the server rebuilds and asks git what changed. If anything outside the chapter's own
+#      files changed, every file is put back and nothing is committed.
+# Quotations are never changed here: an edit inside a quotation goes to the review list (EDITS_PENDING.md),
+# to be checked against its source (the quote standard) before it reaches a slide.
+import argparse, datetime, hashlib, html as H, http.server, json, os, re, subprocess, sys, threading, webbrowser
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(ROOT)
+
+# Lock 1. Only chapters not yet taught. Add a chapter here when its deck is started; take it out once it is taught.
+CHAPTERS = {
+    '11': {'src': 'decks/src/week11/slides.py', 'build': ['decks/src/week11map/build.py'],
+           'out': 'decks/chapter11.html', 'queue': 'decks/src/week11/EDITS_PENDING.md', 'also': []},
+    '12': {'src': 'decks/src/week12/slides.py', 'build': ['decks/src/week12/build_sources.py', 'decks/src/week12map/build.py'],
+           'out': 'decks/chapter12.html', 'queue': 'decks/src/week12/EDITS_PENDING.md', 'also': ['decks/src/week12/sources/']},
+}
+CLIENT = 'decks/src/edit/edit.js'
+
+# ---------- the slide file as the page shows it ----------
+ENT = re.compile(r'&(#\d+|#x[0-9a-fA-F]+|[A-Za-z][A-Za-z0-9]*);')
+def decode(src):
+    """the text with entities read as the characters they show; spans[k] = the source span of character k"""
+    out, spans, i = [], [], 0
+    while i < len(src):
+        m = ENT.match(src, i) if src[i] == '&' else None
+        if m:
+            ch = H.unescape(m.group(0))
+            if len(ch) == 1 and ch != m.group(0):
+                out.append(norm(ch)); spans.append((i, m.end())); i = m.end(); continue
+        out.append(norm(src[i])); spans.append((i, i + 1)); i += 1
+    return ''.join(out), spans
+def norm(t): return t.replace(' ', ' ')
+def hits(hay, w):
+    r, i = [], hay.find(w)
+    while i >= 0: r.append(i); i = hay.find(w, i + 1)
+    return r
+
+def changed_part(old, new):
+    p = 0
+    while p < min(len(old), len(new)) and old[p] == new[p]: p += 1
+    s = 0
+    while s < min(len(old), len(new)) - p and old[-1 - s] == new[-1 - s]: s += 1
+    return p, s
+
+def locate(text, old, new, ctx=()):
+    """where in the decoded file the change goes: (start, end) of the old changed part, or a reason it cannot be placed.
+    Starts with the whole old text as context and trims both ends (a helper may add a bullet or a label around it),
+    keeping at least 6 characters of context, until it is found exactly once."""
+    p, s = changed_part(old, new)
+    L = len(old); a, b = p, L - s
+    lo, hi = 0, L
+    while True:
+        h = hits(text, old[lo:hi]) if hi > lo else []
+        if len(h) == 1: return h[0] + (a - lo), h[0] + (b - lo)
+        if len(h) > 1:   # more than once: take the one among the slide's other words, if exactly one is
+            score = [sum(1 for c in ctx if len(c) >= 12 and c in text[max(0, x - 3000):x + 3000]) for x in h]
+            best = max(score)
+            if best and score.count(best) == 1:
+                x = h[score.index(best)]; return x + (a - lo), x + (b - lo)
+            return 'appears more than once in the slide file; say which one'
+        if (lo, hi) == (a, b) or (a - lo) + (hi - b) <= 6: return None
+        lo, hi = min(a, lo + 1), max(b, hi - 1)
+
+def inside_quote(old, new):
+    p, s = changed_part(old, new)
+    mid = old[p:len(old) - s] + new[p:len(new) - s]
+    return '“' in mid or '”' in mid or old[:p].count('“') > old[:p].count('”')
+
+ENC = {'’': '&rsquo;', '‘': '&lsquo;', '“': '&ldquo;', '”': '&rdquo;', '—': '&mdash;',
+       '–': '&ndash;', '…': '&hellip;', "'": '&rsquo;', '"': '&quot;', ' ': ' ', '\n': ' '}
+def as_shown(t):   # the text as the rebuilt page will show it (encode() turns ' into a curly apostrophe)
+    return t.replace("'", '\u2019').replace('\u00a0', ' ').replace('\n', ' ')
+def encode(t):
+    t = t.replace('\\', '\\\\').replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+    return ''.join(ENC.get(c, c) for c in t)
+
+DEC = {}
+def other_home(old):
+    """the other slide file that holds this text, if any (a borrowed slide)"""
+    w = max(re.split(r'\s{2,}|•', old), key=len).strip()[:60]
+    if len(w) < 8: return None
+    for dp, _, fs in os.walk('decks/src'):
+        for f in fs:
+            if f.endswith('.py'):
+                p = os.path.join(dp, f)
+                if p != CH['src'] and w in DEC.setdefault(p, decode(open(p, encoding='utf-8').read())[0]): return p
+    return None
+
+# ---------- lock 2: what git sees ----------
+def snapshot():
+    r = subprocess.run(['git', 'status', '--porcelain', '-uall', '-z'], capture_output=True, check=True).stdout.decode()
+    snap = {}
+    for e in r.split('\0'):
+        if len(e) > 3:
+            p = e[3:]
+            snap[p] = hashlib.sha1(open(p, 'rb').read()).hexdigest() if os.path.isfile(p) else 'gone'
+    return snap
+def allowed(p):
+    return p in (CH['src'], CH['out'], CH['out'].replace('.html', '.json'), CH['queue']) or any(p.startswith(a) for a in CH['also'])
+
+def keep(paths):
+    return {p: open(p, 'rb').read() if os.path.exists(p) else None for p in paths}
+def put_back(saved):
+    for p, b in saved.items():
+        if b is None:
+            if os.path.exists(p): os.remove(p)
+        else: open(p, 'wb').write(b)
+
+def on_slide(n):
+    h = open(CH['out'], encoding='utf-8').read()
+    secs = re.findall(r'<section\b.*?</section>', h, flags=re.S)
+    if not isinstance(n, int) or not 1 <= n <= len(secs): return ''
+    return norm(H.unescape(re.sub(r'<[^>]+>', '', secs[n - 1])))
+
+def build():
+    for b in CH['build']:
+        r = subprocess.run([sys.executable, b], capture_output=True, text=True, timeout=600)
+        if r.returncode: return (r.stderr or r.stdout).strip().splitlines()[-6:]
+    return None
+
+def queue(slide, title, items):
+    if not items: return
+    new = not os.path.exists(CH['queue'])
+    with open(CH['queue'], 'a', encoding='utf-8') as f:
+        if new:
+            f.write('# Edits waiting for review (Chapter %s)\n\nMade in the page (decks/edit.py) and not applied: quotations, '
+                    'and text the server could not place safely. Apply by hand (check quotations against their source), '
+                    'then delete the entry.\n' % ARGS.chapter)
+        for e, why in items:
+            f.write('\n## Slide %s: %s\n\n%s, %s. Why not applied: %s.\n\n- Was: %s\n- Now: %s\n'
+                    % (slide, title, datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), 'notes' if e.get('notes') else 'slide text',
+                       why, e['old'].strip(), e['new'].strip()))
+
+LOCK = threading.Lock()
+def save(req):
+    slide, title = req.get('slide'), (req.get('title') or '')[:80]
+    src = open(CH['src'], encoding='utf-8').read()
+    text, spans = decode(src)
+    plan, held = [], []
+    ctx = [norm(c) for c in req.get('ctx', []) if len(c.strip()) >= 12]
+    borrowed = None
+    if ctx and not any(c in text for c in ctx):   # none of this slide's words are in this chapter's file: a borrowed slide
+        borrowed = next((h for h in map(other_home, sorted(ctx, key=len, reverse=True)) if h), 'another file')
+    for e in req.get('edits', []):
+        old, new = norm(e.get('old', '')), norm(e.get('new', ''))
+        if old == new: continue
+        if borrowed:
+            held.append((e, 'this slide comes from %s (another chapter&rsquo;s file), which edit mode never changes; to change it here, ask for the slide to be copied into this chapter' % borrowed)); continue
+        if e.get('qzone') or inside_quote(old, new):
+            held.append((e, 'a quotation; check it against its source first')); continue
+        if '%' in new and '%' not in old:
+            held.append((e, 'a % sign can break the slide code')); continue
+        r = locate(text, old, new, ctx)
+        if not isinstance(r, tuple):
+            home = None if r else other_home(old)
+            held.append((e, r or ('it lives in %s, another chapter&rsquo;s file, which edit mode never changes' % home if home
+                                  else 'not found as written in the slide file (a helper builds it)'))); continue
+        p, s = changed_part(old, new)
+        a, b = r
+        s0 = spans[a][0] if a < len(spans) else len(src)
+        s1 = spans[b - 1][1] if b > a else s0
+        plan.append((s0, s1, encode(new[p:len(new) - s]), dict(e, _w=as_shown(new[max(0, p - 12):len(new) - s + 12]))))
+    plan.sort(key=lambda x: x[0], reverse=True)
+    ok, last = [], None
+    for s0, s1, t, e in plan:
+        if last is not None and s1 > last: held.append((e, 'overlaps another edit on this slide')); continue
+        ok.append((s0, s1, t)); last = s0
+    for s0, s1, t in ok: src = src[:s0] + t + src[s1:]
+
+    msg = {'saved': len(ok), 'held': [{'text': e['new'][:80], 'why': w} for e, w in held], 'reload': False}
+    if not ok:
+        queue(slide, title, held); return msg
+    try: compile(src, CH['src'], 'exec')
+    except SyntaxError as x:
+        queue(slide, title, held + [(e, 'the change broke the slide code (%s)' % x.msg) for *_, e in plan])
+        return dict(msg, saved=0, error='The change would break the slide file. Nothing saved; it is on the review list.')
+    dirty = subprocess.run(['git', 'diff', '--quiet', 'HEAD', '--', CH['src']]).returncode != 0
+    before = snapshot()
+    saved = keep([CH['src'], CH['out'], CH['out'].replace('.html', '.json'), CH['queue']] +
+                 [os.path.join(a, f) for a in CH['also'] if os.path.isdir(a) for f in os.listdir(a)])
+    open(CH['src'], 'w', encoding='utf-8').write(src)
+    err = build()
+    if err:
+        put_back(saved)
+        return dict(msg, saved=0, error='The build failed; nothing saved. ' + ' / '.join(err))
+    shown = on_slide(slide)   # the new words must now be on that slide, or the edit landed somewhere else
+    missing = [e for s0, s1, t, e in plan if (s0, s1, t) in ok and e['_w'].strip() and e['_w'] not in shown]
+    if missing:
+        put_back(saved)
+        queue(slide, title, held + [(e, 'it could not be placed on this slide with certainty') for *_, e in plan])
+        return dict(msg, saved=0, held=msg['held'] + [{'text': e['new'][:80], 'why': 'it could not be placed on this slide with certainty'} for e in missing],
+                    error='Nothing saved; the edits are on the review list.')
+    queue(slide, title, held)
+    after = snapshot()
+    bad = sorted(p for p in set(before) | set(after) if before.get(p, 'clean') != after.get(p, 'clean') and not allowed(p))
+    if bad:   # lock 2
+        put_back(saved)
+        return dict(msg, saved=0, error='Lock 2: the rebuild also changed %s. Your edit is undone and nothing is committed; those files are left for you to look at (another session may be working on them).' % ', '.join(bad[:5]))
+    msg['reload'] = True
+    if ARGS.no_commit: msg['commit'] = 'not committed (--no-commit)'
+    elif dirty: msg['commit'] = 'saved, not committed: %s had other uncommitted changes' % CH['src']
+    else:
+        paths = [p for p in (CH['src'], CH['out'], CH['out'].replace('.html', '.json'), CH['queue']) if os.path.exists(p)]
+        subprocess.run(['git', 'add', '--'] + paths, check=True)
+        r = subprocess.run(['git', 'commit', '-q', '-m', 'Chapter %s: text edited in the page, slide %s (%s)' % (ARGS.chapter, slide, re.sub(r'\s+', ' ', title)[:60]),
+                            '--'] + paths, capture_output=True, text=True)
+        msg['commit'] = 'committed' if r.returncode == 0 else 'saved, commit failed: ' + (r.stderr or r.stdout).strip()[:200]
+    return msg
+
+class Handler(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *a): pass
+    def end_headers(self):
+        self.send_header('Cache-Control', 'no-store'); super().end_headers()
+    def do_GET(self):
+        path = self.path.split('?')[0].split('#')[0]
+        if path == '/':
+            self.send_response(302); self.send_header('Location', '/' + CH['out']); self.end_headers(); return
+        if path in ('/' + CH['out'], '/__edit/edit.js'):
+            if path == '/__edit/edit.js':
+                body, ctype = open(CLIENT, 'rb').read(), 'text/javascript'
+            else:
+                h = open(CH['out'], encoding='utf-8').read()
+                i = h.rfind('</html>'); i = len(h) if i < 0 else i
+                h = h[:i] + '<script>window.EDIT_CHAPTER=%s</script><script src="/__edit/edit.js"></script>' % json.dumps(ARGS.chapter) + h[i:]
+                body, ctype = h.encode('utf-8'), 'text/html; charset=utf-8'
+            self.send_response(200); self.send_header('Content-Type', ctype); self.send_header('Content-Length', str(len(body)))
+            self.end_headers(); self.wfile.write(body); return
+        return super().do_GET()
+    def do_POST(self):
+        origin = self.headers.get('Origin', '')
+        if self.path != '/__edit/save' or origin not in ('http://localhost:%d' % ARGS.port, 'http://127.0.0.1:%d' % ARGS.port):
+            self.send_error(403); return
+        req = {}
+        try:
+            req = json.loads(self.rfile.read(int(self.headers.get('Content-Length', 0))))
+            with LOCK: res = save(req)
+        except Exception as x:
+            res = {'saved': 0, 'held': [], 'error': 'Server error: %r' % x}
+        print('slide %s: %s' % (req.get('slide', '?'), res), flush=True)
+        body = json.dumps(res).encode()
+        self.send_response(200); self.send_header('Content-Type', 'application/json'); self.send_header('Content-Length', str(len(body)))
+        self.end_headers(); self.wfile.write(body)
+
+if __name__ == '__main__':
+    ap = argparse.ArgumentParser(description='Edit a chapter deck’s text in the page.')
+    ap.add_argument('chapter', choices=sorted(CHAPTERS), help='a chapter not yet taught')
+    ap.add_argument('--port', type=int)
+    ap.add_argument('--no-commit', action='store_true', help='save and rebuild, but leave committing to you')
+    ap.add_argument('--no-build', action='store_true', help='skip the build at start')
+    ap.add_argument('--no-open', action='store_true', help='do not open the browser')
+    ARGS = ap.parse_args()
+    ARGS.port = ARGS.port or 8000 + int(ARGS.chapter)
+    CH = CHAPTERS[ARGS.chapter]
+    if not ARGS.no_build:
+        print('building Chapter %s…' % ARGS.chapter, flush=True)
+        e = build()
+        if e: sys.exit('build failed:\n' + '\n'.join(e))
+    url = 'http://localhost:%d/%s' % (ARGS.port, CH['out'])
+    srv = http.server.ThreadingHTTPServer(('127.0.0.1', ARGS.port), Handler)
+    print('Edit mode for Chapter %s: %s\nEsc (or e) on a slide to edit it; Esc again saves. Ctrl-C here to stop.' % (ARGS.chapter, url), flush=True)
+    if not ARGS.no_open: webbrowser.open(url)
+    try: srv.serve_forever()
+    except KeyboardInterrupt: pass

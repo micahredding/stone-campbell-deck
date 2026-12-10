@@ -1,0 +1,52 @@
+{
+ "deck": "decks/chapter11.html",
+ "source": "decks/src/week11/slides.py",
+ "built_by": "decks/src/week11map/build.py",
+ "slides": [
+  {
+   "index": 0,
+   "n": 1,
+   "title": "Otter Creek Fall 2026 Our Wild Democracy The Story, Promise, and Future of the Churches of",
+   "path": "spine",
+   "doc": null
+  },
+  {
+   "index": 1,
+   "n": 2,
+   "title": "Our Wild Democracy Chapter 11 Restoration and Science Draft subtitle",
+   "path": "spine",
+   "doc": null
+  },
+  {
+   "index": 2,
+   "n": 3,
+   "title": "Placeholder Placeholder: the chapter's slides go here.",
+   "path": "spine",
+   "doc": null
+  },
+  {
+   "index": 3,
+   "n": 4,
+   "title": "(black)",
+   "path": "spine",
+   "doc": null
+  }
+ ],
+ "spine": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "branches": [],
+ "sections": [
+  {
+   "label": "Opening",
+   "at": 1
+  }
+ ],
+ "docs": [],
+ "doc_doors": [],
+ "quotes": [],
+ "unmatched": []
+}

@@ -1,0 +1,30 @@
+# Chapter 11, "Restoration and Science", as a map deck: the slides in decks/src/week11/slides.py.
+# Same builder as Chapters 4-12 (decks/src/mapdeck.py).
+#   python3 decks/src/week11map/build.py        ->  decks/chapter11.html
+# Edit text in the page: python3 decks/edit.py 11 (decks/EDIT_MODE.md)
+import os, sys
+_H = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(_H, '..'))
+import mapdeck, resources as R
+
+SIDE = [
+    # (label, first-slide anchor, last-slide anchor)
+]
+SECTIONS = [
+    ('Opening', 'Restoration and Science</h1>'),
+]
+def docs(between, clean):
+    return []   # the source documents for the document view (z), once the chapter quotes them
+CONF = {
+    'part': '11', 'key': 'w11', 'chapter': 'Chapter 11', 'title': 'Chapter 11 &middot; Restoration and Science',
+    'page_title': 'Chapter 11 &middot; Restoration and Science',
+    'out': 'decks/chapter11.html', 'source': 'decks/src/week11/slides.py', 'built_by': 'decks/src/week11map/build.py',
+    'side': SIDE, 'sections': SECTIONS, 'docs': docs, 'short': dict(R.SHORT), 'doc_doors': [], 'doc_order': R.doc_order,
+}
+mapdeck.build(CONF)
+
+# slim the embedded images, as Chapters 9, 10 and 12 do (reuse Chapter 8's slim())
+src = open(os.path.join(_H, '..', 'week8map', 'build.py')).read()
+i = src.index('def slim('); j = src.index("slim('decks/chapter8.html')")
+exec(src[i:j])
+slim('decks/chapter11.html')
