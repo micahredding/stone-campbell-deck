@@ -339,7 +339,20 @@ if __name__ == '__main__':
         e = build()
         if e: sys.exit('build failed:\n' + '\n'.join(e))
     url = 'http://localhost:%d/%s' % (ARGS.port, CH['out'])
-    srv = http.server.ThreadingHTTPServer(('127.0.0.1', ARGS.port), Handler)
+    try: srv = http.server.ThreadingHTTPServer(('127.0.0.1', ARGS.port), Handler)
+    except OSError:   # the port is taken: if by an older edit server (say, one started before an update), replace it
+        import signal, time
+        pids = subprocess.run(['lsof', '-t', '-iTCP:%d' % ARGS.port, '-sTCP:LISTEN'], capture_output=True, text=True).stdout.split()
+        old = [p for p in pids if 'decks/edit.py' in subprocess.run(['ps', '-o', 'command=', '-p', p], capture_output=True, text=True).stdout]
+        if not pids or len(old) != len(pids):
+            sys.exit('Port %d is in use by another program. Try: python3 decks/edit.py %s --port %d' % (ARGS.port, ARGS.chapter, ARGS.port + 100))
+        for p in old: os.kill(int(p), signal.SIGTERM)
+        print('Stopped the older edit server on port %d (PID %s); starting this one.' % (ARGS.port, ', '.join(old)), flush=True)
+        for _ in range(50):
+            time.sleep(.1)
+            try: srv = http.server.ThreadingHTTPServer(('127.0.0.1', ARGS.port), Handler); break
+            except OSError: pass
+        else: sys.exit('The older edit server did not stop; close its terminal, then run this again.')
     print('Edit mode for Chapter %s: %s\nEsc (or e) on a slide to edit it; Esc again saves. Ctrl-C here to stop.' % (ARGS.chapter, url), flush=True)
     if not ARGS.no_open: webbrowser.open(url)
     try: srv.serve_forever()
