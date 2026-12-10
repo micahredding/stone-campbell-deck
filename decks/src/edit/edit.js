@@ -25,14 +25,24 @@
     '#editmsg{position:fixed;top:50px;left:50%;transform:translateX(-50%);z-index:80;max-width:min(760px,90vw);display:none;'+
       'background:#ede4d3;color:#1a140f;font:15px/1.45 -apple-system,system-ui,sans-serif;padding:14px 18px;border-radius:6px;box-shadow:0 6px 30px rgba(0,0,0,.6)}'+
     '#editmsg b{font-weight:700}#editmsg ul{margin:6px 0 0 18px;padding:0}#editmsg .x{margin-top:8px;font-size:12px;opacity:.7}'+
+    '#notepanel{position:fixed;top:48px;right:16px;width:min(460px,92vw);z-index:75;display:none;background:#ede4d3;color:#1a140f;'+
+      'font:14px/1.4 -apple-system,system-ui,sans-serif;padding:12px 14px;border-radius:6px;box-shadow:0 6px 30px rgba(0,0,0,.6)}'+
+    '#notepanel textarea{width:100%;box-sizing:border-box;height:90px;font:15px/1.4 -apple-system,system-ui,sans-serif;padding:6px;border:1px solid #c9a24a;border-radius:4px;resize:vertical}'+
+    '#notepanel .sel{font-style:italic;margin:4px 0 6px;color:#5a4a33}#notepanel .row{display:flex;gap:8px;justify-content:flex-end;margin-top:8px;align-items:center}'+
+    '#notepanel .row span{flex:1;font-size:12px;opacity:.7}#notepanel button{font:600 13px -apple-system,system-ui,sans-serif;border:1px solid #1a140f;background:#c9a24a;color:#1a140f;border-radius:4px;padding:3px 10px;cursor:pointer}'+
+    '#notepanel ul{margin:8px 0 0 16px;padding:0;font-size:12px;color:#5a4a33}#editnotecount{font-weight:400;font-size:12px}'+
     '#edithint{position:fixed;left:12px;top:8px;z-index:40;font:12px -apple-system,system-ui,sans-serif;color:#c9a24a;opacity:.75;transition:opacity 1s}';
   document.head.appendChild(css);
   var bar=document.createElement('div');bar.id='editbar';
   bar.innerHTML='<span id=editwhere>Editing</span><span class=grow>Click text to change it &middot; Esc or &#8984;S saves &middot; &#8984;Z undoes</span>'+
-    '<button id=editsave>Save</button><button id=editdiscard>Discard</button>';
+    '<span id=editnotecount></span><button id=editnote title="A request in words, for Claude to carry out">Note to Claude</button><button id=editsave>Save</button><button id=editdiscard>Discard</button>';
   var msg=document.createElement('div');msg.id='editmsg';
   var hint=document.createElement('div');hint.id='edithint';hint.textContent='Edit mode ready: Esc or e edits this slide';
-  B.appendChild(bar);B.appendChild(msg);B.appendChild(hint);
+  var np=document.createElement('div');np.id='notepanel';
+  np.innerHTML='<b>Note to Claude</b> about this slide<div class=sel id=notesel></div>'+
+    '<textarea id=notetext placeholder="e.g. make this text larger; put Campbell&rsquo;s portrait at the side; split this into two slides"></textarea>'+
+    '<div class=row><span>&#8984;Enter sends &middot; Esc closes</span><button id=notesend>Send</button></div><ul id=notelist></ul>';
+  B.appendChild(bar);B.appendChild(msg);B.appendChild(hint);B.appendChild(np);
   setTimeout(function(){hint.style.opacity='0'},5000);
   function show(html,sticky){msg.innerHTML=html+(sticky?'<div class=x>Click or press any key to close</div>':'');msg.style.display='block'}
   function hide(){msg.style.display='none'}
@@ -55,7 +65,7 @@
     recs=texts(sec).map(function(n){var b=block(n);return {n:n,t:n.nodeValue,b:b,bt:b.textContent}});
     var slides=[].slice.call(document.querySelectorAll('#deck .slide'));
     document.getElementById('editwhere').textContent='Editing slide '+(slides.indexOf(sec)+1);
-    on=true;B.classList.add('editing');hide();hint.style.opacity='0';
+    on=true;B.classList.add('editing');hide();hint.style.opacity='0';refreshNotes();
   }
   function collect(){
     var edits=[],broken=new Set(),known=new Set(recs.map(function(r){return r.n}));
@@ -110,16 +120,48 @@
         e.preventDefault();e.stopImmediatePropagation();enter()}
       return}
     e.stopImmediatePropagation();   // while editing, keys type: the deck does not move
+    if(np.style.display==='block'){
+      if(e.key==='Escape'){e.preventDefault();closeNote()}
+      else if(e.key==='Enter'&&(e.metaKey||e.ctrlKey)){e.preventDefault();sendNote()}
+      return}
     if(e.key==='Escape'||((e.metaKey||e.ctrlKey)&&(e.key==='s'||e.key==='S'))){e.preventDefault();save();return}
     if(e.key==='Enter')e.preventDefault();   // one line stays one line
   },true);
   ['click','touchend','touchstart','mousedown'].forEach(function(t){
     window.addEventListener(t,function(e){
       if(!on&&t==='click'&&!e.target.closest('#editmsg button')&&closeMsg()){e.stopImmediatePropagation();return}
-      if(on&&!e.target.closest('#editbar'))e.stopImmediatePropagation()},true)});
-  document.addEventListener('paste',function(e){if(!on)return;e.preventDefault();
+      if(on&&!e.target.closest('#editbar,#notepanel'))e.stopImmediatePropagation()},true)});
+  document.addEventListener('paste',function(e){if(!on||e.target.closest&&e.target.closest('#notepanel'))return;e.preventDefault();
     document.execCommand('insertText',false,(e.clipboardData||window.clipboardData).getData('text/plain').replace(/\s*\n\s*/g,' '))},true);
   document.addEventListener('drop',function(e){if(on)e.preventDefault()},true);
+  // ---- notes to Claude: saved to the chapter's NOTES_FOR_CLAUDE.md, for a Claude session to carry out ----
+  var noteSel='';
+  function slideNo(){return [].slice.call(document.querySelectorAll('#deck .slide')).indexOf(sec)+1}
+  function refreshNotes(list){
+    function show_(l){var mine=l.filter(function(x){return x.slide===slideNo()});
+      document.getElementById('editnotecount').textContent=mine.length?(mine.length+' note'+(mine.length>1?'s':'')+' waiting for Claude'):'';
+      document.getElementById('notelist').innerHTML=mine.map(function(x){return '<li>'+esc(x.line)+'</li>'}).join('')}
+    if(list){show_(list);return}
+    fetch('/__edit/notes').then(function(r){return r.json()}).then(show_).catch(function(){})}
+  function openNote(){
+    var t=(window.getSelection()?String(window.getSelection()):'').replace(/\s+/g,' ').trim();
+    noteSel=sec&&t&&sec.textContent.replace(/\s+/g,' ').indexOf(t)>=0?t.slice(0,300):'';
+    document.getElementById('notesel').textContent=noteSel?'About: \u201c'+noteSel+'\u201d':'';
+    np.style.display='block';var ta=document.getElementById('notetext');ta.focus()}
+  function closeNote(){np.style.display='none'}
+  function sendNote(){
+    var ta=document.getElementById('notetext'),text=ta.value.trim();if(!text)return;
+    var title=(sec.querySelector('h1,h2,.bigquote')||sec).innerText.replace(/\s+/g,' ').trim().slice(0,80);
+    fetch('/__edit/note',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({chapter:window.EDIT_CHAPTER,slide:slideNo(),title:title,sel:noteSel,text:text})})
+    .then(function(r){return r.json()}).then(function(r){
+      if(r.error){show('<b>Note not saved.</b> '+esc(r.error),true);return}
+      ta.value='';closeNote();refreshNotes(r.notes);
+      show('<b>Note saved for Claude.</b> '+esc(r.commit||'')+' Ask a Claude session to &ldquo;do the deck notes&rdquo;.');setTimeout(hide,2500)})
+    .catch(function(){show('<b>Could not reach the edit server.</b> Your note is still in the box.',true)})}
+  document.getElementById('editnote').addEventListener('mousedown',function(e){e.preventDefault()});   // keep the slide's selection
+  document.getElementById('editnote').addEventListener('click',function(e){e.stopPropagation();np.style.display==='block'?closeNote():openNote()});
+  document.getElementById('notesend').addEventListener('click',function(e){e.stopPropagation();sendNote()});
   document.getElementById('editsave').addEventListener('click',function(e){e.stopPropagation();save()});
   document.getElementById('editdiscard').addEventListener('click',function(e){e.stopPropagation();location.reload()});
 })();

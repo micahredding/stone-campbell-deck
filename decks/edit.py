@@ -132,8 +132,9 @@ def snapshot():
             p = e[3:]
             snap[p] = hashlib.sha1(open(p, 'rb').read()).hexdigest() if os.path.isfile(p) else 'gone'
     return snap
+def notes_path(): return os.path.join(os.path.dirname(CH['src']), 'NOTES_FOR_CLAUDE.md')
 def allowed(p):
-    return p in (CH['src'], CH['out'], CH['out'].replace('.html', '.json'), CH['queue']) or any(p.startswith(a) for a in CH['also'])
+    return p in (CH['src'], CH['out'], CH['out'].replace('.html', '.json'), CH['queue'], notes_path()) or any(p.startswith(a) for a in CH['also'])
 
 def keep(paths):
     return {p: open(p, 'rb').read() if os.path.exists(p) else None for p in paths}
@@ -167,6 +168,38 @@ def queue(slide, title, items):
             f.write('\n## Slide %s: %s\n\n%s, %s. Why not applied: %s.\n\n- Was: %s\n- Now: %s\n'
                     % (slide, title, datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), 'notes' if e.get('notes') else 'slide text',
                        why, e['old'].strip(), e['new'].strip()))
+
+# ---------- notes to Claude: requests in words ("make this text larger"), for a Claude session to carry out ----------
+NOTE_HEAD = ('# Notes for Claude (Chapter %s)\n\n'
+             'Written in the page (edit mode, "Note to Claude"). For a Claude session working on this chapter: carry out each '
+             'open note, following CLAUDE.md (quotations still follow the quote standard; ask Micah when a note is unclear), '
+             'then mark it done in place, keeping it: `- [x] ... (done YYYY-MM-DD, commit abc1234: what you did)`. '
+             'Slide numbers are as they were when the note was written; the title and the selected words find the slide if it moved.\n')
+OPEN = re.compile(r'^- \[ \] \*\*Slide (\d+)\*\*(.*)$', re.M)
+def open_notes():
+    p = notes_path()
+    return [{'slide': int(m.group(1)), 'line': ('Slide ' + m.group(1) + m.group(2)).replace('**', '')}
+            for m in OPEN.finditer(open(p, encoding='utf-8').read())] if os.path.exists(p) else []
+def add_note(req):
+    text = re.sub(r'\s*\n\s*', ' / ', (req.get('text') or '').strip())[:3000]
+    if not text: return {'error': 'The note is empty.'}
+    slide, title = req.get('slide'), re.sub(r'\s+', ' ', req.get('title') or '').strip()[:80]
+    sel = re.sub(r'\s+', ' ', req.get('sel') or '').strip()[:300]
+    p = notes_path()
+    dirty = os.path.exists(p) and subprocess.run(['git', 'diff', '--quiet', 'HEAD', '--', p]).returncode != 0
+    with open(p, 'a', encoding='utf-8') as f:
+        if f.tell() == 0: f.write(NOTE_HEAD % ARGS.chapter + '\n')
+        f.write('- [ ] **Slide %s** · %s · %s%s: %s\n' % (slide, title or '(untitled)', datetime.datetime.now().strftime('%Y-%m-%d %H:%M'),
+                                                        ' · about “%s”' % sel if sel else '', text))
+    res = {'ok': True, 'notes': open_notes()}
+    if ARGS.no_commit: res['commit'] = 'not committed (--no-commit)'
+    elif dirty: res['commit'] = 'saved, not committed: the notes file had other uncommitted changes'
+    else:
+        subprocess.run(['git', 'add', '--', p], check=True)
+        r = subprocess.run(['git', 'commit', '-q', '-m', 'Chapter %s: note to Claude on slide %s (%s)' % (ARGS.chapter, slide, text[:60]), '--', p],
+                           capture_output=True, text=True)
+        res['commit'] = 'committed' if r.returncode == 0 else 'saved, commit failed: ' + (r.stderr or r.stdout).strip()[:200]
+    return res
 
 LOCK = threading.Lock()
 def save(req):
@@ -259,6 +292,10 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.send_header('Cache-Control', 'no-store'); super().end_headers()
     def do_GET(self):
         path = self.path.split('?')[0].split('#')[0]
+        if path == '/__edit/notes':
+            body = json.dumps(open_notes()).encode()
+            self.send_response(200); self.send_header('Content-Type', 'application/json'); self.send_header('Content-Length', str(len(body)))
+            self.end_headers(); self.wfile.write(body); return
         if path == '/':
             self.send_response(302); self.send_header('Location', '/' + CH['out']); self.end_headers(); return
         if path in ('/' + CH['out'], '/__edit/edit.js'):
@@ -274,12 +311,12 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         return super().do_GET()
     def do_POST(self):
         origin = self.headers.get('Origin', '')
-        if self.path != '/__edit/save' or origin not in ('http://localhost:%d' % ARGS.port, 'http://127.0.0.1:%d' % ARGS.port):
+        if self.path not in ('/__edit/save', '/__edit/note') or origin not in ('http://localhost:%d' % ARGS.port, 'http://127.0.0.1:%d' % ARGS.port):
             self.send_error(403); return
         req = {}
         try:
             req = json.loads(self.rfile.read(int(self.headers.get('Content-Length', 0))))
-            with LOCK: res = save(req)
+            with LOCK: res = save(req) if self.path == '/__edit/save' else add_note(req)
         except Exception as x:
             res = {'saved': 0, 'held': [], 'error': 'Server error: %r' % x}
         print('slide %s: %s' % (req.get('slide', '?'), res), flush=True)

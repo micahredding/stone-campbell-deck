@@ -16,6 +16,12 @@ This builds Chapter 11, starts a small server on this Mac only, and opens the de
 
 Text only: pictures, figures and charts can't be edited. Edit mode exists only when the deck is opened through `decks/edit.py`. The built deck, GitHub Pages and the class site never contain it.
 
+## Notes to Claude
+
+For anything that isn't a simple text change ("make this text larger", "put Campbell's portrait at the side", "split this into two slides"), click **Note to Claude** in the gold bar. If you select words on the slide first, the note says which words it's about. ⌘Enter sends.
+
+Notes go to the chapter's `NOTES_FOR_CLAUDE.md` (for example `decks/src/week11/NOTES_FOR_CLAUDE.md`), one line each, with the slide number, title and time, and are committed. The bar shows how many notes on this slide are still waiting. To have them carried out, tell any Claude session working in this repo to "do the deck notes". CLAUDE.md tells it to read the file, make each change, rebuild, and mark each note done in place (never deleted).
+
 ## What it will not change (the review list)
 
 Some edits are not applied. They go to the chapter's `EDITS_PENDING.md` (for example `decks/src/week11/EDITS_PENDING.md`), and the page says why:
