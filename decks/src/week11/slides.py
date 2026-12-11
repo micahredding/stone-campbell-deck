@@ -188,9 +188,30 @@ A(SIDE(Q('It is a part of that great reform which Bacon applied to science, and 
   + N('Garfield, a Disciples preacher before he was president; in 1858 he debated the materialist William Denton.',
       'Hold this sentence: it is the whole chapter in one line.'), GARFIELD))
 
+
+# ---------- 4. WHY WE COULD BE OPEN TO SCIENCE (moved before the question, Micah 2026-12-11) ----------
+A(SECT('Why we could be open to science', 'We bound ourselves to a person and to facts', '', 'Note 37.'))
+A(SIDE(Q('The Bible is a book of facts, not of opinions, theories, abstract generalities, nor of verbal definitions',
+    'Alexander Campbell, <i>The Christian System</i>, ch. II &sect;VII, p. 19', 'Scripture read like evidence')
+  + N('Campbell reads Scripture the way science reads evidence. The same literal, historical reading freed the study of nature (Harrison).',
+      'Tammany Hall (speaker&rsquo;s note): in New York, 1834, Campbell asked to address the skeptics of the &ldquo;Halls of Science&rdquo;; Thanksgiving evening, an hour and a half. &ldquo;Christianity, a religion of facts, and not of opinions, was to be tried in the proper court, as other questions of fact are to be tried&rdquo;; it &ldquo;submits to the common judges, laws, and witnesses&rdquo; (MH 1834, pp. 39&ndash;40). A faith that asks to be tried by evidence cannot refuse the court when geology testifies.'), CAMPBELL))
+A(SIDE(Q('by the application of all those rules by which you arrive at the meaning of any book or writing in the world',
+    'Campbell, <i>Living Oracles</i>, Preface to the Narratives (1826), p. xvi', 'Scripture read like evidence')
+  + N('Scott and Galileo&rsquo;s telescope (speaker&rsquo;s note): &ldquo;It is related of Galileo, that he one day invited a man who was his opponent, to look through his telescope, and behold Jupiter and his four moons.&rdquo; The man refused. Scott: &ldquo;Are you that man?&rdquo; (<i>Messiahship</i>, 1859, p. 94). Ask the room.'), CAMPBELL))
+A(Q('It pleased God the Father, Son, and Holy Ghost&hellip; in the beginning, to create or make of nothing the world, and all things therein&hellip; ' + G('in the space of six days,') + ' and all very good.',
+    'Westminster Confession of Faith (1647), ch. IV.1, &ldquo;Of Creation&rdquo; &middot; Schaff, <i>Creeds of Christendom</i> 3:611', 'The creed the Campbells left')
+  + N('The Campbells were Seceder Presbyterians, bound to this Confession. The Shorter Catechism Q. 9 has the same phrase (Schaff 3:677). Checked against Schaff&rsquo;s English column (the Latin is interleaved in the OCR).'))
+A(CARD('No creed,<br>' + G('so no &ldquo;six days&rdquo; clause to defend.'),
+  'Westminster IV.1 binds &ldquo;in the space of six days&rdquo;; we bound no inference (note 37 B). Binding an inference is heresy (1832).', ''))
+A(Q('[The Westminster Confession] if rigidly enforced, would excommunicate a large proportion of the United Presbyterian church herself, for some do not believe what is taught in the Westminster Confession, ' + G('in the chapter on creation, in its geological bearings.'),
+    'W. C. McCune, a United Presbyterian pastor, quoted by C. L. Loos, &ldquo;Christian Union,&rdquo; <i>Millennial Harbinger</i> 1866, p. 172', 'A Presbyterian admits it')
+  + N('Our editors printed this as proof of their plea: &ldquo;human creeds are the true causes of divisions&rdquo; (Loos, same page). A Presbyterian had a creation chapter to defend against geology; we had none. Checked against the page image.',
+      'Also: Campbell, MH 1855, p. 68: &ldquo;No man ever had a mathematical creed, nor an astronomical, geological, or speculative creed.&rdquo; (He means creeds are for facts of the gospel, not systems.)'))
+A(CARD('We bound ourselves to Christ and to the facts.<br>' + G('Science can cost us an opinion.<br>It cannot cost us the faith.'),
+  '[ai] draft wording for Micah (outline step 11).', ''))
+
 # ---------- 4. THE QUESTION ----------
 A(CARD('Why were they so<br>' + G('at ease with science?'), 'The question the rest of the chapter answers.'))
-
 # ---------- 5. THE TURN: BENEDICT ----------
 A(SECT('The turn', 'Pope Benedict on the Enlightenment', '', 'Subiaco, April 1, 2005, the day before John Paul II died.'))
 A(SIDE(Q('From the beginning, Christianity has understood itself as the religion of the Logos, as ' + G('the religion according to reason.'),
@@ -216,7 +237,6 @@ A(SIDE(Q('the voice of reason had become too domesticated. &hellip; It was and i
 A(SIDE(Q('Only ' + G('creative reason,') + ' which in the crucified God is manifested as love, can really show us the way.',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 334', 'Creative reason')
   + N('Micah: the primacy of creative reason as the nature of the human person, and the ordering principle of how people relate in society.'), BENEDICT))
-
 A(CARD('When the church cannot give reason its voice,<br>' + G('reason goes on without it.'),
   'Micah (2026-12-11): if the church could not remain open to ongoing reform, reason would not stop. It would continue in the form of secularism and unbelief. Our predecessors understood this too.', ''))
 A(SIDE(Q('This creed system has been the fruitful source of all the corruptions in morals, as well as the parent of all the religious discords now in Christendom. ' + G('But for it Deism, Atheism, and Scepticism would have found no resting place amongst us.'),
@@ -248,23 +268,18 @@ A('<section class="slide" style="padding:0;background:#100d0a"><img src="%s" alt
 A(SKY('luther-worms-von-werner-1877.jpg', 'Worms, April 1521',
   'Flashback. Luther before Emperor Charles V and the Diet: his conscience &ldquo;captive to the Word of God.&rdquo; This is the root of the list; then: these are One Reformation.',
   credit='Anton von Werner, <i>Luther at the Diet of Worms</i>, 1877 (public domain)'))
+
+# ---------- 7a. ONE REFORMATION (Micah 2026-12-11: split of old step 8) ----------
 A(CARD('These are ' + G('One Reformation.'),
   'Micah: across church, government, education and research, for centuries; not accomplished once for all, but continually advanced. '
   'Coming out of Worms: the root of all of it.', ''))
-
-# ---------- 7. SCIENCE WAS A REFORM OF COMMUNITY ----------
-A(SECT('Science was a reform of community', '', '', 'Step 8 of the outline (revision 3).'))
 A(SIDE(Q('We are now living in the dawn of the future life&hellip; for we are now again beginning to have the knowledge of the creatures which we lost at Adam&rsquo;s Fall.',
     'Martin Luther, <i>Table Talk</i> (WA TR 1, no. 1160), in Harrison, <i>The Bible, Protestantism, and the Rise of Natural Science</i> (1998), p. 106', 'Luther')
   + N('Luther anticipates the advance of science. English secondhand via Harrison (and Ebeling); the Latin was checked against the page image.'), LUTHER))
 A(SIDE(Q('priests of the most high God, with respect to the book of nature',
     'Johannes Kepler to Herwart, 1598, in Harrison (1998), p. 198', 'Kepler')
   + N('Kepler sees himself as a priest. Also: &ldquo;I wished to be a theologian; for a long time I was troubled, but now see how God is also praised through my work in astronomy&rdquo; (Harrison 2015, p. 111). Cut if short.'), KEPLER))
-
 # Bacon introduced: science as the recovery of Christian thinking over pagan philosophy
-# (Micah, 2026-12-11: "As we introduce Bacon in this talk, we can make the point that the subsession dug up, which is that
-#  Bacon & the Royal Society framed their approach to science as the recovery of Christian thinking, over paganism.
-#  Protestants generally received it that way.")
 A(SIDE(Q('the ' + G('Luther') + ' of astrology',
     'Johannes Kepler, of himself &middot; in Harrison, <i>The Bible, Protestantism, and the Rise of Natural Science</i> (1998), p. 106', 'Kepler')
   + N('&ldquo;Astrology&rdquo; then covered what we call astronomy. Harrison: Kepler &ldquo;had actually claimed for himself the designation &lsquo;the Luther of astrology&rsquo;&rdquo; (citing Webster, <i>From Paracelsus to Newton</i>, p. 4). Not yet checked in Kepler&rsquo;s own words.',
@@ -292,10 +307,41 @@ A(SIDE(Q('If, therefore, a Luther had been required in regard to the first; a Ba
   + N('The sentence before: &ldquo;It was in science as it was in religion, the ministers of nature, like the ministers of revelation, had lost the key of knowledge.&rdquo;',
       'Scott&rsquo;s ordinals are loose (read literally they reverse); quote it whole and let &ldquo;works of God / words of God&rdquo; carry it. Same page: Luther and others &ldquo;had poured merited contempt upon the entitities and quidities&mdash;the verbiage of the Aristotelian philosophy.&rdquo;',
       'Source: SCRL retyped edition, archive.org scrl-christian-georgetown-ky-vol-1-1837 (quote bank E22).'), WSCOTT))
-
 A(SIDE(Q('And thus I conceive that I perform ' + G('the office of a true priest of the sense') + ' (from which all knowledge in nature must be sought, unless men mean to go mad) and a not unskillful interpreter of its oracles',
     'Francis Bacon, <i>The Great Instauration</i>, &ldquo;The Plan of the Work&rdquo; (Spedding trans.)', 'Bacon: a priest')
   + N('Bacon sees the experimenter as a priest. From Micah&rsquo;s Notational note &ldquo;Scientist as Priest&rdquo; (2021), which also has the Latin <i>Novum Organum</i> version: the senses as &ldquo;sacred high priests of nature.&rdquo;'), BACON))
+A(SIDE(Q('They both may lay equal claim to the word ' + G('Reformation') + '; the one having compass&rsquo;d it in Religion, the other purposing it in Philosophy.',
+    'Sprat, <i>History of the Royal-Society</i> (1667), p. 371', 'Church and Society')
+  + N('The Royal Society&rsquo;s own historian on our side. Page inferred from running heads.'), SPRAT))
+
+# ---------- 7b. THE REFORM CONTINUES ----------
+# (Micah 2026-12-11: "The reform was ongoing, and we understood it as ongoing, and needing to be continued in our time by us.")
+A(SECT('One Reformation', 'The reform continues', '', 'Micah (2026-12-11): the reform was ongoing, and we understood it as ongoing, and needing to be continued in our time by us.'))
+A(SIDE(Q('But the revolution had gone too far to be stopped. Men soon outgrew their creed&hellip; and with the growth of mind, ' + G('reformation succeeded reformation; nor has the work yet ceased.'),
+    'I. E. [Isaac Errett], &ldquo;A Plea for Reformation&rdquo; No. 3, <i>Millennial Harbinger</i> 1861, p. 132', 'Reformation succeeded reformation')
+  + N('Page image checked 2026-12-11 (archive.org millennialharbinger1861, n138). Exact; the ellipsis drops &ldquo;and a new creed and a new party necessarily succeeded;&rdquo;.',
+      'Same page: the Calvinists, Anglicans, Nonconformists, Baptists, Quakers, Methodists: &ldquo;We recognize a need for all of them, and a good work which every one has in turn accomplished.&rdquo;'), ERRETT))
+A(SIDE(Q('the divine plan has been, by ' + G('successive and progressive reformations,') + ' to restore his people ultimately to the purity and integrity of Primitive Christianity; and that the highest claim which any past reformation can sustain, is to have contributed ' + G('partially and imperfectly') + ' to this grand result',
+    'I. E. [Isaac Errett], &ldquo;A Plea for Reformation&rdquo; No. 3, <i>Millennial Harbinger</i> 1861, p. 132', 'Successive and progressive')
+  + N('Page image checked 2026-12-11. Every past reformation, ours included, is partial: the work is handed on.'), ERRETT))
+A(SIDE(Q('A farther reformation is needed, or, at least, ' + G('a carrying fully out of the Protestant principles to the legitimate issue,') + ' as is confessed by all intelligent and pious Protestants. For that effort we plead',
+    'A. C., &ldquo;Aspects of Romanism,&rdquo; <i>Millennial Harbinger</i> 1837, p. 250', 'A farther reformation')
+  + N('[ai] Checked against the vault OCR of MH 1837 (OCR slips only: &ldquo;atleast&rdquo;, &ldquo;carrytne&rdquo;, &ldquo;levitimate&rdquo;); page image not yet viewed.'), CAMPBELL))
+A(SIDE(Q('carrying out the true Protestant principle to its legitimate issue',
+    'A. C., &ldquo;Address to Non-Subscribers,&rdquo; <i>Millennial Harbinger</i> 1837, p. 48', 'The Protestant principle')
+  + N('Campbell, 1837 (p. 250): &ldquo;A farther reformation is needed, or, at least, a carrying fully out of the Protestant principles to the legitimate issue.&rdquo;',
+      'Campbell, 1856, on Rice: &ldquo;We, indeed, carry the Protestant principle out, while Mr. Rice does not and dare not.&rdquo;'), CAMPBELL))
+A(SIDE(Q('that Protestant principle which, striking down priestly tyranny, and recognizing ' + G('the dignity of human nature,') + ' gives the Bible to the people as the common property of all.',
+    'I. E. [Isaac Errett], &ldquo;A Plea for Reformation&rdquo; No. 8, <i>Millennial Harbinger</i> 1861, p. 495', 'The Protestant principle')
+  + N('Page image checked 2026-12-10. The surrounding article is a sectarian Protestant-vs-Catholic comparison; quote the sentence, not the argument.'), ERRETT))
+A(Q('Since the days of Bacon our scientific men have adopted the practical and truly scientific mode&hellip; We plead for the same principle in the contemplation of religious truth.',
+    'Unsigned, &ldquo;Speculation in Religion,&rdquo; <i>Christian Baptist</i> IV (June 4, 1827), p. 218', 'They knew it')
+  + N('Say &ldquo;the <i>Christian Baptist</i>&rdquo; unless authorship is confirmed.'))
+A(CARD('The reform was ongoing,<br>' + G('and ours to continue in our time.'),
+  'Micah (2026-12-11): the reform was ongoing, and we understood it as ongoing, and needing to be continued in our time by us.', ''))
+
+# ---------- 7c. BACONIAN SCIENCE WAS A REFORM OF COMMUNITY ----------
+A(SECT('Baconian science', 'A reform of community, not of beliefs', '', 'Micah, 2026-12-11 outline.'))
 A(SIDE(Q('places all wits and understandings ' + G('nearly on a level.'),
     'Francis Bacon, <i>Novum Organum</i> I.61 (Spedding trans.)', 'Bacon: equal dignity')
   + N('Bacon&rsquo;s claim is about method: the work no longer depends on one great mind. Equality as participants in a common work.',
@@ -311,21 +357,11 @@ A(SIDE(Q('they have freely admitted Men of different Religions, Countries, and P
   + N('Founded 1660; Boyle a founding fellow; Newton its president 1703&ndash;27.',
       'Say &ldquo;one of the oldest scientific societies in the world, still meeting today&rdquo; or &ldquo;which calls itself the oldest scientific academy in continuous existence&rdquo; (royalsociety.org). Not &ldquo;longest-running&rdquo;: the Leopoldina (1652) is older.',
       'Sprat also: they escaped &ldquo;the prejudices that use to arise from Authority, from unequality of Persons&rdquo; (p. 92).'), SPRAT))
-A(SIDE(Q('They both may lay equal claim to the word ' + G('Reformation') + '; the one having compass&rsquo;d it in Religion, the other purposing it in Philosophy.',
-    'Sprat, <i>History of the Royal-Society</i> (1667), p. 371', 'Church and Society')
-  + N('The Royal Society&rsquo;s own historian on our side. Page inferred from running heads.'), SPRAT))
 A(CARD('We order the community<br>' + G('before we order the knowledge.'),
   'Micah&rsquo;s thesis (2026-12-10). The breakthrough was a new way of standing toward each other before it was a new theory.', 'What Bacon teaches'))
 
-# ---------- 8. SO OUR PEOPLE REFORMED THE CHURCH THE SAME WAY ----------
-A(SECT('So our people reformed the church', 'the same way', '', 'The hinge of the chapter.'))
-A(SIDE(Q('carrying out the true Protestant principle to its legitimate issue',
-    'A. C., &ldquo;Address to Non-Subscribers,&rdquo; <i>Millennial Harbinger</i> 1837, p. 48', 'The Protestant principle')
-  + N('Campbell, 1837 (p. 250): &ldquo;A farther reformation is needed, or, at least, a carrying fully out of the Protestant principles to the legitimate issue.&rdquo;',
-      'Campbell, 1856, on Rice: &ldquo;We, indeed, carry the Protestant principle out, while Mr. Rice does not and dare not.&rdquo;'), CAMPBELL))
-A(SIDE(Q('that Protestant principle which, striking down priestly tyranny, and recognizing ' + G('the dignity of human nature,') + ' gives the Bible to the people as the common property of all.',
-    'I. E. [Isaac Errett], &ldquo;A Plea for Reformation&rdquo; No. 8, <i>Millennial Harbinger</i> 1861, p. 495', 'The Protestant principle')
-  + N('Page image checked 2026-12-10. The surrounding article is a sectarian Protestant-vs-Catholic comparison; quote the sentence, not the argument.'), ERRETT))
+# ---------- 8. OUR REFORM WAS A REFORM OF COMMUNITY ----------
+A(SECT('Our reform', 'A reform of community, not of beliefs', '', 'The hinge of the chapter. Wraps with the table.'))
 A(SIDE(Q('the grand design and native tendency of our holy religion [is] to reconcile and unite men ' + G('to God, and to each other,') + ' in truth and love.',
     'Thomas Campbell, <i>Declaration and Address</i> (1809)', 'Declaration and Address')
   + N('Exact text: &ldquo;That it is the grand design and native tendency of our holy religion to reconcile and unite men to God, and to each other, in truth and love.&rdquo; The bracketed [is] is ours; drop it and show the exact line if preferred.'), TCAMPBELL))
@@ -346,11 +382,12 @@ A(SIDE(Q('Our Institution has been denominated &ldquo;Bacon College,&rdquo; in h
   + N('The founders&rsquo; own stated reason for the name. Johnson goes on: to wrest from Aristotle&rsquo;s followers &ldquo;the sceptre which, for more than 200 years, they had swayed over the human mind.&rdquo;',
       'Scott, same volume (pp. 30&ndash;31): the founders offered &ldquo;the name of &lsquo;the Father of Experimental Philosophy,&rsquo; as a symbol of the uncorrupted interpretation of nature which they have themselves embraced.&rdquo;',
       'Micah (2026-12-10): these lines show &ldquo;they perceived embracing science as overthrowing paganism.&rdquo; Quote bank E23&ndash;E24.'), JTJOHNSON))
-A(Q('Since the days of Bacon our scientific men have adopted the practical and truly scientific mode&hellip; We plead for the same principle in the contemplation of religious truth.',
-    'Unsigned, &ldquo;Speculation in Religion,&rdquo; <i>Christian Baptist</i> IV (June 4, 1827), p. 218', 'They knew it')
-  + N('Say &ldquo;the <i>Christian Baptist</i>&rdquo; unless authorship is confirmed.'))
+A(CARD('The scientists rebuilt their community around the evidence.<br>' + G('Our fathers rebuilt the church around a person and a table.'),
+  '[ai] draft wording (note 37). Every believer an equal and a priest. The table is where the reordered relationships are enacted every week.', 'The table'))
+A(CARD('&ldquo;Who said so?&rdquo;<br>' + G('&ldquo;Is it so?&rdquo;'),
+  'Acts 17:11, the Bereans searched the scriptures &ldquo;whether those things were so.&rdquo; The table is also the future: the chain of ideas begins &ldquo;The table is eschatological.&rdquo;', ''))
 
-# ---------- 9. ON THE GROUND ----------
+# ---------- 9. ON THE GROUND (Micah 2026-12-11: placement undecided) ----------
 A(SIDE(Q('the Bible itself was regarded as enshrouded in an impenetrable mystery, save to the elect few whose duty it was to expound it.',
     'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 441', 'Before')
   + N('Micah: &ldquo;It&rsquo;s spiritual.&rdquo; Equal dignity in a person&rsquo;s own hands. (Page from OCR running heads.)'), GARRISON))
@@ -360,36 +397,6 @@ A(LIST('In their own words', 'The Bible in their hands', [
     '&ldquo;I have no education&hellip; I am a free man, and have a right to read any work I choose.&rdquo; <span style="color:var(--bone-dim);font-size:.6em">&mdash; H. O. Smith, 1853</span>',
   ], 'MH 1834, p. 186; MH 1848, p. 119; MH 1854, pp. 618&ndash;20 (note 26; page images read 2026-12-08). The third line joins two sentences on p. 620 with an ellipsis.'))
 A(CARD('&ldquo;My sheep ' + G('know my voice.&rdquo;'), 'John 10:27. Micah&rsquo;s link.', ''))
-
-# ---------- 10. THE ANSWER ----------
-A(SECT('Why we could be open to science', 'We bound ourselves to a person and to facts', '', 'Note 37.'))
-A(SIDE(Q('The Bible is a book of facts, not of opinions, theories, abstract generalities, nor of verbal definitions',
-    'Alexander Campbell, <i>The Christian System</i>, ch. II &sect;VII, p. 19', 'Scripture read like evidence')
-  + N('Campbell reads Scripture the way science reads evidence. The same literal, historical reading freed the study of nature (Harrison).',
-      'Tammany Hall (speaker&rsquo;s note): in New York, 1834, Campbell asked to address the skeptics of the &ldquo;Halls of Science&rdquo;; Thanksgiving evening, an hour and a half. &ldquo;Christianity, a religion of facts, and not of opinions, was to be tried in the proper court, as other questions of fact are to be tried&rdquo;; it &ldquo;submits to the common judges, laws, and witnesses&rdquo; (MH 1834, pp. 39&ndash;40). A faith that asks to be tried by evidence cannot refuse the court when geology testifies.'), CAMPBELL))
-A(SIDE(Q('by the application of all those rules by which you arrive at the meaning of any book or writing in the world',
-    'Campbell, <i>Living Oracles</i>, Preface to the Narratives (1826), p. xvi', 'Scripture read like evidence')
-  + N('Scott and Galileo&rsquo;s telescope (speaker&rsquo;s note): &ldquo;It is related of Galileo, that he one day invited a man who was his opponent, to look through his telescope, and behold Jupiter and his four moons.&rdquo; The man refused. Scott: &ldquo;Are you that man?&rdquo; (<i>Messiahship</i>, 1859, p. 94). Ask the room.'), CAMPBELL))
-A(Q('It pleased God the Father, Son, and Holy Ghost&hellip; in the beginning, to create or make of nothing the world, and all things therein&hellip; ' + G('in the space of six days,') + ' and all very good.',
-    'Westminster Confession of Faith (1647), ch. IV.1, &ldquo;Of Creation&rdquo; &middot; Schaff, <i>Creeds of Christendom</i> 3:611', 'The creed the Campbells left')
-  + N('The Campbells were Seceder Presbyterians, bound to this Confession. The Shorter Catechism Q. 9 has the same phrase (Schaff 3:677). Checked against Schaff&rsquo;s English column (the Latin is interleaved in the OCR).'))
-A(CARD('No creed,<br>' + G('so no &ldquo;six days&rdquo; clause to defend.'),
-  'Westminster IV.1 binds &ldquo;in the space of six days&rdquo;; we bound no inference (note 37 B). Binding an inference is heresy (1832).', ''))
-A(Q('[The Westminster Confession] if rigidly enforced, would excommunicate a large proportion of the United Presbyterian church herself, for some do not believe what is taught in the Westminster Confession, ' + G('in the chapter on creation, in its geological bearings.'),
-    'W. C. McCune, a United Presbyterian pastor, quoted by C. L. Loos, &ldquo;Christian Union,&rdquo; <i>Millennial Harbinger</i> 1866, p. 172', 'A Presbyterian admits it')
-  + N('Our editors printed this as proof of their plea: &ldquo;human creeds are the true causes of divisions&rdquo; (Loos, same page). A Presbyterian had a creation chapter to defend against geology; we had none. Checked against the page image.',
-      'Also: Campbell, MH 1855, p. 68: &ldquo;No man ever had a mathematical creed, nor an astronomical, geological, or speculative creed.&rdquo; (He means creeds are for facts of the gospel, not systems.)'))
-A(Q('for one is your Master, even Christ; and ' + G('all ye are brethren.'),
-    'Matthew 23:8', 'Take no one&rsquo;s word for it, except one')
-  + N('The Royal Society&rsquo;s motto, Nullius in verba: take no one&rsquo;s word for it. Ours: except one. Cut if short.'))
-A(CARD('We bound ourselves to Christ and to the facts.<br>' + G('Science can cost us an opinion.<br>It cannot cost us the faith.'),
-  '[ai] draft wording for Micah (outline step 11).', ''))
-
-# ---------- 11. THE TABLE ----------
-A(CARD('The scientists rebuilt their community around the evidence.<br>' + G('Our fathers rebuilt the church around a person and a table.'),
-  '[ai] draft wording (note 37). Every believer an equal and a priest. The table is where the reordered relationships are enacted every week.', 'The table'))
-A(CARD('&ldquo;Who said so?&rdquo;<br>' + G('&ldquo;Is it so?&rdquo;'),
-  'Acts 17:11, the Bereans searched the scriptures &ldquo;whether those things were so.&rdquo; The table is also the future: the chain of ideas begins &ldquo;The table is eschatological.&rdquo;', ''))
 
 # ---------- 12. IT POINTS FORWARD ----------
 A(Q('We must prepare for a new future.',
