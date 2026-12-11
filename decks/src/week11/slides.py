@@ -104,6 +104,12 @@ A(SKY('roman-abell3128-zoom.jpg', 'Galaxy cluster Abell 3128',
 HIDE(SKY('roman-lmc.jpg', 'Large Magellanic Cloud', 'Optional: the crowded bar of the LMC. Unhide by changing HIDE to A.'))
 
 # ---------- 2. CAMPBELL AND THE FOSSILS ----------
+A(SIDE(LIST('Maysville, Kentucky &middot; March 25, 1839', 'Campbell speaks to the town lyceum', [
+    'At the end of a six-month preaching tour, the same day it ended',
+    'Answering the skeptic: nature&rsquo;s laws have always run unchanged, so no miracle can be believed',
+    'His answer: geology. The rocks show creation came in stages',
+    'In hand: a piece of fossil sea-shells he had just picked up in Mason County',
+  ], 'Source: &ldquo;An Address to the Maysville Lyceum, 1839,&rdquo; reprinted as &ldquo;Supernatural Facts,&rdquo; <i>Popular Lectures and Addresses</i> (1863), pp. 142&ndash;62. &ldquo;Fatigued as I am with the labors of a six months&rsquo; tour, only closed this forenoon in this city.&rdquo; The skeptic he quotes: &ldquo;the probability of the continuance of the laws of nature is superior to every other evidence.&rdquo; He tells the audience they &ldquo;live and move and have your being on an immense bed of sea-shells deposited ages since by the movements of a shoreless ocean.&rdquo; Date: Richardson, <i>Memoirs</i> II (address &ldquo;on March 25th, to the Maysville Lyceum&rdquo;). Campbell was 50. Twenty years before Darwin.'), CAMPBELL))
 A(SIDE(Q('There is no bribing of these fossil witnesses.',
     'Alexander Campbell, Maysville, Ky., 1839 &middot; &ldquo;Supernatural Facts,&rdquo; <i>Popular Lectures</i>, p. 149', 'Campbell and the fossils')
   + N('In the British Museum he passes the idols to look at the Iguanodon and the mastodon (next slides).',
@@ -113,6 +119,12 @@ A(SIDE(Q('While, then, the last days of the creation-week may have been no more 
   + N('Same address as the fossil witnesses. His argument: a spinning mass of vapor would not turn as fast on its first rotation as it does now, so nothing requires the first days to be 24 hours.',
       'The number is 24,000, not 2,400. The 1839 printing (<i>Millennial Harbinger</i> 1839, p. 251) has a blotted comma that the OCR reads as &ldquo;2400&rdquo;; the 1861 reprint spells it out. Both page images checked 2026-12-11.',
       'He then calls it &ldquo;a free-will offering, uncalled for by the oracles of faith or of reason,&rdquo; and still defends creation &ldquo;in six common days&rdquo; against the skeptic. He is opening room, not settling the question.'), CAMPBELL))
+A(SIDE(LIST('Eight years later, 1847', 'Letters home to his daughter', [
+    'Campbell sails back to Britain, where he had studied at Glasgow as a young man',
+    'He writes to his daughter Clarinda; the letters run in the <i>Harbinger</i> as &ldquo;Letters from Europe&rdquo;',
+    'At sea: what geology shows about the age of the earth',
+    'In London: the British Museum&rsquo;s fossil room',
+  ], 'Twelve years before <i>On the Origin of Species</i> (1859). Letters at <i>MH</i> 1847, p. 456 (at sea) and pp. 692&ndash;94 (London, &ldquo;Letters from Europe&mdash;No. XVIII&rdquo;).'), CAMPBELL))
 A(SIDE(Q('Though some may be startled at the annunciation, it is nevertheless ' + G('demonstrable from the revelations of geology,') + ' from the silent developments of rocks and mountains and from the depths of the seas, that before the Lord created, replenished, and adorned the present earth, he had ' + G('for untold ages') + ' been preparing a comfortable habitation for man.',
     'Alexander Campbell to his daughter Clarinda, at sea, 1847 &middot; &ldquo;Letters from Europe,&rdquo; <i>Millennial Harbinger</i> 1847, p. 456', 'A letter to his daughter')
   + N('Written crossing the Atlantic, before London. Next page: fossils from microscopic shells &ldquo;up to the crocodile <i>Megalosaurus</i> seventy feet long&rdquo; (p. 457).',
