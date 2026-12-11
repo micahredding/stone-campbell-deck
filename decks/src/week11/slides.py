@@ -152,13 +152,13 @@ A(CARD('Not about being intellectual or smart:<br>' + G('about how we stand in r
 A(SIDE(Q('whenever Christianity, against its nature and unfortunately, had become a tradition and religion of the state',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'The embarrassing admission')
   + N('Where the Enlightenment was born: in the realm of the faith, but where the faith had become a state religion.'), BENEDICT))
-A(SIDE(Q('the voice of reason had become too domesticated. &hellip; It was and is the merit of the Enlightenment to have again proposed these original values of Christianity and of ' + G('having given back to reason its own voice.'),
+A(SIDE(Q('the voice of reason had become too domesticated. &hellip; It was and is the merit of the Enlightenment to have again proposed ' + G('these original values of Christianity') + ' and of ' + G('having given back to reason its own voice.'),
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'The embarrassing admission')
   + N('The church had muzzled reason; the Enlightenment gave it back its voice.',
       'Like John Paul II on Galileo (1992): &ldquo;The error of the theologians of the time&rdquo;; &ldquo;a tragic mutual incomprehension&rdquo; (pas.va). It is an admission, not strictly an apology.',
       'Rome&rsquo;s own road (optional): Syllabus of Errors (1864) condemned no. 15, &ldquo;Every man is free to embrace and profess that religion&hellip;&rdquo;; <i>Dignitatis Humanae</i> (1965) affirms religious freedom. Say &ldquo;condemned in 1864, affirmed in 1965,&rdquo; not &ldquo;Rome contradicted itself&rdquo; (note 24).',
       'Why I quote Catholics: they often understand Christian history and its relation to doctrine better than many of us do (Micah).'), BENEDICT))
-A(SIDE(Q('Only creative reason, which in the crucified God is manifested as love, can really show us the way.',
+A(SIDE(Q('Only ' + G('creative reason,') + ' which in the crucified God is manifested as love, can really show us the way.',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 334', 'Creative reason')
   + N('Micah: the primacy of creative reason as the nature of the human person, and the ordering principle of how people relate in society.'), BENEDICT))
 
