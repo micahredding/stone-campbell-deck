@@ -39,17 +39,26 @@ def LINES(*ls): return '<br>'.join(ls)
 
 def SIDE(slide, img, **kw):
     # Chapter 10's portrait at the left, fading into the dark, with the text moved right (Micah, 2026-12-11: Benedict "as we did with the last deck")
+    # Micah, 2026-12-11: "brighten all the person photos that underlay text"; Benedict and Garfield "move to the right, fade in a little bit more"; "brighten Garrison"
+    kw.setdefault('dim', LOOK.get(img, {}).get('dim', .62))
+    if 'left' in LOOK.get(img, {}): kw.setdefault('left', LOOK[img]['left'])
     old = w10.w9.b64; w10.w9.b64 = _b64
     try: return w10.SIDEBG(slide, img, **kw)
     finally: w10.w9.b64 = old
 DICUS = 'dicus-portrait.jpg'   # from therestorationmovement.com Dicus page (Micah supplied the link, 2026-12-11); see SOURCES.md
+GARFIELD_YOUNG = 'garfield-brady-1860s.jpg'   # Brady-Handy, 1855-65 (LOC), nearer his age at the 1858 debate
+GLOVER_OFFICIAL = 'glover-official-2020.jpg'   # NASA official portrait, 2020 (see SOURCES.md)
 CAMPBELL = 'ac-middle-engraving.jpg'   # steel engraving supplied by Micah (Chapter 9, week9/images/SOURCES.md)
 GARFIELD = 'garfield-brady-1870s.jpg'   # Brady-Handy collection, Library of Congress, public domain (see SOURCES.md)
 BENEDICT = 'benedict-berlin-2011.jpg'
 # portraits behind every quoted person (Micah, 2026-12-11: "pictures for all the characters invoked"; sources in images/SOURCES.md)
 LUTHER = 'luther-cranach-1526.jpg'; KEPLER = 'kepler-von-aachen-1612.jpg'; BACON = 'bacon-van-somer-1617.jpg'
 SPRAT = 'sprat-dahl-1683.jpg'; WSCOTT = 'walter-scott.jpg'; ERRETT = 'errett-portrait.jpg'; TCAMPBELL = 'tcampbell.jpg'
-JTJOHNSON = 'jt-johnson-1861.jpg'; GARRISON = 'jh-garrison-at-72.jpg'; GLOVER = 'glover-iss-2021.jpg'   # WDKrause, Wikimedia Commons, CC BY-SA 3.0 (see SOURCES.md)
+JTJOHNSON = 'jt-johnson-1861.jpg'; GARRISON = 'jh-garrison-at-72.jpg'; GLOVER = 'glover-iss-2021.jpg'
+LOOK = {   # brightness (Chapter 10 used .42) and, for two, the image moved right (Chapter 10 used left -9vw)
+    BENEDICT: {'dim': .74, 'left': '-1vw'}, GARFIELD: {'dim': .74, 'left': '-1vw'}, GARFIELD_YOUNG: {'dim': .74, 'left': '-1vw'},
+    GARRISON: {'dim': 1.0}, GLOVER_OFFICIAL: {'dim': .85},
+}   # WDKrause, Wikimedia Commons, CC BY-SA 3.0 (see SOURCES.md)
 
 # ---------- 1. THE ANTHEM ----------
 A(CARD('What is the anthem<br>' + G('of the church of Christ?'),
@@ -66,7 +75,11 @@ A(SIDE(LIST('Aaron Wesley Dicus, 1888&ndash;1978', 'A preacher and a physicist',
     'Head of physics at Tennessee Polytechnic',
   ], 'Facts verified in the research README, &ldquo;Dicus and 728b&rdquo; (notes 19, 27). '
      'Not verified, so do not say them as fact: the 1922 patent story; that he was going blind when he wrote it; that the song answered the &ldquo;Is God Dead?&rdquo; cover (say &ldquo;the same year&rdquo;; the claim first appears 2023&ndash;24). '
-     'Aside: 1966 is also the year the genetic code was completed.', '[ai] A meeting handbill on the same page (from an Abilene Christian University blog, undated) bills &ldquo;A. W. Dicus Ph. D.&rdquo;, head of physics at Tennessee Polytechnic, in a lecture series at an Indianapolis church of Christ whose first night was &ldquo;Paganism and Christianity.&rdquo; Seen 2026-12-11 at therestorationmovement.com, <i>_states/florida/dicus.html</i>.'), DICUS))
+     'Aside: 1966 is also the year the genetic code was completed. [ai] A meeting handbill on the same page (from an Abilene Christian University blog, undated) bills &ldquo;A. W. Dicus Ph. D.&rdquo;, head of physics at Tennessee Polytechnic, in a lecture series at an Indianapolis church of Christ whose first night was &ldquo;Paganism and Christianity.&rdquo; Seen 2026-12-11 at therestorationmovement.com, <i>_states/florida/dicus.html</i>.'), DICUS))
+A(SIDE(Q('Being a man of extremely high moral principles, he was delighted to find a religious body that subscribed to the Bible and the Bible alone. This was particularly appealing to ' + G('his analytical, scientific mind.'),
+    'The Dicus family, &ldquo;Beyond the Azure Blue&rdquo; &middot; aaronwesleydicus.wordpress.com', 'Dicus')
+  + N('Verbatim from the family&rsquo;s biography on the site Micah supplied (seen 2026-12-11). Micah&rsquo;s draft wording (&ldquo;He joined the Churches of Christ because it&hellip; appealed to his analytical, scientific mind&rdquo;) is a paraphrase; the screen has the exact text.',
+      'Same page: &ldquo;baptized into Christ in the summer of 1908,&rdquo; converted from &ldquo;a denominational faith with which he had become quite dissatisfied.&rdquo; Born May 30, 1888, Festus, Missouri (therestorationmovement.com Dicus page).'), DICUS))
 A(SIDE(CARD('The song is ' + G('natural theology.'),
   'Micah&rsquo;s point: the heavens declare. Then let the room look up (the next slides have no commentary).', 'Dicus'), DICUS))
 
@@ -128,6 +141,38 @@ A(SIDE(LIST('James A. Garfield, 1831&ndash;1881', 'A preacher who became preside
   ], '[ai] wording for Micah to keep or change. Sources: research vault note 03, &ldquo;Garfield and Denton, 1858&rdquo; (Hinsdale 1882 for the ordination line; Smith, <i>Life and Letters</i> I, p. 126 for &ldquo;millions of years&rdquo;). Dates: Jorgenson (born Nov. 19, 1831; shot July 2, 1881, died Sept. 19). '
      'The Denton story: eleven months before Darwin&rsquo;s <i>Origin</i>; both sides claimed the win; he then started a geology class at Hiram. '
      'Photo: Brady-Handy studio, 1870s (Library of Congress).'), GARFIELD))
+A(SIDE(LIST('Chagrin Falls, Ohio &middot; December 27&ndash;31, 1858', 'The debate', [
+    'William Denton: English-born geologist, freethinker and Spiritualist lecturer, challenging &ldquo;all comers&rdquo;',
+    'Garfield, 27, principal at Hiram, took him up',
+    'Five days, twenty half-hour speeches each',
+    'Eleven months before Darwin&rsquo;s <i>Origin of Species</i>',
+  ], '[ai] wording. Sources: research vault note 03 (&ldquo;Garfield and Denton, 1858&rdquo;). Hinsdale, <i>President Garfield and Education</i> (1882): Denton&rsquo;s challenge &ldquo;to all comers&rdquo;; his &ldquo;favorite weapon was the discoveries of science, especially geology.&rdquo; Garfield to Rhodes, Jan. 8, 1859 (Smith I, p. 124): two sessions a day, twenty speeches each, Monday to Friday; it was Denton&rsquo;s fortieth debate on the subject. '
+     'Photo: Garfield in the early 1860s (Brady-Handy, LOC), nearer his age at the debate. No portrait of Denton found.'), GARFIELD_YOUNG))
+A(SIDE(Q('Man, animals and vegetables came into existence by the operation of the laws of spontaneous generation and progressive development, and there is ' + G('no evidence that there was ever any exertion of direct creative power') + ' on this planet.',
+    'The proposition: Denton affirmed, Garfield denied &middot; Smith, <i>Life and Letters of James Abram Garfield</i> I (1925), p. 123', 'The proposition')
+  + N('Pre-Darwinian evolution: the &ldquo;development theory&rdquo; of Lamarck and <i>Vestiges of Creation</i> (Hinsdale). Denton&rsquo;s own 1880 wording differs slightly (<i>Is Darwin Right?</i>, p. 4). Checked against the Smith text 2026-12-11.'), GARFIELD_YOUNG))
+A(SIDE(Q('that debate will be ' + G('the greatest occasion of my life thus far') + ' and I must give myself all the book advantages I can.',
+    'Garfield to J. H. Rhodes, Dec. 4, 1858 &middot; Smith I, p. 123', 'Getting ready')
+  + N('Same letter: for ten days he had read every evening till midnight. His colleague Almeda Booth read &ldquo;eight or ten volumes&rdquo; and made notes for him (note 03).'), GARFIELD_YOUNG))
+A(SIDE(Q('The whole subject of ' + G('Fossil Geology, Zoology &amp; Botany,') + ' Diversity of Language &amp; Unity of the Human Race&mdash;all come in as parts and links in the Discussion.',
+    'Garfield to Rhodes, Dec. 4, 1858 &middot; Smith I, p. 123', 'Getting ready')
+  + N('A preacher preparing by reading science. Checked against the Smith text 2026-12-11.'), GARFIELD_YOUNG))
+A(SIDE(Q('I refused to be swerved and continued my examination of ' + G('the Development theory') + ' till he was forced into the line of battle again.',
+    'Garfield to Rhodes, Jan. 8, 1859 &middot; Smith I, p. 124', 'The debate')
+  + N('Denton opened with the nebular hypothesis, then for two days attacked the Bible&rsquo;s creation account; Garfield kept him on the science. &ldquo;The large hall was densely packed below and above and each session averaged from 700 to 1000 people&rdquo; (same letter).'), GARFIELD_YOUNG))
+A(SIDE(Q('Bro Collins says that a few Christians are quite unsettled because Denton said &amp; ' + G('I admitted that the world had existed millions of years.') + ' I am astonished at the ignorance of the masses on these subjects.',
+    'Garfield, letter, early Jan. 1859 &middot; Smith I, p. 126', 'Millions of years')
+  + N('He did not defend a young earth: Campbell&rsquo;s fossil witnesses, one generation on.',
+      'Who won? Both sides claimed it. Garfield: Denton called him &ldquo;the strongest opponent he had ever met&rdquo;; Denton in 1880 called the campaign biographers&rsquo; story &ldquo;utterly false.&rdquo; No transcript survives (note 03).'), GARFIELD_YOUNG))
+A(SIDE(Q('the battle of the evidences must now be fought on ' + G('the field of the natural sciences'),
+    'Garfield, same letter, after Hugh Miller &middot; Smith I, p. 126', 'After the debate')
+  + N('Garfield&rsquo;s words, introduced &ldquo;Hugh Miller has it right when he says&rdquo;: a paraphrase of Miller, not Miller&rsquo;s own words. He goes on: &ldquo;I am bound to carry the war into Carthage.&rdquo;'), GARFIELD_YOUNG))
+A(SIDE(LIST('After the debate', 'Science at Hiram', [
+    'A geology class that &ldquo;recited at five o&rsquo;clock in the morning&rdquo;',
+    'A natural history society to survey &ldquo;Hiram Hill&rdquo;',
+    '&ldquo;Geology and Religion&rdquo; lectures in the nearby towns',
+    'Elected to the Ohio Senate, 1859',
+  ], '[ai] wording. Hinsdale (1882) for the five o&rsquo;clock class; Garfield to Hinsdale, Jan. 10, 1859 and Smith I, pp. 126, 136 for the society and lectures (note 03). Smith dates the start of his public career to &ldquo;the hall at Chagrin Falls.&rdquo; Ten years later, the next slide.'), GARFIELD_YOUNG))
 A(SIDE(Q('It is a part of that great reform which Bacon applied to science, and which modern nations are applying to politics.',
     'James A. Garfield, April 6, 1869 &middot; <i>Works</i>, ed. Hinsdale, I, p. 444', 'Garfield')
   + N('Garfield, a Disciples preacher before he was president; in 1858 he debated the materialist William Denton.',
@@ -162,6 +207,10 @@ A(SIDE(Q('Only ' + G('creative reason,') + ' which in the crucified God is manif
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 334', 'Creative reason')
   + N('Micah: the primacy of creative reason as the nature of the human person, and the ordering principle of how people relate in society.'), BENEDICT))
 
+A(CARD('These are ' + G('One Reformation.'),
+  'Micah: across church, government, education and research, for centuries; not accomplished once for all, but continually advanced. '
+  'At the root: Luther at Worms, conscience &ldquo;captive to the Word of God.&rdquo;', ''))
+
 # ---------- 6. PROTESTANTS USED TO BELIEVE THIS ----------
 A(CARD('Protestants used to<br>' + G('believe this.'),
   'Micah: not long ago, Protestants believed what Benedict is saying.', ''))
@@ -169,7 +218,7 @@ A(SIDE(Q('From that moment to the present, the march of mind has been onward and
     'Alexander Campbell, opening the Rice debate, 1843 &middot; <i>Millennial Harbinger</i> 1843, pp. 529&ndash;30', 'Campbell to Rice')
   + N('&ldquo;That moment&rdquo; is the Reformation. Same passage: it asserted &ldquo;the rights of man,&mdash;liberty of thought, liberty of speech, and liberty of action.&rdquo;',
       'Rice, his opponent: &ldquo;With regard to the reformation of the sixteenth century and its glorious results, I perfectly agree with my friend.&rdquo; Common ground, not a Campbell quirk (quote bank C33&ndash;C36). Cut if short.'), CAMPBELL))
-A(LIST('In 500 years', 'These did not just happen', [
+A(LIST('In 300 years', 'These did not just happen', [
     'The scientific revolution', 'Modern republics', 'The nation-state',
     'Freedom of religion', 'Human rights',
   ], 'Micah: Protestants did not see these as things that happened alongside Christianity. They happened because of Luther before Emperor and Church.'))
@@ -178,9 +227,6 @@ A('<section class="slide" style="padding:0;background:#100d0a"><img src="%s" alt
   '&bull; These didn&rsquo;t happen alongside each other by coincidence. They are one reformation.<br>'
   '&bull; Dates checked 2026-12-10 against Britannica and others (note 38). Cautions: the 1517 door posting is &ldquo;according to tradition&rdquo;; the Toleration Act covered dissenting Protestants only; &ldquo;Westphalia: sovereign states&rdquo; is a debated reading.'
   '</aside></section>' % _b64('one-reformation-timeline.png'))
-A(CARD('These are ' + G('One Reformation.'),
-  'Micah: across church, government, education and research, for centuries; not accomplished once for all, but continually advanced. '
-  'At the root: Luther at Worms, conscience &ldquo;captive to the Word of God.&rdquo;', ''))
 
 # ---------- 7. SCIENCE WAS A REFORM OF COMMUNITY ----------
 A(SECT('Science was a reform of community', '', '', 'Step 8 of the outline (revision 3).'))
@@ -274,9 +320,6 @@ A(Q('Since the days of Bacon our scientific men have adopted the practical and t
 A(SIDE(Q('the Bible itself was regarded as enshrouded in an impenetrable mystery, save to the elect few whose duty it was to expound it.',
     'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 441', 'Before')
   + N('Micah: &ldquo;It&rsquo;s spiritual.&rdquo; Equal dignity in a person&rsquo;s own hands. (Page from OCR running heads.)'), GARRISON))
-A(Q('by searching the Scriptures my eyes were opened&mdash;I saw my error, and conscientiously withdrew myself from you',
-    'Mary Blakey, Baltimore, to her church session, July 1837 &middot; <i>Millennial Harbinger</i> 1837, p. 420', 'Mary Blakey')
-  + N('The session called her to account after she had been absent twelve months and immersed (MH 1837, pp. 419&ndash;22). Cut if short.'))
 A(LIST('In their own words', 'The Bible in their hands', [
     '&ldquo;then it was I leaped out of darkness&rdquo; <span style="color:var(--bone-dim);font-size:.6em">&mdash; J. R. M., Mississippi, 1834</span>',
     '&ldquo;It seems like a new book.&rdquo; <span style="color:var(--bone-dim);font-size:.6em">&mdash; Mrs. William Smith, Indiana, 1847</span>',
@@ -317,6 +360,15 @@ A(SIDE(Q('perpetual progress in the knowledge of our Lord Jesus Christ',
   + N('Garrison: the movement must keep investigating &ldquo;or it must cease to be a movement and become only a monument&rdquo; (pp. 455&ndash;56). &ldquo;We help it by facing the future, not the past&rdquo; (p. 455).'), GARRISON))
 
 # ---------- 13. GLOVER AND COMMUNION ----------
+A(SIDE(LIST('Victor Glover', 'Astronaut, at the Lord&rsquo;s table', [
+    'NASA astronaut and U.S. Navy captain',
+    '168 days on the space station, Nov. 2020 to May 2021',
+    'Packed communion cups and a Bible for the trip',
+    'Pilot of Artemis II, around the Moon, April 2026',
+    'Worships with Churches of Christ near Houston',
+  ], '[ai] wording. Sources: research vault note 36 &sect;1 (Christian Chronicle, Apr. 17, 2026, for Artemis II and the 168 days) and note 06 &sect;4 (his family at Southeast Church of Christ, Friendswood, Tex.). '
+     'His words before Crew-1: &ldquo;I actually sent up communion cups and a Bible, and we have really good internet connectivity&rdquo; (Bobby Ross Jr., <i>Christian Chronicle</i>, Nov. 10, 2020; checked, note 36). '
+     'Photo: NASA official portrait, June 15, 2020 (NASA/Norah Moran).'), GLOVER_OFFICIAL))
 A(SIDE(Q('It was special and not special at the same time.',
     'Victor Glover, on the Lord&rsquo;s Supper aboard the space station, 2020&ndash;21 &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Communion in orbit')
   + N('Every week on the station. Source: podcast excerpts, &ldquo;lightly edited&rdquo; (note 35 &sect;1).'), GLOVER))
