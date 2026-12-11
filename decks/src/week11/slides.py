@@ -303,9 +303,9 @@ A(SIDE(Q('places all wits and understandings ' + G('nearly on a level.'),
 A(SIDE(Q('for the benefit and use of life; and that they perfect and ' + G('govern it in charity.'),
     'Bacon, <i>The Great Instauration</i>, Preface (Spedding, p. 21)', 'Bacon: love')
   + N('Next sentence: &ldquo;of charity there can be no excess.&rdquo;'), BACON))
-A(SIDE(Q('the entrance into the kingdom of man, founded on the sciences, being not much other than the entrance into the kingdom of heaven, whereinto none may enter except ' + G('as a little child.'),
+A(SIDE(Q('the entrance into&hellip; the sciences, being not much other than the entrance into the kingdom of heaven, whereinto none may enter except ' + G('as a little child.'),
     'Bacon, <i>Novum Organum</i> I.68', 'Bacon: humility')
-  + N('Matt. 18:3. The scientist enters the way the disciple enters.'), BACON))
+  + N('Matt. 18:3. The scientist enters the way the disciple enters.', 'Shortened at Micah&rsquo;s request; the full text: &ldquo;the entrance into the kingdom of man, founded on the sciences, being not much other than the entrance into the kingdom of heaven&rdquo;.'), BACON))
 A(SIDE(Q('they have freely admitted Men of different Religions, Countries, and Professions of Life',
     'Thomas Sprat, <i>History of the Royal-Society</i> (1667), p. 63', 'The Royal Society')
   + N('Founded 1660; Boyle a founding fellow; Newton its president 1703&ndash;27.',
