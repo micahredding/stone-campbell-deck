@@ -42,6 +42,7 @@ def SIDE(slide, img, **kw):
     old = w10.w9.b64; w10.w9.b64 = _b64
     try: return w10.SIDEBG(slide, img, **kw)
     finally: w10.w9.b64 = old
+DICUS = 'dicus-portrait.jpg'   # from therestorationmovement.com Dicus page (Micah supplied the link, 2026-12-11); see SOURCES.md
 CAMPBELL = 'ac-middle-engraving.jpg'   # steel engraving supplied by Micah (Chapter 9, week9/images/SOURCES.md)
 GARFIELD = 'garfield-brady-1870s.jpg'   # Brady-Handy collection, Library of Congress, public domain (see SOURCES.md)
 BENEDICT = 'benedict-berlin-2011.jpg'
@@ -58,16 +59,16 @@ A(CARD('&ldquo;Our God, He Is Alive&rdquo;',
   'A. W. Dicus, &copy; 1966; <i>Songs of the Church</i> (1977), no. 728b.', '728b'))
 A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none;color:var(--bone-dim)">[Micah: a few lines of 728b here]</h2>'
   '<aside class=notes>Placeholder. Micah adds the lines he wants on screen.</aside></section>')
-A(LIST('Aaron Wesley Dicus, 1888&ndash;1978', 'A preacher and a physicist', [
+A(SIDE(LIST('Aaron Wesley Dicus, 1888&ndash;1978', 'A preacher and a physicist', [
     'Gospel preacher in Indiana',
     'Inventor: the &ldquo;Signal&rdquo; turn indicator, U.S. Patent 1,359,341 (1920)',
     'Ph.D. in physics, Indiana University',
     'Head of physics at Tennessee Polytechnic',
   ], 'Facts verified in the research README, &ldquo;Dicus and 728b&rdquo; (notes 19, 27). '
      'Not verified, so do not say them as fact: the 1922 patent story; that he was going blind when he wrote it; that the song answered the &ldquo;Is God Dead?&rdquo; cover (say &ldquo;the same year&rdquo;; the claim first appears 2023&ndash;24). '
-     'Aside: 1966 is also the year the genetic code was completed.'))
-A(CARD('The song is ' + G('natural theology.'),
-  'Micah&rsquo;s point: the heavens declare. Then let the room look up (the next slides have no commentary).', 'Dicus'))
+     'Aside: 1966 is also the year the genetic code was completed.', '[ai] A meeting handbill on the same page (from an Abilene Christian University blog, undated) bills &ldquo;A. W. Dicus Ph. D.&rdquo;, head of physics at Tennessee Polytechnic, in a lecture series at an Indianapolis church of Christ whose first night was &ldquo;Paganism and Christianity.&rdquo; Seen 2026-12-11 at therestorationmovement.com, <i>_states/florida/dicus.html</i>.'), DICUS))
+A(SIDE(CARD('The song is ' + G('natural theology.'),
+  'Micah&rsquo;s point: the heavens declare. Then let the room look up (the next slides have no commentary).', 'Dicus'), DICUS))
 
 # ---------- THE HEAVENS: Roman Space Telescope first images (released Dec. 7, 2026) ----------
 ROMAN = 'NASA, STScI, Caltech/IPAC &middot; Nancy Grace Roman Space Telescope, Dec. 2026'
