@@ -62,10 +62,10 @@ LOOK = {   # brightness (Chapter 10 used .42) and, for two, the image moved righ
 
 # ---------- 1. THE ANTHEM ----------
 A(CARD('What is the anthem<br>' + G('of the church of Christ?'),
-  'The opening quiz. Let them answer. Answer: 728b (note 34 &sect;0).', 'A question'))
-A(CARD('&ldquo;Our God, He Is Alive&rdquo;',
+  'The opening quiz. Let them answer. Answer: 728b (note 34 &sect;0).', 'Quiz', ';font-size:10vmin;line-height:1.15'))
+A(CARD('<span style="color:var(--gold);font-weight:700;font-size:2.6em;line-height:1">728b</span><br><span style="font-size:.7em">&ldquo;Our God, He Is Alive&rdquo;</span>',
   'Title line only on screen unless Micah adds lyric lines himself (his fair-use call; the AI does not copy lyrics). '
-  'A. W. Dicus, &copy; 1966; <i>Songs of the Church</i> (1977), no. 728b.', '728b'))
+  'A. W. Dicus, &copy; 1966; <i>Songs of the Church</i> (1977), no. 728b.', ''))
 A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none;color:var(--bone-dim)">[Micah: a few lines of 728b here]</h2>'
   '<aside class=notes>Placeholder. Micah adds the lines he wants on screen.</aside></section>')
 A(SIDE(LIST('Aaron Wesley Dicus, 1888&ndash;1978', 'A preacher and a physicist', [
