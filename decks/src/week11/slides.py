@@ -375,7 +375,7 @@ A(Q('It pleased God the Father, Son, and Holy Ghost&hellip; in the beginning, to
   + N('The Campbells were Seceder Presbyterians, bound to this Confession. The Shorter Catechism Q. 9 has the same phrase (Schaff 3:677). Checked against Schaff&rsquo;s English column (the Latin is interleaved in the OCR).'))
 A(CARD('No creed,<br>' + G('so no &ldquo;six days&rdquo; clause to defend.'),
   'Westminster IV.1 binds &ldquo;in the space of six days&rdquo;; we bound no inference (note 37 B). Binding an inference is heresy (1832).', ''))
-A(Q('This creed&hellip; &ldquo;if rigidly enforced, would excommunicate a large proportion of the United Presbyterian church herself, for some do not believe what is taught in the Westminster Confession, ' + G('in the chapter on creation, in its geological bearings.') + '&rdquo;',
+A(Q('[The Westminster Confession] if rigidly enforced, would excommunicate a large proportion of the United Presbyterian church herself, for some do not believe what is taught in the Westminster Confession, ' + G('in the chapter on creation, in its geological bearings.'),
     'W. C. McCune, a United Presbyterian pastor, quoted by C. L. Loos, &ldquo;Christian Union,&rdquo; <i>Millennial Harbinger</i> 1866, p. 172', 'A Presbyterian admits it')
   + N('Our editors printed this as proof of their plea: &ldquo;human creeds are the true causes of divisions&rdquo; (Loos, same page). A Presbyterian had a creation chapter to defend against geology; we had none. Checked against the page image.',
       'Also: Campbell, MH 1855, p. 68: &ldquo;No man ever had a mathematical creed, nor an astronomical, geological, or speculative creed.&rdquo; (He means creeds are for facts of the gospel, not systems.)'))
