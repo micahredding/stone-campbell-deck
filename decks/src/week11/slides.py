@@ -43,6 +43,7 @@ def SIDE(slide, img, **kw):
     try: return w10.SIDEBG(slide, img, **kw)
     finally: w10.w9.b64 = old
 CAMPBELL = 'ac-middle-engraving.jpg'   # steel engraving supplied by Micah (Chapter 9, week9/images/SOURCES.md)
+GARFIELD = 'garfield-brady-1870s.jpg'   # Brady-Handy collection, Library of Congress, public domain (see SOURCES.md)
 BENEDICT = 'benedict-berlin-2011.jpg'   # WDKrause, Wikimedia Commons, CC BY-SA 3.0 (see SOURCES.md)
 
 # ---------- 1. THE ANTHEM ----------
@@ -108,18 +109,31 @@ A(SIDE(Q('In contemplating these huge lizards, inhabitants of climes that have b
   + N('He has just listed the Iguanodon (printed &ldquo;Iquanodon&rdquo;), the plesiosaurs and ichthyosaurs, the Deinotherium, the Megatherium, and &ldquo;the skeleton of the American Mastodon.&rdquo;',
       'The full sentence ends: the long series of ages &ldquo;that passed away during the preparation of the materials of our terraqueous domicil, which were at the commencement of the present epoch, in a single week, new-modified, developed, and replenished for the comfortable residence of man.&rdquo; Be candid: deep time, but a literal week for the present creation.'), CAMPBELL))
 
+A(SKY('nhm-american-mastodon.jpg', '&ldquo;The skeleton of the American Mastodon&rdquo;',
+      'The skeleton Campbell names in the letter is still standing. It is Albert Koch&rsquo;s &ldquo;Missourium,&rdquo; dug up in Missouri; the British Museum bought it in 1844 and Richard Owen had it taken apart and rebuilt as a proper mastodon (NHM, &ldquo;The making of an American mastodon&rdquo;). It now stands in Hintze Hall, Natural History Museum, London, almost exactly as Owen made it.'
+      ' Mantell&rsquo;s 1851 handbook to the same gallery puts it in Room VI, beyond the Megatherium: &ldquo;9 feet 7 inches high, and 20 feet long&rdquo; (<i>Petrifactions and their Teachings</i>, p. 465). [ai]',
+      credit='Natural History Museum, London &middot; photo Ricardalovesmonuments, Wikimedia Commons, CC BY-SA 4.0'))
+
 # ---------- 3. GARFIELD ----------
-A(Q('It is a part of that great reform which Bacon applied to science, and which modern nations are applying to politics.',
+A(SIDE(LIST('James A. Garfield, 1831&ndash;1881', 'A preacher who became president', [
+    'Disciples preacher, with &ldquo;no other ordination than the approval&rdquo; of the churches',
+    'Principal of the Eclectic Institute at Hiram, a Disciples school',
+    'Debated the evolutionist William Denton, Chagrin Falls, 1858, and granted &ldquo;millions of years&rdquo;',
+    'Union general, congressman, twentieth president (1881)',
+  ], '[ai] wording for Micah to keep or change. Sources: research vault note 03, &ldquo;Garfield and Denton, 1858&rdquo; (Hinsdale 1882 for the ordination line; Smith, <i>Life and Letters</i> I, p. 126 for &ldquo;millions of years&rdquo;). Dates: Jorgenson (born Nov. 19, 1831; shot July 2, 1881, died Sept. 19). '
+     'The Denton story: eleven months before Darwin&rsquo;s <i>Origin</i>; both sides claimed the win; he then started a geology class at Hiram. '
+     'Photo: Brady-Handy studio, 1870s (Library of Congress).'), GARFIELD))
+A(SIDE(Q('It is a part of that great reform which Bacon applied to science, and which modern nations are applying to politics.',
     'James A. Garfield, April 6, 1869 &middot; <i>Works</i>, ed. Hinsdale, I, p. 444', 'Garfield')
   + N('Garfield, a Disciples preacher before he was president; in 1858 he debated the materialist William Denton.',
-      'Hold this sentence: it is the whole chapter in one line.'))
+      'Hold this sentence: it is the whole chapter in one line.'), GARFIELD))
 
 # ---------- 4. THE QUESTION ----------
 A(CARD('Why were they so<br>' + G('at ease with science?'), 'The question the rest of the chapter answers.'))
 
 # ---------- 5. THE TURN: BENEDICT ----------
 A(SECT('The turn', 'Pope Benedict on the Enlightenment', '', 'Subiaco, April 1, 2005, the day before John Paul II died.'))
-A(SIDE(Q('From the beginning, Christianity has understood itself as the religion of the Logos, as the religion according to reason.',
+A(SIDE(Q('From the beginning, Christianity has understood itself as the religion of the Logos, as ' + G('the religion according to reason.'),
     'Joseph Ratzinger, Subiaco, 2005 &middot; <i>The Essential Pope Benedict XVI</i> (2008), p. 333', 'Benedict')
   + N('Logos: word, reason. The religion of reason.', 'He spoke at Subiaco as Cardinal Ratzinger, two and a half weeks before his election. Photo: Benedict XVI in Berlin, 2011, by WDKrause, Wikimedia Commons, CC BY-SA 3.0.'), BENEDICT))
 A(SIDE(Q('It has always defined men, all men without distinction, as creatures and images of God, proclaiming for them, in terms of principle, although within the imperative limits of social ordering, ' + G('the same dignity.'),
@@ -133,7 +147,7 @@ A(CARD('Not about being intellectual or smart:<br>' + G('about how we stand in r
 A(SIDE(Q('whenever Christianity, against its nature and unfortunately, had become a tradition and religion of the state',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'The embarrassing admission')
   + N('Where the Enlightenment was born: in the realm of the faith, but where the faith had become a state religion.'), BENEDICT))
-A(SIDE(Q('the voice of reason had become too domesticated. &hellip; It was and is the merit of the Enlightenment to have again proposed these original values of Christianity and of having given back to reason its own voice.',
+A(SIDE(Q('the voice of reason had become too domesticated. &hellip; It was and is the merit of the Enlightenment to have again proposed these original values of Christianity and of ' + G('having given back to reason its own voice.'),
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'The embarrassing admission')
   + N('The church had muzzled reason; the Enlightenment gave it back its voice.',
       'Like John Paul II on Galileo (1992): &ldquo;The error of the theologians of the time&rdquo;; &ldquo;a tragic mutual incomprehension&rdquo; (pas.va). It is an admission, not strictly an apology.',
