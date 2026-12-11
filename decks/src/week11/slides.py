@@ -317,13 +317,33 @@ A(SIDE(Q('They both may lay equal claim to the word ' + G('Reformation') + '; th
 # ---------- 7b. THE REFORM CONTINUES ----------
 # (Micah 2026-12-11: "The reform was ongoing, and we understood it as ongoing, and needing to be continued in our time by us.")
 A(SECT('One Reformation', 'The reform continues', '', 'Micah (2026-12-11): the reform was ongoing, and we understood it as ongoing, and needing to be continued in our time by us.'))
+A(Q('I am verily persuaded &mdash; I am very confident &mdash; that ' + G('the Lord has more truth to break forth out of his Holy Word.') + ' For my part I cannot sufficiently bewail the condition of the reformed churches, who are come to a period in religion, and will go at present no farther than the instruments of their reformation.',
+    'John Robinson, farewell to the Pilgrims, Leiden, July 1620 &middot; as printed in the <i>Christian-Evangelist</i>, July 5, 1900, p. 833', 'Protestants knew it')
+  + N('Robinson goes on: &ldquo;The Lutheran cannot be drawn to go beyond what Luther saw&hellip; the Calvinists, you see, stick fast where they were left by that great man of God, who yet saw not all things.&rdquo;',
+      'Our own paper printed it for the Fourth of July, 1900, and asked: &ldquo;Have WE all truth? Is there more truth to be found?&rdquo;',
+      '[ai] Robinson&rsquo;s words survive only as reported, first by Edward Winslow, <i>Hypocrisie Unmasked</i> (1646); this wording is the later, smoothed version. Checked against the vault OCR of the 1900 issue; Winslow not checked. Page 833 inferred from the next page&rsquo;s number.',
+      'The 1909 Centennial Convention (Proceedings, p. 516): &ldquo;Truth is a flowing stream. There is more truth yet to break out of this Word.&rdquo;'))
+A(Q('God is decreeing to begin some new and great period in his Church, ' + G('ev&rsquo;n to the reforming of Reformation it self'),
+    'John Milton, <i>Areopagitica</i> (1644)', 'Protestants knew it')
+  + N('Checked against the Dartmouth Milton Reading Room text (Luxon, ed.).',
+      'The Catholic echo: Ratzinger, &ldquo;Ecclesia semper reformanda, the church is always needful of reform&rdquo; (<i>The Essential Pope Benedict XVI</i>, 2008).'))
+A(SIDE(Q('at his death there was no Joshua to lead the people, who rallied under the banners of the Bible, ' + G('out of the wilderness in which Luther died.'),
+    'Alexander Campbell, <i>The Christian System</i>, Preface (London ed., 1843), p. ii', 'Campbell')
+  + N('Next: &ldquo;the spirit of reformation gradually forsook the Protestant church.&rdquo;',
+      '[ai] Checked against the vault OCR (Google Books scan, London 1843); the page number is inferred from the preface&rsquo;s running heads.'), CAMPBELL))
+A(SIDE(Q('Reformation, however, became the order of the day&hellip; It was a revolution, and ' + G('revolutions seldom move backward.'),
+    'Alexander Campbell, <i>The Christian System</i>, Preface (London ed., 1843), p. ii', 'Campbell')
+  + N('He then traces it on: Calvin, Arminius, Fox, the Church of England, the Kirk, &ldquo;every few years&rdquo; a new &ldquo;dissension and reformation&rdquo;, until &ldquo;within the present generation&rdquo; the attempt &ldquo;to restore primitive Christianity&rdquo; (p. iv).',
+      'Same page iv: &ldquo;Tired of new creeds and new parties in religion, and of the numerous abortive efforts to reform the reformation.&rdquo;'), CAMPBELL))
+A(CARD('&ldquo;as pleaded in<br>' + G('the current Reformation') + '&rdquo;',
+  'The full title: <i>The Christian System, in reference to the union of Christians, and a restoration of primitive Christianity, as pleaded in the current Reformation</i>. Campbell names his own movement a reformation still under way.', 'Campbell&rsquo;s title page'))
 A(SIDE(Q('But the revolution had gone too far to be stopped. Men soon outgrew their creed&hellip; and with the growth of mind, ' + G('reformation succeeded reformation; nor has the work yet ceased.'),
     'I. E. [Isaac Errett], &ldquo;A Plea for Reformation&rdquo; No. 3, <i>Millennial Harbinger</i> 1861, p. 132', 'Reformation succeeded reformation')
   + N('Page image checked 2026-12-11 (archive.org millennialharbinger1861, n138). Exact; the ellipsis drops &ldquo;and a new creed and a new party necessarily succeeded;&rdquo;.',
       'Same page: the Calvinists, Anglicans, Nonconformists, Baptists, Quakers, Methodists: &ldquo;We recognize a need for all of them, and a good work which every one has in turn accomplished.&rdquo;'), ERRETT))
 A(SIDE(Q('the divine plan has been, by ' + G('successive and progressive reformations,') + ' to restore his people ultimately to the purity and integrity of Primitive Christianity; and that the highest claim which any past reformation can sustain, is to have contributed ' + G('partially and imperfectly') + ' to this grand result',
     'I. E. [Isaac Errett], &ldquo;A Plea for Reformation&rdquo; No. 3, <i>Millennial Harbinger</i> 1861, p. 132', 'Successive and progressive')
-  + N('Page image checked 2026-12-11. Every past reformation, ours included, is partial: the work is handed on.'), ERRETT))
+  + N('Page image checked 2026-12-11. Every past reformation, ours included, is partial: the work is handed on.', 'Haynes, <i>History of the Disciples in Illinois</i> (1915), pp. 15&ndash;16, of Wycliffe through Luther, Calvin, Robinson and Wesley: &ldquo;Severally and successively they led the generations to higher planes of Christian truth and life.&rdquo;'), ERRETT))
 A(SIDE(Q('A farther reformation is needed, or, at least, ' + G('a carrying fully out of the Protestant principles to the legitimate issue,') + ' as is confessed by all intelligent and pious Protestants. For that effort we plead',
     'A. C., &ldquo;Aspects of Romanism,&rdquo; <i>Millennial Harbinger</i> 1837, p. 250', 'A farther reformation')
   + N('[ai] Checked against the vault OCR of MH 1837 (OCR slips only: &ldquo;atleast&rdquo;, &ldquo;carrytne&rdquo;, &ldquo;levitimate&rdquo;); page image not yet viewed.'), CAMPBELL))
