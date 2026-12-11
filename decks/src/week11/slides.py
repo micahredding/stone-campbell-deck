@@ -145,11 +145,9 @@ A(SKY('nhm-american-mastodon.jpg', '&ldquo;The skeleton of the American Mastodon
 
 # ---------- 3. GARFIELD ----------
 A(SIDE(LIST('James A. Garfield, 1831&ndash;1881', 'A preacher who became president', [
-    'Disciples preacher, with &ldquo;no other ordination than the approval&rdquo; of the churches',
-    'Principal of the Eclectic Institute at Hiram, a Disciples school',
-    'Debated the evolutionist William Denton, Chagrin Falls, 1858, and granted &ldquo;millions of years&rdquo;',
-    'Union general, congressman, twentieth president (1881)',
-  ], '[ai] wording for Micah to keep or change. Sources: research vault note 03, &ldquo;Garfield and Denton, 1858&rdquo; (Hinsdale 1882 for the ordination line; Smith, <i>Life and Letters</i> I, p. 126 for &ldquo;millions of years&rdquo;). Dates: Jorgenson (born Nov. 19, 1831; shot July 2, 1881, died Sept. 19). '
+    'Lawyer', 'Mathematician', 'Christian college president', 'Civil War general',
+    'Restoration Movement preacher', 'US House of Representatives', 'President of the United States',
+  ], 'Micah&rsquo;s list (2026-12-11). Background: preached with &ldquo;no other ordination than the approval&rdquo; of the churches (Hinsdale); headed the Eclectic Institute at Hiram, a Disciples school; his 1876 proof of the Pythagorean theorem. Earlier [ai] wording replaced. Sources: research vault note 03, &ldquo;Garfield and Denton, 1858&rdquo; (Hinsdale 1882 for the ordination line; Smith, <i>Life and Letters</i> I, p. 126 for &ldquo;millions of years&rdquo;). Dates: Jorgenson (born Nov. 19, 1831; shot July 2, 1881, died Sept. 19). '
      'The Denton story: eleven months before Darwin&rsquo;s <i>Origin</i>; both sides claimed the win; he then started a geology class at Hiram. '
      'Photo: Brady-Handy studio, 1870s (Library of Congress).'), GARFIELD))
 A(SIDE(LIST('Chagrin Falls, Ohio &middot; December 27&ndash;31, 1858', 'The debate', [
