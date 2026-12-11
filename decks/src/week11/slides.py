@@ -45,7 +45,7 @@ def SIDE(slide, img, **kw):
     old = w10.w9.b64; w10.w9.b64 = _b64
     try: return w10.SIDEBG(slide, img, **kw)
     finally: w10.w9.b64 = old
-DICUS = 'dicus-portrait.jpg'   # from therestorationmovement.com Dicus page (Micah supplied the link, 2026-12-11); see SOURCES.md
+DICUS = 'dicus-portrait-micah.jpg'   # photo Micah supplied in chat, 2026-12-11; see SOURCES.md
 GARFIELD_YOUNG = 'garfield-brady-1860s.jpg'   # Brady-Handy, 1855-65 (LOC), nearer his age at the 1858 debate
 GLOVER_OFFICIAL = 'glover-official-2020.jpg'   # NASA official portrait, 2020 (see SOURCES.md)
 CAMPBELL = 'ac-middle-engraving.jpg'   # steel engraving supplied by Micah (Chapter 9, week9/images/SOURCES.md)
@@ -66,8 +66,8 @@ A(CARD('What is the anthem<br>' + G('of the church of Christ?'),
 A(CARD('<span style="color:var(--gold);font-size:2.6em;line-height:1">728b</span><br><span style="font-size:.7em">&ldquo;Our God, He Is Alive&rdquo;</span>',
   'Title line only on screen unless Micah adds lyric lines himself (his fair-use call; the AI does not copy lyrics). '
   'A. W. Dicus, &copy; 1966; <i>Songs of the Church</i> (1977), no. 728b.', ''))
-A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none;color:var(--bone-dim)">[Micah: a few lines of 728b here]</h2>'
-  '<aside class=notes>Placeholder. Micah adds the lines he wants on screen.</aside></section>')
+A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">There is, beyond the azure blue,<br>' + G('A God, concealed from human sight') + '</h2>'
+  '<aside class=notes>728b, first lines, as Micah supplied them (2026-12-11).</aside></section>')
 A(SIDE(LIST('Aaron Wesley Dicus, 1888&ndash;1978', 'A preacher and a physicist', [
     'Gospel preacher in Indiana',
     'Inventor: the &ldquo;Signal&rdquo; turn indicator, U.S. Patent 1,359,341 (1920)',
