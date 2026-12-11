@@ -37,3 +37,13 @@ Portraits behind the quoted people (Micah, 2026-12-11: "pictures for all the cha
 | garfield-brady-1860s.jpg | James A. Garfield as a Union general, seated ("Gen. James Garfield"); plate edges cropped, greyscale (586×850). Used on the 1858 debate slides as nearer his age then. Downloaded 2026-12-11 | Brady-Handy studio | Between 1855 and 1865 (LOC) | https://www.loc.gov/pictures/item/2017896354/ (image: https://tile.loc.gov/storage-services/service/pnp/cwpbh/00900/00948v.jpg) | Public domain; LOC: no known restrictions (Brady-Handy collection) |
 | glover-official-2020.jpg | Victor Glover, NASA official portrait in flight suit, black background; top 62% of the frame, resized to 1209×1000. Downloaded 2026-12-11 | NASA/Norah Moran | Taken June 15, 2020 | https://commons.wikimedia.org/wiki/File:Victor_Glover_official_portrait_2020.jpg | Public domain (NASA work) |
 | luther-worms-von-werner-1877.jpg | Luther before Charles V at the Diet of Worms; full painting, resized from 4699×2436 to 2400 wide. Downloaded 2026-12-11 | Anton von Werner | 1877 | https://commons.wikimedia.org/wiki/File:Лютер_в_Вормсе.jpg | Public domain (artist d. 1915) |
+
+Fossils Campbell names in his 1847 British Museum letter (Micah, 2026-12-11: "should be more pictures"). Downloaded 2026-12-11 from Wikimedia Commons and resized with Pillow to fit 1600×1400 (JPEG quality 82).
+
+| File | What it is | Creator | Date | Source URL | License / public-domain basis |
+|---|---|---|---|---|---|
+| dinkel-maidstone-iguanodon.jpg | The Maidstone "Mantell-piece" Iguanodon (now *Mantellisaurus*/*Mantellodon*) slab, drawn (greyscale) | Joseph Dinkel | 1840s (Commons title: 1840) | https://commons.wikimedia.org/wiki/File:Maidstone_fossil_Iguanodon_1840.jpg | Public domain |
+| nhm-anning-plesiosaur.jpg | A plesiosaur found by Mary Anning, in its case at the Natural History Museum, London | Matt Brown | 2025-02-16 | https://commons.wikimedia.org/wiki/File:One_of_Mary_Anning%27s_fossils_at_Natural_History_Museum_2025-02-16.jpg | CC BY 2.0 |
+| nhm-ichthyosaurus.jpg | *Ichthyosaurus communis*, Natural History Museum, London | Gary Todd | — | https://commons.wikimedia.org/wiki/File:Ichthyosaurus_communis_in_London.jpg | CC0 |
+| nhm-megatherium.jpg | *Megatherium americanum* skeleton, Natural History Museum, London | APK | — | https://commons.wikimedia.org/wiki/File:Megatherium_americanum_skeleton_at_the_Natural_History_Museum,_London.jpg | CC BY 4.0 |
+| deinotherium-eppelsheim.jpg | Cast of the 1835 Eppelsheim *Deinotherium giganteum* skull, Dinotherium Museum, Eppelsheim (hidden slide) | Rudolf H. Boettcher | 2018 | https://commons.wikimedia.org/wiki/File:Deinotherium_giganteum_Eppelsheim.jpg | CC BY-SA 4.0 |

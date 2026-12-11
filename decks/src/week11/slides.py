@@ -77,9 +77,10 @@ A(SIDE(LIST('Aaron Wesley Dicus, 1888&ndash;1978', 'A preacher and a physicist',
   ], 'Facts verified in the research README, &ldquo;Dicus and 728b&rdquo; (notes 19, 27). '
      'Not verified, so do not say them as fact: the 1922 patent story; that he was going blind when he wrote it; that the song answered the &ldquo;Is God Dead?&rdquo; cover (say &ldquo;the same year&rdquo;; the claim first appears 2023&ndash;24). '
      'Aside: 1966 is also the year the genetic code was completed. [ai] A meeting handbill on the same page (from an Abilene Christian University blog, undated) bills &ldquo;A. W. Dicus Ph. D.&rdquo;, head of physics at Tennessee Polytechnic, in a lecture series at an Indianapolis church of Christ whose first night was &ldquo;Paganism and Christianity.&rdquo; Seen 2026-12-11 at therestorationmovement.com, <i>_states/florida/dicus.html</i>.'), DICUS))
-A(SIDE(CARD('He was a man with high moral principles. He joined the Churches of Christ because it&hellip; appealed to ' + G('his analytical, scientific mind.'),
-  ('&bull; Micah&rsquo;s wording (2026-12-11), condensed from the Dicus family biography, aaronwesleydicus.wordpress.com. On screen as a paraphrase, so no quotation marks. The family&rsquo;s exact words: &ldquo;Being a man of extremely high moral principles, he was delighted to find a religious body that subscribed to the Bible and the Bible alone. This was particularly appealing to his analytical, scientific mind.&rdquo;<br>&bull; Same page: &ldquo;This humble Christian, with a great scientific mind, saw no contradiction between the Bible and Science.&rdquo;<br>&bull; Also: &ldquo;baptized into Christ in the summer of 1908,&rdquo; converted from &ldquo;a denominational faith with which he had become quite dissatisfied.&rdquo; Born May 30, 1888, Festus, Missouri (therestorationmovement.com Dicus page).'),
-  'After the Dicus family biography', ';font-size:6vmin;line-height:1.25'), DICUS))
+A(SIDE(CARD('&ldquo;He was a man with high moral principles. He joined the Churches of Christ because it subscribed to the Bible alone, which appealed to ' + G('his analytical, scientific mind.') + '&rdquo;'
+  '<div style="font-size:.42em;color:var(--bone-dim);margin-top:1.2em">Hymnary.org, &ldquo;A. W. Dicus&rdquo;</div>',
+  ('&bull; Verbatim from Hymnary.org&rsquo;s biography, https://hymnary.org/person/Dicus_AW (read 2026-12-11; Micah identified the source). Its credit line: &ldquo;by permission of Phyllis Dicus, from <i>Songs and Hymns by A. W. Dicus: a scientist with a song</i> (Rossville, Ga.: The Dicus Family, 1973)&rdquo; and G. C. Finley, <i>Our Garden of Song</i> (1980). Same page: he vowed that if he got an education he would spend his life serving the Lord.<br>&bull; The family biography (aaronwesleydicus.wordpress.com) has a longer form: &ldquo;Being a man of extremely high moral principles, he was delighted to find a religious body that subscribed to the Bible and the Bible alone. This was particularly appealing to his analytical, scientific mind.&rdquo;<br>&bull; Same page: &ldquo;This humble Christian, with a great scientific mind, saw no contradiction between the Bible and Science.&rdquo;<br>&bull; Also: &ldquo;baptized into Christ in the summer of 1908,&rdquo; converted from &ldquo;a denominational faith with which he had become quite dissatisfied.&rdquo; Born May 30, 1888, Festus, Missouri (therestorationmovement.com Dicus page).'),
+  'Hymnary.org', ';font-size:5.4vmin;line-height:1.25'), DICUS))
 A(SIDE(CARD('The song is ' + G('natural theology.'),
   'Micah&rsquo;s point: the heavens declare. Then let the room look up (the next slides have no commentary).', 'Dicus'), DICUS))
 
@@ -105,17 +106,18 @@ A(SKY('roman-abell3128-zoom.jpg', 'Galaxy cluster Abell 3128',
 HIDE(SKY('roman-lmc.jpg', 'Large Magellanic Cloud', 'Optional: the crowded bar of the LMC. Unhide by changing HIDE to A.'))
 
 # ---------- 2. CAMPBELL AND THE FOSSILS ----------
-A(SIDE(LIST('Maysville, Kentucky &middot; March 25, 1839', 'Campbell speaks to the town lyceum', [
-    'At the end of a six-month preaching tour, the same day it ended',
-    'Answering the skeptic: nature&rsquo;s laws have always run unchanged, so no miracle can be believed',
+A(SIDE(LIST('Maysville, Kentucky &middot; March 25, 1839', 'Campbell addresses the Maysville Lyceum', [
+    'A lyceum: the town&rsquo;s lecture and self-improvement society',
+    'He spoke the day his six-month preaching tour ended',
+    'His skeptics are in books, not in the room: Laplace and Hume. Nature&rsquo;s laws never change, so no miracle can be believed',
     'His answer: geology. The rocks show creation came in stages',
     'In hand: a piece of fossil sea-shells he had just picked up in Mason County',
-  ], 'Source: &ldquo;An Address to the Maysville Lyceum, 1839,&rdquo; reprinted as &ldquo;Supernatural Facts,&rdquo; <i>Popular Lectures and Addresses</i> (1863), pp. 142&ndash;62. &ldquo;Fatigued as I am with the labors of a six months&rsquo; tour, only closed this forenoon in this city.&rdquo; The skeptic he quotes: &ldquo;the probability of the continuance of the laws of nature is superior to every other evidence.&rdquo; He tells the audience they &ldquo;live and move and have your being on an immense bed of sea-shells deposited ages since by the movements of a shoreless ocean.&rdquo; Date: Richardson, <i>Memoirs</i> II (address &ldquo;on March 25th, to the Maysville Lyceum&rdquo;). Campbell was 50. Twenty years before Darwin.'), CAMPBELL))
-A(SIDE(Q('There is no bribing of these fossil witnesses.',
+  ], 'Source: &ldquo;An Address to the Maysville Lyceum, 1839,&rdquo; reprinted as &ldquo;Supernatural Facts,&rdquo; <i>Popular Lectures and Addresses</i> (1863), pp. 142&ndash;62. &ldquo;Fatigued as I am with the labors of a six months&rsquo; tour, only closed this forenoon in this city.&rdquo; The lyceum had &ldquo;unanimously elect[ed]&rdquo; him &ldquo;an honorary member of your institution,&rdquo; whose object was &ldquo;Mental and Moral Improvement&rdquo;; such lyceums give &ldquo;at least half the advantages of a collegiate course&rdquo; (p. 142). No skeptic debated him that night: &ldquo;we shall contend with none but these two great masters of the hosts of skepticism,&rdquo; Laplace and David Hume (p. 144). Laplace, as Campbell quotes him: &ldquo;the probability of the continuance of the laws of nature is superior to every other evidence.&rdquo; He tells the audience they &ldquo;live and move and have your being on an immense bed of sea-shells deposited ages since by the movements of a shoreless ocean.&rdquo; Date: Richardson, <i>Memoirs</i> II (address &ldquo;on March 25th, to the Maysville Lyceum&rdquo;). Campbell was 50. Twenty years before Darwin.'), CAMPBELL))
+A(SIDE(Q('&ldquo;' + 'There is no bribing of these fossil witnesses.' + '&rdquo;',
     'Alexander Campbell, Maysville, Ky., 1839 &middot; &ldquo;Supernatural Facts,&rdquo; <i>Popular Lectures</i>, p. 149', 'Campbell and the fossils')
   + N('In the British Museum he passes the idols to look at the Iguanodon and the mastodon (next slides).',
       'The quotation marks just before this line in the source belong to 2 Peter 3; this sentence is Campbell&rsquo;s.'), CAMPBELL))
-A(SIDE(Q('While, then, the last days of the creation-week may have been no more than twenty-four hours, the first two or three may have been ' + G('twenty-four thousand years,') + ' for any thing which science or the Bible avers on the subject.',
+A(SIDE(Q('&ldquo;' + 'While, then, the last days of the creation-week may have been no more than twenty-four hours, the first two or three may have been ' + G('twenty-four thousand years,') + ' for any thing which science or the Bible avers on the subject.' + '&rdquo;',
     'Alexander Campbell, Maysville, Ky., 1839 &middot; &ldquo;Supernatural Facts,&rdquo; <i>Popular Lectures</i> (1861), p. 153', 'How long were the days?')
   + N('Same address as the fossil witnesses. His argument: a spinning mass of vapor would not turn as fast on its first rotation as it does now, so nothing requires the first days to be 24 hours.',
       'The number is 24,000, not 2,400. The 1839 printing (<i>Millennial Harbinger</i> 1839, p. 251) has a blotted comma that the OCR reads as &ldquo;2400&rdquo;; the 1861 reprint spells it out. Both page images checked 2026-12-11.',
@@ -126,19 +128,34 @@ A(SIDE(LIST('Eight years later, 1847', 'Letters home to his daughter', [
     'At sea: what geology shows about the age of the earth',
     'In London: the British Museum&rsquo;s fossil room',
   ], 'Twelve years before <i>On the Origin of Species</i> (1859). Letters at <i>MH</i> 1847, p. 456 (at sea) and pp. 692&ndash;94 (London, &ldquo;Letters from Europe&mdash;No. XVIII&rdquo;).'), CAMPBELL))
-A(SIDE(Q('Though some may be startled at the annunciation, it is nevertheless ' + G('demonstrable from the revelations of geology,') + ' from the silent developments of rocks and mountains and from the depths of the seas, that before the Lord created, replenished, and adorned the present earth, he had ' + G('for untold ages') + ' been preparing a comfortable habitation for man.',
+A(SIDE(Q('&ldquo;' + 'Though some may be startled at the annunciation, it is nevertheless ' + G('demonstrable from the revelations of geology,') + ' from the silent developments of rocks and mountains and from the depths of the seas, that before the Lord created, replenished, and adorned the present earth, he had ' + G('for untold ages') + ' been preparing a comfortable habitation for man.' + '&rdquo;',
     'Alexander Campbell to his daughter Clarinda, at sea, 1847 &middot; &ldquo;Letters from Europe,&rdquo; <i>Millennial Harbinger</i> 1847, p. 456', 'A letter to his daughter')
   + N('Written crossing the Atlantic, before London. Next page: fossils from microscopic shells &ldquo;up to the crocodile <i>Megalosaurus</i> seventy feet long&rdquo; (p. 457).',
       'Page image checked 2026-12-11 (archive.org millennialharbinger1847, leaf 470).'), CAMPBELL))
-A(SIDE(Q('In this, too, because of its relation to the science of geology, I took ' + G('more interest than in any of the treasures') + ' of the rooms already noted.',
+A(SIDE(Q('&ldquo;' + 'In this, too, because of its relation to the science of geology, I took ' + G('more interest than in any of the treasures') + ' of the rooms already noted.' + '&rdquo;',
     'Alexander Campbell to his daughter Clarinda, London, 1847 &middot; &ldquo;Letters from Europe,&rdquo; <i>Millennial Harbinger</i> 1847, p. 693', 'A letter to his daughter')
   + N('The British Museum, 1847, after the Egyptian rooms (the idols, the mummies). &ldquo;This&rdquo; is the room of fossils, &ldquo;the remains of worlds passed away.&rdquo;',
       'London, just after his imprisonment in Glasgow; eight years after Maysville, twelve before Darwin. Page images checked 2026-12-11 (archive.org millennialharbinger1847, leaves 707&ndash;708).'), CAMPBELL))
-A(SIDE(Q('In contemplating these huge lizards, inhabitants of climes that have been, but are not&hellip; we cannot but ' + G('assent to the revelations of geology,') + ' and admit those deductions which assert ' + G('the long series of ages') + '&hellip;',
+A(SIDE(Q('&ldquo;' + 'In contemplating these huge lizards, inhabitants of climes that have been, but are not&hellip; we cannot but ' + G('assent to the revelations of geology,') + ' and admit those deductions which assert ' + G('the long series of ages') + '&hellip;' + '&rdquo;',
     'Campbell to Clarinda, 1847 &middot; <i>Millennial Harbinger</i> 1847, pp. 693&ndash;94', 'A letter to his daughter')
   + N('He has just listed the Iguanodon (printed &ldquo;Iquanodon&rdquo;), the plesiosaurs and ichthyosaurs, the Deinotherium, the Megatherium, and &ldquo;the skeleton of the American Mastodon.&rdquo;',
       'The full sentence ends: the long series of ages &ldquo;that passed away during the preparation of the materials of our terraqueous domicil, which were at the commencement of the present epoch, in a single week, new-modified, developed, and replenished for the comfortable residence of man.&rdquo; Be candid: deep time, but a literal week for the present creation.'), CAMPBELL))
 
+A(SKY('dinkel-maidstone-iguanodon.jpg', 'The Iguanodon',
+      'Campbell lists it first (&ldquo;Iquanodon&rdquo;). This is the &ldquo;Mantell-piece&rdquo;: Iguanodon bones in a block of stone quarried at Maidstone, Kent, drawn by Mantell&rsquo;s artist Joseph Dinkel. [ai] Background, not checked here: the British Museum bought Mantell&rsquo;s collection, this slab included, in 1838, so it was probably in the room Campbell saw. It is in the Natural History Museum today. Now classed as <i>Mantellisaurus</i> or <i>Mantellodon</i>.',
+      fit='contain', credit='Joseph Dinkel, lithograph, 1840s &middot; Wikimedia Commons, public domain'))
+A(SKY('nhm-anning-plesiosaur.jpg', 'A plesiosaur',
+      'Campbell: &ldquo;the plesiosaurs and ichthyosaurs.&rdquo; This one, found by Mary Anning at Lyme Regis, is in the marine reptile gallery of the Natural History Museum, London. [ai] The British Museum had bought Thomas Hawkins&rsquo;s collection of these sea reptiles in 1834 (background, not checked here).',
+      credit='Natural History Museum, London &middot; photo Matt Brown, Wikimedia Commons, CC BY 2.0'))
+A(SKY('nhm-ichthyosaurus.jpg', 'An ichthyosaur',
+      'An <i>Ichthyosaurus</i> in the Natural History Museum, London: the &ldquo;fish-lizard&rdquo; of the Jurassic seas.',
+      fit='contain', credit='Natural History Museum, London &middot; photo Gary Todd, Wikimedia Commons, CC0'))
+HIDE(SKY('deinotherium-eppelsheim.jpg', 'The Deinotherium',
+      'Optional (unhide by changing HIDE to A). Campbell names the Deinotherium. This is a cast of the famous skull found at Eppelsheim, Germany, in 1835, the find that made the animal known; it is at the Dinotherium Museum in Eppelsheim, not London.',
+      fit='contain', credit='Eppelsheim Dinotherium Museum &middot; photo Rudolf H. Boettcher, Wikimedia Commons, CC BY-SA 4.0'))
+A(SKY('nhm-megatherium.jpg', 'The Megatherium',
+      'The giant ground sloth Campbell names. A <i>Megatherium americanum</i> skeleton at the Natural History Museum, London. Mantell&rsquo;s 1851 handbook puts the Mastodon &ldquo;beyond the Megatherium&rdquo; in the same gallery (see the next slide&rsquo;s note).',
+      fit='contain', credit='Natural History Museum, London &middot; photo APK, Wikimedia Commons, CC BY 4.0'))
 A(SKY('nhm-american-mastodon.jpg', '&ldquo;The skeleton of the American Mastodon&rdquo;',
       'The skeleton Campbell names in the letter is still standing. It is Albert Koch&rsquo;s &ldquo;Missourium,&rdquo; dug up in Missouri; the British Museum bought it in 1844 and Richard Owen had it taken apart and rebuilt as a proper mastodon (NHM, &ldquo;The making of an American mastodon&rdquo;). It now stands in Hintze Hall, Natural History Museum, London, almost exactly as Owen made it.'
       ' Mantell&rsquo;s 1851 handbook to the same gallery puts it in Room VI, beyond the Megatherium: &ldquo;9 feet 7 inches high, and 20 feet long&rdquo; (<i>Petrifactions and their Teachings</i>, p. 465). [ai]',
@@ -158,23 +175,23 @@ A(SIDE(LIST('Chagrin Falls, Ohio &middot; December 27&ndash;31, 1858', 'The deba
     'Eleven months before Darwin&rsquo;s <i>Origin of Species</i>',
   ], '[ai] wording. Sources: research vault note 03 (&ldquo;Garfield and Denton, 1858&rdquo;). Hinsdale, <i>President Garfield and Education</i> (1882): Denton&rsquo;s challenge &ldquo;to all comers&rdquo;; his &ldquo;favorite weapon was the discoveries of science, especially geology.&rdquo; Garfield to Rhodes, Jan. 8, 1859 (Smith I, p. 124): two sessions a day, twenty speeches each, Monday to Friday; it was Denton&rsquo;s fortieth debate on the subject. '
      'Photo: Brady-Handy studio, 1870s (LOC); Micah chose it for all the Garfield slides. No portrait of Denton found.'), GARFIELD))
-A(SIDE(Q('Man, animals and vegetables came into existence by the operation of the laws of spontaneous generation and progressive development, and there is ' + G('no evidence that there was ever any exertion of direct creative power') + ' on this planet.',
+A(SIDE(Q('&ldquo;' + 'Man, animals and vegetables came into existence by the operation of the laws of spontaneous generation and progressive development, and there is ' + G('no evidence that there was ever any exertion of direct creative power') + ' on this planet.' + '&rdquo;',
     'The proposition: Denton affirmed, Garfield denied &middot; Smith, <i>Life and Letters of James Abram Garfield</i> I (1925), p. 123', 'The proposition')
   + N('Pre-Darwinian evolution: the &ldquo;development theory&rdquo; of Lamarck and <i>Vestiges of Creation</i> (Hinsdale). Denton&rsquo;s own 1880 wording differs slightly (<i>Is Darwin Right?</i>, p. 4). Checked against the Smith text 2026-12-11.'), GARFIELD))
-A(SIDE(Q('that debate will be ' + G('the greatest occasion of my life thus far') + ' and I must give myself all the book advantages I can.',
+A(SIDE(Q('&ldquo;' + 'that debate will be ' + G('the greatest occasion of my life thus far') + ' and I must give myself all the book advantages I can.' + '&rdquo;',
     'Garfield to J. H. Rhodes, Dec. 4, 1858 &middot; Smith I, p. 123', 'Getting ready')
   + N('Same letter: for ten days he had read every evening till midnight. His colleague Almeda Booth read &ldquo;eight or ten volumes&rdquo; and made notes for him (note 03).'), GARFIELD))
-A(SIDE(Q('The whole subject of ' + G('Fossil Geology, Zoology &amp; Botany,') + ' Diversity of Language &amp; Unity of the Human Race&mdash;all come in as parts and links in the Discussion.',
+A(SIDE(Q('&ldquo;' + 'The whole subject of ' + G('Fossil Geology, Zoology &amp; Botany,') + ' Diversity of Language &amp; Unity of the Human Race&mdash;all come in as parts and links in the Discussion.' + '&rdquo;',
     'Garfield to Rhodes, Dec. 4, 1858 &middot; Smith I, p. 123', 'Getting ready')
   + N('A preacher preparing by reading science. Checked against the Smith text 2026-12-11.'), GARFIELD))
-A(SIDE(Q('I refused to be swerved and continued my examination of ' + G('the Development theory') + ' till he was forced into the line of battle again.',
+A(SIDE(Q('&ldquo;' + 'I refused to be swerved and continued my examination of ' + G('the Development theory') + ' till he was forced into the line of battle again.' + '&rdquo;',
     'Garfield to Rhodes, Jan. 8, 1859 &middot; Smith I, p. 124', 'The debate')
   + N('Denton opened with the nebular hypothesis, then for two days attacked the Bible&rsquo;s creation account; Garfield kept him on the science. &ldquo;The large hall was densely packed below and above and each session averaged from 700 to 1000 people&rdquo; (same letter).'), GARFIELD))
-A(SIDE(Q('Bro Collins says that a few Christians are quite unsettled because Denton said &amp; ' + G('I admitted that the world had existed millions of years.') + ' I am astonished at the ignorance of the masses on these subjects.',
+A(SIDE(Q('&ldquo;' + 'Bro Collins says that a few Christians are quite unsettled because Denton said &amp; ' + G('I admitted that the world had existed millions of years.') + ' I am astonished at the ignorance of the masses on these subjects.' + '&rdquo;',
     'Garfield, letter, early Jan. 1859 &middot; Smith I, p. 126', 'Millions of years')
   + N('He did not defend a young earth: Campbell&rsquo;s fossil witnesses, one generation on.',
       'Who won? Both sides claimed it. Garfield: Denton called him &ldquo;the strongest opponent he had ever met&rdquo;; Denton in 1880 called the campaign biographers&rsquo; story &ldquo;utterly false.&rdquo; No transcript survives (note 03).'), GARFIELD))
-A(SIDE(Q('the battle of the evidences must now be fought on ' + G('the field of the natural sciences'),
+A(SIDE(Q('&ldquo;' + 'the battle of the evidences must now be fought on ' + G('the field of the natural sciences') + '&rdquo;',
     'Garfield, same letter, after Hugh Miller &middot; Smith I, p. 126', 'After the debate')
   + N('Garfield&rsquo;s words, introduced &ldquo;Hugh Miller has it right when he says&rdquo;: a paraphrase of Miller, not Miller&rsquo;s own words. He goes on: &ldquo;I am bound to carry the war into Carthage.&rdquo;'), GARFIELD))
 A(SIDE(LIST('After the debate', 'Science at Hiram', [
@@ -183,15 +200,16 @@ A(SIDE(LIST('After the debate', 'Science at Hiram', [
     '&ldquo;Geology and Religion&rdquo; lectures in the nearby towns',
     'Elected to the Ohio Senate, 1859',
   ], '[ai] wording. Hinsdale (1882) for the five o&rsquo;clock class; Garfield to Hinsdale, Jan. 10, 1859 and Smith I, pp. 126, 136 for the society and lectures (note 03). Smith dates the start of his public career to &ldquo;the hall at Chagrin Falls.&rdquo; Ten years later, the next slide.'), GARFIELD))
-A(SIDE(Q('It is a part of that great reform which Bacon applied to science, and which modern nations are applying to politics.',
+A(SIDE(Q('&ldquo;' + 'It is a part of that great reform which Bacon applied to science, and which modern nations are applying to politics.' + '&rdquo;',
     'James A. Garfield, April 6, 1869 &middot; <i>Works</i>, ed. Hinsdale, I, p. 444', 'Garfield')
   + N('Garfield, a Disciples preacher before he was president; in 1858 he debated the materialist William Denton.',
       'Hold this sentence: it is the whole chapter in one line.'), GARFIELD))
 
 
 # ---------- 3b. BACON COLLEGE (own beat after Garfield, Micah 2026-12-11) ----------
-A(CARD('Bacon College<br>' + G('&asymp; &ldquo;Science University&rdquo;'),
-  'Micah: in this era Bacon is science, the way Newton stands for physics. Naming a college for Bacon is like naming it Science University. Bacon College, Georgetown, Ky., 1836.', '1836'))
+A(SIDE(CARD('Bacon College<br>' + G('&asymp; &ldquo;Science University&rdquo;'),
+  'Micah: in this era Bacon is science, the way Newton stands for physics. Naming a college for Bacon is like naming it Science University. Bacon College, Georgetown, Ky., 1836. '
+  'Portrait: Walter Scott, invited &ldquo;by unanimous vote, to become the first president of Bacon College&rdquo; (Stevenson, <i>Voice of the Golden Oracle</i>, 1946, pp. 164&ndash;68).', '1836'), WSCOTT))
 A(SIDE(Q('Our Institution has been denominated &ldquo;Bacon College,&rdquo; in honor of Sir Francis Bacon, that illustrious ' + G('reformer of the Heathen Philosophy,') + ' who contributed so much by means of his &ldquo;Inductive Philosophy&rdquo; to dispel the mystic science of Aristotle and his followers',
     'J. T. Johnson, editor, &ldquo;Bacon College,&rdquo; <i>The Christian</i> (Georgetown, Ky.), 1837, p. 19', 'Why the name')
   + N('The founders&rsquo; own stated reason for the name. Johnson goes on: to wrest from Aristotle&rsquo;s followers &ldquo;the sceptre which, for more than 200 years, they had swayed over the human mind.&rdquo;',
@@ -200,22 +218,22 @@ A(SIDE(Q('Our Institution has been denominated &ldquo;Bacon College,&rdquo; in h
 
 # ---------- 4. WHY WE COULD BE OPEN TO SCIENCE (moved before the question, Micah 2026-12-11) ----------
 A(SECT('Why we could be open to science', 'We bound ourselves to a person and to facts', '', 'Note 37.'))
-A(SIDE(Q('The Bible is a book of facts, not of opinions, theories, abstract generalities, nor of verbal definitions',
+A(SIDE(Q('&ldquo;' + 'The Bible is a book of facts, not of opinions, theories, abstract generalities, nor of verbal definitions' + '&rdquo;',
     'Alexander Campbell, <i>The Christian System</i>, ch. II &sect;VII, p. 19', 'Scripture read like evidence')
   + N('Campbell reads Scripture the way science reads evidence. The same literal, historical reading freed the study of nature (Harrison).',
       'Tammany Hall (speaker&rsquo;s note): in New York, 1834, Campbell asked to address the skeptics of the &ldquo;Halls of Science&rdquo;; Thanksgiving evening, an hour and a half. &ldquo;Christianity, a religion of facts, and not of opinions, was to be tried in the proper court, as other questions of fact are to be tried&rdquo;; it &ldquo;submits to the common judges, laws, and witnesses&rdquo; (MH 1834, pp. 39&ndash;40). A faith that asks to be tried by evidence cannot refuse the court when geology testifies.'), CAMPBELL))
-A(SIDE(Q('by the application of all those rules by which you arrive at the meaning of any book or writing in the world',
+A(SIDE(Q('&ldquo;' + 'by the application of all those rules by which you arrive at the meaning of any book or writing in the world' + '&rdquo;',
     'Campbell, <i>Living Oracles</i>, Preface to the Narratives (1826), p. xvi', 'Scripture read like evidence')
   + N('Scott and Galileo&rsquo;s telescope (speaker&rsquo;s note): &ldquo;It is related of Galileo, that he one day invited a man who was his opponent, to look through his telescope, and behold Jupiter and his four moons.&rdquo; The man refused. Scott: &ldquo;Are you that man?&rdquo; (<i>Messiahship</i>, 1859, p. 94). Ask the room.'), CAMPBELL))
-A(Q('It pleased God the Father, Son, and Holy Ghost&hellip; in the beginning, to create or make of nothing the world, and all things therein&hellip; ' + G('in the space of six days,') + ' and all very good.',
+HIDE(Q('It pleased God the Father, Son, and Holy Ghost&hellip; in the beginning, to create or make of nothing the world, and all things therein&hellip; ' + G('in the space of six days,') + ' and all very good.',
     'Westminster Confession of Faith (1647), ch. IV.1, &ldquo;Of Creation&rdquo; &middot; Schaff, <i>Creeds of Christendom</i> 3:611', 'The creed the Campbells left')
   + N('The Campbells were Seceder Presbyterians, bound to this Confession. The Shorter Catechism Q. 9 has the same phrase (Schaff 3:677). Checked against Schaff&rsquo;s English column (the Latin is interleaved in the OCR).'))
-A(CARD('No creed,<br>' + G('so no &ldquo;six days&rdquo; clause to defend.'),
-  'Westminster IV.1 binds &ldquo;in the space of six days&rdquo;; we bound no inference (note 37 B). Binding an inference is heresy (1832).', ''))
 A(Q('[The Westminster Confession] if rigidly enforced, would excommunicate a large proportion of the United Presbyterian church herself, for some do not believe what is taught in the Westminster Confession, ' + G('in the chapter on creation, in its geological bearings.'),
     'W. C. McCune, a United Presbyterian pastor, quoted by C. L. Loos, &ldquo;Christian Union,&rdquo; <i>Millennial Harbinger</i> 1866, p. 172', 'A Presbyterian admits it')
   + N('Our editors printed this as proof of their plea: &ldquo;human creeds are the true causes of divisions&rdquo; (Loos, same page). A Presbyterian had a creation chapter to defend against geology; we had none. Checked against the page image.',
       'Also: Campbell, MH 1855, p. 68: &ldquo;No man ever had a mathematical creed, nor an astronomical, geological, or speculative creed.&rdquo; (He means creeds are for facts of the gospel, not systems.)'))
+A(CARD('No creed,<br>' + G('so no &ldquo;six days&rdquo; clause to defend.'),
+  'Westminster IV.1 binds &ldquo;in the space of six days&rdquo;; we bound no inference (note 37 B). Binding an inference is heresy (1832).', ''))
 A(CARD('We bound ourselves to Christ and to the facts.<br>' + G('Science can cost us an opinion.<br>It cannot cost us the faith.'),
   '[ai] draft wording for Micah (outline step 11).', ''))
 
