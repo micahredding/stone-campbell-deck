@@ -207,10 +207,6 @@ A(SIDE(Q('Only ' + G('creative reason,') + ' which in the crucified God is manif
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 334', 'Creative reason')
   + N('Micah: the primacy of creative reason as the nature of the human person, and the ordering principle of how people relate in society.'), BENEDICT))
 
-A(CARD('These are ' + G('One Reformation.'),
-  'Micah: across church, government, education and research, for centuries; not accomplished once for all, but continually advanced. '
-  'At the root: Luther at Worms, conscience &ldquo;captive to the Word of God.&rdquo;', ''))
-
 # ---------- 6. PROTESTANTS USED TO BELIEVE THIS ----------
 A(CARD('Protestants used to<br>' + G('believe this.'),
   'Micah: not long ago, Protestants believed what Benedict is saying.', ''))
@@ -218,15 +214,21 @@ A(SIDE(Q('From that moment to the present, the march of mind has been onward and
     'Alexander Campbell, opening the Rice debate, 1843 &middot; <i>Millennial Harbinger</i> 1843, pp. 529&ndash;30', 'Campbell to Rice')
   + N('&ldquo;That moment&rdquo; is the Reformation. Same passage: it asserted &ldquo;the rights of man,&mdash;liberty of thought, liberty of speech, and liberty of action.&rdquo;',
       'Rice, his opponent: &ldquo;With regard to the reformation of the sixteenth century and its glorious results, I perfectly agree with my friend.&rdquo; Common ground, not a Campbell quirk (quote bank C33&ndash;C36). Cut if short.'), CAMPBELL))
-A(LIST('In 300 years', 'These did not just happen', [
-    'The scientific revolution', 'Modern republics', 'The nation-state',
+A(LIST('In 300 years', 'Not an accident', [
+    'The scientific revolution', 'Modern republics and democracies', 'The nation-state',
     'Freedom of religion', 'Human rights',
-  ], 'Micah: Protestants did not see these as things that happened alongside Christianity. They happened because of Luther before Emperor and Church.'))
+  ], 'Micah: it is no accident these all happened within about 300 years. They did not think it was an accident. They thought it was all part of one thing.'))
 A('<section class="slide" style="padding:0;background:#100d0a"><img src="%s" alt="One Reformation timeline, 1500 to 1850" '
   'style="position:absolute;inset:0;width:100%%;height:100%%;object-fit:contain"><aside class=notes>'
   '&bull; These didn&rsquo;t happen alongside each other by coincidence. They are one reformation.<br>'
   '&bull; Dates checked 2026-12-10 against Britannica and others (note 38). Cautions: the 1517 door posting is &ldquo;according to tradition&rdquo;; the Toleration Act covered dissenting Protestants only; &ldquo;Westphalia: sovereign states&rdquo; is a debated reading.'
   '</aside></section>' % _b64('one-reformation-timeline.png'))
+A(SKY('luther-worms-von-werner-1877.jpg', 'Worms, April 1521',
+  'Flashback. Luther before Emperor Charles V and the Diet: his conscience &ldquo;captive to the Word of God.&rdquo; This is the root of the list; then: these are One Reformation.',
+  credit='Anton von Werner, <i>Luther at the Diet of Worms</i>, 1877 (public domain)'))
+A(CARD('These are ' + G('One Reformation.'),
+  'Micah: across church, government, education and research, for centuries; not accomplished once for all, but continually advanced. '
+  'Coming out of Worms: the root of all of it.', ''))
 
 # ---------- 7. SCIENCE WAS A REFORM OF COMMUNITY ----------
 A(SECT('Science was a reform of community', '', '', 'Step 8 of the outline (revision 3).'))
@@ -338,6 +340,10 @@ A(SIDE(Q('by the application of all those rules by which you arrive at the meani
   + N('Scott and Galileo&rsquo;s telescope (speaker&rsquo;s note): &ldquo;It is related of Galileo, that he one day invited a man who was his opponent, to look through his telescope, and behold Jupiter and his four moons.&rdquo; The man refused. Scott: &ldquo;Are you that man?&rdquo; (<i>Messiahship</i>, 1859, p. 94). Ask the room.'), CAMPBELL))
 A(CARD('No creed,<br>' + G('so no &ldquo;six days&rdquo; clause to defend.'),
   'Westminster IV.1 binds &ldquo;in the space of six days&rdquo;; we bound no inference (note 37 B). Binding an inference is heresy (1832).', ''))
+A(Q('This creed&hellip; &ldquo;if rigidly enforced, would excommunicate a large proportion of the United Presbyterian church herself, for some do not believe what is taught in the Westminster Confession, ' + G('in the chapter on creation, in its geological bearings.') + '&rdquo;',
+    'W. C. McCune, a United Presbyterian pastor, quoted by C. L. Loos, &ldquo;Christian Union,&rdquo; <i>Millennial Harbinger</i> 1866, p. 172', 'A Presbyterian admits it')
+  + N('Our editors printed this as proof of their plea: &ldquo;human creeds are the true causes of divisions&rdquo; (Loos, same page). A Presbyterian had a creation chapter to defend against geology; we had none. Checked against the page image.',
+      'Also: Campbell, MH 1855, p. 68: &ldquo;No man ever had a mathematical creed, nor an astronomical, geological, or speculative creed.&rdquo; (He means creeds are for facts of the gospel, not systems.)'))
 A(Q('for one is your Master, even Christ; and ' + G('all ye are brethren.'),
     'Matthew 23:8', 'Take no one&rsquo;s word for it, except one')
   + N('The Royal Society&rsquo;s motto, Nullius in verba: take no one&rsquo;s word for it. Ours: except one. Cut if short.'))
