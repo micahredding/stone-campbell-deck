@@ -338,6 +338,9 @@ A(SIDE(Q('The Bible is a book of facts, not of opinions, theories, abstract gene
 A(SIDE(Q('by the application of all those rules by which you arrive at the meaning of any book or writing in the world',
     'Campbell, <i>Living Oracles</i>, Preface to the Narratives (1826), p. xvi', 'Scripture read like evidence')
   + N('Scott and Galileo&rsquo;s telescope (speaker&rsquo;s note): &ldquo;It is related of Galileo, that he one day invited a man who was his opponent, to look through his telescope, and behold Jupiter and his four moons.&rdquo; The man refused. Scott: &ldquo;Are you that man?&rdquo; (<i>Messiahship</i>, 1859, p. 94). Ask the room.'), CAMPBELL))
+A(Q('It pleased God the Father, Son, and Holy Ghost&hellip; in the beginning, to create or make of nothing the world, and all things therein&hellip; ' + G('in the space of six days,') + ' and all very good.',
+    'Westminster Confession of Faith (1647), ch. IV.1, &ldquo;Of Creation&rdquo; &middot; Schaff, <i>Creeds of Christendom</i> 3:611', 'The creed the Campbells left')
+  + N('The Campbells were Seceder Presbyterians, bound to this Confession. The Shorter Catechism Q. 9 has the same phrase (Schaff 3:677). Checked against Schaff&rsquo;s English column (the Latin is interleaved in the OCR).'))
 A(CARD('No creed,<br>' + G('so no &ldquo;six days&rdquo; clause to defend.'),
   'Westminster IV.1 binds &ldquo;in the space of six days&rdquo;; we bound no inference (note 37 B). Binding an inference is heresy (1832).', ''))
 A(Q('This creed&hellip; &ldquo;if rigidly enforced, would excommunicate a large proportion of the United Presbyterian church herself, for some do not believe what is taught in the Westminster Confession, ' + G('in the chapter on creation, in its geological bearings.') + '&rdquo;',

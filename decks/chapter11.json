@@ -538,56 +538,56 @@
   {
    "index": 76,
    "n": 77,
-   "title": "No creed, so no \"six days\" clause to defend.",
+   "title": "The creed the Campbells left It pleased God the Father, Son, and Holy Ghost... in the begi",
    "path": "spine",
    "doc": null
   },
   {
    "index": 77,
    "n": 78,
-   "title": "A Presbyterian admits it This creed... \"if rigidly enforced, would excommunicate a large p",
+   "title": "No creed, so no \"six days\" clause to defend.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 78,
    "n": 79,
-   "title": "Take no one's word for it, except one for one is your Master, even Christ; and all ye are ",
+   "title": "A Presbyterian admits it This creed... \"if rigidly enforced, would excommunicate a large p",
    "path": "spine",
    "doc": null
   },
   {
    "index": 79,
    "n": 80,
-   "title": "We bound ourselves to Christ and to the facts. Science can cost us an opinion. It cannot c",
+   "title": "Take no one's word for it, except one for one is your Master, even Christ; and all ye are ",
    "path": "spine",
    "doc": null
   },
   {
    "index": 80,
    "n": 81,
-   "title": "The table The scientists rebuilt their community around the evidence. Our fathers rebuilt ",
+   "title": "We bound ourselves to Christ and to the facts. Science can cost us an opinion. It cannot c",
    "path": "spine",
    "doc": null
   },
   {
    "index": 81,
    "n": 82,
-   "title": "\"Who said so?\" \"Is it so?\"",
+   "title": "The table The scientists rebuilt their community around the evidence. Our fathers rebuilt ",
    "path": "spine",
    "doc": null
   },
   {
    "index": 82,
    "n": 83,
-   "title": "Freed-Hardeman, 1919 We must prepare for a new future. Freed-Hardeman College catalogue, J",
+   "title": "\"Who said so?\" \"Is it so?\"",
    "path": "spine",
    "doc": null
   },
   {
    "index": 83,
    "n": 84,
-   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
+   "title": "Freed-Hardeman, 1919 We must prepare for a new future. Freed-Hardeman College catalogue, J",
    "path": "spine",
    "doc": null
   },
@@ -629,20 +629,27 @@
   {
    "index": 89,
    "n": 90,
-   "title": "The manifesto Our movement is an expression of the pursuits of the universal church.",
+   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
    "path": "spine",
    "doc": null
   },
   {
    "index": 90,
    "n": 91,
-   "title": "Chapter 12 Next week: every voice.",
+   "title": "The manifesto Our movement is an expression of the pursuits of the universal church.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 91,
    "n": 92,
+   "title": "Chapter 12 Next week: every voice.",
+   "path": "spine",
+   "doc": null
+  },
+  {
+   "index": 92,
+   "n": 93,
    "title": "(black)",
    "path": "spine",
    "doc": null
@@ -740,7 +747,8 @@
   88,
   89,
   90,
-  91
+  91,
+  92
  ],
  "branches": [],
  "sections": [
@@ -834,7 +842,7 @@
    "text": "My sheep know my voice."
   },
   {
-   "slide": 77,
+   "slide": 78,
    "text": "if rigidly enforced, would excommunicate a large proportion of the United Presbyterian church herself, for some do not believe what is taught in the Westminster Confession, in the chapter on creation, in its geological bearings."
   }
  ]
