@@ -144,7 +144,7 @@ A(SIDE(Q('From the beginning, Christianity has understood itself as the religion
 A(SIDE(Q('It has always defined men, all men without distinction, as creatures and images of God, proclaiming for them, in terms of principle, although within the imperative limits of social ordering, ' + G('the same dignity.'),
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'Reason and dignity')
   + N('Micah: reason is about reasoning, a way of relating to another person as a fellow rational creature, appealing to their own conscience, which the church identified as the image of God, rather than to force or violence.'), BENEDICT))
-A(SIDE(Q('In this connection, the Enlightenment is of Christian origin, and it is no accident that it was born precisely and exclusively in the realm of the Christian faith',
+A(SIDE(Q('In this connection, ' + G('the Enlightenment is of Christian origin,') + ' and it is no accident that it was born precisely and exclusively in the realm of the Christian faith',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'Benedict')
   + N('&ldquo;In this connection&rdquo;: the connection is the sentence before, all men images of God with the same dignity.'), BENEDICT))
 A(CARD('Not about being intellectual or smart:<br>' + G('about how we stand in relation to each other.'),
