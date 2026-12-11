@@ -42,6 +42,7 @@ def SIDE(slide, img, **kw):
     old = w10.w9.b64; w10.w9.b64 = _b64
     try: return w10.SIDEBG(slide, img, **kw)
     finally: w10.w9.b64 = old
+CAMPBELL = 'ac-middle-engraving.jpg'   # steel engraving supplied by Micah (Chapter 9, week9/images/SOURCES.md)
 BENEDICT = 'benedict-berlin-2011.jpg'   # WDKrause, Wikimedia Commons, CC BY-SA 3.0 (see SOURCES.md)
 
 # ---------- 1. THE ANTHEM ----------
@@ -85,23 +86,27 @@ A(SKY('roman-abell3128-zoom.jpg', 'Galaxy cluster Abell 3128',
 HIDE(SKY('roman-lmc.jpg', 'Large Magellanic Cloud', 'Optional: the crowded bar of the LMC. Unhide by changing HIDE to A.'))
 
 # ---------- 2. CAMPBELL AND THE FOSSILS ----------
-A(Q('There is no bribing of these fossil witnesses.',
+A(SIDE(Q('There is no bribing of these fossil witnesses.',
     'Alexander Campbell, Maysville, Ky., 1839 &middot; &ldquo;Supernatural Facts,&rdquo; <i>Popular Lectures</i>, p. 149', 'Campbell and the fossils')
   + N('In the British Museum he passes the idols to look at the Iguanodon and the mastodon (next slides).',
-      'The quotation marks just before this line in the source belong to 2 Peter 3; this sentence is Campbell&rsquo;s.'))
-A(Q('While, then, the last days of the creation-week may have been no more than twenty-four hours, the first two or three may have been ' + G('twenty-four thousand years,') + ' for any thing which science or the Bible avers on the subject.',
+      'The quotation marks just before this line in the source belong to 2 Peter 3; this sentence is Campbell&rsquo;s.'), CAMPBELL))
+A(SIDE(Q('While, then, the last days of the creation-week may have been no more than twenty-four hours, the first two or three may have been ' + G('twenty-four thousand years,') + ' for any thing which science or the Bible avers on the subject.',
     'Alexander Campbell, Maysville, Ky., 1839 &middot; &ldquo;Supernatural Facts,&rdquo; <i>Popular Lectures</i> (1861), p. 153', 'How long were the days?')
   + N('Same address as the fossil witnesses. His argument: a spinning mass of vapor would not turn as fast on its first rotation as it does now, so nothing requires the first days to be 24 hours.',
       'The number is 24,000, not 2,400. The 1839 printing (<i>Millennial Harbinger</i> 1839, p. 251) has a blotted comma that the OCR reads as &ldquo;2400&rdquo;; the 1861 reprint spells it out. Both page images checked 2026-12-11.',
-      'He then calls it &ldquo;a free-will offering, uncalled for by the oracles of faith or of reason,&rdquo; and still defends creation &ldquo;in six common days&rdquo; against the skeptic. He is opening room, not settling the question.'))
-A(Q('In this, too, because of its relation to the science of geology, I took ' + G('more interest than in any of the treasures') + ' of the rooms already noted.',
+      'He then calls it &ldquo;a free-will offering, uncalled for by the oracles of faith or of reason,&rdquo; and still defends creation &ldquo;in six common days&rdquo; against the skeptic. He is opening room, not settling the question.'), CAMPBELL))
+A(SIDE(Q('Though some may be startled at the annunciation, it is nevertheless ' + G('demonstrable from the revelations of geology,') + ' from the silent developments of rocks and mountains and from the depths of the seas, that before the Lord created, replenished, and adorned the present earth, he had ' + G('for untold ages') + ' been preparing a comfortable habitation for man.',
+    'Alexander Campbell to his daughter Clarinda, at sea, 1847 &middot; &ldquo;Letters from Europe,&rdquo; <i>Millennial Harbinger</i> 1847, p. 456', 'A letter to his daughter')
+  + N('Written crossing the Atlantic, before London. Next page: fossils from microscopic shells &ldquo;up to the crocodile <i>Megalosaurus</i> seventy feet long&rdquo; (p. 457).',
+      'Page image checked 2026-12-11 (archive.org millennialharbinger1847, leaf 470).'), CAMPBELL))
+A(SIDE(Q('In this, too, because of its relation to the science of geology, I took ' + G('more interest than in any of the treasures') + ' of the rooms already noted.',
     'Alexander Campbell to his daughter Clarinda, London, 1847 &middot; &ldquo;Letters from Europe,&rdquo; <i>Millennial Harbinger</i> 1847, p. 693', 'A letter to his daughter')
   + N('The British Museum, 1847, after the Egyptian rooms (the idols, the mummies). &ldquo;This&rdquo; is the room of fossils, &ldquo;the remains of worlds passed away.&rdquo;',
-      'London, just after his imprisonment in Glasgow; eight years after Maysville, twelve before Darwin. Page images checked 2026-12-11 (archive.org millennialharbinger1847, leaves 707&ndash;708).'))
-A(Q('In contemplating these huge lizards, inhabitants of climes that have been, but are not&hellip; we cannot but ' + G('assent to the revelations of geology,') + ' and admit those deductions which assert ' + G('the long series of ages') + '&hellip;',
+      'London, just after his imprisonment in Glasgow; eight years after Maysville, twelve before Darwin. Page images checked 2026-12-11 (archive.org millennialharbinger1847, leaves 707&ndash;708).'), CAMPBELL))
+A(SIDE(Q('In contemplating these huge lizards, inhabitants of climes that have been, but are not&hellip; we cannot but ' + G('assent to the revelations of geology,') + ' and admit those deductions which assert ' + G('the long series of ages') + '&hellip;',
     'Campbell to Clarinda, 1847 &middot; <i>Millennial Harbinger</i> 1847, pp. 693&ndash;94', 'A letter to his daughter')
   + N('He has just listed the Iguanodon (printed &ldquo;Iquanodon&rdquo;), the plesiosaurs and ichthyosaurs, the Deinotherium, the Megatherium, and &ldquo;the skeleton of the American Mastodon.&rdquo;',
-      'The full sentence ends: the long series of ages &ldquo;that passed away during the preparation of the materials of our terraqueous domicil, which were at the commencement of the present epoch, in a single week, new-modified, developed, and replenished for the comfortable residence of man.&rdquo; Be candid: deep time, but a literal week for the present creation.'))
+      'The full sentence ends: the long series of ages &ldquo;that passed away during the preparation of the materials of our terraqueous domicil, which were at the commencement of the present epoch, in a single week, new-modified, developed, and replenished for the comfortable residence of man.&rdquo; Be candid: deep time, but a literal week for the present creation.'), CAMPBELL))
 
 # ---------- 3. GARFIELD ----------
 A(Q('It is a part of that great reform which Bacon applied to science, and which modern nations are applying to politics.',
@@ -141,10 +146,10 @@ A(SIDE(Q('Only creative reason, which in the crucified God is manifested as love
 # ---------- 6. PROTESTANTS USED TO BELIEVE THIS ----------
 A(CARD('Protestants used to<br>' + G('believe this.'),
   'Micah: not long ago, Protestants believed what Benedict is saying.', ''))
-A(Q('From that moment to the present, the march of mind has been onward and upward&hellip; learning awoke from the slumber of centuries; ' + G('science assumed her proper rank') + '&hellip;',
+A(SIDE(Q('From that moment to the present, the march of mind has been onward and upward&hellip; learning awoke from the slumber of centuries; ' + G('science assumed her proper rank') + '&hellip;',
     'Alexander Campbell, opening the Rice debate, 1843 &middot; <i>Millennial Harbinger</i> 1843, pp. 529&ndash;30', 'Campbell to Rice')
   + N('&ldquo;That moment&rdquo; is the Reformation. Same passage: it asserted &ldquo;the rights of man,&mdash;liberty of thought, liberty of speech, and liberty of action.&rdquo;',
-      'Rice, his opponent: &ldquo;With regard to the reformation of the sixteenth century and its glorious results, I perfectly agree with my friend.&rdquo; Common ground, not a Campbell quirk (quote bank C33&ndash;C36). Cut if short.'))
+      'Rice, his opponent: &ldquo;With regard to the reformation of the sixteenth century and its glorious results, I perfectly agree with my friend.&rdquo; Common ground, not a Campbell quirk (quote bank C33&ndash;C36). Cut if short.'), CAMPBELL))
 A(LIST('In 500 years', 'These did not just happen', [
     'The scientific revolution', 'Modern republics', 'The nation-state',
     'Freedom of religion', 'Human rights',
@@ -215,10 +220,10 @@ A(CARD('We order the community<br>' + G('before we order the knowledge.'),
 
 # ---------- 8. SO OUR PEOPLE REFORMED THE CHURCH THE SAME WAY ----------
 A(SECT('So our people reformed the church', 'the same way', '', 'The hinge of the chapter.'))
-A(Q('carrying out the true Protestant principle to its legitimate issue',
+A(SIDE(Q('carrying out the true Protestant principle to its legitimate issue',
     'A. C., &ldquo;Address to Non-Subscribers,&rdquo; <i>Millennial Harbinger</i> 1837, p. 48', 'The Protestant principle')
   + N('Campbell, 1837 (p. 250): &ldquo;A farther reformation is needed, or, at least, a carrying fully out of the Protestant principles to the legitimate issue.&rdquo;',
-      'Campbell, 1856, on Rice: &ldquo;We, indeed, carry the Protestant principle out, while Mr. Rice does not and dare not.&rdquo;'))
+      'Campbell, 1856, on Rice: &ldquo;We, indeed, carry the Protestant principle out, while Mr. Rice does not and dare not.&rdquo;'), CAMPBELL))
 A(Q('that Protestant principle which, striking down priestly tyranny, and recognizing ' + G('the dignity of human nature,') + ' gives the Bible to the people as the common property of all.',
     'I. E. [Isaac Errett], &ldquo;A Plea for Reformation&rdquo; No. 8, <i>Millennial Harbinger</i> 1861, p. 495', 'The Protestant principle')
   + N('Page image checked 2026-12-10. The surrounding article is a sectarian Protestant-vs-Catholic comparison; quote the sentence, not the argument.'))
@@ -262,13 +267,13 @@ A(CARD('&ldquo;My sheep ' + G('know my voice.&rdquo;'), 'John 10:27. Micah&rsquo
 
 # ---------- 10. THE ANSWER ----------
 A(SECT('Why we could be open to science', 'We bound ourselves to a person and to facts', '', 'Note 37.'))
-A(Q('The Bible is a book of facts, not of opinions, theories, abstract generalities, nor of verbal definitions',
+A(SIDE(Q('The Bible is a book of facts, not of opinions, theories, abstract generalities, nor of verbal definitions',
     'Alexander Campbell, <i>The Christian System</i>, ch. II &sect;VII, p. 19', 'Scripture read like evidence')
   + N('Campbell reads Scripture the way science reads evidence. The same literal, historical reading freed the study of nature (Harrison).',
-      'Tammany Hall (speaker&rsquo;s note): in New York, 1834, Campbell asked to address the skeptics of the &ldquo;Halls of Science&rdquo;; Thanksgiving evening, an hour and a half. &ldquo;Christianity, a religion of facts, and not of opinions, was to be tried in the proper court, as other questions of fact are to be tried&rdquo;; it &ldquo;submits to the common judges, laws, and witnesses&rdquo; (MH 1834, pp. 39&ndash;40). A faith that asks to be tried by evidence cannot refuse the court when geology testifies.'))
-A(Q('by the application of all those rules by which you arrive at the meaning of any book or writing in the world',
+      'Tammany Hall (speaker&rsquo;s note): in New York, 1834, Campbell asked to address the skeptics of the &ldquo;Halls of Science&rdquo;; Thanksgiving evening, an hour and a half. &ldquo;Christianity, a religion of facts, and not of opinions, was to be tried in the proper court, as other questions of fact are to be tried&rdquo;; it &ldquo;submits to the common judges, laws, and witnesses&rdquo; (MH 1834, pp. 39&ndash;40). A faith that asks to be tried by evidence cannot refuse the court when geology testifies.'), CAMPBELL))
+A(SIDE(Q('by the application of all those rules by which you arrive at the meaning of any book or writing in the world',
     'Campbell, <i>Living Oracles</i>, Preface to the Narratives (1826), p. xvi', 'Scripture read like evidence')
-  + N('Scott and Galileo&rsquo;s telescope (speaker&rsquo;s note): &ldquo;It is related of Galileo, that he one day invited a man who was his opponent, to look through his telescope, and behold Jupiter and his four moons.&rdquo; The man refused. Scott: &ldquo;Are you that man?&rdquo; (<i>Messiahship</i>, 1859, p. 94). Ask the room.'))
+  + N('Scott and Galileo&rsquo;s telescope (speaker&rsquo;s note): &ldquo;It is related of Galileo, that he one day invited a man who was his opponent, to look through his telescope, and behold Jupiter and his four moons.&rdquo; The man refused. Scott: &ldquo;Are you that man?&rdquo; (<i>Messiahship</i>, 1859, p. 94). Ask the room.'), CAMPBELL))
 A(CARD('No creed,<br>' + G('so no &ldquo;six days&rdquo; clause to defend.'),
   'Westminster IV.1 binds &ldquo;in the space of six days&rdquo;; we bound no inference (note 37 B). Binding an inference is heresy (1832).', ''))
 A(Q('for one is your Master, even Christ; and ' + G('all ye are brethren.'),
