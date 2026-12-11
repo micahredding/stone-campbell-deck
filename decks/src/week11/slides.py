@@ -189,6 +189,15 @@ A(SIDE(Q('It is a part of that great reform which Bacon applied to science, and 
       'Hold this sentence: it is the whole chapter in one line.'), GARFIELD))
 
 
+# ---------- 3b. BACON COLLEGE (own beat after Garfield, Micah 2026-12-11) ----------
+A(CARD('Bacon College<br>' + G('&asymp; &ldquo;Science University&rdquo;'),
+  'Micah: in this era Bacon is science, the way Newton stands for physics. Naming a college for Bacon is like naming it Science University. Bacon College, Georgetown, Ky., 1836.', '1836'))
+A(SIDE(Q('Our Institution has been denominated &ldquo;Bacon College,&rdquo; in honor of Sir Francis Bacon, that illustrious ' + G('reformer of the Heathen Philosophy,') + ' who contributed so much by means of his &ldquo;Inductive Philosophy&rdquo; to dispel the mystic science of Aristotle and his followers',
+    'J. T. Johnson, editor, &ldquo;Bacon College,&rdquo; <i>The Christian</i> (Georgetown, Ky.), 1837, p. 19', 'Why the name')
+  + N('The founders&rsquo; own stated reason for the name. Johnson goes on: to wrest from Aristotle&rsquo;s followers &ldquo;the sceptre which, for more than 200 years, they had swayed over the human mind.&rdquo;',
+      'Scott, same volume (pp. 30&ndash;31): the founders offered &ldquo;the name of &lsquo;the Father of Experimental Philosophy,&rsquo; as a symbol of the uncorrupted interpretation of nature which they have themselves embraced.&rdquo;',
+      'Micah (2026-12-10): these lines show &ldquo;they perceived embracing science as overthrowing paganism.&rdquo; Quote bank E23&ndash;E24.'), JTJOHNSON))
+
 # ---------- 4. WHY WE COULD BE OPEN TO SCIENCE (moved before the question, Micah 2026-12-11) ----------
 A(SECT('Why we could be open to science', 'We bound ourselves to a person and to facts', '', 'Note 37.'))
 A(SIDE(Q('The Bible is a book of facts, not of opinions, theories, abstract generalities, nor of verbal definitions',
@@ -395,13 +404,6 @@ A(SIDE(Q('not formally binding upon the consciences of Christians farther than t
 A(CARD('Not a reform of beliefs,<br>but rightly ordering the people of God:<br>' + G('to each other, to Christ, to God&rsquo;s future.'),
   'Micah (2026-12-10): unlike many reformations, theirs was not focused on correcting specific beliefs, but on rightly ordering the people of God in relationship to each other, and to Christ, and to God&rsquo;s future, and allowing advancement in knowledge to proceed from that. '
   '[ai] Contrast: Augsburg (1530) and Westminster (1646) fixed beliefs in confessions.', ''))
-A(CARD('Bacon College<br>' + G('&asymp; &ldquo;Science University&rdquo;'),
-  'Micah: in this era Bacon is science, the way Newton stands for physics. Naming a college for Bacon is like naming it Science University. Bacon College, Georgetown, Ky., 1836.', '1836'))
-A(SIDE(Q('Our Institution has been denominated &ldquo;Bacon College,&rdquo; in honor of Sir Francis Bacon, that illustrious ' + G('reformer of the Heathen Philosophy,') + ' who contributed so much by means of his &ldquo;Inductive Philosophy&rdquo; to dispel the mystic science of Aristotle and his followers',
-    'J. T. Johnson, editor, &ldquo;Bacon College,&rdquo; <i>The Christian</i> (Georgetown, Ky.), 1837, p. 19', 'Why the name')
-  + N('The founders&rsquo; own stated reason for the name. Johnson goes on: to wrest from Aristotle&rsquo;s followers &ldquo;the sceptre which, for more than 200 years, they had swayed over the human mind.&rdquo;',
-      'Scott, same volume (pp. 30&ndash;31): the founders offered &ldquo;the name of &lsquo;the Father of Experimental Philosophy,&rsquo; as a symbol of the uncorrupted interpretation of nature which they have themselves embraced.&rdquo;',
-      'Micah (2026-12-10): these lines show &ldquo;they perceived embracing science as overthrowing paganism.&rdquo; Quote bank E23&ndash;E24.'), JTJOHNSON))
 A(CARD('The scientists rebuilt their community around the evidence.<br>' + G('Our fathers rebuilt the church around a person and a table.'),
   '[ai] draft wording (note 37). Every believer an equal and a priest. The table is where the reordered relationships are enacted every week.', 'The table'))
 A(CARD('&ldquo;Who said so?&rdquo;<br>' + G('&ldquo;Is it so?&rdquo;'),
