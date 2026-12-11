@@ -44,7 +44,11 @@ def SIDE(slide, img, **kw):
     finally: w10.w9.b64 = old
 CAMPBELL = 'ac-middle-engraving.jpg'   # steel engraving supplied by Micah (Chapter 9, week9/images/SOURCES.md)
 GARFIELD = 'garfield-brady-1870s.jpg'   # Brady-Handy collection, Library of Congress, public domain (see SOURCES.md)
-BENEDICT = 'benedict-berlin-2011.jpg'   # WDKrause, Wikimedia Commons, CC BY-SA 3.0 (see SOURCES.md)
+BENEDICT = 'benedict-berlin-2011.jpg'
+# portraits behind every quoted person (Micah, 2026-12-11: "pictures for all the characters invoked"; sources in images/SOURCES.md)
+LUTHER = 'luther-cranach-1526.jpg'; KEPLER = 'kepler-von-aachen-1612.jpg'; BACON = 'bacon-van-somer-1617.jpg'
+SPRAT = 'sprat-dahl-1683.jpg'; WSCOTT = 'walter-scott.jpg'; ERRETT = 'errett-portrait.jpg'; TCAMPBELL = 'tcampbell.jpg'
+JTJOHNSON = 'jt-johnson-1861.jpg'; GARRISON = 'jh-garrison-at-72.jpg'; GLOVER = 'glover-iss-2021.jpg'   # WDKrause, Wikimedia Commons, CC BY-SA 3.0 (see SOURCES.md)
 
 # ---------- 1. THE ANTHEM ----------
 A(CARD('What is the anthem<br>' + G('of the church of Christ?'),
@@ -179,56 +183,56 @@ A(CARD('These are ' + G('One Reformation.'),
 
 # ---------- 7. SCIENCE WAS A REFORM OF COMMUNITY ----------
 A(SECT('Science was a reform of community', '', '', 'Step 8 of the outline (revision 3).'))
-A(Q('We are now living in the dawn of the future life&hellip; for we are now again beginning to have the knowledge of the creatures which we lost at Adam&rsquo;s Fall.',
+A(SIDE(Q('We are now living in the dawn of the future life&hellip; for we are now again beginning to have the knowledge of the creatures which we lost at Adam&rsquo;s Fall.',
     'Martin Luther, <i>Table Talk</i> (WA TR 1, no. 1160), in Harrison, <i>The Bible, Protestantism, and the Rise of Natural Science</i> (1998), p. 106', 'Luther')
-  + N('Luther anticipates the advance of science. English secondhand via Harrison (and Ebeling); the Latin was checked against the page image.'))
-A(Q('priests of the most high God, with respect to the book of nature',
+  + N('Luther anticipates the advance of science. English secondhand via Harrison (and Ebeling); the Latin was checked against the page image.'), LUTHER))
+A(SIDE(Q('priests of the most high God, with respect to the book of nature',
     'Johannes Kepler to Herwart, 1598, in Harrison (1998), p. 198', 'Kepler')
-  + N('Kepler sees himself as a priest. Also: &ldquo;I wished to be a theologian; for a long time I was troubled, but now see how God is also praised through my work in astronomy&rdquo; (Harrison 2015, p. 111). Cut if short.'))
+  + N('Kepler sees himself as a priest. Also: &ldquo;I wished to be a theologian; for a long time I was troubled, but now see how God is also praised through my work in astronomy&rdquo; (Harrison 2015, p. 111). Cut if short.'), KEPLER))
 
 # Bacon introduced: science as the recovery of Christian thinking over pagan philosophy
 # (Micah, 2026-12-11: "As we introduce Bacon in this talk, we can make the point that the subsession dug up, which is that
 #  Bacon & the Royal Society framed their approach to science as the recovery of Christian thinking, over paganism.
 #  Protestants generally received it that way.")
-A(CARD('Bacon: science as a ' + G('recovery'),
+A(SIDE(CARD('Bacon: science as a ' + G('recovery'),
   'Micah&rsquo;s point: Bacon and the Royal Society framed their science as the recovery of Christian thinking over paganism, and Protestants received it that way. '
-  'Caution: neither Bacon nor Sprat uses the word &ldquo;pagan&rdquo; in these lines. Bacon says &ldquo;the Greeks&rdquo;; Sprat says the &ldquo;Peripatetick&rdquo; (Aristotelian) opinions. &ldquo;Heathen&rdquo; is our people&rsquo;s word (J. T. Johnson, 1837).', 'Francis Bacon, 1561&ndash;1626'))
-A(Q('The sciences which we possess come for the most part from the Greeks&hellip; Now the wisdom of the Greeks was professorial and much given to disputations; a kind of wisdom ' + G('most adverse to the inquisition of truth.'),
+  'Caution: neither Bacon nor Sprat uses the word &ldquo;pagan&rdquo; in these lines. Bacon says &ldquo;the Greeks&rdquo;; Sprat says the &ldquo;Peripatetick&rdquo; (Aristotelian) opinions. &ldquo;Heathen&rdquo; is our people&rsquo;s word (J. T. Johnson, 1837).', 'Francis Bacon, 1561&ndash;1626'), BACON))
+A(SIDE(Q('The sciences which we possess come for the most part from the Greeks&hellip; Now the wisdom of the Greeks was professorial and much given to disputations; a kind of wisdom ' + G('most adverse to the inquisition of truth.'),
     'Bacon, <i>Novum Organum</i> I.71 (Spedding trans.)', 'Against the Greeks')
-  + N('He goes on to call Plato, Aristotle, Zeno and Epicurus, the whole class, Sophists.'))
-A(Q('For man by the fall fell at the same time from his state of innocency and from his dominion over creation. Both of these losses however can even in this life be in some part repaired; ' + G('the former by religion and faith, the latter by arts and sciences.'),
+  + N('He goes on to call Plato, Aristotle, Zeno and Epicurus, the whole class, Sophists.'), BACON))
+A(SIDE(Q('For man by the fall fell at the same time from his state of innocency and from his dominion over creation. Both of these losses however can even in this life be in some part repaired; ' + G('the former by religion and faith, the latter by arts and sciences.'),
     'Bacon, <i>Novum Organum</i> II.52 (Spedding trans.), the last aphorism', 'What science recovers')
-  + N('Science as recovery of what Adam lost: the frame is Genesis, not Athens. Compare Luther&rsquo;s &ldquo;knowledge of the creatures which we lost at Adam&rsquo;s Fall.&rdquo;'))
-A(Q('natural philosophy is after the word of God at once the surest medicine against superstition, and the most approved nourishment for faith',
+  + N('Science as recovery of what Adam lost: the frame is Genesis, not Athens. Compare Luther&rsquo;s &ldquo;knowledge of the creatures which we lost at Adam&rsquo;s Fall.&rdquo;'), BACON))
+A(SIDE(Q('natural philosophy is after the word of God at once the surest medicine against superstition, and the most approved nourishment for faith',
     'Bacon, <i>Novum Organum</i> I.89 (Spedding trans.)', 'Science and faith')
-  + N('Same aphorism: she is &ldquo;rightly given to religion as her most faithful handmaid, since the one displays the will of God, the other his power.&rdquo; Cut if short.'))
-A(Q('that Church adopted, and cherish&rsquo;d, some of the Peripatetick opinions&hellip; and so the Laity being kept blind, were forc&rsquo;d in all things to depend on the Lips of the Roman Clergy.',
+  + N('Same aphorism: she is &ldquo;rightly given to religion as her most faithful handmaid, since the one displays the will of God, the other his power.&rdquo; Cut if short.'), BACON))
+A(SIDE(Q('that Church adopted, and cherish&rsquo;d, some of the Peripatetick opinions&hellip; and so the Laity being kept blind, were forc&rsquo;d in all things to depend on the Lips of the Roman Clergy.',
     'Thomas Sprat, <i>History of the Royal-Society</i> (1667), pp. 13&ndash;14', 'The Royal Society&rsquo;s historian')
-  + N('Sprat&rsquo;s section heading: &ldquo;The Philosophy under the Church of Rome.&rdquo; Aristotle (the Peripatetics) married to Rome; the Reformation and the new science break both. Page images checked 2026-12-11; spelling modernized from the long s (&ldquo;cherifh&rsquo;d, fome&rdquo;).'))
-A(Q('If, therefore, a Luther had been required in regard to the first; a Bacon was now required in regard to the last; and men were to be recalled ' + G('to the works of God') + ' by the one, as they had been recalled ' + G('to the words of God') + ' by the other',
+  + N('Sprat&rsquo;s section heading: &ldquo;The Philosophy under the Church of Rome.&rdquo; Aristotle (the Peripatetics) married to Rome; the Reformation and the new science break both. Page images checked 2026-12-11; spelling modernized from the long s (&ldquo;cherifh&rsquo;d, fome&rdquo;).'), SPRAT))
+A(SIDE(Q('If, therefore, a Luther had been required in regard to the first; a Bacon was now required in regard to the last; and men were to be recalled ' + G('to the works of God') + ' by the one, as they had been recalled ' + G('to the words of God') + ' by the other',
     'Walter Scott, &ldquo;The State-System,&rdquo; address as president of Bacon College &middot; <i>The Christian</i> (Georgetown, Ky.), Feb.&ndash;Mar. 1837, p. 29', 'How Protestants received it')
   + N('The sentence before: &ldquo;It was in science as it was in religion, the ministers of nature, like the ministers of revelation, had lost the key of knowledge.&rdquo;',
       'Scott&rsquo;s ordinals are loose (read literally they reverse); quote it whole and let &ldquo;works of God / words of God&rdquo; carry it. Same page: Luther and others &ldquo;had poured merited contempt upon the entitities and quidities&mdash;the verbiage of the Aristotelian philosophy.&rdquo;',
-      'Source: SCRL retyped edition, archive.org scrl-christian-georgetown-ky-vol-1-1837 (quote bank E22).'))
+      'Source: SCRL retyped edition, archive.org scrl-christian-georgetown-ky-vol-1-1837 (quote bank E22).'), WSCOTT))
 
-A(Q('places all wits and understandings ' + G('nearly on a level.'),
+A(SIDE(Q('places all wits and understandings ' + G('nearly on a level.'),
     'Francis Bacon, <i>Novum Organum</i> I.61 (Spedding trans.)', 'Bacon: equal dignity')
   + N('Bacon&rsquo;s claim is about method: the work no longer depends on one great mind. Equality as participants in a common work.',
-      'Also I.122: &ldquo;my way of discovering sciences goes far to level men&rsquo;s wits.&rdquo;'))
-A(Q('for the benefit and use of life; and that they perfect and ' + G('govern it in charity.'),
+      'Also I.122: &ldquo;my way of discovering sciences goes far to level men&rsquo;s wits.&rdquo;'), BACON))
+A(SIDE(Q('for the benefit and use of life; and that they perfect and ' + G('govern it in charity.'),
     'Bacon, <i>The Great Instauration</i>, Preface (Spedding, p. 21)', 'Bacon: love')
-  + N('Next sentence: &ldquo;of charity there can be no excess.&rdquo;'))
-A(Q('the entrance into the kingdom of man, founded on the sciences, being not much other than the entrance into the kingdom of heaven, whereinto none may enter except ' + G('as a little child.'),
+  + N('Next sentence: &ldquo;of charity there can be no excess.&rdquo;'), BACON))
+A(SIDE(Q('the entrance into the kingdom of man, founded on the sciences, being not much other than the entrance into the kingdom of heaven, whereinto none may enter except ' + G('as a little child.'),
     'Bacon, <i>Novum Organum</i> I.68', 'Bacon: humility')
-  + N('Matt. 18:3. The scientist enters the way the disciple enters.'))
-A(Q('they have freely admitted Men of different Religions, Countries, and Professions of Life',
+  + N('Matt. 18:3. The scientist enters the way the disciple enters.'), BACON))
+A(SIDE(Q('they have freely admitted Men of different Religions, Countries, and Professions of Life',
     'Thomas Sprat, <i>History of the Royal-Society</i> (1667), p. 63', 'The Royal Society')
   + N('Founded 1660; Boyle a founding fellow; Newton its president 1703&ndash;27.',
       'Say &ldquo;one of the oldest scientific societies in the world, still meeting today&rdquo; or &ldquo;which calls itself the oldest scientific academy in continuous existence&rdquo; (royalsociety.org). Not &ldquo;longest-running&rdquo;: the Leopoldina (1652) is older.',
-      'Sprat also: they escaped &ldquo;the prejudices that use to arise from Authority, from unequality of Persons&rdquo; (p. 92).'))
-A(Q('They both may lay equal claim to the word ' + G('Reformation') + '; the one having compass&rsquo;d it in Religion, the other purposing it in Philosophy.',
+      'Sprat also: they escaped &ldquo;the prejudices that use to arise from Authority, from unequality of Persons&rdquo; (p. 92).'), SPRAT))
+A(SIDE(Q('They both may lay equal claim to the word ' + G('Reformation') + '; the one having compass&rsquo;d it in Religion, the other purposing it in Philosophy.',
     'Sprat, <i>History of the Royal-Society</i> (1667), p. 371', 'Church and Society')
-  + N('The Royal Society&rsquo;s own historian on our side. Page inferred from running heads.'))
+  + N('The Royal Society&rsquo;s own historian on our side. Page inferred from running heads.'), SPRAT))
 A(CARD('We order the community<br>' + G('before we order the knowledge.'),
   'Micah&rsquo;s thesis (2026-12-10). The breakthrough was a new way of standing toward each other before it was a new theory.', 'What Bacon teaches'))
 
@@ -238,37 +242,37 @@ A(SIDE(Q('carrying out the true Protestant principle to its legitimate issue',
     'A. C., &ldquo;Address to Non-Subscribers,&rdquo; <i>Millennial Harbinger</i> 1837, p. 48', 'The Protestant principle')
   + N('Campbell, 1837 (p. 250): &ldquo;A farther reformation is needed, or, at least, a carrying fully out of the Protestant principles to the legitimate issue.&rdquo;',
       'Campbell, 1856, on Rice: &ldquo;We, indeed, carry the Protestant principle out, while Mr. Rice does not and dare not.&rdquo;'), CAMPBELL))
-A(Q('that Protestant principle which, striking down priestly tyranny, and recognizing ' + G('the dignity of human nature,') + ' gives the Bible to the people as the common property of all.',
+A(SIDE(Q('that Protestant principle which, striking down priestly tyranny, and recognizing ' + G('the dignity of human nature,') + ' gives the Bible to the people as the common property of all.',
     'I. E. [Isaac Errett], &ldquo;A Plea for Reformation&rdquo; No. 8, <i>Millennial Harbinger</i> 1861, p. 495', 'The Protestant principle')
-  + N('Page image checked 2026-12-10. The surrounding article is a sectarian Protestant-vs-Catholic comparison; quote the sentence, not the argument.'))
-A(Q('the grand design and native tendency of our holy religion [is] to reconcile and unite men ' + G('to God, and to each other,') + ' in truth and love.',
+  + N('Page image checked 2026-12-10. The surrounding article is a sectarian Protestant-vs-Catholic comparison; quote the sentence, not the argument.'), ERRETT))
+A(SIDE(Q('the grand design and native tendency of our holy religion [is] to reconcile and unite men ' + G('to God, and to each other,') + ' in truth and love.',
     'Thomas Campbell, <i>Declaration and Address</i> (1809)', 'Declaration and Address')
-  + N('Exact text: &ldquo;That it is the grand design and native tendency of our holy religion to reconcile and unite men to God, and to each other, in truth and love.&rdquo; The bracketed [is] is ours; drop it and show the exact line if preferred.'))
-A(Q('That the Church of Christ upon earth is essentially, intentionally, and constitutionally ' + G('one'),
-    '<i>Declaration and Address</i>, Proposition 1', 'Declaration and Address') + N('Before any doctrine: what the church is.'))
-A(Q('should consider each other as the precious saints of God, should ' + G('love each other as brethren,') + ' children of the same family and Father, temples of the same Spirit, members of the same body',
-    '<i>Declaration and Address</i>, Proposition 9', 'Declaration and Address') + N('The relationships themselves.'))
-A(Q('not formally binding upon the consciences of Christians farther than they perceive the connection, and evidently see that they are so',
+  + N('Exact text: &ldquo;That it is the grand design and native tendency of our holy religion to reconcile and unite men to God, and to each other, in truth and love.&rdquo; The bracketed [is] is ours; drop it and show the exact line if preferred.'), TCAMPBELL))
+A(SIDE(Q('That the Church of Christ upon earth is essentially, intentionally, and constitutionally ' + G('one'),
+    '<i>Declaration and Address</i>, Proposition 1', 'Declaration and Address') + N('Before any doctrine: what the church is.'), TCAMPBELL))
+A(SIDE(Q('should consider each other as the precious saints of God, should ' + G('love each other as brethren,') + ' children of the same family and Father, temples of the same Spirit, members of the same body',
+    '<i>Declaration and Address</i>, Proposition 9', 'Declaration and Address') + N('The relationships themselves.'), TCAMPBELL))
+A(SIDE(Q('not formally binding upon the consciences of Christians farther than they perceive the connection, and evidently see that they are so',
     '<i>Declaration and Address</i>, Proposition 6, of inferences', 'Declaration and Address')
-  + N('Opinions demoted. (The grammar is Campbell&rsquo;s: &ldquo;are they not formally binding&hellip;&rdquo;)'))
+  + N('Opinions demoted. (The grammar is Campbell&rsquo;s: &ldquo;are they not formally binding&hellip;&rdquo;)'), TCAMPBELL))
 A(CARD('Not a reform of beliefs,<br>but rightly ordering the people of God:<br>' + G('to each other, to Christ, to God&rsquo;s future.'),
   'Micah (2026-12-10): unlike many reformations, theirs was not focused on correcting specific beliefs, but on rightly ordering the people of God in relationship to each other, and to Christ, and to God&rsquo;s future, and allowing advancement in knowledge to proceed from that. '
   '[ai] Contrast: Augsburg (1530) and Westminster (1646) fixed beliefs in confessions.', ''))
 A(CARD('Bacon College<br>' + G('&asymp; &ldquo;Science University&rdquo;'),
   'Micah: in this era Bacon is science, the way Newton stands for physics. Naming a college for Bacon is like naming it Science University. Bacon College, Georgetown, Ky., 1836.', '1836'))
-A(Q('Our Institution has been denominated &ldquo;Bacon College,&rdquo; in honor of Sir Francis Bacon, that illustrious ' + G('reformer of the Heathen Philosophy,') + ' who contributed so much by means of his &ldquo;Inductive Philosophy&rdquo; to dispel the mystic science of Aristotle and his followers',
+A(SIDE(Q('Our Institution has been denominated &ldquo;Bacon College,&rdquo; in honor of Sir Francis Bacon, that illustrious ' + G('reformer of the Heathen Philosophy,') + ' who contributed so much by means of his &ldquo;Inductive Philosophy&rdquo; to dispel the mystic science of Aristotle and his followers',
     'J. T. Johnson, editor, &ldquo;Bacon College,&rdquo; <i>The Christian</i> (Georgetown, Ky.), 1837, p. 19', 'Why the name')
   + N('The founders&rsquo; own stated reason for the name. Johnson goes on: to wrest from Aristotle&rsquo;s followers &ldquo;the sceptre which, for more than 200 years, they had swayed over the human mind.&rdquo;',
       'Scott, same volume (pp. 30&ndash;31): the founders offered &ldquo;the name of &lsquo;the Father of Experimental Philosophy,&rsquo; as a symbol of the uncorrupted interpretation of nature which they have themselves embraced.&rdquo;',
-      'Micah (2026-12-10): these lines show &ldquo;they perceived embracing science as overthrowing paganism.&rdquo; Quote bank E23&ndash;E24.'))
+      'Micah (2026-12-10): these lines show &ldquo;they perceived embracing science as overthrowing paganism.&rdquo; Quote bank E23&ndash;E24.'), JTJOHNSON))
 A(Q('Since the days of Bacon our scientific men have adopted the practical and truly scientific mode&hellip; We plead for the same principle in the contemplation of religious truth.',
     'Unsigned, &ldquo;Speculation in Religion,&rdquo; <i>Christian Baptist</i> IV (June 4, 1827), p. 218', 'They knew it')
   + N('Say &ldquo;the <i>Christian Baptist</i>&rdquo; unless authorship is confirmed.'))
 
 # ---------- 9. ON THE GROUND ----------
-A(Q('the Bible itself was regarded as enshrouded in an impenetrable mystery, save to the elect few whose duty it was to expound it.',
+A(SIDE(Q('the Bible itself was regarded as enshrouded in an impenetrable mystery, save to the elect few whose duty it was to expound it.',
     'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 441', 'Before')
-  + N('Micah: &ldquo;It&rsquo;s spiritual.&rdquo; Equal dignity in a person&rsquo;s own hands. (Page from OCR running heads.)'))
+  + N('Micah: &ldquo;It&rsquo;s spiritual.&rdquo; Equal dignity in a person&rsquo;s own hands. (Page from OCR running heads.)'), GARRISON))
 A(Q('by searching the Scriptures my eyes were opened&mdash;I saw my error, and conscientiously withdrew myself from you',
     'Mary Blakey, Baltimore, to her church session, July 1837 &middot; <i>Millennial Harbinger</i> 1837, p. 420', 'Mary Blakey')
   + N('The session called her to account after she had been absent twelve months and immersed (MH 1837, pp. 419&ndash;22). Cut if short.'))
@@ -307,25 +311,25 @@ A(Q('We must prepare for a new future.',
     'Freed-Hardeman College catalogue, July 1919, p. 24', 'Freed-Hardeman, 1919')
   + N('Same catalogue: &ldquo;&lsquo;The War&rsquo; is over. We are entering the &lsquo;Reconstruction.&rsquo;&rdquo;',
       'Later catalogues, &ldquo;Atmosphere of Optimism&rdquo;: &ldquo;They go out believing there is no height to which they may not climb&rdquo; (1920&ndash;21, p. 22). The student paper was <i>The Sky-Rocket</i> (1924).'))
-A(Q('perpetual progress in the knowledge of our Lord Jesus Christ',
+A(SIDE(Q('perpetual progress in the knowledge of our Lord Jesus Christ',
     'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 453', 'Garrison, 1891')
-  + N('Garrison: the movement must keep investigating &ldquo;or it must cease to be a movement and become only a monument&rdquo; (pp. 455&ndash;56). &ldquo;We help it by facing the future, not the past&rdquo; (p. 455).'))
+  + N('Garrison: the movement must keep investigating &ldquo;or it must cease to be a movement and become only a monument&rdquo; (pp. 455&ndash;56). &ldquo;We help it by facing the future, not the past&rdquo; (p. 455).'), GARRISON))
 
 # ---------- 13. GLOVER AND COMMUNION ----------
-A(Q('It was special and not special at the same time.',
+A(SIDE(Q('It was special and not special at the same time.',
     'Victor Glover, on the Lord&rsquo;s Supper aboard the space station, 2020&ndash;21 &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Communion in orbit')
-  + N('Every week on the station. Source: podcast excerpts, &ldquo;lightly edited&rdquo; (note 35 &sect;1).'))
-A(Q('the beauty of communion is that when we take this, we&rsquo;re all together in God&rsquo;s presence, thinking about the sacrifice that was made, the lives that we&rsquo;re supposed to live now ' + G('and his return.'),
+  + N('Every week on the station. Source: podcast excerpts, &ldquo;lightly edited&rdquo; (note 35 &sect;1).'), GLOVER))
+A(SIDE(Q('the beauty of communion is that when we take this, we&rsquo;re all together in God&rsquo;s presence, thinking about the sacrifice that was made, the lives that we&rsquo;re supposed to live now ' + G('and his return.'),
     'Victor Glover &middot; <i>Christian Chronicle</i>, 2023', 'Communion in orbit')
-  + N('Past, present and future at one table. The future the whole chapter has pointed at is in the bread and cup.'))
-A(Q('not because of where I am, but ' + G('because of who I am.'),
+  + N('Past, present and future at one table. The future the whole chapter has pointed at is in the bread and cup.'), GLOVER))
+A(SIDE(Q('not because of where I am, but ' + G('because of who I am.'),
     'Victor Glover &middot; <i>Christian Chronicle</i>, 2023', 'Communion in orbit')
-  + N('Also Glover: &ldquo;the power of the Gospel is not in a timeline&rdquo; (note 36 &sect;1). We still have this, just as 728b does.'))
+  + N('Also Glover: &ldquo;the power of the Gospel is not in a timeline&rdquo; (note 36 &sect;1). We still have this, just as 728b does.'), GLOVER))
 
 # ---------- 14. CLOSE ----------
-A(Q('God will raise up others who will carry on this work of reformation until there is a purified and united church in the world.',
+A(SIDE(Q('God will raise up others who will carry on this work of reformation until there is a purified and united church in the world.',
     'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 455', 'The melody is not finished')
-  + N('Garrison: the work so far is &ldquo;only the beginning of the Reformation which the church needs&rdquo; (p. 455).'))
+  + N('Garrison: the work so far is &ldquo;only the beginning of the Reformation which the church needs&rdquo; (p. 455).'), GARRISON))
 A(CARD('Our movement is an expression of<br>' + G('the pursuits of the universal church.'),
   'The manifesto&rsquo;s opening line (live: stone-campbell.micahredding.com/manifesto/). The melody is not ours to finish.', 'The manifesto'))
 A(CARD('Next week: ' + G('every voice.'),
