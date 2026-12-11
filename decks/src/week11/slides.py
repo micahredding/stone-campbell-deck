@@ -58,6 +58,7 @@ JTJOHNSON = 'jt-johnson-1861.jpg'; GARRISON = 'jh-garrison-at-72.jpg'; GLOVER = 
 LOOK = {   # brightness (Chapter 10 used .42) and, for two, the image moved right (Chapter 10 used left -9vw)
     BENEDICT: {'dim': .74, 'left': '-1vw'}, GARFIELD: {'dim': .74, 'left': '-1vw'}, GARFIELD_YOUNG: {'dim': .74, 'left': '-1vw'},
     GARRISON: {'dim': 1.0}, GLOVER_OFFICIAL: {'dim': .85},
+    WSCOTT: {'left': '-1vw'}, BACON: {'left': '-1vw'}, SPRAT: {'left': '-1vw'}, TCAMPBELL: {'left': '-1vw'},
 }   # WDKrause, Wikimedia Commons, CC BY-SA 3.0 (see SOURCES.md)
 
 # ---------- 1. THE ANTHEM ----------
@@ -264,6 +265,16 @@ A(SIDE(Q('priests of the most high God, with respect to the book of nature',
 # (Micah, 2026-12-11: "As we introduce Bacon in this talk, we can make the point that the subsession dug up, which is that
 #  Bacon & the Royal Society framed their approach to science as the recovery of Christian thinking, over paganism.
 #  Protestants generally received it that way.")
+A(SIDE(Q('the ' + G('Luther') + ' of astrology',
+    'Johannes Kepler, of himself &middot; in Harrison, <i>The Bible, Protestantism, and the Rise of Natural Science</i> (1998), p. 106', 'Kepler')
+  + N('&ldquo;Astrology&rdquo; then covered what we call astronomy. Harrison: Kepler &ldquo;had actually claimed for himself the designation &lsquo;the Luther of astrology&rsquo;&rdquo; (citing Webster, <i>From Paracelsus to Newton</i>, p. 4). Not yet checked in Kepler&rsquo;s own words.',
+      'Same page, Harrison&rsquo;s paraphrase (not a quotation): for the Paracelsian Robert Bostocke, Copernicus and Paracelsus were &ldquo;the Luther and Calvin of natural philosophy.&rdquo; From Micah&rsquo;s Notational notes (2021).'), KEPLER))
+A(Q('I esteem the world a temple&hellip; ' + G('if the world be a temple, man sure must be the priest'),
+    'Robert Boyle &middot; in Harrison (1998), p. 198', 'Robert Boyle, chemist')
+  + N('Boyle (1627&ndash;1691): one of the founders of modern chemistry, a founding fellow of the Royal Society. Harrison cites Boyle, <i>The Usefulness of Experimental Natural Philosophy</i>. Quoted from Harrison, not yet checked in Boyle&rsquo;s <i>Works</i>.'))
+A(Q('discovering to others the perfections of God displayed in the creatures is ' + G('a more acceptable act of religion, than the burning of sacrifices'),
+    'Robert Boyle &middot; in Harrison (1998), p. 198', 'Robert Boyle')
+  + N('Same passage: the study of nature is &ldquo;the first act of religion, and equally obliging in all religions.&rdquo; The priest&rsquo;s work is no longer ritual but showing people what God has made: a Protestant priesthood.'))
 A(SIDE(CARD('Bacon: science as a ' + G('recovery'),
   'Micah&rsquo;s point: Bacon and the Royal Society framed their science as the recovery of Christian thinking over paganism, and Protestants received it that way. '
   'Caution: neither Bacon nor Sprat uses the word &ldquo;pagan&rdquo; in these lines. Bacon says &ldquo;the Greeks&rdquo;; Sprat says the &ldquo;Peripatetick&rdquo; (Aristotelian) opinions. &ldquo;Heathen&rdquo; is our people&rsquo;s word (J. T. Johnson, 1837).', 'Francis Bacon, 1561&ndash;1626'), BACON))
@@ -285,6 +296,9 @@ A(SIDE(Q('If, therefore, a Luther had been required in regard to the first; a Ba
       'Scott&rsquo;s ordinals are loose (read literally they reverse); quote it whole and let &ldquo;works of God / words of God&rdquo; carry it. Same page: Luther and others &ldquo;had poured merited contempt upon the entitities and quidities&mdash;the verbiage of the Aristotelian philosophy.&rdquo;',
       'Source: SCRL retyped edition, archive.org scrl-christian-georgetown-ky-vol-1-1837 (quote bank E22).'), WSCOTT))
 
+A(SIDE(Q('And thus I conceive that I perform ' + G('the office of a true priest of the sense') + ' (from which all knowledge in nature must be sought, unless men mean to go mad) and a not unskillful interpreter of its oracles',
+    'Francis Bacon, <i>The Great Instauration</i>, &ldquo;The Plan of the Work&rdquo; (Spedding trans.)', 'Bacon: a priest')
+  + N('Bacon sees the experimenter as a priest. From Micah&rsquo;s Notational note &ldquo;Scientist as Priest&rdquo; (2021), which also has the Latin <i>Novum Organum</i> version: the senses as &ldquo;sacred high priests of nature.&rdquo;'), BACON))
 A(SIDE(Q('places all wits and understandings ' + G('nearly on a level.'),
     'Francis Bacon, <i>Novum Organum</i> I.61 (Spedding trans.)', 'Bacon: equal dignity')
   + N('Bacon&rsquo;s claim is about method: the work no longer depends on one great mind. Equality as participants in a common work.',
