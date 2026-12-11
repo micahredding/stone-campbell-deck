@@ -207,6 +207,18 @@ A(SIDE(Q('Only ' + G('creative reason,') + ' which in the crucified God is manif
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 334', 'Creative reason')
   + N('Micah: the primacy of creative reason as the nature of the human person, and the ordering principle of how people relate in society.'), BENEDICT))
 
+A(CARD('When the church cannot give reason its voice,<br>' + G('reason goes on without it.'),
+  'Micah (2026-12-11): if the church could not remain open to ongoing reform, reason would not stop. It would continue in the form of secularism and unbelief. Our predecessors understood this too.', ''))
+A(SIDE(Q('This creed system has been the fruitful source of all the corruptions in morals, as well as the parent of all the religious discords now in Christendom. ' + G('But for it Deism, Atheism, and Scepticism would have found no resting place amongst us.'),
+    'Alexander Campbell, debating Robert Owen, 1829 &middot; <i>Debate on the Evidences of Christianity</i>, vol. II, p. 108', 'Our predecessors saw it')
+  + N('Same page: &ldquo;Many of the sceptics, and even Mr. Owen himself, have been attacking anti-christ and thought they were opposing Christ.&rdquo;',
+      'Also vol. I, p. 13: the sectarian spirit and absurd tenets &ldquo;afford more relevant reasons for the prevalence of scepticism than most of our professors are able to offer for their faith.&rdquo; Stone and Thomas Campbell say the same (note 11).'), CAMPBELL))
+A(SIDE(Q('it is necessary that both sides engage in self-reflection and be ' + G('willing to correct themselves.') + ' &hellip; to live a faith that comes from the Logos, from creative reason, which, because of this, is also ' + G('open to all that is truly rational.'),
+    'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 334', 'Open to correction')
+  + N('&ldquo;Both sides&rdquo;: the church and the Enlightenment. The second half closes the same paragraph as the creative-reason line.'), BENEDICT))
+A(CARD('The antidote to unbelief:<br>' + G('a church open to reform.'),
+  'Micah: open, as Benedict says, to all that is truly rational. Fully open to correction and change and evolution in its understanding of the Word of God and the work of God in creation.', ''))
+
 # ---------- 6. PROTESTANTS USED TO BELIEVE THIS ----------
 A(CARD('Protestants used to<br>' + G('believe this.'),
   'Micah: not long ago, Protestants believed what Benedict is saying.', ''))
