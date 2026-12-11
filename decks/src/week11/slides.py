@@ -158,32 +158,32 @@ A(SIDE(LIST('Chagrin Falls, Ohio &middot; December 27&ndash;31, 1858', 'The deba
     'Five days, twenty half-hour speeches each',
     'Eleven months before Darwin&rsquo;s <i>Origin of Species</i>',
   ], '[ai] wording. Sources: research vault note 03 (&ldquo;Garfield and Denton, 1858&rdquo;). Hinsdale, <i>President Garfield and Education</i> (1882): Denton&rsquo;s challenge &ldquo;to all comers&rdquo;; his &ldquo;favorite weapon was the discoveries of science, especially geology.&rdquo; Garfield to Rhodes, Jan. 8, 1859 (Smith I, p. 124): two sessions a day, twenty speeches each, Monday to Friday; it was Denton&rsquo;s fortieth debate on the subject. '
-     'Photo: Garfield in the early 1860s (Brady-Handy, LOC), nearer his age at the debate. No portrait of Denton found.'), GARFIELD_YOUNG))
+     'Photo: Brady-Handy studio, 1870s (LOC); Micah chose it for all the Garfield slides. No portrait of Denton found.'), GARFIELD))
 A(SIDE(Q('Man, animals and vegetables came into existence by the operation of the laws of spontaneous generation and progressive development, and there is ' + G('no evidence that there was ever any exertion of direct creative power') + ' on this planet.',
     'The proposition: Denton affirmed, Garfield denied &middot; Smith, <i>Life and Letters of James Abram Garfield</i> I (1925), p. 123', 'The proposition')
-  + N('Pre-Darwinian evolution: the &ldquo;development theory&rdquo; of Lamarck and <i>Vestiges of Creation</i> (Hinsdale). Denton&rsquo;s own 1880 wording differs slightly (<i>Is Darwin Right?</i>, p. 4). Checked against the Smith text 2026-12-11.'), GARFIELD_YOUNG))
+  + N('Pre-Darwinian evolution: the &ldquo;development theory&rdquo; of Lamarck and <i>Vestiges of Creation</i> (Hinsdale). Denton&rsquo;s own 1880 wording differs slightly (<i>Is Darwin Right?</i>, p. 4). Checked against the Smith text 2026-12-11.'), GARFIELD))
 A(SIDE(Q('that debate will be ' + G('the greatest occasion of my life thus far') + ' and I must give myself all the book advantages I can.',
     'Garfield to J. H. Rhodes, Dec. 4, 1858 &middot; Smith I, p. 123', 'Getting ready')
-  + N('Same letter: for ten days he had read every evening till midnight. His colleague Almeda Booth read &ldquo;eight or ten volumes&rdquo; and made notes for him (note 03).'), GARFIELD_YOUNG))
+  + N('Same letter: for ten days he had read every evening till midnight. His colleague Almeda Booth read &ldquo;eight or ten volumes&rdquo; and made notes for him (note 03).'), GARFIELD))
 A(SIDE(Q('The whole subject of ' + G('Fossil Geology, Zoology &amp; Botany,') + ' Diversity of Language &amp; Unity of the Human Race&mdash;all come in as parts and links in the Discussion.',
     'Garfield to Rhodes, Dec. 4, 1858 &middot; Smith I, p. 123', 'Getting ready')
-  + N('A preacher preparing by reading science. Checked against the Smith text 2026-12-11.'), GARFIELD_YOUNG))
+  + N('A preacher preparing by reading science. Checked against the Smith text 2026-12-11.'), GARFIELD))
 A(SIDE(Q('I refused to be swerved and continued my examination of ' + G('the Development theory') + ' till he was forced into the line of battle again.',
     'Garfield to Rhodes, Jan. 8, 1859 &middot; Smith I, p. 124', 'The debate')
-  + N('Denton opened with the nebular hypothesis, then for two days attacked the Bible&rsquo;s creation account; Garfield kept him on the science. &ldquo;The large hall was densely packed below and above and each session averaged from 700 to 1000 people&rdquo; (same letter).'), GARFIELD_YOUNG))
+  + N('Denton opened with the nebular hypothesis, then for two days attacked the Bible&rsquo;s creation account; Garfield kept him on the science. &ldquo;The large hall was densely packed below and above and each session averaged from 700 to 1000 people&rdquo; (same letter).'), GARFIELD))
 A(SIDE(Q('Bro Collins says that a few Christians are quite unsettled because Denton said &amp; ' + G('I admitted that the world had existed millions of years.') + ' I am astonished at the ignorance of the masses on these subjects.',
     'Garfield, letter, early Jan. 1859 &middot; Smith I, p. 126', 'Millions of years')
   + N('He did not defend a young earth: Campbell&rsquo;s fossil witnesses, one generation on.',
-      'Who won? Both sides claimed it. Garfield: Denton called him &ldquo;the strongest opponent he had ever met&rdquo;; Denton in 1880 called the campaign biographers&rsquo; story &ldquo;utterly false.&rdquo; No transcript survives (note 03).'), GARFIELD_YOUNG))
+      'Who won? Both sides claimed it. Garfield: Denton called him &ldquo;the strongest opponent he had ever met&rdquo;; Denton in 1880 called the campaign biographers&rsquo; story &ldquo;utterly false.&rdquo; No transcript survives (note 03).'), GARFIELD))
 A(SIDE(Q('the battle of the evidences must now be fought on ' + G('the field of the natural sciences'),
     'Garfield, same letter, after Hugh Miller &middot; Smith I, p. 126', 'After the debate')
-  + N('Garfield&rsquo;s words, introduced &ldquo;Hugh Miller has it right when he says&rdquo;: a paraphrase of Miller, not Miller&rsquo;s own words. He goes on: &ldquo;I am bound to carry the war into Carthage.&rdquo;'), GARFIELD_YOUNG))
+  + N('Garfield&rsquo;s words, introduced &ldquo;Hugh Miller has it right when he says&rdquo;: a paraphrase of Miller, not Miller&rsquo;s own words. He goes on: &ldquo;I am bound to carry the war into Carthage.&rdquo;'), GARFIELD))
 A(SIDE(LIST('After the debate', 'Science at Hiram', [
     'A geology class that &ldquo;recited at five o&rsquo;clock in the morning&rdquo;',
     'A natural history society to survey &ldquo;Hiram Hill&rdquo;',
     '&ldquo;Geology and Religion&rdquo; lectures in the nearby towns',
     'Elected to the Ohio Senate, 1859',
-  ], '[ai] wording. Hinsdale (1882) for the five o&rsquo;clock class; Garfield to Hinsdale, Jan. 10, 1859 and Smith I, pp. 126, 136 for the society and lectures (note 03). Smith dates the start of his public career to &ldquo;the hall at Chagrin Falls.&rdquo; Ten years later, the next slide.'), GARFIELD_YOUNG))
+  ], '[ai] wording. Hinsdale (1882) for the five o&rsquo;clock class; Garfield to Hinsdale, Jan. 10, 1859 and Smith I, pp. 126, 136 for the society and lectures (note 03). Smith dates the start of his public career to &ldquo;the hall at Chagrin Falls.&rdquo; Ten years later, the next slide.'), GARFIELD))
 A(SIDE(Q('It is a part of that great reform which Bacon applied to science, and which modern nations are applying to politics.',
     'James A. Garfield, April 6, 1869 &middot; <i>Works</i>, ed. Hinsdale, I, p. 444', 'Garfield')
   + N('Garfield, a Disciples preacher before he was president; in 1858 he debated the materialist William Denton.',
