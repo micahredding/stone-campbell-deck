@@ -37,6 +37,13 @@ def _b64(rel):
     return 'data:image/%s;base64,' % ('png' if rel.endswith('.png') else 'jpeg') + base64.b64encode(open(os.path.join(_H, 'images', rel), 'rb').read()).decode()
 def LINES(*ls): return '<br>'.join(ls)
 
+def SIDE(slide, img, **kw):
+    # Chapter 10's portrait at the left, fading into the dark, with the text moved right (Micah, 2026-12-11: Benedict "as we did with the last deck")
+    old = w10.w9.b64; w10.w9.b64 = _b64
+    try: return w10.SIDEBG(slide, img, **kw)
+    finally: w10.w9.b64 = old
+BENEDICT = 'benedict-berlin-2011.jpg'   # WDKrause, Wikimedia Commons, CC BY-SA 3.0 (see SOURCES.md)
+
 # ---------- 1. THE ANTHEM ----------
 A(CARD('What is the anthem<br>' + G('of the church of Christ?'),
   'The opening quiz. Let them answer. Answer: 728b (note 34 &sect;0).', 'A question'))
@@ -80,8 +87,21 @@ HIDE(SKY('roman-lmc.jpg', 'Large Magellanic Cloud', 'Optional: the crowded bar o
 # ---------- 2. CAMPBELL AND THE FOSSILS ----------
 A(Q('There is no bribing of these fossil witnesses.',
     'Alexander Campbell, Maysville, Ky., 1839 &middot; &ldquo;Supernatural Facts,&rdquo; <i>Popular Lectures</i>, p. 149', 'Campbell and the fossils')
-  + N('In the British Museum he passes the idols to look at the Iguanodon and the mastodon (note 12).',
+  + N('In the British Museum he passes the idols to look at the Iguanodon and the mastodon (next slides).',
       'The quotation marks just before this line in the source belong to 2 Peter 3; this sentence is Campbell&rsquo;s.'))
+A(Q('While, then, the last days of the creation-week may have been no more than twenty-four hours, the first two or three may have been ' + G('twenty-four thousand years,') + ' for any thing which science or the Bible avers on the subject.',
+    'Alexander Campbell, Maysville, Ky., 1839 &middot; &ldquo;Supernatural Facts,&rdquo; <i>Popular Lectures</i> (1861), p. 153', 'How long were the days?')
+  + N('Same address as the fossil witnesses. His argument: a spinning mass of vapor would not turn as fast on its first rotation as it does now, so nothing requires the first days to be 24 hours.',
+      'The number is 24,000, not 2,400. The 1839 printing (<i>Millennial Harbinger</i> 1839, p. 251) has a blotted comma that the OCR reads as &ldquo;2400&rdquo;; the 1861 reprint spells it out. Both page images checked 2026-12-11.',
+      'He then calls it &ldquo;a free-will offering, uncalled for by the oracles of faith or of reason,&rdquo; and still defends creation &ldquo;in six common days&rdquo; against the skeptic. He is opening room, not settling the question.'))
+A(Q('In this, too, because of its relation to the science of geology, I took ' + G('more interest than in any of the treasures') + ' of the rooms already noted.',
+    'Alexander Campbell to his daughter Clarinda, London, 1847 &middot; &ldquo;Letters from Europe,&rdquo; <i>Millennial Harbinger</i> 1847, p. 693', 'A letter to his daughter')
+  + N('The British Museum, 1847, after the Egyptian rooms (the idols, the mummies). &ldquo;This&rdquo; is the room of fossils, &ldquo;the remains of worlds passed away.&rdquo;',
+      'London, just after his imprisonment in Glasgow; eight years after Maysville, twelve before Darwin. Page images checked 2026-12-11 (archive.org millennialharbinger1847, leaves 707&ndash;708).'))
+A(Q('In contemplating these huge lizards, inhabitants of climes that have been, but are not&hellip; we cannot but ' + G('assent to the revelations of geology,') + ' and admit those deductions which assert ' + G('the long series of ages') + '&hellip;',
+    'Campbell to Clarinda, 1847 &middot; <i>Millennial Harbinger</i> 1847, pp. 693&ndash;94', 'A letter to his daughter')
+  + N('He has just listed the Iguanodon (printed &ldquo;Iquanodon&rdquo;), the plesiosaurs and ichthyosaurs, the Deinotherium, the Megatherium, and &ldquo;the skeleton of the American Mastodon.&rdquo;',
+      'The full sentence ends: the long series of ages &ldquo;that passed away during the preparation of the materials of our terraqueous domicil, which were at the commencement of the present epoch, in a single week, new-modified, developed, and replenished for the comfortable residence of man.&rdquo; Be candid: deep time, but a literal week for the present creation.'))
 
 # ---------- 3. GARFIELD ----------
 A(Q('It is a part of that great reform which Bacon applied to science, and which modern nations are applying to politics.',
@@ -94,29 +114,29 @@ A(CARD('Why were they so<br>' + G('at ease with science?'), 'The question the re
 
 # ---------- 5. THE TURN: BENEDICT ----------
 A(SECT('The turn', 'Pope Benedict on the Enlightenment', '', 'Subiaco, April 1, 2005, the day before John Paul II died.'))
-A(Q('From the beginning, Christianity has understood itself as the religion of the Logos, as the religion according to reason.',
+A(SIDE(Q('From the beginning, Christianity has understood itself as the religion of the Logos, as the religion according to reason.',
     'Joseph Ratzinger, Subiaco, 2005 &middot; <i>The Essential Pope Benedict XVI</i> (2008), p. 333', 'Benedict')
-  + N('Logos: word, reason. The religion of reason.'))
-A(Q('It has always defined men, all men without distinction, as creatures and images of God, proclaiming for them, in terms of principle, although within the imperative limits of social ordering, ' + G('the same dignity.'),
+  + N('Logos: word, reason. The religion of reason.', 'He spoke at Subiaco as Cardinal Ratzinger, two and a half weeks before his election. Photo: Benedict XVI in Berlin, 2011, by WDKrause, Wikimedia Commons, CC BY-SA 3.0.'), BENEDICT))
+A(SIDE(Q('It has always defined men, all men without distinction, as creatures and images of God, proclaiming for them, in terms of principle, although within the imperative limits of social ordering, ' + G('the same dignity.'),
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'Reason and dignity')
-  + N('Micah: reason is about reasoning, a way of relating to another person as a fellow rational creature, appealing to their own conscience, which the church identified as the image of God, rather than to force or violence.'))
-A(Q('In this connection, the Enlightenment is of Christian origin, and it is no accident that it was born precisely and exclusively in the realm of the Christian faith',
+  + N('Micah: reason is about reasoning, a way of relating to another person as a fellow rational creature, appealing to their own conscience, which the church identified as the image of God, rather than to force or violence.'), BENEDICT))
+A(SIDE(Q('In this connection, the Enlightenment is of Christian origin, and it is no accident that it was born precisely and exclusively in the realm of the Christian faith',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'Benedict')
-  + N('&ldquo;In this connection&rdquo;: the connection is the sentence before, all men images of God with the same dignity.'))
+  + N('&ldquo;In this connection&rdquo;: the connection is the sentence before, all men images of God with the same dignity.'), BENEDICT))
 A(CARD('Not about being intellectual or smart:<br>' + G('about how we stand in relation to each other.'),
   'Micah&rsquo;s words (note 38 outline): how we talk to each other, and what we impose on each other.', 'What reason means'))
-A(Q('whenever Christianity, against its nature and unfortunately, had become a tradition and religion of the state',
+A(SIDE(Q('whenever Christianity, against its nature and unfortunately, had become a tradition and religion of the state',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'The embarrassing admission')
-  + N('Where the Enlightenment was born: in the realm of the faith, but where the faith had become a state religion.'))
-A(Q('the voice of reason had become too domesticated. &hellip; It was and is the merit of the Enlightenment to have again proposed these original values of Christianity and of having given back to reason its own voice.',
+  + N('Where the Enlightenment was born: in the realm of the faith, but where the faith had become a state religion.'), BENEDICT))
+A(SIDE(Q('the voice of reason had become too domesticated. &hellip; It was and is the merit of the Enlightenment to have again proposed these original values of Christianity and of having given back to reason its own voice.',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'The embarrassing admission')
   + N('The church had muzzled reason; the Enlightenment gave it back its voice.',
       'Like John Paul II on Galileo (1992): &ldquo;The error of the theologians of the time&rdquo;; &ldquo;a tragic mutual incomprehension&rdquo; (pas.va). It is an admission, not strictly an apology.',
       'Rome&rsquo;s own road (optional): Syllabus of Errors (1864) condemned no. 15, &ldquo;Every man is free to embrace and profess that religion&hellip;&rdquo;; <i>Dignitatis Humanae</i> (1965) affirms religious freedom. Say &ldquo;condemned in 1864, affirmed in 1965,&rdquo; not &ldquo;Rome contradicted itself&rdquo; (note 24).',
-      'Why I quote Catholics: they often understand Christian history and its relation to doctrine better than many of us do (Micah).'))
-A(Q('Only creative reason, which in the crucified God is manifested as love, can really show us the way.',
+      'Why I quote Catholics: they often understand Christian history and its relation to doctrine better than many of us do (Micah).'), BENEDICT))
+A(SIDE(Q('Only creative reason, which in the crucified God is manifested as love, can really show us the way.',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 334', 'Creative reason')
-  + N('Micah: the primacy of creative reason as the nature of the human person, and the ordering principle of how people relate in society.'))
+  + N('Micah: the primacy of creative reason as the nature of the human person, and the ordering principle of how people relate in society.'), BENEDICT))
 
 # ---------- 6. PROTESTANTS USED TO BELIEVE THIS ----------
 A(CARD('Protestants used to<br>' + G('believe this.'),
