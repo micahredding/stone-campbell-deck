@@ -9,6 +9,10 @@ import mapdeck, resources as R
 
 SIDE = [
     # (label, first-slide anchor, last-slide anchor)
+    # Micah, 2026-12-11: the proposition, the reason-goes-on-without-the-church run, and Campbell to Rice go to side paths
+    ('The proposition', 'spontaneous generation and progressive development', 'spontaneous generation and progressive development'),
+    ('The church and unbelief', 'When the church cannot give reason its voice', 'The antidote to unbelief'),
+    ('Campbell to Rice', 'the march of mind has been onward and upward', 'the march of mind has been onward and upward'),
 ]
 SECTIONS = [
     # anchors: a data-a marker on the slide, not its words, so editing the words (decks/edit.py) never breaks the build

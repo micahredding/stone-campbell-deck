@@ -77,9 +77,9 @@ A(SIDE(LIST('Aaron Wesley Dicus, 1888&ndash;1978', 'A preacher and a physicist',
   ], 'Facts verified in the research README, &ldquo;Dicus and 728b&rdquo; (notes 19, 27). '
      'Not verified, so do not say them as fact: the 1922 patent story; that he was going blind when he wrote it; that the song answered the &ldquo;Is God Dead?&rdquo; cover (say &ldquo;the same year&rdquo;; the claim first appears 2023&ndash;24). '
      'Aside: 1966 is also the year the genetic code was completed. [ai] A meeting handbill on the same page (from an Abilene Christian University blog, undated) bills &ldquo;A. W. Dicus Ph. D.&rdquo;, head of physics at Tennessee Polytechnic, in a lecture series at an Indianapolis church of Christ whose first night was &ldquo;Paganism and Christianity.&rdquo; Seen 2026-12-11 at therestorationmovement.com, <i>_states/florida/dicus.html</i>.'), DICUS))
-A(SIDE(CARD('&ldquo;He was a man with high moral principles. He joined the Churches of Christ because it subscribed to the Bible alone, which appealed to ' + G('his analytical, scientific mind.') + '&rdquo;'
+A(SIDE(CARD('&ldquo;He was a man with high moral principles. He joined the Churches of Christ because it&hellip; appealed to ' + G('his analytical, scientific mind.') + '&rdquo;'
   '<div style="font-size:.42em;color:var(--bone-dim);margin-top:1.2em">Hymnary.org, &ldquo;A. W. Dicus&rdquo;</div>',
-  ('&bull; Verbatim from Hymnary.org&rsquo;s biography, https://hymnary.org/person/Dicus_AW (read 2026-12-11; Micah identified the source). Its credit line: &ldquo;by permission of Phyllis Dicus, from <i>Songs and Hymns by A. W. Dicus: a scientist with a song</i> (Rossville, Ga.: The Dicus Family, 1973)&rdquo; and G. C. Finley, <i>Our Garden of Song</i> (1980). Same page: he vowed that if he got an education he would spend his life serving the Lord.<br>&bull; The family biography (aaronwesleydicus.wordpress.com) has a longer form: &ldquo;Being a man of extremely high moral principles, he was delighted to find a religious body that subscribed to the Bible and the Bible alone. This was particularly appealing to his analytical, scientific mind.&rdquo;<br>&bull; Same page: &ldquo;This humble Christian, with a great scientific mind, saw no contradiction between the Bible and Science.&rdquo;<br>&bull; Also: &ldquo;baptized into Christ in the summer of 1908,&rdquo; converted from &ldquo;a denominational faith with which he had become quite dissatisfied.&rdquo; Born May 30, 1888, Festus, Missouri (therestorationmovement.com Dicus page).'),
+  ('&bull; Verbatim from Hymnary.org&rsquo;s biography, https://hymnary.org/person/Dicus_AW (read 2026-12-11; Micah identified the source). The ellipsis (Micah&rsquo;s cut) drops &ldquo;subscribed to the Bible alone, which.&rdquo; Its credit line: &ldquo;by permission of Phyllis Dicus, from <i>Songs and Hymns by A. W. Dicus: a scientist with a song</i> (Rossville, Ga.: The Dicus Family, 1973)&rdquo; and G. C. Finley, <i>Our Garden of Song</i> (1980). Same page: he vowed that if he got an education he would spend his life serving the Lord.<br>&bull; The family biography (aaronwesleydicus.wordpress.com) has a longer form: &ldquo;Being a man of extremely high moral principles, he was delighted to find a religious body that subscribed to the Bible and the Bible alone. This was particularly appealing to his analytical, scientific mind.&rdquo;<br>&bull; Same page: &ldquo;This humble Christian, with a great scientific mind, saw no contradiction between the Bible and Science.&rdquo;<br>&bull; Also: &ldquo;baptized into Christ in the summer of 1908,&rdquo; converted from &ldquo;a denominational faith with which he had become quite dissatisfied.&rdquo; Born May 30, 1888, Festus, Missouri (therestorationmovement.com Dicus page).'),
   'Hymnary.org', ';font-size:5.4vmin;line-height:1.25'), DICUS))
 A(SIDE(CARD('The song is ' + G('natural theology.'),
   'Micah&rsquo;s point: the heavens declare. Then let the room look up (the next slides have no commentary).', 'Dicus'), DICUS))
@@ -200,14 +200,15 @@ A(SIDE(LIST('After the debate', 'Science at Hiram', [
     '&ldquo;Geology and Religion&rdquo; lectures in the nearby towns',
     'Elected to the Ohio Senate, 1859',
   ], '[ai] wording. Hinsdale (1882) for the five o&rsquo;clock class; Garfield to Hinsdale, Jan. 10, 1859 and Smith I, pp. 126, 136 for the society and lectures (note 03). Smith dates the start of his public career to &ldquo;the hall at Chagrin Falls.&rdquo; Ten years later, the next slide.'), GARFIELD))
-A(SIDE(Q('&ldquo;' + 'It is a part of that great reform which Bacon applied to science, and which modern nations are applying to politics.' + '&rdquo;',
+A(SIDE(Q('&ldquo;' + 'This age&hellip; recognizes more fully than any other ' + G('the reign of law;') + ' that not physical nature alone, but man and great communities of men, are modified and controlled by laws which are as old as creation. It is a part of that great reform which Bacon applied to science, and which modern nations are applying to politics.' + '&rdquo;',
     'James A. Garfield, April 6, 1869 &middot; <i>Works</i>, ed. Hinsdale, I, p. 444', 'Garfield')
-  + N('Garfield, a Disciples preacher before he was president; in 1858 he debated the materialist William Denton.',
+  + N('&ldquo;It&rdquo; is the age&rsquo;s recognition of the reign of law, the sentence before, now on screen (Micah asked, 2026-12-11). Speech in the House on the bill for the ninth census. The ellipsis drops &ldquo;is pre-eminently distinguished by the fact that it&rdquo;. Checked against the vault text of <i>Works</i> I, p. 444.',
+      'Garfield, a Disciples preacher before he was president; in 1858 he debated the materialist William Denton.',
       'Hold this sentence: it is the whole chapter in one line.'), GARFIELD))
 
 
 # ---------- 3b. BACON COLLEGE (own beat after Garfield, Micah 2026-12-11) ----------
-A(SIDE(CARD('Bacon College<br>' + G('&asymp; &ldquo;Science University&rdquo;'),
+A(SIDE(CARD('Bacon College<br><span class=frag style="display:inline-block">' + G('&asymp; &ldquo;Science University&rdquo;') + '</span>',
   'Micah: in this era Bacon is science, the way Newton stands for physics. Naming a college for Bacon is like naming it Science University. Bacon College, Georgetown, Ky., 1836. '
   'Portrait: Walter Scott, invited &ldquo;by unanimous vote, to become the first president of Bacon College&rdquo; (Stevenson, <i>Voice of the Golden Oracle</i>, 1946, pp. 164&ndash;68).', '1836'), WSCOTT))
 A(SIDE(Q('Our Institution has been denominated &ldquo;Bacon College,&rdquo; in honor of Sir Francis Bacon, that illustrious ' + G('reformer of the Heathen Philosophy,') + ' who contributed so much by means of his &ldquo;Inductive Philosophy&rdquo; to dispel the mystic science of Aristotle and his followers',
@@ -215,6 +216,16 @@ A(SIDE(Q('Our Institution has been denominated &ldquo;Bacon College,&rdquo; in h
   + N('The founders&rsquo; own stated reason for the name. Johnson goes on: to wrest from Aristotle&rsquo;s followers &ldquo;the sceptre which, for more than 200 years, they had swayed over the human mind.&rdquo;',
       'Scott, same volume (pp. 30&ndash;31): the founders offered &ldquo;the name of &lsquo;the Father of Experimental Philosophy,&rsquo; as a symbol of the uncorrupted interpretation of nature which they have themselves embraced.&rdquo;',
       'Micah (2026-12-10): these lines show &ldquo;they perceived embracing science as overthrowing paganism.&rdquo; Quote bank E23&ndash;E24.'), JTJOHNSON))
+
+A(LIST('What Bacon College became', 'One college, three institutions', [
+    'Bacon College: Georgetown, Ky., 1836; Harrodsburg, 1839',
+    'Reopened as Kentucky University, 1859',
+    '1865: joined Transylvania at Lexington, with a College of the Bible and a state Agricultural and Mechanical College',
+    'Today: ' + G('Transylvania University') + ', ' + G('Lexington Theological Seminary') + ', and the ' + G('University of Kentucky'),
+  ], 'Source: Richard L. Harrison Jr., &ldquo;Bacon College,&rdquo; <i>Encyclopedia of the Stone-Campbell Movement</i> (2004), p. 55. '
+     'Its line: the A&amp;M college &ldquo;would become the University of Kentucky&rdquo;; the liberal arts college kept the name Kentucky University &ldquo;until 1908, when the name of Transylvania University was reclaimed&rdquo;; the College of the Bible was &ldquo;renamed Lexington Theological Seminary&rdquo; in 1965. '
+     'Also: during the Civil War the Harrodsburg building was a hospital and then burned. Robert Milligan, president of Bacon College and Kentucky University in the 1850s, headed the College of the Bible from 1865 (Encyclopedia, Milligan caption). '
+     '[ai] The A&amp;M date the Encyclopedia gives is 1866; its separation from Kentucky University (1878) is not in this entry, so say &ldquo;later became.&rdquo;'))
 
 # ---------- 4. WHY WE COULD BE OPEN TO SCIENCE (moved before the question, Micah 2026-12-11) ----------
 A(SECT('Why we could be open to science', 'We bound ourselves to a person and to facts', '', 'Note 37.'))
@@ -334,9 +345,10 @@ A(SIDE(Q('If, therefore, a Luther had been required in regard to the first; a Ba
   + N('The sentence before: &ldquo;It was in science as it was in religion, the ministers of nature, like the ministers of revelation, had lost the key of knowledge.&rdquo;',
       'Scott&rsquo;s ordinals are loose (read literally they reverse); quote it whole and let &ldquo;works of God / words of God&rdquo; carry it. Same page: Luther and others &ldquo;had poured merited contempt upon the entitities and quidities&mdash;the verbiage of the Aristotelian philosophy.&rdquo;',
       'Source: SCRL retyped edition, archive.org scrl-christian-georgetown-ky-vol-1-1837 (quote bank E22).'), WSCOTT))
-A(SIDE(Q('And thus I conceive that I perform ' + G('the office of a true priest of the sense') + ' (from which all knowledge in nature must be sought, unless men mean to go mad) and a not unskillful interpreter of its oracles',
+A(SIDE(Q('And thus I conceive that I perform ' + G('the office of a true priest of the sense') + ' (from which all knowledge in nature must be sought, unless men mean to go mad)&hellip;',
     'Francis Bacon, <i>The Great Instauration</i>, &ldquo;The Plan of the Work&rdquo; (Spedding trans.)', 'Bacon: a priest')
-  + N('Bacon sees the experimenter as a priest. From Micah&rsquo;s Notational note &ldquo;Scientist as Priest&rdquo; (2021), which also has the Latin <i>Novum Organum</i> version: the senses as &ldquo;sacred high priests of nature.&rdquo;'), BACON))
+  + N('Micah (2026-12-11): priest, not interpretation (&ldquo;interpreter&rdquo; would sound like our facts-versus-interpretations contrast). The cut words: &ldquo;and a not unskillful interpreter of its oracles.&rdquo;',
+      'Bacon sees the experimenter as a priest. From Micah&rsquo;s Notational note &ldquo;Scientist as Priest&rdquo; (2021), which also has the Latin <i>Novum Organum</i> version: the senses as &ldquo;sacred high priests of nature.&rdquo;'), BACON))
 A(SIDE(Q('They both may lay equal claim to the word ' + G('Reformation') + '; the one having compass&rsquo;d it in Religion, the other purposing it in Philosophy.',
     'Sprat, <i>History of the Royal-Society</i> (1667), p. 371', 'Church and Society')
   + N('The Royal Society&rsquo;s own historian on our side. Page inferred from running heads.'), SPRAT))
@@ -344,6 +356,9 @@ A(SIDE(Q('They both may lay equal claim to the word ' + G('Reformation') + '; th
 # ---------- 7b. THE REFORM CONTINUES ----------
 # (Micah 2026-12-11: "The reform was ongoing, and we understood it as ongoing, and needing to be continued in our time by us.")
 A(SECT('One Reformation', 'The reform continues', '', 'Micah (2026-12-11): the reform was ongoing, and we understood it as ongoing, and needing to be continued in our time by us.'))
+A(SIDE(Q('A farther reformation is needed, or, at least, ' + G('a carrying fully out of the Protestant principles to the legitimate issue,') + ' as is confessed by all intelligent and pious Protestants. For that effort we plead',
+    'A. C., &ldquo;Aspects of Romanism,&rdquo; <i>Millennial Harbinger</i> 1837, p. 250', 'A farther reformation')
+  + N('[ai] Checked against the vault OCR of MH 1837 (OCR slips only: &ldquo;atleast&rdquo;, &ldquo;carrytne&rdquo;, &ldquo;levitimate&rdquo;); page image not yet viewed.'), CAMPBELL))
 A(Q('I am verily persuaded &mdash; I am very confident &mdash; that ' + G('the Lord has more truth to break forth out of his Holy Word.') + ' For my part I cannot sufficiently bewail the condition of the reformed churches, who are come to a period in religion, and will go at present no farther than the instruments of their reformation.',
     'John Robinson, farewell to the Pilgrims, Leiden, July 1620 &middot; as printed in the <i>Christian-Evangelist</i>, July 5, 1900, p. 833', 'Protestants knew it')
   + N('Robinson goes on: &ldquo;The Lutheran cannot be drawn to go beyond what Luther saw&hellip; the Calvinists, you see, stick fast where they were left by that great man of God, who yet saw not all things.&rdquo;',
@@ -371,9 +386,6 @@ A(SIDE(Q('But the revolution had gone too far to be stopped. Men soon outgrew th
 A(SIDE(Q('the divine plan has been, by ' + G('successive and progressive reformations,') + ' to restore his people ultimately to the purity and integrity of Primitive Christianity; and that the highest claim which any past reformation can sustain, is to have contributed ' + G('partially and imperfectly') + ' to this grand result',
     'I. E. [Isaac Errett], &ldquo;A Plea for Reformation&rdquo; No. 3, <i>Millennial Harbinger</i> 1861, p. 132', 'Successive and progressive')
   + N('Page image checked 2026-12-11. Every past reformation, ours included, is partial: the work is handed on.', 'Haynes, <i>History of the Disciples in Illinois</i> (1915), pp. 15&ndash;16, of Wycliffe through Luther, Calvin, Robinson and Wesley: &ldquo;Severally and successively they led the generations to higher planes of Christian truth and life.&rdquo;'), ERRETT))
-A(SIDE(Q('A farther reformation is needed, or, at least, ' + G('a carrying fully out of the Protestant principles to the legitimate issue,') + ' as is confessed by all intelligent and pious Protestants. For that effort we plead',
-    'A. C., &ldquo;Aspects of Romanism,&rdquo; <i>Millennial Harbinger</i> 1837, p. 250', 'A farther reformation')
-  + N('[ai] Checked against the vault OCR of MH 1837 (OCR slips only: &ldquo;atleast&rdquo;, &ldquo;carrytne&rdquo;, &ldquo;levitimate&rdquo;); page image not yet viewed.'), CAMPBELL))
 A(SIDE(Q('carrying out the true Protestant principle to its legitimate issue',
     'A. C., &ldquo;Address to Non-Subscribers,&rdquo; <i>Millennial Harbinger</i> 1837, p. 48', 'The Protestant principle')
   + N('Campbell, 1837 (p. 250): &ldquo;A farther reformation is needed, or, at least, a carrying fully out of the Protestant principles to the legitimate issue.&rdquo;',
