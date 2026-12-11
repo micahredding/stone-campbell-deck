@@ -146,6 +146,32 @@ A(Q('We are now living in the dawn of the future life&hellip; for we are now aga
 A(Q('priests of the most high God, with respect to the book of nature',
     'Johannes Kepler to Herwart, 1598, in Harrison (1998), p. 198', 'Kepler')
   + N('Kepler sees himself as a priest. Also: &ldquo;I wished to be a theologian; for a long time I was troubled, but now see how God is also praised through my work in astronomy&rdquo; (Harrison 2015, p. 111). Cut if short.'))
+
+# Bacon introduced: science as the recovery of Christian thinking over pagan philosophy
+# (Micah, 2026-12-11: "As we introduce Bacon in this talk, we can make the point that the subsession dug up, which is that
+#  Bacon & the Royal Society framed their approach to science as the recovery of Christian thinking, over paganism.
+#  Protestants generally received it that way.")
+A(CARD('Bacon: science as a ' + G('recovery'),
+  'Micah&rsquo;s point: Bacon and the Royal Society framed their science as the recovery of Christian thinking over paganism, and Protestants received it that way. '
+  'Caution: neither Bacon nor Sprat uses the word &ldquo;pagan&rdquo; in these lines. Bacon says &ldquo;the Greeks&rdquo;; Sprat says the &ldquo;Peripatetick&rdquo; (Aristotelian) opinions. &ldquo;Heathen&rdquo; is our people&rsquo;s word (J. T. Johnson, 1837).', 'Francis Bacon, 1561&ndash;1626'))
+A(Q('The sciences which we possess come for the most part from the Greeks&hellip; Now the wisdom of the Greeks was professorial and much given to disputations; a kind of wisdom ' + G('most adverse to the inquisition of truth.'),
+    'Bacon, <i>Novum Organum</i> I.71 (Spedding trans.)', 'Against the Greeks')
+  + N('He goes on to call Plato, Aristotle, Zeno and Epicurus, the whole class, Sophists.'))
+A(Q('For man by the fall fell at the same time from his state of innocency and from his dominion over creation. Both of these losses however can even in this life be in some part repaired; ' + G('the former by religion and faith, the latter by arts and sciences.'),
+    'Bacon, <i>Novum Organum</i> II.52 (Spedding trans.), the last aphorism', 'What science recovers')
+  + N('Science as recovery of what Adam lost: the frame is Genesis, not Athens. Compare Luther&rsquo;s &ldquo;knowledge of the creatures which we lost at Adam&rsquo;s Fall.&rdquo;'))
+A(Q('natural philosophy is after the word of God at once the surest medicine against superstition, and the most approved nourishment for faith',
+    'Bacon, <i>Novum Organum</i> I.89 (Spedding trans.)', 'Science and faith')
+  + N('Same aphorism: she is &ldquo;rightly given to religion as her most faithful handmaid, since the one displays the will of God, the other his power.&rdquo; Cut if short.'))
+A(Q('that Church adopted, and cherish&rsquo;d, some of the Peripatetick opinions&hellip; and so the Laity being kept blind, were forc&rsquo;d in all things to depend on the Lips of the Roman Clergy.',
+    'Thomas Sprat, <i>History of the Royal-Society</i> (1667), pp. 13&ndash;14', 'The Royal Society&rsquo;s historian')
+  + N('Sprat&rsquo;s section heading: &ldquo;The Philosophy under the Church of Rome.&rdquo; Aristotle (the Peripatetics) married to Rome; the Reformation and the new science break both. Page images checked 2026-12-11; spelling modernized from the long s (&ldquo;cherifh&rsquo;d, fome&rdquo;).'))
+A(Q('If, therefore, a Luther had been required in regard to the first; a Bacon was now required in regard to the last; and men were to be recalled ' + G('to the works of God') + ' by the one, as they had been recalled ' + G('to the words of God') + ' by the other',
+    'Walter Scott, &ldquo;The State-System,&rdquo; address as president of Bacon College &middot; <i>The Christian</i> (Georgetown, Ky.), Feb.&ndash;Mar. 1837, p. 29', 'How Protestants received it')
+  + N('The sentence before: &ldquo;It was in science as it was in religion, the ministers of nature, like the ministers of revelation, had lost the key of knowledge.&rdquo;',
+      'Scott&rsquo;s ordinals are loose (read literally they reverse); quote it whole and let &ldquo;works of God / words of God&rdquo; carry it. Same page: Luther and others &ldquo;had poured merited contempt upon the entitities and quidities&mdash;the verbiage of the Aristotelian philosophy.&rdquo;',
+      'Source: SCRL retyped edition, archive.org scrl-christian-georgetown-ky-vol-1-1837 (quote bank E22).'))
+
 A(Q('places all wits and understandings ' + G('nearly on a level.'),
     'Francis Bacon, <i>Novum Organum</i> I.61 (Spedding trans.)', 'Bacon: equal dignity')
   + N('Bacon&rsquo;s claim is about method: the work no longer depends on one great mind. Equality as participants in a common work.',
@@ -191,6 +217,11 @@ A(CARD('Not a reform of beliefs,<br>but rightly ordering the people of God:<br>'
   '[ai] Contrast: Augsburg (1530) and Westminster (1646) fixed beliefs in confessions.', ''))
 A(CARD('Bacon College<br>' + G('&asymp; &ldquo;Science University&rdquo;'),
   'Micah: in this era Bacon is science, the way Newton stands for physics. Naming a college for Bacon is like naming it Science University. Bacon College, Georgetown, Ky., 1836.', '1836'))
+A(Q('Our Institution has been denominated &ldquo;Bacon College,&rdquo; in honor of Sir Francis Bacon, that illustrious ' + G('reformer of the Heathen Philosophy,') + ' who contributed so much by means of his &ldquo;Inductive Philosophy&rdquo; to dispel the mystic science of Aristotle and his followers',
+    'J. T. Johnson, editor, &ldquo;Bacon College,&rdquo; <i>The Christian</i> (Georgetown, Ky.), 1837, p. 19', 'Why the name')
+  + N('The founders&rsquo; own stated reason for the name. Johnson goes on: to wrest from Aristotle&rsquo;s followers &ldquo;the sceptre which, for more than 200 years, they had swayed over the human mind.&rdquo;',
+      'Scott, same volume (pp. 30&ndash;31): the founders offered &ldquo;the name of &lsquo;the Father of Experimental Philosophy,&rsquo; as a symbol of the uncorrupted interpretation of nature which they have themselves embraced.&rdquo;',
+      'Micah (2026-12-10): these lines show &ldquo;they perceived embracing science as overthrowing paganism.&rdquo; Quote bank E23&ndash;E24.'))
 A(Q('Since the days of Bacon our scientific men have adopted the practical and truly scientific mode&hellip; We plead for the same principle in the contemplation of religious truth.',
     'Unsigned, &ldquo;Speculation in Religion,&rdquo; <i>Christian Baptist</i> IV (June 4, 1827), p. 218', 'They knew it')
   + N('Say &ldquo;the <i>Christian Baptist</i>&rdquo; unless authorship is confirmed.'))
