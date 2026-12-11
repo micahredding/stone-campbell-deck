@@ -281,9 +281,6 @@ A(SIDE(CARD('Bacon: science as a ' + G('recovery'),
 A(SIDE(Q('The sciences which we possess come for the most part from the Greeks&hellip; Now the wisdom of the Greeks was professorial and much given to disputations; a kind of wisdom ' + G('most adverse to the inquisition of truth.'),
     'Bacon, <i>Novum Organum</i> I.71 (Spedding trans.)', 'Against the Greeks')
   + N('He goes on to call Plato, Aristotle, Zeno and Epicurus, the whole class, Sophists.'), BACON))
-A(SIDE(Q('For man by the fall fell at the same time from his state of innocency and from his dominion over creation. Both of these losses however can even in this life be in some part repaired; ' + G('the former by religion and faith, the latter by arts and sciences.'),
-    'Bacon, <i>Novum Organum</i> II.52 (Spedding trans.), the last aphorism', 'What science recovers')
-  + N('Science as recovery of what Adam lost: the frame is Genesis, not Athens. Compare Luther&rsquo;s &ldquo;knowledge of the creatures which we lost at Adam&rsquo;s Fall.&rdquo;'), BACON))
 A(SIDE(Q('natural philosophy is after the word of God at once the surest medicine against superstition, and the most approved nourishment for faith',
     'Bacon, <i>Novum Organum</i> I.89 (Spedding trans.)', 'Science and faith')
   + N('Same aphorism: she is &ldquo;rightly given to religion as her most faithful handmaid, since the one displays the will of God, the other his power.&rdquo; Cut if short.'), BACON))
