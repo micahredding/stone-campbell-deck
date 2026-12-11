@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
 # Chapter 11: Restoration and Science (Sunday, December 13, 2026).
-# A placeholder deck (2026-12-10): it wires Chapter 11 into the engine and gives edit mode a deck to open.
-# The chapter's slides replace the placeholders below. Outline: research database,
+# Draft 1 (2026-12-10), built from outline revision 3: research database,
 # 10 Research Projects/Restoration and Science/ (note 38).
 # Build:  python3 decks/src/week11map/build.py   ->  decks/chapter11.html
 # Edit in the page:  python3 decks/edit.py 11   (Esc toggles edit mode; see decks/EDIT_MODE.md)
@@ -30,7 +29,236 @@ A('<section class="slide" data-a=title><div class=eyebrow>Our Wild Democracy &mi
   '<div class=sub>Even more real subtitle</div>'
   '<aside class=notes>Placeholder notes for the title slide. And some more notes too.</aside></section>')
 
-A(CARD('Placeholder:<br>' + G('the chapter&rsquo;s slides go here.'),
-  'This deck is a placeholder until the Chapter 11 slides are written.', 'Placeholder'))
+# ---------- DRAFT 1 (2026-12-10), built from outline revision 3 (research vault, note 38) ----------
+# Quotes come from notes where they were already checked (quote bank = note 19; notes 26, 32, 34-38).
+# Lines marked [ai] in the notes are draft wording for Micah to replace or keep.
+import base64
+def _b64(rel):
+    return 'data:image/%s;base64,' % ('png' if rel.endswith('.png') else 'jpeg') + base64.b64encode(open(os.path.join(_H, 'images', rel), 'rb').read()).decode()
+def LINES(*ls): return '<br>'.join(ls)
+
+# ---------- 1. THE ANTHEM ----------
+A(CARD('What is the anthem<br>' + G('of the church of Christ?'),
+  'The opening quiz. Let them answer. Answer: 728b (note 34 &sect;0).', 'A question'))
+A(CARD('&ldquo;Our God, He Is Alive&rdquo;',
+  'Title line only on screen unless Micah adds lyric lines himself (his fair-use call; the AI does not copy lyrics). '
+  'A. W. Dicus, &copy; 1966; <i>Songs of the Church</i> (1977), no. 728b.', '728b'))
+A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none;color:var(--bone-dim)">[Micah: a few lines of 728b here]</h2>'
+  '<aside class=notes>Placeholder. Micah adds the lines he wants on screen.</aside></section>')
+A(LIST('Aaron Wesley Dicus, 1888&ndash;1978', 'A preacher and a physicist', [
+    'Gospel preacher in Indiana',
+    'Inventor: the &ldquo;Signal&rdquo; turn indicator, U.S. Patent 1,359,341 (1920)',
+    'Ph.D. in physics, Indiana University',
+    'Head of physics at Tennessee Polytechnic',
+  ], 'Facts verified in the research README, &ldquo;Dicus and 728b&rdquo; (notes 19, 27). '
+     'Not verified, so do not say them as fact: the 1922 patent story; that he was going blind when he wrote it; that the song answered the &ldquo;Is God Dead?&rdquo; cover (say &ldquo;the same year&rdquo;; the claim first appears 2023&ndash;24). '
+     'Aside: 1966 is also the year the genetic code was completed.'))
+A(CARD('The song is ' + G('natural theology.'),
+  'Micah&rsquo;s point: the heavens declare. Then let the room look up (the next slides have no commentary).', 'Dicus'))
+
+# ---------- THE HEAVENS: Roman Space Telescope first images (released Dec. 7, 2026) ----------
+ROMAN = 'NASA, STScI, Caltech/IPAC &middot; Nancy Grace Roman Space Telescope, Dec. 2026'
+def SKY(img, title, note, fit='cover', credit=ROMAN):
+    # an image-only, full-bleed slide; portrait images are shown whole on black (fit='contain')
+    return ('<section class="slide" style="padding:0;background:#000">'
+            '<img src="%s" alt="%s" style="position:absolute;inset:0;width:100%%;height:100%%;object-fit:%s">'
+            '<div style="position:absolute;left:3vw;bottom:3vh;font-family:\'IM Fell English SC\',Georgia,serif;color:var(--bone);'
+            'font-size:clamp(18px,3vmin,38px);text-shadow:0 2px 12px #000">%s</div>'
+            '<div style="position:absolute;right:3vw;bottom:3.4vh;font-family:Spectral,Georgia,serif;color:var(--bone-dim);'
+            'font-size:clamp(10px,1.4vmin,16px);text-shadow:0 1px 8px #000">%s</div>'
+            '<aside class=notes>%s</aside></section>' % (_b64(img), title, fit, title, credit, note))
+A(SKY('roman-carina.jpg', 'Carina Nebula',
+      'Roman&rsquo;s first images, released Dec. 7, 2026. A billion-pixel mosaic, about 2.5 million stars. Let them look.'))
+A(SKY('roman-orion.jpg', 'Orion Nebula', 'An eight-field mosaic: stars and planets forming.', fit='contain'))
+A(SKY('roman-milkyway-core.jpg', 'The heart of the Milky Way', 'Twenty-eight fields, about 300 million stars.', fit='contain'))
+A(SKY('roman-fornax-a.jpg', 'Fornax A and NGC 1317', 'A galaxy pair; the shells around Fornax A record past mergers.'))
+A(SKY('roman-abell3128.jpg', 'Galaxy cluster Abell 3128',
+      'About 800 million light-years away, with hundreds of thousands of galaxies behind it.',
+      credit='NASA, Caltech/IPAC, STScI &middot; Nancy Grace Roman Space Telescope, Dec. 2026'))
+HIDE(SKY('roman-lmc.jpg', 'Large Magellanic Cloud', 'Optional: the crowded bar of the LMC. Unhide by changing HIDE to A.'))
+
+# ---------- 2. CAMPBELL AND THE FOSSILS ----------
+A(Q('There is no bribing of these fossil witnesses.',
+    'Alexander Campbell, Maysville, Ky., 1839 &middot; &ldquo;Supernatural Facts,&rdquo; <i>Popular Lectures</i>, p. 149', 'Campbell and the fossils')
+  + N('In the British Museum he passes the idols to look at the Iguanodon and the mastodon (note 12).',
+      'The quotation marks just before this line in the source belong to 2 Peter 3; this sentence is Campbell&rsquo;s.'))
+
+# ---------- 3. GARFIELD ----------
+A(Q('It is a part of that great reform which Bacon applied to science, and which modern nations are applying to politics.',
+    'James A. Garfield, April 6, 1869 &middot; <i>Works</i>, ed. Hinsdale, I, p. 444', 'Garfield')
+  + N('Garfield, a Disciples preacher before he was president; in 1858 he debated the materialist William Denton.',
+      'Hold this sentence: it is the whole chapter in one line.'))
+
+# ---------- 4. THE QUESTION ----------
+A(CARD('Why were they so<br>' + G('at ease with science?'), 'The question the rest of the chapter answers.'))
+
+# ---------- 5. THE TURN: BENEDICT ----------
+A(SECT('The turn', 'Pope Benedict on the Enlightenment', '', 'Subiaco, April 1, 2005, the day before John Paul II died.'))
+A(Q('From the beginning, Christianity has understood itself as the religion of the Logos, as the religion according to reason.',
+    'Joseph Ratzinger, Subiaco, 2005 &middot; <i>The Essential Pope Benedict XVI</i> (2008), p. 333', 'Benedict')
+  + N('Logos: word, reason. The religion of reason.'))
+A(Q('It has always defined men, all men without distinction, as creatures and images of God, proclaiming for them, in terms of principle, although within the imperative limits of social ordering, ' + G('the same dignity.'),
+    'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'Reason and dignity')
+  + N('Micah: reason is about reasoning, a way of relating to another person as a fellow rational creature, appealing to their own conscience, which the church identified as the image of God, rather than to force or violence.'))
+A(Q('In this connection, the Enlightenment is of Christian origin, and it is no accident that it was born precisely and exclusively in the realm of the Christian faith',
+    'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'Benedict')
+  + N('&ldquo;In this connection&rdquo;: the connection is the sentence before, all men images of God with the same dignity.'))
+A(CARD('Not about being intellectual or smart:<br>' + G('about how we stand in relation to each other.'),
+  'Micah&rsquo;s words (note 38 outline): how we talk to each other, and what we impose on each other.', 'What reason means'))
+A(Q('whenever Christianity, against its nature and unfortunately, had become a tradition and religion of the state',
+    'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'The embarrassing admission')
+  + N('Where the Enlightenment was born: in the realm of the faith, but where the faith had become a state religion.'))
+A(Q('the voice of reason had become too domesticated. &hellip; It was and is the merit of the Enlightenment to have again proposed these original values of Christianity and of having given back to reason its own voice.',
+    'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'The embarrassing admission')
+  + N('The church had muzzled reason; the Enlightenment gave it back its voice.',
+      'Like John Paul II on Galileo (1992): &ldquo;The error of the theologians of the time&rdquo;; &ldquo;a tragic mutual incomprehension&rdquo; (pas.va). It is an admission, not strictly an apology.',
+      'Rome&rsquo;s own road (optional): Syllabus of Errors (1864) condemned no. 15, &ldquo;Every man is free to embrace and profess that religion&hellip;&rdquo;; <i>Dignitatis Humanae</i> (1965) affirms religious freedom. Say &ldquo;condemned in 1864, affirmed in 1965,&rdquo; not &ldquo;Rome contradicted itself&rdquo; (note 24).',
+      'Why I quote Catholics: they often understand Christian history and its relation to doctrine better than many of us do (Micah).'))
+A(Q('Only creative reason, which in the crucified God is manifested as love, can really show us the way.',
+    'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 334', 'Creative reason')
+  + N('Micah: the primacy of creative reason as the nature of the human person, and the ordering principle of how people relate in society.'))
+
+# ---------- 6. PROTESTANTS USED TO BELIEVE THIS ----------
+A(CARD('Protestants used to<br>' + G('believe this.'),
+  'Micah: not long ago, Protestants believed what Benedict is saying.', ''))
+A(Q('From that moment to the present, the march of mind has been onward and upward&hellip; learning awoke from the slumber of centuries; ' + G('science assumed her proper rank') + '&hellip;',
+    'Alexander Campbell, opening the Rice debate, 1843 &middot; <i>Millennial Harbinger</i> 1843, pp. 529&ndash;30', 'Campbell to Rice')
+  + N('&ldquo;That moment&rdquo; is the Reformation. Same passage: it asserted &ldquo;the rights of man,&mdash;liberty of thought, liberty of speech, and liberty of action.&rdquo;',
+      'Rice, his opponent: &ldquo;With regard to the reformation of the sixteenth century and its glorious results, I perfectly agree with my friend.&rdquo; Common ground, not a Campbell quirk (quote bank C33&ndash;C36). Cut if short.'))
+A(LIST('In 500 years', 'These did not just happen', [
+    'The scientific revolution', 'Modern republics', 'The nation-state',
+    'Freedom of religion', 'Human rights',
+  ], 'Micah: Protestants did not see these as things that happened alongside Christianity. They happened because of Luther before Emperor and Church.'))
+A('<section class="slide" style="padding:0;background:#100d0a"><img src="%s" alt="One Reformation timeline, 1500 to 1850" '
+  'style="position:absolute;inset:0;width:100%%;height:100%%;object-fit:contain"><aside class=notes>'
+  '&bull; These didn&rsquo;t happen alongside each other by coincidence. They are one reformation.<br>'
+  '&bull; Dates checked 2026-12-10 against Britannica and others (note 38). Cautions: the 1517 door posting is &ldquo;according to tradition&rdquo;; the Toleration Act covered dissenting Protestants only; &ldquo;Westphalia: sovereign states&rdquo; is a debated reading.'
+  '</aside></section>' % _b64('one-reformation-timeline.png'))
+A(CARD('These are ' + G('One Reformation.'),
+  'Micah: across church, government, education and research, for centuries; not accomplished once for all, but continually advanced. '
+  'At the root: Luther at Worms, conscience &ldquo;captive to the Word of God.&rdquo;', ''))
+
+# ---------- 7. SCIENCE WAS A REFORM OF COMMUNITY ----------
+A(SECT('Science was a reform of community', '', '', 'Step 8 of the outline (revision 3).'))
+A(Q('We are now living in the dawn of the future life&hellip; for we are now again beginning to have the knowledge of the creatures which we lost at Adam&rsquo;s Fall.',
+    'Martin Luther, <i>Table Talk</i> (WA TR 1, no. 1160), in Harrison, <i>The Bible, Protestantism, and the Rise of Natural Science</i> (1998), p. 106', 'Luther')
+  + N('Luther anticipates the advance of science. English secondhand via Harrison (and Ebeling); the Latin was checked against the page image.'))
+A(Q('priests of the most high God, with respect to the book of nature',
+    'Johannes Kepler to Herwart, 1598, in Harrison (1998), p. 198', 'Kepler')
+  + N('Kepler sees himself as a priest. Also: &ldquo;I wished to be a theologian; for a long time I was troubled, but now see how God is also praised through my work in astronomy&rdquo; (Harrison 2015, p. 111). Cut if short.'))
+A(Q('places all wits and understandings ' + G('nearly on a level.'),
+    'Francis Bacon, <i>Novum Organum</i> I.61 (Spedding trans.)', 'Bacon: equal dignity')
+  + N('Bacon&rsquo;s claim is about method: the work no longer depends on one great mind. Equality as participants in a common work.',
+      'Also I.122: &ldquo;my way of discovering sciences goes far to level men&rsquo;s wits.&rdquo;'))
+A(Q('for the benefit and use of life; and that they perfect and ' + G('govern it in charity.'),
+    'Bacon, <i>The Great Instauration</i>, Preface (Spedding, p. 21)', 'Bacon: love')
+  + N('Next sentence: &ldquo;of charity there can be no excess.&rdquo;'))
+A(Q('the entrance into the kingdom of man, founded on the sciences, being not much other than the entrance into the kingdom of heaven, whereinto none may enter except ' + G('as a little child.'),
+    'Bacon, <i>Novum Organum</i> I.68', 'Bacon: humility')
+  + N('Matt. 18:3. The scientist enters the way the disciple enters.'))
+A(Q('they have freely admitted Men of different Religions, Countries, and Professions of Life',
+    'Thomas Sprat, <i>History of the Royal-Society</i> (1667), p. 63', 'The Royal Society')
+  + N('Founded 1660; Boyle a founding fellow; Newton its president 1703&ndash;27.',
+      'Say &ldquo;one of the oldest scientific societies in the world, still meeting today&rdquo; or &ldquo;which calls itself the oldest scientific academy in continuous existence&rdquo; (royalsociety.org). Not &ldquo;longest-running&rdquo;: the Leopoldina (1652) is older.',
+      'Sprat also: they escaped &ldquo;the prejudices that use to arise from Authority, from unequality of Persons&rdquo; (p. 92).'))
+A(Q('They both may lay equal claim to the word ' + G('Reformation') + '; the one having compass&rsquo;d it in Religion, the other purposing it in Philosophy.',
+    'Sprat, <i>History of the Royal-Society</i> (1667), p. 371', 'Church and Society')
+  + N('The Royal Society&rsquo;s own historian on our side. Page inferred from running heads.'))
+A(CARD('We order the community<br>' + G('before we order the knowledge.'),
+  'Micah&rsquo;s thesis (2026-12-10). The breakthrough was a new way of standing toward each other before it was a new theory.', 'What Bacon teaches'))
+
+# ---------- 8. SO OUR PEOPLE REFORMED THE CHURCH THE SAME WAY ----------
+A(SECT('So our people reformed the church', 'the same way', '', 'The hinge of the chapter.'))
+A(Q('carrying out the true Protestant principle to its legitimate issue',
+    'A. C., &ldquo;Address to Non-Subscribers,&rdquo; <i>Millennial Harbinger</i> 1837, p. 48', 'The Protestant principle')
+  + N('Campbell, 1837 (p. 250): &ldquo;A farther reformation is needed, or, at least, a carrying fully out of the Protestant principles to the legitimate issue.&rdquo;',
+      'Campbell, 1856, on Rice: &ldquo;We, indeed, carry the Protestant principle out, while Mr. Rice does not and dare not.&rdquo;'))
+A(Q('that Protestant principle which, striking down priestly tyranny, and recognizing ' + G('the dignity of human nature,') + ' gives the Bible to the people as the common property of all.',
+    'I. E. [Isaac Errett], &ldquo;A Plea for Reformation&rdquo; No. 8, <i>Millennial Harbinger</i> 1861, p. 495', 'The Protestant principle')
+  + N('Page image checked 2026-12-10. The surrounding article is a sectarian Protestant-vs-Catholic comparison; quote the sentence, not the argument.'))
+A(Q('the grand design and native tendency of our holy religion [is] to reconcile and unite men ' + G('to God, and to each other,') + ' in truth and love.',
+    'Thomas Campbell, <i>Declaration and Address</i> (1809)', 'Declaration and Address')
+  + N('Exact text: &ldquo;That it is the grand design and native tendency of our holy religion to reconcile and unite men to God, and to each other, in truth and love.&rdquo; The bracketed [is] is ours; drop it and show the exact line if preferred.'))
+A(Q('That the Church of Christ upon earth is essentially, intentionally, and constitutionally ' + G('one'),
+    '<i>Declaration and Address</i>, Proposition 1', 'Declaration and Address') + N('Before any doctrine: what the church is.'))
+A(Q('should consider each other as the precious saints of God, should ' + G('love each other as brethren,') + ' children of the same family and Father, temples of the same Spirit, members of the same body',
+    '<i>Declaration and Address</i>, Proposition 9', 'Declaration and Address') + N('The relationships themselves.'))
+A(Q('not formally binding upon the consciences of Christians farther than they perceive the connection, and evidently see that they are so',
+    '<i>Declaration and Address</i>, Proposition 6, of inferences', 'Declaration and Address')
+  + N('Opinions demoted. (The grammar is Campbell&rsquo;s: &ldquo;are they not formally binding&hellip;&rdquo;)'))
+A(CARD('Not a reform of beliefs,<br>but rightly ordering the people of God:<br>' + G('to each other, to Christ, to God&rsquo;s future.'),
+  'Micah (2026-12-10): unlike many reformations, theirs was not focused on correcting specific beliefs, but on rightly ordering the people of God in relationship to each other, and to Christ, and to God&rsquo;s future, and allowing advancement in knowledge to proceed from that. '
+  '[ai] Contrast: Augsburg (1530) and Westminster (1646) fixed beliefs in confessions.', ''))
+A(CARD('Bacon College<br>' + G('&asymp; &ldquo;Science University&rdquo;'),
+  'Micah: in this era Bacon is science, the way Newton stands for physics. Naming a college for Bacon is like naming it Science University. Bacon College, Georgetown, Ky., 1836.', '1836'))
+A(Q('Since the days of Bacon our scientific men have adopted the practical and truly scientific mode&hellip; We plead for the same principle in the contemplation of religious truth.',
+    'Unsigned, &ldquo;Speculation in Religion,&rdquo; <i>Christian Baptist</i> IV (June 4, 1827), p. 218', 'They knew it')
+  + N('Say &ldquo;the <i>Christian Baptist</i>&rdquo; unless authorship is confirmed.'))
+
+# ---------- 9. ON THE GROUND ----------
+A(Q('the Bible itself was regarded as enshrouded in an impenetrable mystery, save to the elect few whose duty it was to expound it.',
+    'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 441', 'Before')
+  + N('Micah: &ldquo;It&rsquo;s spiritual.&rdquo; Equal dignity in a person&rsquo;s own hands. (Page from OCR running heads.)'))
+A(Q('by searching the Scriptures my eyes were opened&mdash;I saw my error, and conscientiously withdrew myself from you',
+    'Mary Blakey, Baltimore, to her church session, July 1837 &middot; <i>Millennial Harbinger</i> 1837, p. 420', 'Mary Blakey')
+  + N('The session called her to account after she had been absent twelve months and immersed (MH 1837, pp. 419&ndash;22). Cut if short.'))
+A(LIST('In their own words', 'The Bible in their hands', [
+    '&ldquo;then it was I leaped out of darkness&rdquo; <span style="color:var(--bone-dim);font-size:.6em">&mdash; J. R. M., Mississippi, 1834</span>',
+    '&ldquo;It seems like a new book.&rdquo; <span style="color:var(--bone-dim);font-size:.6em">&mdash; Mrs. William Smith, Indiana, 1847</span>',
+    '&ldquo;I have no education&hellip; I am a free man, and have a right to read any work I choose.&rdquo; <span style="color:var(--bone-dim);font-size:.6em">&mdash; H. O. Smith, 1853</span>',
+  ], 'MH 1834, p. 186; MH 1848, p. 119; MH 1854, pp. 618&ndash;20 (note 26; page images read 2026-12-08). The third line joins two sentences on p. 620 with an ellipsis.'))
+A(CARD('&ldquo;My sheep ' + G('know my voice.&rdquo;'), 'John 10:27. Micah&rsquo;s link.', ''))
+
+# ---------- 10. THE ANSWER ----------
+A(SECT('Why we could be open to science', 'We bound ourselves to a person and to facts', '', 'Note 37.'))
+A(Q('The Bible is a book of facts, not of opinions, theories, abstract generalities, nor of verbal definitions',
+    'Alexander Campbell, <i>The Christian System</i>, ch. II &sect;VII, p. 19', 'Scripture read like evidence')
+  + N('Campbell reads Scripture the way science reads evidence. The same literal, historical reading freed the study of nature (Harrison).',
+      'Tammany Hall (speaker&rsquo;s note): in New York, 1834, Campbell asked to address the skeptics of the &ldquo;Halls of Science&rdquo;; Thanksgiving evening, an hour and a half. &ldquo;Christianity, a religion of facts, and not of opinions, was to be tried in the proper court, as other questions of fact are to be tried&rdquo;; it &ldquo;submits to the common judges, laws, and witnesses&rdquo; (MH 1834, pp. 39&ndash;40). A faith that asks to be tried by evidence cannot refuse the court when geology testifies.'))
+A(Q('by the application of all those rules by which you arrive at the meaning of any book or writing in the world',
+    'Campbell, <i>Living Oracles</i>, Preface to the Narratives (1826), p. xvi', 'Scripture read like evidence')
+  + N('Scott and Galileo&rsquo;s telescope (speaker&rsquo;s note): &ldquo;It is related of Galileo, that he one day invited a man who was his opponent, to look through his telescope, and behold Jupiter and his four moons.&rdquo; The man refused. Scott: &ldquo;Are you that man?&rdquo; (<i>Messiahship</i>, 1859, p. 94). Ask the room.'))
+A(CARD('No creed,<br>' + G('so no &ldquo;six days&rdquo; clause to defend.'),
+  'Westminster IV.1 binds &ldquo;in the space of six days&rdquo;; we bound no inference (note 37 B). Binding an inference is heresy (1832).', ''))
+A(Q('for one is your Master, even Christ; and ' + G('all ye are brethren.'),
+    'Matthew 23:8', 'Take no one&rsquo;s word for it, except one')
+  + N('The Royal Society&rsquo;s motto, Nullius in verba: take no one&rsquo;s word for it. Ours: except one. Cut if short.'))
+A(CARD('We bound ourselves to Christ and to the facts.<br>' + G('Science can cost us an opinion.<br>It cannot cost us the faith.'),
+  '[ai] draft wording for Micah (outline step 11).', ''))
+
+# ---------- 11. THE TABLE ----------
+A(CARD('The scientists rebuilt their community around the evidence.<br>' + G('Our fathers rebuilt the church around a person and a table.'),
+  '[ai] draft wording (note 37). Every believer an equal and a priest. The table is where the reordered relationships are enacted every week.', 'The table'))
+A(CARD('&ldquo;Who said so?&rdquo;<br>' + G('&ldquo;Is it so?&rdquo;'),
+  'Acts 17:11, the Bereans searched the scriptures &ldquo;whether those things were so.&rdquo; The table is also the future: the chain of ideas begins &ldquo;The table is eschatological.&rdquo;', ''))
+
+# ---------- 12. IT POINTS FORWARD ----------
+A(Q('We must prepare for a new future.',
+    'Freed-Hardeman College catalogue, July 1919, p. 24', 'Freed-Hardeman, 1919')
+  + N('Same catalogue: &ldquo;&lsquo;The War&rsquo; is over. We are entering the &lsquo;Reconstruction.&rsquo;&rdquo;',
+      'Later catalogues, &ldquo;Atmosphere of Optimism&rdquo;: &ldquo;They go out believing there is no height to which they may not climb&rdquo; (1920&ndash;21, p. 22). The student paper was <i>The Sky-Rocket</i> (1924).'))
+A(Q('perpetual progress in the knowledge of our Lord Jesus Christ',
+    'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 453', 'Garrison, 1891')
+  + N('Garrison: the movement must keep investigating &ldquo;or it must cease to be a movement and become only a monument&rdquo; (pp. 455&ndash;56). &ldquo;We help it by facing the future, not the past&rdquo; (p. 455).'))
+
+# ---------- 13. GLOVER AND COMMUNION ----------
+A(Q('It was special and not special at the same time.',
+    'Victor Glover, on the Lord&rsquo;s Supper aboard the space station, 2020&ndash;21 &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Communion in orbit')
+  + N('Every week on the station. Source: podcast excerpts, &ldquo;lightly edited&rdquo; (note 35 &sect;1).'))
+A(Q('the beauty of communion is that when we take this, we&rsquo;re all together in God&rsquo;s presence, thinking about the sacrifice that was made, the lives that we&rsquo;re supposed to live now ' + G('and his return.'),
+    'Victor Glover &middot; <i>Christian Chronicle</i>, 2023', 'Communion in orbit')
+  + N('Past, present and future at one table. The future the whole chapter has pointed at is in the bread and cup.'))
+A(Q('not because of where I am, but ' + G('because of who I am.'),
+    'Victor Glover &middot; <i>Christian Chronicle</i>, 2023', 'Communion in orbit')
+  + N('Also Glover: &ldquo;the power of the Gospel is not in a timeline&rdquo; (note 36 &sect;1). We still have this, just as 728b does.'))
+
+# ---------- 14. CLOSE ----------
+A(Q('God will raise up others who will carry on this work of reformation until there is a purified and united church in the world.',
+    'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 455', 'The melody is not finished')
+  + N('Garrison: the work so far is &ldquo;only the beginning of the Reformation which the church needs&rdquo; (p. 455).'))
+A(CARD('Our movement is an expression of<br>' + G('the pursuits of the universal church.'),
+  'The manifesto&rsquo;s opening line (live: stone-campbell.micahredding.com/manifesto/). The melody is not ours to finish.', 'The manifesto'))
+A(CARD('Next week: ' + G('every voice.'),
+  'Chapter 12: the congregation takes up the melody, &ldquo;not by proxy, but in person&rdquo; (Campbell, <i>MH</i> 1849, p. 299).', 'Chapter 12'))
 
 A(BLACK)
