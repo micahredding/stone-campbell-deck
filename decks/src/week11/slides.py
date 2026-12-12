@@ -69,7 +69,7 @@ A(CARD('<span style="color:var(--gold);font-size:2.6em;line-height:1">728b</span
   'A. W. Dicus, &copy; 1966; <i>Songs of the Church</i> (1977), no. 728b.', ''))
 A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">There is, beyond the azure blue,<br>' + G('A God, concealed from human sight He tinted skies with heav&rsquo;nly hue  And framed the worlds with His great might.') + '</h2>'
   '<aside class=notes>728b, first lines, as Micah supplied them (2026-12-11).</aside></section>')
-A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">Write here 1</h2>'
+A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">There is a God, He is alive, In Him we live and we survive; From dust our God created man, He is our God, the great I Am.</h2>'
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
 A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">Write here 2</h2>'
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
