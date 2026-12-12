@@ -328,6 +328,10 @@ A('<section class="slide" style="padding:0">' + _BC + '<aside class=notes>' + ' 
      'Its line: the A&amp;M college &ldquo;would become the University of Kentucky&rdquo;; the liberal arts college kept the name Kentucky University &ldquo;until 1908, when the name of Transylvania University was reclaimed&rdquo;; the College of the Bible was &ldquo;renamed Lexington Theological Seminary&rdquo; in 1965. '
      'Also: during the Civil War the Harrodsburg building was a hospital and then burned. Robert Milligan, president of Bacon College and Kentucky University in the 1850s, headed the College of the Bible from 1865 (Encyclopedia, Milligan caption). '
      '[ai] The A&amp;M date the Encyclopedia gives is 1866; its separation from Kentucky University (1878) is not in this entry, so say &ldquo;later became.&rdquo;']) + '</aside></section>')
+A(SKY('morrison-hall-habs-1940.jpg', 'Morrison Hall, Transylvania, Lexington',
+  'Built 1833 by Gideon Shryock; &ldquo;the centerpiece of the campus in the twenty-first century&rdquo; (<i>Encyclopedia</i>, &ldquo;Transylvania University,&rdquo; p. 745). After the Civil War, when Bacon College&rsquo;s Harrodsburg campus was destroyed, &ldquo;a remnant of Bacon College&rsquo;s faculty and students moved to Lexington, becoming part of Kentucky University,&rdquo; which merged with Transylvania in 1865 (same entry). '
+  'No picture of Bacon College&rsquo;s own buildings in Georgetown or Harrodsburg has been found yet. Note: this entry says Bacon moved to Harrodsburg &ldquo;By 1840&rdquo;; the tree slide gives 1839, from the &ldquo;Bacon College&rdquo; entry.',
+  credit='Lester Jones, Historic American Buildings Survey, June 1, 1940 (public domain)'))
 
 # ---------- 4. WHY WE COULD BE OPEN TO SCIENCE (moved before the question, Micah 2026-12-11) ----------
 A(SECT('Why we could be open to science', 'Science of Scripture', '', 'Micah (2026-12-12): Campbell read Scripture the way you would read any ancient text, with a scientific mind. Quotes: Facts and Story (Campbell and Wright) note 01 &sect;3.'))
@@ -406,9 +410,9 @@ A(SIDE(Q('This creed system has been the fruitful source of all the corruptions 
       'Also vol. I, p. 13: the sectarian spirit and absurd tenets &ldquo;afford more relevant reasons for the prevalence of scepticism than most of our professors are able to offer for their faith.&rdquo; Stone and Thomas Campbell say the same (note 11).'), CAMPBELL))
 A(CARD('The antidote to unbelief:<br>' + G('a church open to reform.'),
   'Micah: open, as Benedict says, to all that is truly rational. Fully open to correction and change and evolution in its understanding of the Word of God and the work of God in creation.', ''))
-A(SIDE(Q('&ldquo;' + 'to live a faith that comes from the Logos, from creative reason, which, because of this, is also ' + G('open to all that is truly rational.') + '&rdquo;',
+A(SIDE(Q('&ldquo;' + 'we Christians must be very careful to remain faithful to this fundamental line: to live a faith that comes from the Logos, from creative reason, which, because of this, is also ' + G('open to all that is truly rational.') + '&rdquo;',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 334', 'Open to correction')
-  + N('Cut (Micah, 2026-12-12): &ldquo;it is necessary that both sides engage in self-reflection and be willing to correct themselves.&rdquo; The quote now starts at &ldquo;to live a faith&rdquo;, because &ldquo;it is necessary&hellip; to live a faith&rdquo; would join two sentences into one Benedict did not write. In the book the line reads: &ldquo;we Christians must be very careful to remain faithful to this fundamental line: to live a faith that comes from the Logos&hellip;&rdquo; (p. 334). &ldquo;Both sides&rdquo;: the church and the Enlightenment. The second half closes the same paragraph as the creative-reason line.'), BENEDICT))
+  + N('Cut (Micah, 2026-12-12): &ldquo;it is necessary that both sides engage in self-reflection and be willing to correct themselves.&rdquo; The quote now starts at &ldquo;we Christians must be very careful&rdquo; (Micah, 2026-12-12), the start of the sentence in the book (p. 334); the full sentence begins &ldquo;In the so-necessary dialogue between secularists and Catholics, we Christians&hellip;&rdquo;. &ldquo;Both sides&rdquo;: the church and the Enlightenment. The second half closes the same paragraph as the creative-reason line.'), BENEDICT))
 
 # ---------- 6. PROTESTANTS USED TO BELIEVE THIS ----------
 A(CARD('Protestants used to<br>' + G('believe this.'),
