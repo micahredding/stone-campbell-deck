@@ -236,15 +236,26 @@ A(SIDE(Q('&ldquo;' + 'This age&hellip; recognizes more fully than any other ' + 
 A(SIDE(CARD('Bacon College<br><span class=frag style="display:inline-block">' + G('&asymp; &ldquo;Science University&rdquo;') + '</span>',
   'Micah: in this era Bacon is science, the way Newton stands for physics. Naming a college for Bacon is like naming it Science University. Bacon College, Georgetown, Ky., 1836. '
   'Portrait: Walter Scott, invited &ldquo;by unanimous vote, to become the first president of Bacon College&rdquo; (Stevenson, <i>Voice of the Golden Oracle</i>, 1946, pp. 164&ndash;68).', '1836'), WSCOTT))
-A(SIDE(Q('Our Institution has been denominated &ldquo;Bacon College,&rdquo; in honor of Sir Francis Bacon, that illustrious ' + G('reformer of the Heathen Philosophy,') + ' who contributed so much by means of his &ldquo;Inductive Philosophy&rdquo; to dispel the mystic science of Aristotle and his followers',
-    'J. T. Johnson, editor, &ldquo;Bacon College,&rdquo; <i>The Christian</i> (Georgetown, Ky.), 1837, p. 19', 'Why the name')
-  + N('The founders&rsquo; own stated reason for the name. Johnson goes on: to wrest from Aristotle&rsquo;s followers &ldquo;the sceptre which, for more than 200 years, they had swayed over the human mind.&rdquo;',
-      'Scott, same volume (pp. 30&ndash;31): the founders offered &ldquo;the name of &lsquo;the Father of Experimental Philosophy,&rsquo; as a symbol of the uncorrupted interpretation of nature which they have themselves embraced.&rdquo;',
-      'Micah (2026-12-10): these lines show &ldquo;they perceived embracing science as overthrowing paganism.&rdquo; Quote bank E23&ndash;E24.'), JTJOHNSON))
 
+A(SIDE(LIST('The founding', 'Georgetown, Kentucky, 1836', [
+    'Thornton F. Johnson, professor of mathematics and civil engineering, is pushed out of Baptist Georgetown College',
+    'He starts a new college: organized Nov. 10, 1836; classes begin Nov. 14',
+    'First proposed name: ' + G('&ldquo;Collegiate Institute and School for Civil Engineers&rdquo;'),
+    'Walter Scott, first president, by unanimous vote',
+    'Chartered by the Kentucky legislature, Feb. 23, 1837',
+  ], '[ai] wording. Stevenson, <i>Voice of the Golden Oracle</i> (1946), p. 164: &ldquo;a split from Georgetown College, forced by the Baptists&rsquo; exclusion of Thornton Johnson&rdquo;; the first proposed name shows &ldquo;the preponderance of science in the curriculum.&rdquo; The Encyclopedia (Harrison, &ldquo;Bacon College,&rdquo; p. 55) has &ldquo;a period of conflict with the Baptists&rdquo; and calls it the movement&rsquo;s first true institution of higher learning.'), WSCOTT))
+A(SIDE(Q('Man, the servant and interpreter of nature, understands and practices ' + G('just in proportion to his knowledge of nature&rsquo;s laws.'),
+    'Walter Scott, president&rsquo;s address, Bacon College, Feb. 1837, rendering the first aphorism of Bacon&rsquo;s <i>Novum Organum</i> &middot; <i>The Christian</i> (Georgetown, Ky.), 1837, p. 41', 'The president&rsquo;s address')
+  + N('&ldquo;The State-System&rdquo; (pp. 25&ndash;71). Its first half is the Reformation, Bacon&rsquo;s life and a long account of the <i>Novum Organum</i>; its second half builds the curriculum under nature, art, society and religion (note 36 &sect;5b; Stevenson p. 166).',
+      'Scott&rsquo;s line pairing Luther and Bacon, and the founders&rsquo; reason for the name, come later, in the Bacon section.'), WSCOTT))
+A(LIST('Harrodsburg', 'A college that kept going', [
+    'Scott leaves after a year; D. S. Burnet, president 1837&ndash;39',
+    '1839: moves to Harrodsburg, Ky.; James Shannon, president 1840&ndash;50',
+    'Early 1850s: the money runs out, and it shrinks to a preparatory school',
+    '1859: reopens as ' + G('Kentucky University'),
+  ], '[ai] wording. Encyclopedia of the Stone-Campbell Movement (2004): &ldquo;Bacon College,&rdquo; p. 55 (move, Shannon, preparatory school, 1859); &ldquo;Burnet, David Staats&rdquo; (president 1837&ndash;39); &ldquo;Shannon, James&rdquo; (&ldquo;From 1840 to 1850&rdquo;).'))
 A(LIST('What Bacon College became', 'One college, three institutions', [
-    'Bacon College: Georgetown, Ky., 1836; Harrodsburg, 1839',
-    'Reopened as Kentucky University, 1859',
+    'Civil War: the Harrodsburg building is a hospital, then burns',
     '1865: joined Transylvania at Lexington, with a College of the Bible and a state Agricultural and Mechanical College',
     'Today: ' + G('Transylvania University') + ', ' + G('Lexington Theological Seminary') + ', and the ' + G('University of Kentucky'),
   ], 'Source: Richard L. Harrison Jr., &ldquo;Bacon College,&rdquo; <i>Encyclopedia of the Stone-Campbell Movement</i> (2004), p. 55. '
@@ -253,24 +264,40 @@ A(LIST('What Bacon College became', 'One college, three institutions', [
      '[ai] The A&amp;M date the Encyclopedia gives is 1866; its separation from Kentucky University (1878) is not in this entry, so say &ldquo;later became.&rdquo;'))
 
 # ---------- 4. WHY WE COULD BE OPEN TO SCIENCE (moved before the question, Micah 2026-12-11) ----------
-A(SECT('Why we could be open to science', 'We bound ourselves to a person and to facts', '', 'Note 37.'))
+A(SECT('Why we could be open to science', 'Science of Scripture', '', 'Micah (2026-12-12): Campbell read Scripture the way you would read any ancient text, with a scientific mind. Quotes: Facts and Story (Campbell and Wright) note 01 &sect;3.'))
 A(SIDE(Q('&ldquo;' + 'The Bible is a book of facts, not of opinions, theories, abstract generalities, nor of verbal definitions' + '&rdquo;',
     'Alexander Campbell, <i>The Christian System</i>, ch. II &sect;VII, p. 19', 'Scripture read like evidence')
   + N('Campbell reads Scripture the way science reads evidence. The same literal, historical reading freed the study of nature (Harrison).',
       'Tammany Hall (speaker&rsquo;s note): in New York, 1834, Campbell asked to address the skeptics of the &ldquo;Halls of Science&rdquo;; Thanksgiving evening, an hour and a half. &ldquo;Christianity, a religion of facts, and not of opinions, was to be tried in the proper court, as other questions of fact are to be tried&rdquo;; it &ldquo;submits to the common judges, laws, and witnesses&rdquo; (MH 1834, pp. 39&ndash;40). A faith that asks to be tried by evidence cannot refuse the court when geology testifies.'), CAMPBELL))
+A(SIDE(Q('The words and sentences of the Bible are to be translated, interpreted, and understood according to ' + G('the same code of laws and principles of interpretation by which other ancient writings') + ' are translated and understood',
+    'Alexander Campbell, <i>The Christian System</i>, ch. II &sect;IV, p. 16', 'Like any ancient writing')
+  + N('He goes on: God &ldquo;spoke as one person converses with another&rdquo;; &ldquo;otherwise it would be no revelation, but would always require a class of inspired men to unfold and reveal its true sense to mankind.&rdquo; No priestly class of interpreters.'), CAMPBELL))
+A(SIDE(Q('We plead for ' + G('no special rules for the Bible.') + ' We take all the rules necessary for translating or expounding any ancient human composition.',
+    'Campbell, &ldquo;On the Laws of Interpretation, No. I,&rdquo; <i>Millennial Harbinger</i> 1831, p. 490', 'No special rules')
+  + N('Two pages earlier (p. 488): most readers &ldquo;have a system of religion already perfected before they undertake the interpretation of the book, and that decides more than all the rules of interpretation.&rdquo; The system first, the evidence after: the very fault Bacon found in the schools.'), CAMPBELL))
+A(SIDE(Q('On opening any book in the sacred Scriptures, consider first ' + G('the historical circumstances of the book.') + ' These are the order, the title, the author, the date, the place, and the occasion of it.',
+    'Campbell, Rule 1 of seven, <i>The Christian System</i>, p. 16 (from <i>Christianity Restored</i>, 1835)', 'Rule 1')
+  + N('Rule 2: &ldquo;observe who it is that speaks, and under what dispensation he officiates.&rdquo; Rules 3&ndash;5: ordinary philology, usage, context. Rule 7: &ldquo;We must come within the understanding distance&hellip; God himself is the centre of that circle, and humility is its circumference.&rdquo; (Bacon: enter &ldquo;as a little child.&rdquo;)'), CAMPBELL))
 A(SIDE(Q('&ldquo;' + 'by the application of all those rules by which you arrive at the meaning of any book or writing in the world' + '&rdquo;',
     'Campbell, <i>Living Oracles</i>, Preface to the Narratives (1826), p. xvi', 'Scripture read like evidence')
   + N('Scott and Galileo&rsquo;s telescope (speaker&rsquo;s note): &ldquo;It is related of Galileo, that he one day invited a man who was his opponent, to look through his telescope, and behold Jupiter and his four moons.&rdquo; The man refused. Scott: &ldquo;Are you that man?&rdquo; (<i>Messiahship</i>, 1859, p. 94). Ask the room.'), CAMPBELL))
+A(Q('Mr. Campbell ' + G('strictly applied the inductive method to the Bible,') + ' and made its facts and revelations the great basis of religious thought',
+    'Robert Richardson, <i>Memoirs of Alexander Campbell</i> II, p. 106', 'Richardson on Campbell')
+  + N('Richardson was a physician and chemist, and Campbell&rsquo;s colleague at Bethany. The sentence opens: &ldquo;Lifting himself above all human theories and speculations.&rdquo;'))
 HIDE(Q('It pleased God the Father, Son, and Holy Ghost&hellip; in the beginning, to create or make of nothing the world, and all things therein&hellip; ' + G('in the space of six days,') + ' and all very good.',
     'Westminster Confession of Faith (1647), ch. IV.1, &ldquo;Of Creation&rdquo; &middot; Schaff, <i>Creeds of Christendom</i> 3:611', 'The creed the Campbells left')
   + N('The Campbells were Seceder Presbyterians, bound to this Confession. The Shorter Catechism Q. 9 has the same phrase (Schaff 3:677). Checked against Schaff&rsquo;s English column (the Latin is interleaved in the OCR).'))
+A(SECT('Why we could be open to science', 'Science and Creeds', '', 'Micah (2026-12-12).'))
+A(SIDE(Q('Were all students of the Bible taught to apply the same rules of interpretation to its pages, there would be ' + G('a greater uniformity in opinion and sentiment than ever resulted from the simple adoption of any written creed.'),
+    'Campbell, &ldquo;Tracts for the People No. III,&rdquo; <i>Millennial Harbinger</i> 1846, p. 13', 'Rules, not creeds')
+  + N('The tract reprints his 1835 treatise on interpretation from <i>Christianity Restored</i>. A shared method unites better than a shared conclusion.'), CAMPBELL))
 A(Q('[The Westminster Confession] if rigidly enforced, would excommunicate a large proportion of the United Presbyterian church herself, for some do not believe what is taught in the Westminster Confession, ' + G('in the chapter on creation, in its geological bearings.'),
     'W. C. McCune, a United Presbyterian pastor, quoted by C. L. Loos, &ldquo;Christian Union,&rdquo; <i>Millennial Harbinger</i> 1866, p. 172', 'A Presbyterian admits it')
   + N('Our editors printed this as proof of their plea: &ldquo;human creeds are the true causes of divisions&rdquo; (Loos, same page). A Presbyterian had a creation chapter to defend against geology; we had none. Checked against the page image.',
       'Also: Campbell, MH 1855, p. 68: &ldquo;No man ever had a mathematical creed, nor an astronomical, geological, or speculative creed.&rdquo; (He means creeds are for facts of the gospel, not systems.)'))
 A(CARD('No creed,<br>' + G('so no &ldquo;six days&rdquo; clause to defend.'),
   'Westminster IV.1 binds &ldquo;in the space of six days&rdquo;; we bound no inference (note 37 B). Binding an inference is heresy (1832).', ''))
-A(CARD('We bound ourselves to Christ and to the facts.<br>' + G('Science can cost us an opinion.<br>It cannot cost us the faith.'),
+HIDE(CARD('We bound ourselves to Christ and to the facts.<br>' + G('Science can cost us an opinion.<br>It cannot cost us the faith.'),
   '[ai] draft wording for Micah (outline step 11).', ''))
 
 # ---------- 4. THE QUESTION ----------
@@ -370,6 +397,11 @@ A(SIDE(Q('If, therefore, a Luther had been required in regard to the first; a Ba
   + N('The sentence before: &ldquo;It was in science as it was in religion, the ministers of nature, like the ministers of revelation, had lost the key of knowledge.&rdquo;',
       'Scott&rsquo;s ordinals are loose (read literally they reverse); quote it whole and let &ldquo;works of God / words of God&rdquo; carry it. Same page: Luther and others &ldquo;had poured merited contempt upon the entitities and quidities&mdash;the verbiage of the Aristotelian philosophy.&rdquo;',
       'Source: SCRL retyped edition, archive.org scrl-christian-georgetown-ky-vol-1-1837 (quote bank E22).'), WSCOTT))
+A(SIDE(Q('Our Institution has been denominated &ldquo;Bacon College,&rdquo; in honor of Sir Francis Bacon, that illustrious ' + G('reformer of the Heathen Philosophy,') + ' who contributed so much by means of his &ldquo;Inductive Philosophy&rdquo; to dispel the mystic science of Aristotle and his followers',
+    'J. T. Johnson, editor, &ldquo;Bacon College,&rdquo; <i>The Christian</i> (Georgetown, Ky.), 1837, p. 19', 'Why the name')
+  + N('The founders&rsquo; own stated reason for the name. Johnson goes on: to wrest from Aristotle&rsquo;s followers &ldquo;the sceptre which, for more than 200 years, they had swayed over the human mind.&rdquo;',
+      'Scott, same volume (pp. 30&ndash;31): the founders offered &ldquo;the name of &lsquo;the Father of Experimental Philosophy,&rsquo; as a symbol of the uncorrupted interpretation of nature which they have themselves embraced.&rdquo;',
+      'Micah (2026-12-10): these lines show &ldquo;they perceived embracing science as overthrowing paganism.&rdquo; Quote bank E23&ndash;E24.'), JTJOHNSON))
 A(SIDE(Q('And thus I conceive that I perform ' + G('the office of a true priest of the sense') + ' (from which all knowledge in nature must be sought, unless men mean to go mad)&hellip;',
     'Francis Bacon, <i>The Great Instauration</i>, &ldquo;The Plan of the Work&rdquo; (Spedding trans.)', 'Bacon: a priest')
   + N('Micah (2026-12-11): priest, not interpretation (&ldquo;interpreter&rdquo; would sound like our facts-versus-interpretations contrast). The cut words: &ldquo;and a not unskillful interpreter of its oracles.&rdquo;',
