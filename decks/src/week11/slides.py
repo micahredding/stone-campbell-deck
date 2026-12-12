@@ -73,7 +73,7 @@ A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="m
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
 A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">There was a long, long time ago, A God whose voice the prophets heard. He is the God that we should know, Who speaks from His inspired word.</h2>'
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
-A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">Write here 3</h2>'
+A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">Secure, is life from mortal mind, God holds the germ within His hand, Though men may search, they cannot find, for God alone does understand.</h2>'
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
 A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">Write here 4</h2>'
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
