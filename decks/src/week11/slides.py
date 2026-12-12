@@ -445,7 +445,7 @@ A(LIST('Benedict', 'In summary', [
     'Unity of Reason and Equal Dignity',
     'One Reform: reason, religion, society',
     'When the church becomes closed to Reason, Reason finds another voice',
-    'We must become open to all that is truly rational (and this is an antidote to secularism and atheism)',
+    'We must become open to all that is truly rational (this is the antidote to secularism and atheism)',
   ], 'Micah&rsquo;s points, verbatim (2026-12-12; revised the same day: &ldquo;new point 1: Christianity is the religion of Reason&rdquo;; &ldquo;One Reform: reason, religion, society&rdquo;). His first wording of One Reform: &ldquo;Equal Dignity calls for reform of all society, including freedom of religion, separation of church and state&rdquo;. The eyebrow and title are [ai] wording.'))
 
 # ---------- 6. PROTESTANTS USED TO BELIEVE THIS ----------
