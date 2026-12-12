@@ -282,7 +282,7 @@ HIDE(Q('It pleased God the Father, Son, and Holy Ghost&hellip; in the beginning,
     'Westminster Confession of Faith (1647), ch. IV.1, &ldquo;Of Creation&rdquo; &middot; Schaff, <i>Creeds of Christendom</i> 3:611', 'The creed the Campbells left')
   + N('The Campbells were Seceder Presbyterians, bound to this Confession. The Shorter Catechism Q. 9 has the same phrase (Schaff 3:677). Checked against Schaff&rsquo;s English column (the Latin is interleaved in the OCR).'))
 A(SECT('Why we could be open to science', 'Science and Creeds', '', 'Micah (2026-12-12).'))
-A(SIDE(Q('Were all students of the Bible taught to apply the same rules of interpretation to its pages, there would be ' + G('a greater uniformity in opinion and sentiment than ever resulted from the simple adoption of any written creed.'),
+HIDE(SIDE(Q('Were all students of the Bible taught to apply the same rules of interpretation to its pages, there would be ' + G('a greater uniformity in opinion and sentiment than ever resulted from the simple adoption of any written creed.'),
     'Campbell, &ldquo;Tracts for the People No. III,&rdquo; <i>Millennial Harbinger</i> 1846, p. 13', 'Rules, not creeds')
   + N('The tract reprints his 1835 treatise on interpretation from <i>Christianity Restored</i>. A shared method unites better than a shared conclusion.'), CAMPBELL))
 A(Q('&ldquo;' + '[The Westminster Confession] if rigidly enforced, would excommunicate a large proportion of the United Presbyterian church herself, for some do not believe what is taught in the Westminster Confession, ' + G('in the chapter on creation, in its geological bearings.') + '&rdquo;',
