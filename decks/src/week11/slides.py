@@ -473,7 +473,7 @@ A(SKY('luther-worms-von-werner-1877.jpg', 'Worms, April 1521',
 A(CARD('These are ' + G('One Reformation.'),
   'Micah: across church, government, education and research, for centuries; not accomplished once for all, but continually advanced. '
   'Coming out of Worms: the root of all of it.', ''))
-A(SIDE(Q('&ldquo;' + 'We are now living in the dawn of the future life&hellip; for we are now again beginning to ' + G('acquire') + ' the knowledge of the creatures which we lost at Adam&rsquo;s Fall. We can see the creatures properly now, more than was ever possible under the papacy.' + '&rdquo;',
+A(SIDE(Q('&ldquo;' + 'We are now living in the dawn of the future life&hellip; for we are now again beginning to acquire the knowledge of the creatures which we lost at Adam&rsquo;s Fall. We can see the creatures properly now, more than was ever possible under the papacy.' + '&rdquo;',
     'Martin Luther, <i>Table Talk</i> (WA TR 1, no. 1160, pp. 573&ndash;74)', 'Luther')
   + N('Luther anticipates the advance of science.',
       'Wording: Micah&rsquo;s version (2026-12-12: &ldquo;acquire&rdquo; instead of &ldquo;have&rdquo;, &ldquo;which sounds more active. That&rsquo;s the version I have&rdquo;), source of his English not recorded. Checked against the Latin and German, WA TR 1, pp. 573&ndash;74 (page image): Latin &ldquo;cognitionem omnium creaturarum incipimus <i>nancisci</i>&rdquo; (begin to obtain); Aurifaber&rsquo;s German &ldquo;wir fahen an wiederum zu <i>erlangen</i> das Erkenntni&szlig; der Creaturen&rdquo; (begin again to acquire). So &ldquo;acquire&rdquo; is closer to Luther than Harrison&rsquo;s &ldquo;have&rdquo;.',
@@ -608,9 +608,9 @@ A(CARD('We order the community<br>' + G('before we order the knowledge.'),
 
 # ---------- 8. OUR REFORM WAS A REFORM OF COMMUNITY ----------
 A(SECT('Our reform', 'A reform of community, not of beliefs', '', 'The hinge of the chapter. Wraps with the table.'))
-A(SIDE(Q('&ldquo;' + 'One of the two great Reformers ' + G('attacked the <i>practices,</i>') + ' and the other the <i>opinions</i> of the earlier part of the sixteenth century. The former was by far the most useful and puissant reformer. He gave the deadliest blow to the Beast. The other, intent on making men think right, only made converts from among the converted.' + '&rdquo;',
+A(SIDE(Q('&ldquo;' + 'One of the two great Reformers ' + G('attacked the <i>practices,</i>') + ' and the other the <i>opinions</i> of the earlier part of the sixteenth century. The former was by far the most useful reformer. He gave the deadliest blow to the Beast. The other, intent on making men think right, only made converts from among the converted.' + '&rdquo;',
     'Alexander Campbell, <i>Millennial Harbinger</i> 1, no. 1 (January 1830), pp. 6&ndash;7', 'Luther and Calvin')
-  + N('The next sentence names them: &ldquo;As Luther excelled Calvin, so did Wesley excel the Erskines.&rdquo; Luther attacked the practices; Calvin, the opinions. The italics are Campbell&rsquo;s.',
+  + N('Cut (Micah, 2026-12-12): &ldquo;and puissant&rdquo; after &ldquo;the most useful&rdquo;; Campbell wrote &ldquo;the most useful and puissant reformer.&rdquo;', 'The next sentence names them: &ldquo;As Luther excelled Calvin, so did Wesley excel the Erskines.&rdquo; Luther attacked the practices; Calvin, the opinions. The italics are Campbell&rsquo;s.',
       'Text checked against the site transcription of the issue (vault, 91 Extracted Text); pages from the OCR running heads; the page image was not checked.',
       '[ai] Campbell frames it as practice versus opinions. Reading it as a reordering of relationships is Micah&rsquo;s interpretation (Micah, 2026-12-12: &ldquo;Campbell on Luther vs Calvin. How our movement was about the right ordering of relationships before beliefs.&rdquo;)'), CAMPBELL))
 A(SIDE(Q('the grand design and native tendency of our holy religion [is] to reconcile and unite men ' + G('to God, and to each other,') + ' in truth and love.',
