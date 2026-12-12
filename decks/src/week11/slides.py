@@ -473,9 +473,12 @@ A(SKY('luther-worms-von-werner-1877.jpg', 'Worms, April 1521',
 A(CARD('These are ' + G('One Reformation.'),
   'Micah: across church, government, education and research, for centuries; not accomplished once for all, but continually advanced. '
   'Coming out of Worms: the root of all of it.', ''))
-A(SIDE(Q('&ldquo;' + 'We are now living in the dawn of the future life&hellip; for we are now again beginning to have the knowledge of the creatures which we lost at Adam&rsquo;s Fall.' + '&rdquo;',
-    'Martin Luther, <i>Table Talk</i> (WA TR 1, no. 1160), in Harrison, <i>The Bible, Protestantism, and the Rise of Natural Science</i> (1998), p. 106', 'Luther')
-  + N('Luther anticipates the advance of science. English secondhand via Harrison (and Ebeling); the Latin was checked against the page image.'), LUTHER))
+A(SIDE(Q('&ldquo;' + 'We are now living in the dawn of the future life&hellip; for we are now again beginning to ' + G('acquire') + ' the knowledge of the creatures which we lost at Adam&rsquo;s Fall. We can see the creatures properly now, more than was ever possible under the papacy.' + '&rdquo;',
+    'Martin Luther, <i>Table Talk</i> (WA TR 1, no. 1160, pp. 573&ndash;74)', 'Luther')
+  + N('Luther anticipates the advance of science.',
+      'Wording: Micah&rsquo;s version (2026-12-12: &ldquo;acquire&rdquo; instead of &ldquo;have&rdquo;, &ldquo;which sounds more active. That&rsquo;s the version I have&rdquo;), source of his English not recorded. Checked against the Latin and German, WA TR 1, pp. 573&ndash;74 (page image): Latin &ldquo;cognitionem omnium creaturarum incipimus <i>nancisci</i>&rdquo; (begin to obtain); Aurifaber&rsquo;s German &ldquo;wir fahen an wiederum zu <i>erlangen</i> das Erkenntni&szlig; der Creaturen&rdquo; (begin again to acquire). So &ldquo;acquire&rdquo; is closer to Luther than Harrison&rsquo;s &ldquo;have&rdquo;.',
+      'Second sentence: German &ldquo;Itzt sehen wir die Creaturen gar recht an, mehr denn im Papstthum etwan&rdquo; (now we see the creatures quite rightly, more than formerly under the papacy); Latin &ldquo;Introspicimus nunc penitius creaturas quam olim sub papatu&rdquo; (we now look more deeply into the creatures than formerly under the papacy). &ldquo;Ever possible&rdquo; is a little stronger than <i>etwan</i>/<i>olim</i> (formerly).',
+      'Harrison&rsquo;s English, <i>The Bible, Protestantism, and the Rise of Natural Science</i> (1998), p. 106 (via Ebeling): &ldquo;&hellip;beginning to have the knowledge of the creatures which we lost at Adam&rsquo;s Fall. Now we observe the creatures rightly, more than popery does.&rdquo;'), LUTHER))
 A(SIDE(Q('&ldquo;' + 'priests of the most high God, with respect to the book of nature' + '&rdquo;',
     'Johannes Kepler to Herwart, 1598, in Harrison (1998), p. 198', 'Kepler')
   + N('Kepler sees himself as a priest. Also: &ldquo;I wished to be a theologian; for a long time I was troubled, but now see how God is also praised through my work in astronomy&rdquo; (Harrison 2015, p. 111). Cut if short.'), KEPLER))
