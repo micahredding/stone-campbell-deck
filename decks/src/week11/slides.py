@@ -78,15 +78,15 @@ A(CARD('What is the anthem<br>' + G('of the church of Christ?'),
 A(CARD('<span style="color:var(--gold);font-size:2.6em;line-height:1">728b</span><br><span style="font-size:.7em">&ldquo;Our God, He Is Alive&rdquo;</span>',
   'Title line only on screen unless Micah adds lyric lines himself (his fair-use call; the AI does not copy lyrics). '
   'A. W. Dicus, &copy; 1966; <i>Songs of the Church</i> (1977), no. 728b.', ''))
-A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">There is, beyond the azure blue,<br>' + G('A God, concealed from human sight He tinted skies with heav&rsquo;nly hue  And framed the worlds with His great might.') + '</h2>'
+A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">There is, beyond the azure blue,<br>A God, concealed from human sight<br>He tinted skies with heav&rsquo;nly hue<br>And framed the worlds with His great might.</h2>'
   '<aside class=notes>728b, first lines, as Micah supplied them (2026-12-11).</aside></section>')
-A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">There is a God, He is alive, In Him we live and we survive; From dust our God created man, He is our God, the great I Am.</h2>'
+A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none"><span style="color:var(--gold)">There is a God, He is alive,<br>In Him we live and we survive;<br>From dust our God created man,<br>He is our God, the great I Am.</span></h2>'
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
-A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">There was a long, long time ago, A God whose voice the prophets heard. He is the God that we should know, Who speaks from His inspired word.</h2>'
+A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">There was a long, long time ago,<br>A God whose voice the prophets heard.<br>He is the God that we should know,<br>Who speaks from His inspired word.</h2>'
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
-A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">Secure, is life from mortal mind, God holds the germ within His hand, Though men may search, they cannot find, for God alone does understand.</h2>'
+A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">Secure, is life from mortal mind,<br>God holds the germ within His hand,<br>Though men may search, they cannot find,<br>for God alone does understand.</h2>'
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
-A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">Our God, whose Son upon a tree, A life was willing there to give, That He from sin might set man free, And evermore with Him could live.</h2>'
+A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">Our God, whose Son upon a tree,<br>A life was willing there to give,<br>That He from sin might set man free,<br>And evermore with Him could live.</h2>'
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
 A(SIDE(LIST('1888&ndash;1978', 'Aaron Wesley Dicus', [
     'Gospel preacher in Indiana',
