@@ -406,9 +406,9 @@ A(SIDE(Q('This creed system has been the fruitful source of all the corruptions 
       'Also vol. I, p. 13: the sectarian spirit and absurd tenets &ldquo;afford more relevant reasons for the prevalence of scepticism than most of our professors are able to offer for their faith.&rdquo; Stone and Thomas Campbell say the same (note 11).'), CAMPBELL))
 A(CARD('The antidote to unbelief:<br>' + G('a church open to reform.'),
   'Micah: open, as Benedict says, to all that is truly rational. Fully open to correction and change and evolution in its understanding of the Word of God and the work of God in creation.', ''))
-A(SIDE(Q('&ldquo;' + 'it is necessary that both sides engage in self-reflection and be ' + G('willing to correct themselves.') + ' &hellip; to live a faith that comes from the Logos, from creative reason, which, because of this, is also ' + G('open to all that is truly rational.') + '&rdquo;',
+A(SIDE(Q('&ldquo;' + 'to live a faith that comes from the Logos, from creative reason, which, because of this, is also ' + G('open to all that is truly rational.') + '&rdquo;',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 334', 'Open to correction')
-  + N('&ldquo;Both sides&rdquo;: the church and the Enlightenment. The second half closes the same paragraph as the creative-reason line.'), BENEDICT))
+  + N('Cut (Micah, 2026-12-12): &ldquo;it is necessary that both sides engage in self-reflection and be willing to correct themselves.&rdquo; The quote now starts at &ldquo;to live a faith&rdquo;, because &ldquo;it is necessary&hellip; to live a faith&rdquo; would join two sentences into one Benedict did not write. In the book the line reads: &ldquo;we Christians must be very careful to remain faithful to this fundamental line: to live a faith that comes from the Logos&hellip;&rdquo; (p. 334). &ldquo;Both sides&rdquo;: the church and the Enlightenment. The second half closes the same paragraph as the creative-reason line.'), BENEDICT))
 
 # ---------- 6. PROTESTANTS USED TO BELIEVE THIS ----------
 A(CARD('Protestants used to<br>' + G('believe this.'),
