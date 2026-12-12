@@ -413,6 +413,12 @@ A(CARD('The antidote to unbelief:<br>' + G('a church open to reform.'),
 A(SIDE(Q('&ldquo;' + 'we Christians must be very careful to remain faithful to this fundamental line: to live a faith that comes from the Logos, from creative reason, which, because of this, is also ' + G('open to all that is truly rational.') + '&rdquo;',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 334', 'Open to correction')
   + N('Cut (Micah, 2026-12-12): &ldquo;it is necessary that both sides engage in self-reflection and be willing to correct themselves.&rdquo; The quote now starts at &ldquo;we Christians must be very careful&rdquo; (Micah, 2026-12-12), the start of the sentence in the book (p. 334); the full sentence begins &ldquo;In the so-necessary dialogue between secularists and Catholics, we Christians&hellip;&rdquo;. &ldquo;Both sides&rdquo;: the church and the Enlightenment. The second half closes the same paragraph as the creative-reason line.'), BENEDICT))
+A(LIST('Benedict', 'In summary', [
+    'Unity of Reason and Equal Dignity',
+    'One Reform: Equal Dignity calls for reform of all society, including freedom of religion, separation of church and state',
+    'When the church becomes closed to Reason, Reason finds another voice',
+    'We must become open to all that is truly rational (and this is an antidote to secularism and atheism)',
+  ], 'Micah&rsquo;s four points, verbatim (2026-12-12). The eyebrow and title are [ai] wording.'))
 
 # ---------- 6. PROTESTANTS USED TO BELIEVE THIS ----------
 A(CARD('Protestants used to<br>' + G('believe this.'),
