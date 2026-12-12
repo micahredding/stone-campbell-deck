@@ -275,7 +275,7 @@ A(SIDE(Q('On opening any book in the sacred Scriptures, consider first ' + G('th
 HIDE(SIDE(Q('&ldquo;' + 'by the application of all those rules by which you arrive at the meaning of any book or writing in the world' + '&rdquo;',
     'Campbell, <i>Living Oracles</i>, Preface to the Narratives (1826), p. xvi', 'Scripture read like evidence')
   + N('Scott and Galileo&rsquo;s telescope (speaker&rsquo;s note): &ldquo;It is related of Galileo, that he one day invited a man who was his opponent, to look through his telescope, and behold Jupiter and his four moons.&rdquo; The man refused. Scott: &ldquo;Are you that man?&rdquo; (<i>Messiahship</i>, 1859, p. 94). Ask the room.'), CAMPBELL))
-A(Q('Mr. Campbell ' + G('strictly applied the inductive method to the Bible,') + ' and made its facts and revelations the great basis of religious thought',
+HIDE(Q('Mr. Campbell ' + G('strictly applied the inductive method to the Bible,') + ' and made its facts and revelations the great basis of religious thought',
     'Robert Richardson, <i>Memoirs of Alexander Campbell</i> II, p. 106', 'Richardson on Campbell')
   + N('Richardson was a physician and chemist, and Campbell&rsquo;s colleague at Bethany. The sentence opens: &ldquo;Lifting himself above all human theories and speculations.&rdquo;'))
 HIDE(Q('It pleased God the Father, Son, and Holy Ghost&hellip; in the beginning, to create or make of nothing the world, and all things therein&hellip; ' + G('in the space of six days,') + ' and all very good.',
