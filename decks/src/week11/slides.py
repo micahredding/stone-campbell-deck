@@ -114,6 +114,9 @@ A(SKY('roman-abell3128-zoom.jpg', 'Galaxy cluster Abell 3128',
 HIDE(SKY('roman-lmc.jpg', 'Large Magellanic Cloud', 'Optional: the crowded bar of the LMC. Unhide by changing HIDE to A.'))
 
 # ---------- 2. CAMPBELL AND THE FOSSILS ----------
+A(SKY('fhc-1919-building.jpg', 'Freed-Hardeman College, Henderson, Tenn.',
+      'Students before the building, frontispiece of the 1919&ndash;20 catalogue (<i>Bulletin</i> vol. I no. 1, July 1919), the same catalogue as the next slide. Scan: FHU Archives, https://fhu.edu/wp-content/uploads/fhc-1919-20.pdf (accessed 2026-12-11). The college was the successor of the National Teachers&rsquo; Normal and Business College (title page).',
+      fit='contain', credit='Freed-Hardeman College catalogue, 1919&ndash;20 &middot; FHU Archives'))
 A(Q('We must prepare for a new future.',
     'Freed-Hardeman College catalogue, July 1919, p. 24', 'Freed-Hardeman, 1919')
   + N('Same catalogue: &ldquo;&lsquo;The War&rsquo; is over. We are entering the &lsquo;Reconstruction.&rsquo;&rdquo;',
