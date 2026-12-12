@@ -367,7 +367,7 @@ HIDE(CARD('We bound ourselves to Christ and to the facts.<br>' + G('Science can 
   '[ai] draft wording for Micah (outline step 11).', ''))
 
 # ---------- 4. THE QUESTION ----------
-A(CARD('Why were they so<br>' + G('at ease with science?'), 'The question the rest of the chapter answers.'))
+A(CARD('Why were they so<br>' + G('invested in science?'), 'The question the rest of the chapter answers.'))
 # ---------- 5. THE TURN: BENEDICT ----------
 A(SECT('The turn', 'Pope Benedict on the Enlightenment', '', 'Subiaco, April 1, 2005, the day before John Paul II died.'))
 A(SIDE(Q('From the beginning, Christianity has understood itself as the religion of the Logos, as ' + G('the religion according to reason.'),
