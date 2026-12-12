@@ -71,7 +71,7 @@ A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="m
   '<aside class=notes>728b, first lines, as Micah supplied them (2026-12-11).</aside></section>')
 A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">There is a God, He is alive, In Him we live and we survive; From dust our God created man, He is our God, the great I Am.</h2>'
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
-A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">Write here 2</h2>'
+A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">There was a long, long time ago, A God whose voice the prophets heard. He is the God that we should know, Who speaks from His inspired word.</h2>'
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
 A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">Write here 3</h2>'
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
