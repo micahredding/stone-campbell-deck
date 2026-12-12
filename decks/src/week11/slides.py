@@ -215,7 +215,7 @@ A(SKY('crystal-palace-megalosaurus.jpg', 'Crystal Palace, 1854',
       'Photo: Chris Sampson (Flickr), May 22, 2011, CC BY 2.0.',
       credit='Crystal Palace Park, London &middot; photo Chris Sampson, Flickr, via Wikimedia Commons, CC BY 2.0'))
 # ---------- 3. GARFIELD ----------
-A(SIDE(LIST('James A. Garfield, 1831&ndash;1881', 'A preacher who became president', [
+A(SIDE(LIST('1831&ndash;1881', 'James A. Garfield', [
     'Lawyer', 'Mathematician', 'Christian college president', 'Civil War general',
     'Restoration Movement preacher', 'US House of Representatives', 'President of the United States',
   ], 'Micah&rsquo;s list (2026-12-11). Background: preached with &ldquo;no other ordination than the approval&rdquo; of the churches (Hinsdale); headed the Eclectic Institute at Hiram, a Disciples school; his 1876 proof of the Pythagorean theorem. Earlier [ai] wording replaced. Sources: research vault note 03, &ldquo;Garfield and Denton, 1858&rdquo; (Hinsdale 1882 for the ordination line; Smith, <i>Life and Letters</i> I, p. 126 for &ldquo;millions of years&rdquo;). Dates: Jorgenson (born Nov. 19, 1831; shot July 2, 1881, died Sept. 19). '
