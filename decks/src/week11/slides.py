@@ -88,7 +88,7 @@ A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="m
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
 A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">Our God, whose Son upon a tree, A life was willing there to give, That He from sin might set man free, And evermore with Him could live.</h2>'
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
-A(SIDE(LIST('Aaron Wesley Dicus, 1888&ndash;1978', 'A preacher and a physicist', [
+A(SIDE(LIST('1888&ndash;1978', 'Aaron Wesley Dicus', [
     'Gospel preacher in Indiana',
     'Inventor: the &ldquo;Signal&rdquo; turn indicator, U.S. Patent 1,359,341 (1920)',
     'Ph.D. in physics, Indiana University',
