@@ -282,14 +282,52 @@ A(LIST('Harrodsburg', 'A college that kept going', [
     'Early 1850s: the money runs out, and it shrinks to a preparatory school',
     '1859: reopens as ' + G('Kentucky University'),
   ], '[ai] wording. Encyclopedia of the Stone-Campbell Movement (2004): &ldquo;Bacon College,&rdquo; p. 55 (move, Shannon, preparatory school, 1859); &ldquo;Burnet, David Staats&rdquo; (president 1837&ndash;39); &ldquo;Shannon, James&rdquo; (&ldquo;From 1840 to 1850&rdquo;).'))
-A(LIST('What Bacon College became', 'One college, three institutions', [
-    'Civil War: the Harrodsburg building is a hospital, then burns',
-    '1865: joined Transylvania at Lexington, with a College of the Bible and a state Agricultural and Mechanical College',
-    'Today: ' + G('Transylvania University') + ', ' + G('Lexington Theological Seminary') + ', and the ' + G('University of Kentucky'),
-  ], 'Source: Richard L. Harrison Jr., &ldquo;Bacon College,&rdquo; <i>Encyclopedia of the Stone-Campbell Movement</i> (2004), p. 55. '
+# Micah, 2026-12-12: a tree of the splits and joins instead of a list. Dates from the Encyclopedia entries "Bacon College" (p. 55) and "Lexington Theological Seminary".
+_BC = ('<svg viewBox="0 0 1600 900" style="position:absolute;inset:0;width:100%;height:100%" font-family="Spectral,Georgia,serif">'
+  '<g fill="none" stroke-width="6" stroke-linecap="round" style="stroke:var(--bone-dim)">'
+  '<path d="M110,190 H690 C760,190 750,450 800,450" stroke-dasharray="2 14"/>'
+  '<path d="M110,450 H980"/>'
+  '<path d="M980,450 C1050,450 1050,230 1120,230 H1520"/>'
+  '<path d="M980,450 H1520"/>'
+  '<path d="M980,450 C1050,450 1050,690 1120,690 H1520"/></g>'
+  '<g style="fill:var(--gold)"><circle cx="110" cy="450" r="11"/><circle cx="420" cy="450" r="8"/><circle cx="600" cy="450" r="8"/>'
+  '<circle cx="800" cy="450" r="13"/><circle cx="980" cy="450" r="11"/><circle cx="1520" cy="230" r="11"/><circle cx="1520" cy="450" r="11"/><circle cx="1520" cy="690" r="11"/></g>'
+  '<text x="800" y="70" text-anchor="middle" font-family="\'IM Fell English SC\',Georgia,serif" font-size="30" letter-spacing="4" style="fill:var(--gold)">What Bacon College became</text>'
+  '<g style="fill:var(--bone)" font-size="36">'
+  '<text x="110" y="420">Bacon College</text>'
+  '<text x="600" y="420" text-anchor="middle">Kentucky University</text>'
+  '<text x="110" y="170">Transylvania University, Lexington</text></g>'
+  '<g style="fill:var(--bone-dim)" font-size="24">'
+  '<text x="110" y="492">1836, Georgetown</text>'
+  '<text x="420" y="492" text-anchor="middle">1839, Harrodsburg</text>'
+  '<text x="600" y="492" text-anchor="middle">1859</text>'
+  '<text x="700" y="540" text-anchor="middle" font-style="italic">Civil War: a hospital, then fire</text>'
+  '<text x="110" y="228" font-style="italic">the oldest college west of the Alleghenies</text>'
+  '<text x="965" y="372" text-anchor="end">1877&ndash;78</text>'
+  '<text x="965" y="402" text-anchor="end">they separate</text></g>'
+  '<g text-anchor="middle" font-size="24" style="fill:var(--bone)">'
+  '<text x="800" y="610" style="fill:var(--gold)" font-size="28">1865 &middot; one university, in Lexington</text>'
+  '<text x="800" y="648">College of the Bible, 1865</text>'
+  '<text x="800" y="680">Arts and Sciences</text>'
+  '<text x="800" y="712">Agricultural and Mechanical College, 1866</text></g>'
+  '<g text-anchor="end" font-size="34" style="fill:var(--gold)">'
+  '<text x="1495" y="210">Transylvania University</text>'
+  '<text x="1495" y="430" font-size="30">Lexington Theological Seminary</text>'
+  '<text x="1495" y="670">University of Kentucky</text></g>'
+  '<g text-anchor="end" font-size="22" style="fill:var(--bone-dim)">'
+  '<text x="1495" y="268">called Kentucky University until 1908</text>'
+  '<text x="1495" y="488">the College of the Bible until 1965</text>'
+  '<text x="1495" y="728">from the state&rsquo;s A&amp;M college</text></g>'
+  '<text x="800" y="860" text-anchor="middle" font-size="18" style="fill:var(--bone-dim)"><tspan font-style="italic">Encyclopedia of the Stone-Campbell Movement</tspan> (2004), &ldquo;Bacon College&rdquo; and &ldquo;Lexington Theological Seminary&rdquo;</text>'
+  '</svg>')
+A('<section class="slide" style="padding:0">' + _BC + '<aside class=notes>' + ' '.join([
+  'Read the tree left to right: Bacon College (Georgetown, 1836; Harrodsburg, 1839; reopened as Kentucky University, 1859) joins Transylvania at Lexington in 1865 as one university with a College of the Bible (1865), arts and sciences, and the state A&amp;M (1866); in 1877&ndash;78 it comes apart into three.',
+  'Encyclopedia, &ldquo;Lexington Theological Seminary&rdquo;: &ldquo;In 1877 an independent College of the Bible was created. The state legislature pulled the A &amp; M College out of the university and established what would ultimately become the University of Kentucky&rdquo;; the arts college kept the name Kentucky University and in 1908 reclaimed the Transylvania name. [ai] The A&amp;M separation is usually dated 1878; the Encyclopedia gives no year for it, hence &ldquo;1877&ndash;78.&rdquo;',
+  'Dashed line: Transylvania before the merger (its founding date is not in the Encyclopedia entry, so it is not on the slide).',
+]) + ' ' + ' '.join(['Source: Richard L. Harrison Jr., &ldquo;Bacon College,&rdquo; <i>Encyclopedia of the Stone-Campbell Movement</i> (2004), p. 55. '
      'Its line: the A&amp;M college &ldquo;would become the University of Kentucky&rdquo;; the liberal arts college kept the name Kentucky University &ldquo;until 1908, when the name of Transylvania University was reclaimed&rdquo;; the College of the Bible was &ldquo;renamed Lexington Theological Seminary&rdquo; in 1965. '
      'Also: during the Civil War the Harrodsburg building was a hospital and then burned. Robert Milligan, president of Bacon College and Kentucky University in the 1850s, headed the College of the Bible from 1865 (Encyclopedia, Milligan caption). '
-     '[ai] The A&amp;M date the Encyclopedia gives is 1866; its separation from Kentucky University (1878) is not in this entry, so say &ldquo;later became.&rdquo;'))
+     '[ai] The A&amp;M date the Encyclopedia gives is 1866; its separation from Kentucky University (1878) is not in this entry, so say &ldquo;later became.&rdquo;']) + '</aside></section>')
 
 # ---------- 4. WHY WE COULD BE OPEN TO SCIENCE (moved before the question, Micah 2026-12-11) ----------
 A(SECT('Why we could be open to science', 'Science of Scripture', '', 'Micah (2026-12-12): Campbell read Scripture the way you would read any ancient text, with a scientific mind. Quotes: Facts and Story (Campbell and Wright) note 01 &sect;3.'))
