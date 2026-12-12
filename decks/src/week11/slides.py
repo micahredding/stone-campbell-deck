@@ -566,11 +566,11 @@ A(SECT('Our reform', 'A reform of community, not of beliefs', '', 'The hinge of 
 A(SIDE(Q('the grand design and native tendency of our holy religion [is] to reconcile and unite men ' + G('to God, and to each other,') + ' in truth and love.',
     'Thomas Campbell, <i>Declaration and Address</i> (1809)', 'Declaration and Address')
   + N('Exact text: &ldquo;That it is the grand design and native tendency of our holy religion to reconcile and unite men to God, and to each other, in truth and love.&rdquo; The bracketed [is] is ours; drop it and show the exact line if preferred.'), TCAMPBELL))
-A(SIDE(Q('That the Church of Christ upon earth is essentially, intentionally, and constitutionally ' + G('one'),
+HIDE(SIDE(Q('That the Church of Christ upon earth is essentially, intentionally, and constitutionally ' + G('one'),
     '<i>Declaration and Address</i>, Proposition 1', 'Declaration and Address') + N('Before any doctrine: what the church is.'), TCAMPBELL))
-A(SIDE(Q('should consider each other as the precious saints of God, should ' + G('love each other as brethren,') + ' children of the same family and Father, temples of the same Spirit, members of the same body',
+HIDE(SIDE(Q('should consider each other as the precious saints of God, should ' + G('love each other as brethren,') + ' children of the same family and Father, temples of the same Spirit, members of the same body',
     '<i>Declaration and Address</i>, Proposition 9', 'Declaration and Address') + N('The relationships themselves.'), TCAMPBELL))
-A(SIDE(Q('not formally binding upon the consciences of Christians farther than they perceive the connection, and evidently see that they are so',
+HIDE(SIDE(Q('not formally binding upon the consciences of Christians farther than they perceive the connection, and evidently see that they are so',
     '<i>Declaration and Address</i>, Proposition 6, of inferences', 'Declaration and Address')
   + N('Opinions demoted. (The grammar is Campbell&rsquo;s: &ldquo;are they not formally binding&hellip;&rdquo;)'), TCAMPBELL))
 A(CARD('Not a reform of beliefs,<br>but rightly ordering the people of God:<br>' + G('to each other, to Christ, to God&rsquo;s future.'),

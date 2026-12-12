@@ -804,14 +804,14 @@
   {
    "index": 114,
    "n": 115,
-   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
+   "title": "Not a reform of beliefs, but rightly ordering the people of God: to each other, to Christ,",
    "path": "spine",
    "doc": null
   },
   {
    "index": 115,
    "n": 116,
-   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
+   "title": "The table The scientists rebuilt their community around the evidence. Our fathers rebuilt ",
    "path": "spine",
    "doc": null
   },
@@ -825,14 +825,14 @@
   {
    "index": 117,
    "n": 118,
-   "title": "Not a reform of beliefs, but rightly ordering the people of God: to each other, to Christ,",
-   "path": "spine",
+   "title": "In their own words The Bible in their hands \"then it was I leaped out of darkness\" - J. R.",
+   "path": "The Bible in their hands",
    "doc": null
   },
   {
    "index": 118,
    "n": 119,
-   "title": "The table The scientists rebuilt their community around the evidence. Our fathers rebuilt ",
+   "title": "\"My sheep know my voice.\"",
    "path": "spine",
    "doc": null
   },
@@ -846,14 +846,14 @@
   {
    "index": 120,
    "n": 121,
-   "title": "In their own words The Bible in their hands \"then it was I leaped out of darkness\" - J. R.",
-   "path": "The Bible in their hands",
+   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
+   "path": "spine",
    "doc": null
   },
   {
    "index": 121,
    "n": 122,
-   "title": "\"My sheep know my voice.\"",
+   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
    "path": "spine",
    "doc": null
   },
@@ -888,41 +888,20 @@
   {
    "index": 126,
    "n": 127,
-   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
+   "title": "The manifesto Our movement is an expression of the pursuits of the universal church.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 127,
    "n": 128,
-   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
+   "title": "Chapter 12 Next week: every voice.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 128,
    "n": 129,
-   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
-   "path": "spine",
-   "doc": null
-  },
-  {
-   "index": 129,
-   "n": 130,
-   "title": "The manifesto Our movement is an expression of the pursuits of the universal church.",
-   "path": "spine",
-   "doc": null
-  },
-  {
-   "index": 130,
-   "n": 131,
-   "title": "Chapter 12 Next week: every voice.",
-   "path": "spine",
-   "doc": null
-  },
-  {
-   "index": 131,
-   "n": 132,
    "title": "(black)",
    "path": "spine",
    "doc": null
@@ -1024,9 +1003,9 @@
   114,
   115,
   116,
-  117,
   118,
   119,
+  120,
   121,
   122,
   123,
@@ -1034,10 +1013,7 @@
   125,
   126,
   127,
-  128,
-  129,
-  130,
-  131
+  128
  ],
  "branches": [
   {
@@ -1100,9 +1076,9 @@
   },
   {
    "label": "The Bible in their hands",
-   "fork": 119,
+   "fork": 116,
    "slides": [
-    120
+    117
    ]
   }
  ],
@@ -1357,23 +1333,23 @@
    "text": "Speculation in Religion,"
   },
   {
-   "slide": 120,
+   "slide": 117,
    "text": "then it was I leaped out of darkness"
   },
   {
-   "slide": 120,
+   "slide": 117,
    "text": "It seems like a new book."
   },
   {
-   "slide": 120,
+   "slide": 117,
    "text": "I have no education"
   },
   {
-   "slide": 120,
+   "slide": 117,
    "text": "I am a free man, and have a right to read any work I choose."
   },
   {
-   "slide": 121,
+   "slide": 118,
    "text": "My sheep know my voice."
   }
  ]
