@@ -272,11 +272,11 @@ A(SIDE(LIST('The founding', 'Georgetown, Kentucky, 1836', [
     'Walter Scott, first president, by unanimous vote',
     'Chartered by the Kentucky legislature, Feb. 23, 1837',
   ], '[ai] wording. Stevenson, <i>Voice of the Golden Oracle</i> (1946), p. 164: &ldquo;a split from Georgetown College, forced by the Baptists&rsquo; exclusion of Thornton Johnson&rdquo;; the first proposed name shows &ldquo;the preponderance of science in the curriculum.&rdquo; The Encyclopedia (Harrison, &ldquo;Bacon College,&rdquo; p. 55) has &ldquo;a period of conflict with the Baptists&rdquo; and calls it the movement&rsquo;s first true institution of higher learning.'), WSCOTT))
-A(SIDE(Q('Man, the servant and interpreter of nature, understands and practices ' + G('just in proportion to his knowledge of nature&rsquo;s laws.'),
+HIDE(SIDE(Q('Man, the servant and interpreter of nature, understands and practices ' + G('just in proportion to his knowledge of nature&rsquo;s laws.'),
     'Walter Scott, president&rsquo;s address, Bacon College, Feb. 1837, rendering the first aphorism of Bacon&rsquo;s <i>Novum Organum</i> &middot; <i>The Christian</i> (Georgetown, Ky.), 1837, p. 41', 'The president&rsquo;s address')
   + N('&ldquo;The State-System&rdquo; (pp. 25&ndash;71). Its first half is the Reformation, Bacon&rsquo;s life and a long account of the <i>Novum Organum</i>; its second half builds the curriculum under nature, art, society and religion (note 36 &sect;5b; Stevenson p. 166).',
       'Scott&rsquo;s line pairing Luther and Bacon, and the founders&rsquo; reason for the name, come later, in the Bacon section.'), WSCOTT))
-A(LIST('Harrodsburg', 'A college that kept going', [
+HIDE(LIST('Harrodsburg', 'A college that kept going', [
     'Scott leaves after a year; D. S. Burnet, president 1837&ndash;39',
     '1839: moves to Harrodsburg, Ky.; James Shannon, president 1840&ndash;50',
     'Early 1850s: the money runs out, and it shrinks to a preparatory school',
