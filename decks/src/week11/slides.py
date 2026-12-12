@@ -63,7 +63,7 @@ CAMPBELL = 'ac-middle-engraving.jpg'   # steel engraving supplied by Micah (Chap
 GARFIELD = 'garfield-brady-1870s.jpg'   # Brady-Handy collection, Library of Congress, public domain (see SOURCES.md)
 BENEDICT = 'benedict-berlin-2011.jpg'
 # portraits behind every quoted person (Micah, 2026-12-11: "pictures for all the characters invoked"; sources in images/SOURCES.md)
-LUTHER = 'luther-cranach-1526.jpg'; KEPLER = 'kepler-von-aachen-1612.jpg'; BACON = 'bacon-van-somer-1617.jpg'
+LUTHER = 'luther-cranach-1526.jpg'; KEPLER = 'kepler-von-aachen-1612.jpg'; BACON = 'bacon-van-somer-1617.jpg'; BOYLE = 'boyle-kerseboom-1689.jpg'
 SPRAT = 'sprat-dahl-1683.jpg'; WSCOTT = 'walter-scott.jpg'; ERRETT = 'errett-portrait.jpg'; TCAMPBELL = 'tcampbell.jpg'
 JTJOHNSON = 'jt-johnson-1861.jpg'; GARRISON = 'jh-garrison-at-72.jpg'; GLOVER = 'glover-iss-2021.jpg'
 LOOK = {   # brightness (Chapter 10 used .42) and, for two, the image moved right (Chapter 10 used left -9vw)
@@ -434,20 +434,37 @@ A(CARD('These are ' + G('One Reformation.'),
 A(SIDE(Q('&ldquo;' + 'We are now living in the dawn of the future life&hellip; for we are now again beginning to have the knowledge of the creatures which we lost at Adam&rsquo;s Fall.' + '&rdquo;',
     'Martin Luther, <i>Table Talk</i> (WA TR 1, no. 1160), in Harrison, <i>The Bible, Protestantism, and the Rise of Natural Science</i> (1998), p. 106', 'Luther')
   + N('Luther anticipates the advance of science. English secondhand via Harrison (and Ebeling); the Latin was checked against the page image.'), LUTHER))
+A(Q('&ldquo;' + 'The naturall Philosophie of Aristotle doth differ from the trueth of Gods worde&hellip; and is ' + G('iniurious to sounde doctrine.') + '&rdquo;',
+    'Robert Bostocke, Paracelsian, 1585 &middot; in Harrison, <i>The Bible, Protestantism, and the Rise of Natural Science</i> (1998), p. 105', 'A reformation of medicine')
+  + N('Bostocke, <i>The Difference between the auncient Phisicke&hellip; and the Latter Phisicke</i> (London, 1585), per Harrison&rsquo;s bibliography. Harrison quotes the two halves with his own words between (&ldquo;alleged paracelsian controversialist Robert Bostocke&rdquo;); the ellipsis marks that join.<br>'
+      'Same pages (pp. 105&ndash;6), Bostocke on the medicine of his day: like Roman religion, &ldquo;mixed with impurities, and standeth in outward ceremonies and traditions.&rdquo; Harrison&rsquo;s summary (not a quotation): for Bostocke, Copernicus and Paracelsus were the Luther and Calvin of natural philosophy, restoring it to its &ldquo;former puritie.&rdquo;<br>'
+      'Harrison, p. 105: the followers of Paracelsus &ldquo;regarded the movement back to the books of scripture and nature as part of a single revival of learning which would overturn the unholy alliance of Aristotle and the Church.&rdquo; Found through Micah&rsquo;s Notational note &ldquo;Scientific Revolution as Reformation&rdquo; (2021).'))
 A(SIDE(Q('&ldquo;' + 'priests of the most high God, with respect to the book of nature' + '&rdquo;',
     'Johannes Kepler to Herwart, 1598, in Harrison (1998), p. 198', 'Kepler')
   + N('Kepler sees himself as a priest. Also: &ldquo;I wished to be a theologian; for a long time I was troubled, but now see how God is also praised through my work in astronomy&rdquo; (Harrison 2015, p. 111). Cut if short.'), KEPLER))
+A(SIDE(Q('&ldquo;' + 'when it pleased God to call the Church of Rome to account&hellip; at one and the same time it was ordained by the Divine Providence that there should attend withal ' + G('a renovation and new spring of all other knowledges') + '&rdquo;',
+    'Francis Bacon, <i>The Advancement of Learning</i> (1605), book I &middot; <i>Works</i>, ed. Spedding, vol. 3 (1857), p. 300', 'Bacon, 1605')
+  + N('Checked against the Spedding text in the Library (bacon1857works). Before the quotation: &ldquo;in the age of ourselves and our fathers,&rdquo;. Cut at the ellipsis: &ldquo;for their degenerate manners and ceremonies, and sundry doctrines obnoxious and framed to uphold the same abuses;&rdquo;.<br>'
+      'Harrison (1998), p. 103 quotes it (as &ldquo;a renovation and a new spring&rdquo;) and adds: the corruption of religion came from forsaking scripture, the corruption of natural philosophy from forsaking nature; Bacon, <i>The Interpretation of Nature</i>: searchers were &ldquo;ever inclined to leave the oracles of God&rsquo;s word&rdquo;, and &ldquo;in the inquisition of nature they have ever left the oracles of God&rsquo;s works&rdquo; (Harrison, p. 104).'), BACON))
 # Bacon introduced: science as the recovery of Christian thinking over pagan philosophy
 A(SIDE(Q('&ldquo;' + 'the ' + G('Luther') + ' of astrology' + '&rdquo;',
     'Johannes Kepler, of himself &middot; in Harrison, <i>The Bible, Protestantism, and the Rise of Natural Science</i> (1998), p. 106', 'Kepler')
   + N('&ldquo;Astrology&rdquo; then covered what we call astronomy. Harrison: Kepler &ldquo;had actually claimed for himself the designation &lsquo;the Luther of astrology&rsquo;&rdquo; (citing Webster, <i>From Paracelsus to Newton</i>, p. 4). Not yet checked in Kepler&rsquo;s own words.',
       'Same page, Harrison&rsquo;s paraphrase (not a quotation): for the Paracelsian Robert Bostocke, Copernicus and Paracelsus were &ldquo;the Luther and Calvin of natural philosophy.&rdquo; From Micah&rsquo;s Notational notes (2021).'), KEPLER))
-A(Q('&ldquo;' + 'I esteem the world a temple&hellip; ' + G('if the world be a temple, man sure must be the priest') + '&rdquo;',
+A(LIST('1650s England', 'Reform the universities next', [
+    'Thomas Culpeper, 1655: dethrone &ldquo;the pope in philosophy&rdquo;',
+    'Samuel Hartlib: the &ldquo;reformation from Antichristianisme&rdquo; is the source of &ldquo;all progressive Reformations&rdquo;',
+    'Thomas Hall, 1654: the universities, &ldquo;this last peece of Reformation&rdquo;',
+  ], 'All three from Harrison, <i>The Bible, Protestantism, and the Rise of Natural Science</i> (1998), p. 104; the words outside the quotation marks are a short paraphrase of Harrison [ai]. '
+     'Culpeper, <i>Morall Discourses and Essayes</i> (1655), p. 63: the reformations in religion and philosophy could only be fully accomplished when &ldquo;the pope in philosophy&rdquo; (Aristotle) was dethroned along with the other Pope. '
+     'Hartlib (Milton&rsquo;s friend), petition to Parliament: once religion was set on its true course, the next step was the &ldquo;reformation and advancement of learning&rdquo; (Hartlib Papers XLVIII 17, in Webster, <i>Great Instauration</i>, app. 1). '
+     'Hall, Presbyterian, petition to Parliament (<i>Vindiciae literarum</i>, 1654). Harrison, p. 105 (Webster): this talk of general reformation looked forward, to the millennium, as much as back to Luther.'))
+A(SIDE(Q('&ldquo;' + 'I esteem the world a temple&hellip; ' + G('if the world be a temple, man sure must be the priest') + '&rdquo;',
     'Robert Boyle &middot; in Harrison (1998), p. 198', 'Robert Boyle, chemist')
-  + N('Boyle (1627&ndash;1691): one of the founders of modern chemistry, a founding fellow of the Royal Society. Harrison cites Boyle, <i>The Usefulness of Experimental Natural Philosophy</i>. Quoted from Harrison, not yet checked in Boyle&rsquo;s <i>Works</i>.'))
-A(Q('&ldquo;' + 'discovering to others the perfections of God displayed in the creatures is ' + G('a more acceptable act of religion, than the burning of sacrifices') + '&rdquo;',
+  + N('Boyle (1627&ndash;1691): one of the founders of modern chemistry, a founding fellow of the Royal Society. Harrison cites Boyle, <i>The Usefulness of Experimental Natural Philosophy</i>. Quoted from Harrison, not yet checked in Boyle&rsquo;s <i>Works</i>.'), BOYLE))
+A(SIDE(Q('&ldquo;' + 'discovering to others the perfections of God displayed in the creatures is ' + G('a more acceptable act of religion, than the burning of sacrifices') + '&rdquo;',
     'Robert Boyle &middot; in Harrison (1998), p. 198', 'Robert Boyle')
-  + N('Same passage: the study of nature is &ldquo;the first act of religion, and equally obliging in all religions.&rdquo; The priest&rsquo;s work is no longer ritual but showing people what God has made: a Protestant priesthood.'))
+  + N('Same passage: the study of nature is &ldquo;the first act of religion, and equally obliging in all religions.&rdquo; The priest&rsquo;s work is no longer ritual but showing people what God has made: a Protestant priesthood.'), BOYLE))
 A(SIDE(CARD('Bacon: science as a ' + G('recovery'),
   'Micah&rsquo;s point: Bacon and the Royal Society framed their science as the recovery of Christian thinking over paganism, and Protestants received it that way. '
   'Caution: neither Bacon nor Sprat uses the word &ldquo;pagan&rdquo; in these lines. Bacon says &ldquo;the Greeks&rdquo;; Sprat says the &ldquo;Peripatetick&rdquo; (Aristotelian) opinions. &ldquo;Heathen&rdquo; is our people&rsquo;s word (J. T. Johnson, 1837).', 'Francis Bacon, 1561&ndash;1626'), BACON))
