@@ -483,7 +483,7 @@
    "index": 68,
    "n": 69,
    "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
-   "path": "spine",
+   "path": "Our predecessors saw it",
    "doc": null
   },
   {
@@ -970,7 +970,6 @@
   65,
   66,
   67,
-  68,
   69,
   70,
   71,
@@ -1033,6 +1032,13 @@
     33,
     34,
     35
+   ]
+  },
+  {
+   "label": "Our predecessors saw it",
+   "fork": 67,
+   "slides": [
+    68
    ]
   },
   {
