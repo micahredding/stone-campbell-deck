@@ -227,9 +227,9 @@ A(SIDE(Q('&ldquo;' + 'This age&hellip; recognizes more fully than any other ' + 
 
 
 # ---------- 3b. BACON COLLEGE (own beat after Garfield, Micah 2026-12-11) ----------
-A(SIDE(CARD('Bacon College<br><span class=frag style="display:inline-block">' + G('&asymp; &ldquo;Science University&rdquo;') + '</span>',
-  'Micah: in this era Bacon is science, the way Newton stands for physics. Naming a college for Bacon is like naming it Science University. Bacon College, Georgetown, Ky., 1836. '
-  'Portrait: Walter Scott, invited &ldquo;by unanimous vote, to become the first president of Bacon College&rdquo; (Stevenson, <i>Voice of the Golden Oracle</i>, 1946, pp. 164&ndash;68).', '1836'), WSCOTT))
+A(SIDE(CARD('Bacon College<div class=cite style="margin-top:.9em;font-size:.32em">Georgetown, Kentucky &middot; November 1836</div>',
+  'Micah: in this era Bacon is science, the way Newton stands for physics. Naming a college for Bacon is like naming it Science University. Bacon College, Georgetown, Ky., 1836. (The on-screen &ldquo;&asymp; Science University&rdquo; line was cut, Micah 2026-12-12; say it aloud if wanted.) Date: organized Nov. 10, 1836, classes Nov. 14 (Stevenson 1946, p. 164). '
+  'Portrait: Walter Scott, invited &ldquo;by unanimous vote, to become the first president of Bacon College&rdquo; (Stevenson, <i>Voice of the Golden Oracle</i>, 1946, pp. 164&ndash;68).', ''), WSCOTT))
 
 A(SIDE(LIST('The founding', 'Georgetown, Kentucky, 1836', [
     'Thornton F. Johnson, professor of mathematics and civil engineering, is pushed out of Baptist Georgetown College',
