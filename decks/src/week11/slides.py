@@ -453,15 +453,15 @@ A(SIDE(Q('&ldquo;' + 'We are now living in the dawn of the future life&hellip; f
 A(SIDE(Q('&ldquo;' + 'priests of the most high God, with respect to the book of nature' + '&rdquo;',
     'Johannes Kepler to Herwart, 1598, in Harrison (1998), p. 198', 'Kepler')
   + N('Kepler sees himself as a priest. Also: &ldquo;I wished to be a theologian; for a long time I was troubled, but now see how God is also praised through my work in astronomy&rdquo; (Harrison 2015, p. 111). Cut if short.'), KEPLER))
-A(SIDE(Q('&ldquo;' + 'when it pleased God to call the Church of Rome to account&hellip; at one and the same time it was ordained by the Divine Providence that there should attend withal ' + G('a renovation and new spring of all other knowledges') + '&rdquo;',
-    'Francis Bacon, <i>The Advancement of Learning</i> (1605), book I &middot; <i>Works</i>, ed. Spedding, vol. 3 (1857), p. 300', 'Bacon, 1605')
-  + N('Checked against the Spedding text in the Library (bacon1857works). Before the quotation: &ldquo;in the age of ourselves and our fathers,&rdquo;. Cut at the ellipsis: &ldquo;for their degenerate manners and ceremonies, and sundry doctrines obnoxious and framed to uphold the same abuses;&rdquo;.<br>'
-      'Harrison (1998), p. 103 quotes it (as &ldquo;a renovation and a new spring&rdquo;) and adds: the corruption of religion came from forsaking scripture, the corruption of natural philosophy from forsaking nature; Bacon, <i>The Interpretation of Nature</i>: searchers were &ldquo;ever inclined to leave the oracles of God&rsquo;s word&rdquo;, and &ldquo;in the inquisition of nature they have ever left the oracles of God&rsquo;s works&rdquo; (Harrison, p. 104).'), BACON))
 # Bacon introduced: science as the recovery of Christian thinking over pagan philosophy
 A(SIDE(Q('&ldquo;' + 'the ' + G('Luther') + ' of [astronomy]' + '&rdquo;',
     'Johannes Kepler, of himself &middot; in Harrison, <i>The Bible, Protestantism, and the Rise of Natural Science</i> (1998), p. 106', 'Kepler')
   + N('Kepler&rsquo;s word is &ldquo;astrology&rdquo;; the slide puts [astronomy] in brackets (Micah, 2026-12-12). &ldquo;Astrology&rdquo; then covered what we call astronomy. Harrison: Kepler &ldquo;had actually claimed for himself the designation &lsquo;the Luther of astrology&rsquo;&rdquo; (citing Webster, <i>From Paracelsus to Newton</i>, p. 4). Not yet checked in Kepler&rsquo;s own words.',
       'Same page, Harrison&rsquo;s paraphrase (not a quotation): for the Paracelsian Robert Bostocke, Copernicus and Paracelsus were &ldquo;the Luther and Calvin of natural philosophy.&rdquo; From Micah&rsquo;s Notational notes (2021).'), KEPLER))
+A(SIDE(Q('&ldquo;' + 'when it pleased God to call the Church of Rome to account&hellip; at one and the same time it was ordained by the Divine Providence that there should attend withal ' + G('a renovation and new spring of all other knowledges') + '&rdquo;',
+    'Francis Bacon, <i>The Advancement of Learning</i> (1605), book I &middot; <i>Works</i>, ed. Spedding, vol. 3 (1857), p. 300', 'Bacon, 1605')
+  + N('Checked against the Spedding text in the Library (bacon1857works). Before the quotation: &ldquo;in the age of ourselves and our fathers,&rdquo;. Cut at the ellipsis: &ldquo;for their degenerate manners and ceremonies, and sundry doctrines obnoxious and framed to uphold the same abuses;&rdquo;.<br>'
+      'Harrison (1998), p. 103 quotes it (as &ldquo;a renovation and a new spring&rdquo;) and adds: the corruption of religion came from forsaking scripture, the corruption of natural philosophy from forsaking nature; Bacon, <i>The Interpretation of Nature</i>: searchers were &ldquo;ever inclined to leave the oracles of God&rsquo;s word&rdquo;, and &ldquo;in the inquisition of nature they have ever left the oracles of God&rsquo;s works&rdquo; (Harrison, p. 104).'), BACON))
 A(SIDE(Q('&ldquo;' + 'I esteem the world a temple&hellip; ' + G('if the world be a temple, man sure must be the priest') + '&rdquo;',
     'Robert Boyle &middot; in Harrison (1998), p. 198', 'Robert Boyle, chemist')
   + N('Boyle (1627&ndash;1691): one of the founders of modern chemistry, a founding fellow of the Royal Society. Harrison cites Boyle, <i>The Usefulness of Experimental Natural Philosophy</i>. Quoted from Harrison, not yet checked in Boyle&rsquo;s <i>Works</i>.'), BOYLE))
@@ -612,6 +612,10 @@ A(LIST('In their own words', 'The Bible in their hands', [
     '&ldquo;I have no education&hellip; I am a free man, and have a right to read any work I choose.&rdquo; <span style="color:var(--bone-dim);font-size:.6em">&mdash; H. O. Smith, 1853</span>',
   ], 'MH 1834, p. 186; MH 1848, p. 119; MH 1854, pp. 618&ndash;20 (note 26; page images read 2026-12-08). The third line joins two sentences on p. 620 with an ellipsis.'))
 A(CARD('&ldquo;My sheep ' + G('know my voice.&rdquo;'), 'John 10:27. Micah&rsquo;s link.', ''))
+A(SIDE(Q('&ldquo;' + 'It was and is the merit of the Enlightenment to have again proposed these ' + G('original values of Christianity') + ' and of having given back to reason its own voice.' + '&rdquo;',
+    'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'A child of the Enlightenment?')
+  + N('The callback to &ldquo;What we usually hear&rdquo; (the Encyclopedia, p. 55). Micah, 2026-12-12: &ldquo;do the callback. Don&rsquo;t say lineage not insult; say the Benedict line about proposing the original values of christianity back to itself.&rdquo;',
+      'Same sentence as the earlier Benedict slide (&ldquo;The embarrassing admission&rdquo;), here whole. Checked against the Library text (ratzinger2008essential).'), BENEDICT))
 
 # ---------- 12. IT POINTS FORWARD ----------
 A(SIDE(Q('perpetual progress in the knowledge of our Lord Jesus Christ',
@@ -626,24 +630,49 @@ A(FULLBG(Q('We must prepare for a new future.',
       'Background: students before the college building, frontispiece of this same 1919&ndash;20 catalogue (<i>Bulletin</i> vol. I no. 1). Scan: FHU Archives, https://fhu.edu/wp-content/uploads/fhc-1919-20.pdf (accessed 2026-12-11).'), 'fhc-1919-building.jpg'))
 
 # ---------- 13. GLOVER AND COMMUNION ----------
-A(SIDE(LIST('Victor Glover', 'Astronaut, at the Lord&rsquo;s table', [
+# Micah, 2026-12-12: "make this more into a narrative, not just his quote out of context. Give slides that tell the story about him we're telling."
+A(SIDE(LIST('Victor Glover', 'One of ours', [
     'NASA astronaut and U.S. Navy captain',
-    '168 days on the space station, Nov. 2020 to May 2021',
-    'Packed communion cups and a Bible for the trip',
-    'Pilot of Artemis II, around the Moon, April 2026',
-    'Worships with Churches of Christ near Houston',
-  ], '[ai] wording. Sources: research vault note 36 &sect;1 (Christian Chronicle, Apr. 17, 2026, for Artemis II and the 168 days) and note 06 &sect;4 (his family at Southeast Church of Christ, Friendswood, Tex.). '
-     'His words before Crew-1: &ldquo;I actually sent up communion cups and a Bible, and we have really good internet connectivity&rdquo; (Bobby Ross Jr., <i>Christian Chronicle</i>, Nov. 10, 2020; checked, note 36). '
+    'Southeast Church of Christ, Friendswood, Texas, about six miles from Space Center Houston',
+    'November 2020: launches to the space station, for 168 days',
+  ], '[ai] wording. Sources: research vault note 36 &sect;1 (<i>Christian Chronicle</i>, Apr. 17, 2026: the 168 days, Nov. 2020 to May 2021; his church &ldquo;about 6 miles from NASA&rsquo;s Space Center Houston&rdquo;). In 2020, during the pandemic, he worshiped online with League City, Southeast and Renaissance (Atlanta) Churches of Christ. '
      'Photo: NASA official portrait, June 15, 2020 (NASA/Norah Moran).'), GLOVER_OFFICIAL))
-A(SIDE(Q('It was special and not special at the same time.',
-    'Victor Glover, on the Lord&rsquo;s Supper aboard the space station, 2020&ndash;21 &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Communion in orbit')
-  + N('Every week on the station. Source: podcast excerpts, &ldquo;lightly edited&rdquo; (note 35 &sect;1).'), GLOVER))
-A(SIDE(Q('the beauty of communion is that when we take this, we&rsquo;re all together in God&rsquo;s presence, thinking about the sacrifice that was made, the lives that we&rsquo;re supposed to live now ' + G('and his return.'),
-    'Victor Glover &middot; <i>Christian Chronicle</i>, 2023', 'Communion in orbit')
-  + N('Past, present and future at one table. The future the whole chapter has pointed at is in the bread and cup.'), GLOVER))
-A(SIDE(Q('not because of where I am, but ' + G('because of who I am.'),
-    'Victor Glover &middot; <i>Christian Chronicle</i>, 2023', 'Communion in orbit')
-  + N('Also Glover: &ldquo;the power of the Gospel is not in a timeline&rdquo; (note 36 &sect;1). We still have this, just as 728b does.'), GLOVER))
+A(SIDE(Q('&ldquo;' + 'I actually sent up ' + G('communion cups and a Bible,') + ' and we have really good internet connectivity' + '&rdquo;',
+    'Victor Glover, before the launch &middot; <i>Christian Chronicle</i>, Nov. 10, 2020', 'Packing for orbit')
+  + N('Bobby Ross Jr., &ldquo;Christian astronaut &mdash; and his communion cups &mdash; lifting off on space mission,&rdquo; <i>Christian Chronicle</i>, Nov. 10, 2020. Rechecked on the page 2026-12-12. The context: on the station &ldquo;there is no physical church building.&rdquo;'), GLOVER_OFFICIAL))
+A(SIDE(CARD('&ldquo;What is it like to take the ' + G('Lord&rsquo;s Supper in space?') + '&rdquo;',
+  'The interviewer&rsquo;s question, B. T. Irwin, <i>Christian Chronicle</i> podcast (published June 14, 2023). The next slides are Glover&rsquo;s answer, in order.', 'The question'), GLOVER))
+A(SIDE(Q('&ldquo;' + 'It was ' + G('special and not special') + ' at the same time.' + '&rdquo;',
+    'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'His answer')
+  + N('B. T. Irwin, &ldquo;&lsquo;There are no atheists &hellip; on top of rockets,&rsquo;&rdquo; <i>Christian Chronicle</i>, June 14, 2023: edited excerpts of the <i>Chronicle</i> podcast, ep. 20, &ldquo;lightly edited for clarity and style.&rdquo; Rechecked on the page 2026-12-12; the audio was not heard.', 'He goes on: &ldquo;First of all, it felt amazing.&rdquo;'), GLOVER))
+A(SIDE(Q('&ldquo;' + 'But when I finally found my communion supplies and had communion the first time, I prayed. My prayer was that ' + G('every time I take communion that it would feel as special as this.') + '&rdquo;',
+    'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'The first time')
+  + N('Same answer, a little later. Before it: he was &ldquo;in constant prayer and thanksgiving&rdquo; for the mission going well.'), GLOVER))
+A(SIDE(Q('&ldquo;' + 'And when I finished that prayer, what I realized was ' + G('being in space doesn&rsquo;t make taking communion special.') + '&rdquo;',
+    'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'The realization')
+  + N('The next sentence: &ldquo;The fact that God said not just, &lsquo;Remember me, remember what I did for you&rsquo; &mdash; he said, &lsquo;Do this, take this action&hellip;&rsquo;&rdquo;'), GLOVER))
+A(SIDE(Q('&ldquo;' + 'Wait, the beauty of communion is that when we take this, we&rsquo;re all together in God&rsquo;s presence, thinking about the sacrifice that was made, the lives that we&rsquo;re supposed to live now ' + G('and his return.') + '&rdquo;',
+    'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Communion in orbit')
+  + N('Past, present and future at one table. The future the whole chapter has pointed at is in the bread and cup.', 'Then: &ldquo;Wow, I should have known that before getting here. But now I know that in my bones because I&rsquo;m doing this in space.&rdquo;'), GLOVER))
+A(SIDE(Q('&ldquo;' + 'And when I take communion now, I try to remember that it&rsquo;s just as special as when I did it in space &mdash; not because of where I am, but ' + G('because of who I am.') + '&rdquo;',
+    'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Back on earth')
+  + N('The end of his answer. We still have this, just as 728b does.'), GLOVER))
+A(SIDE(Q('&ldquo;' + 'And my preacher used to say to me, &lsquo;Yeah, but ' + G('NASA is wrong') + ' because I know the Earth is about 10,000 years old.&rsquo; I said, &lsquo;How do you know that?&rsquo;' + '&rdquo;',
+    'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Faith and science')
+  + N('Same interview, earlier: &ldquo;it&rsquo;s this idea of &lsquo;creation versus evolution.&rsquo; And I&rsquo;m not a believer in that conflict.&rdquo; Before this line: the Earth is &ldquo;about 4.5 billion years&rdquo; old.', '[ai] Echoes Campbell&rsquo;s &ldquo;twenty-four thousand years&rdquo; and Garfield&rsquo;s &ldquo;millions of years&rdquo;; the pairing is ours, not the source&rsquo;s.'), GLOVER))
+A(SIDE(Q('&ldquo;' + 'the power of the Gospel is ' + G('not in a timeline.') + ' It&rsquo;s in that message, in that promise, and that promise being kept.' + '&rdquo;',
+    'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Faith and science')
+  + N('Before it: the preacher walked him through the biblical genealogies; Glover: &ldquo;But that doesn&rsquo;t mark any specific time period.&rdquo; &ldquo;And it doesn&rsquo;t need to because&hellip;&rdquo;'), GLOVER))
+A(SIDE(Q('&ldquo;' + 'I believe in both, and I don&rsquo;t find them to be in conflict. And I think it&rsquo;s helped me to be ' + G('an ambassador to both sides.') + '&rdquo;',
+    'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Faith and science')
+  + N('Both = his faith and science (&ldquo;because of my faith and my belief in science&rdquo;).'), GLOVER))
+A(SIDE(LIST('April 2026', 'Around the Moon', [
+    'Pilot of Artemis II, launched April 1, 2026',
+    'A record 252,756 miles from Earth',
+    'From Orion: &ldquo;we love you from the moon.&rdquo;',
+  ], '[ai] wording. Launch date: <i>Christian Chronicle</i>, Apr. 17, 2026 (vault note 36). Distance: Bobby Ross Jr., <i>Religion Unplugged</i>, Apr. 10, 2026 (&ldquo;Artemis II&rsquo;s record 252,756-mile journey from Earth&rdquo;, checked 2026-12-12). '
+     'The quote is secondhand: &ldquo;To all of you down there on Earth and around Earth &hellip; we love you from the moon,&rdquo; as the <i>Christian Chronicle</i> editorial &ldquo;Thank you, Victor Glover&rdquo; (Apr. 21, 2026) gives it; the NASA broadcast was not checked. '
+     'No source says he took communion on Artemis II: do not say so. On Easter Sunday, to CBS, from Orion (secondhand, Ross): &ldquo;you&rsquo;re on a spaceship called Earth that was created to give us a place to live in the universe.&rdquo;'), GLOVER_OFFICIAL))
 
 # ---------- 14. CLOSE ----------
 A(SIDE(Q('God will raise up others who will carry on this work of reformation until there is a purified and united church in the world.',
