@@ -67,7 +67,7 @@ A(CARD('What is the anthem<br>' + G('of the church of Christ?'),
 A(CARD('<span style="color:var(--gold);font-size:2.6em;line-height:1">728b</span><br><span style="font-size:.7em">&ldquo;Our God, He Is Alive&rdquo;</span>',
   'Title line only on screen unless Micah adds lyric lines himself (his fair-use call; the AI does not copy lyrics). '
   'A. W. Dicus, &copy; 1966; <i>Songs of the Church</i> (1977), no. 728b.', ''))
-A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">There is, beyond the azure blue,<br>' + G('A God, concealed from human sight') + '</h2>'
+A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">There is, beyond the azure blue,<br>' + G('A God, concealed from human sight He tinted skies with heav&rsquo;nly hue  And framed the worlds with His great might.') + '</h2>'
   '<aside class=notes>728b, first lines, as Micah supplied them (2026-12-11).</aside></section>')
 A(SIDE(LIST('Aaron Wesley Dicus, 1888&ndash;1978', 'A preacher and a physicist', [
     'Gospel preacher in Indiana',
