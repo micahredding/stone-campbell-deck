@@ -114,14 +114,14 @@ def SKY(img, title, note, fit='cover', credit=ROMAN):
             '<div style="position:absolute;right:3vw;bottom:3.4vh;font-family:Spectral,Georgia,serif;color:var(--bone-dim);'
             'font-size:clamp(10px,1.4vmin,16px);text-shadow:0 1px 8px #000">%s</div>'
             '<aside class=notes>%s</aside></section>' % (_b64(img), title, fit, title, credit, note))
-A(SKY('roman-carina.jpg', 'Carina Nebula',
-      'Roman&rsquo;s first images, released Dec. 7, 2026. A billion-pixel mosaic, about 2.5 million stars. Let them look.'))
 A(SKY('roman-orion-zoom.jpg', 'Orion Nebula', 'An eight-field mosaic: stars and planets forming. (Cropped to the core.)'))
 A(SKY('roman-milkyway-core-zoom.jpg', 'The heart of the Milky Way', 'Twenty-eight fields, about 300 million stars. (Cropped to the center and its dust lanes.)'))
 A(SKY('roman-fornax-a-zoom.jpg', 'Fornax A and NGC 1317', 'A galaxy pair; the shells around Fornax A record past mergers.'))
 A(SKY('roman-abell3128-zoom.jpg', 'Galaxy cluster Abell 3128',
       'About 800 million light-years away, with hundreds of thousands of galaxies behind it.',
       credit='NASA, Caltech/IPAC, STScI &middot; Nancy Grace Roman Space Telescope, Dec. 2026'))
+A(SKY('roman-carina.jpg', 'Carina Nebula',
+      'Roman&rsquo;s first images, released Dec. 7, 2026. A billion-pixel mosaic, about 2.5 million stars. Let them look.'))
 HIDE(SKY('roman-lmc.jpg', 'Large Magellanic Cloud', 'Optional: the crowded bar of the LMC. Unhide by changing HIDE to A.'))
 
 # ---------- 2. CAMPBELL AND THE FOSSILS ----------
@@ -131,7 +131,7 @@ A(SIDE(LIST('Maysville, Kentucky &middot; March 25, 1839', 'Campbell addresses t
     'His skeptics are in books, not in the room: Laplace and Hume. Nature&rsquo;s laws never change, so no miracle can be believed',
     'His answer: geology. The rocks show creation came in stages',
     'In hand: a piece of fossil sea-shells he had just picked up in Mason County',
-  ], 'Source: &ldquo;An Address to the Maysville Lyceum, 1839,&rdquo; reprinted as &ldquo;Supernatural Facts,&rdquo; <i>Popular Lectures and Addresses</i> (1863), pp. 142&ndash;62. &ldquo;Fatigued as I am with the labors of a six months&rsquo; tour, only closed this forenoon in this city.&rdquo; The lyceum had &ldquo;unanimously elect[ed]&rdquo; him &ldquo;an honorary member of your institution,&rdquo; whose object was &ldquo;Mental and Moral Improvement&rdquo;; such lyceums give &ldquo;at least half the advantages of a collegiate course&rdquo; (p. 142). No skeptic debated him that night: &ldquo;we shall contend with none but these two great masters of the hosts of skepticism,&rdquo; Laplace and David Hume (p. 144). Laplace, as Campbell quotes him: &ldquo;the probability of the continuance of the laws of nature is superior to every other evidence.&rdquo; He tells the audience they &ldquo;live and move and have your being on an immense bed of sea-shells deposited ages since by the movements of a shoreless ocean.&rdquo; Date: Richardson, <i>Memoirs</i> II (address &ldquo;on March 25th, to the Maysville Lyceum&rdquo;). Campbell was 50. Twenty years before Darwin.'), CAMPBELL))
+  ], 'Source: &ldquo;An Address to the Maysville Lyceum, 1839,&rdquo; reprinted as &ldquo;Supernatural Facts,&rdquo; <i>Popular Lectures and Addresses</i> (1863), pp. 142&ndash;62. &ldquo;Fatigued as I am with the labors of a six months&rsquo; tour, only closed this forenoon in this city.&rdquo; The lyceum had &ldquo;unanimously elect[ed]&rdquo; him &ldquo;an honorary member of your institution,&rdquo; whose object was &ldquo;Mental and Moral Improvement&rdquo;; such lyceums give &ldquo;at least half the advantages of a collegiate course&rdquo; (p. 142). No skeptic debated him that night: &ldquo;we shall contend with none but these two great masters of the hosts of skepticism,&rdquo; Laplace and David Hume (p. 144). Laplace, as Campbell quotes him: &ldquo;the probability of the continuance of the laws of nature is superior to every other evidence.&rdquo; He tells the audience they &ldquo;live and move and have your being on an immense bed of sea-shells deposited ages since by the movements of a shoreless ocean.&rdquo; Date: Richardson, <i>Memoirs</i> II (address &ldquo;on March 25th, to the Maysville Lyceum&rdquo;). Campbell was 50. Twenty years before Darwin (<i>On the Origin of Species</i>, published Nov. 24, 1859).'), CAMPBELL))
 A(SIDE(Q('&ldquo;' + 'There is no bribing of these fossil witnesses.' + '&rdquo;',
     'Alexander Campbell, Maysville, Ky., 1839 &middot; &ldquo;Supernatural Facts,&rdquo; <i>Popular Lectures</i>, p. 149', 'Campbell and the fossils')
   + N('In the British Museum he passes the idols to look at the Iguanodon and the mastodon (next slides).',
@@ -146,11 +146,11 @@ A(SIDE(LIST('Eight years later, 1847', 'Letters home to his daughter', [
     'He writes to his daughter Clarinda; the letters run in the <i>Harbinger</i> as &ldquo;Letters from Europe&rdquo;',
     'At sea: what geology shows about the age of the earth',
     'In London: the British Museum&rsquo;s fossil room',
-  ], 'Twelve years before <i>On the Origin of Species</i> (1859). Letters at <i>MH</i> 1847, p. 456 (at sea) and pp. 692&ndash;94 (London, &ldquo;Letters from Europe&mdash;No. XVIII&rdquo;).'), CAMPBELL))
+  ], 'Twelve years before <i>On the Origin of Species</i> (published Nov. 24, 1859). Letters at <i>MH</i> 1847, p. 456 (at sea) and pp. 692&ndash;94 (London, &ldquo;Letters from Europe&mdash;No. XVIII&rdquo;).'), CAMPBELL))
 A(SIDE(Q('&ldquo;' + 'In this, too, because of its relation to the science of geology, I took ' + G('more interest than in any of the treasures') + ' of the rooms already noted.' + '&rdquo;',
     'Alexander Campbell to his daughter Clarinda, London, 1847 &middot; &ldquo;Letters from Europe,&rdquo; <i>Millennial Harbinger</i> 1847, p. 693', 'A letter to his daughter')
   + N('The British Museum, 1847, after the Egyptian rooms (the idols, the mummies). &ldquo;This&rdquo; is the room of fossils, &ldquo;the remains of worlds passed away.&rdquo;',
-      'London, just after his imprisonment in Glasgow; eight years after Maysville, twelve before Darwin. Page images checked 2026-12-11 (archive.org millennialharbinger1847, leaves 707&ndash;708).'), CAMPBELL))
+      'London, just after his imprisonment in Glasgow; eight years after Maysville, twelve before Darwin (<i>On the Origin of Species</i>, published Nov. 24, 1859). Page images checked 2026-12-11 (archive.org millennialharbinger1847, leaves 707&ndash;708).'), CAMPBELL))
 A(SIDE(Q('&ldquo;' + 'In contemplating these huge lizards, inhabitants of climes that have been, but are not&hellip; we cannot but ' + G('assent to the revelations of geology,') + ' and admit those deductions which assert ' + G('the long series of ages') + '&hellip;' + '&rdquo;',
     'Campbell to Clarinda, 1847 &middot; <i>Millennial Harbinger</i> 1847, pp. 693&ndash;94', 'A letter to his daughter')
   + N('He has just listed the Iguanodon (printed &ldquo;Iquanodon&rdquo;), the plesiosaurs and ichthyosaurs, the Deinotherium, the Megatherium, and &ldquo;the skeleton of the American Mastodon.&rdquo;',
@@ -219,14 +219,14 @@ A(SIDE(LIST('James A. Garfield, 1831&ndash;1881', 'A preacher who became preside
     'Lawyer', 'Mathematician', 'Christian college president', 'Civil War general',
     'Restoration Movement preacher', 'US House of Representatives', 'President of the United States',
   ], 'Micah&rsquo;s list (2026-12-11). Background: preached with &ldquo;no other ordination than the approval&rdquo; of the churches (Hinsdale); headed the Eclectic Institute at Hiram, a Disciples school; his 1876 proof of the Pythagorean theorem. Earlier [ai] wording replaced. Sources: research vault note 03, &ldquo;Garfield and Denton, 1858&rdquo; (Hinsdale 1882 for the ordination line; Smith, <i>Life and Letters</i> I, p. 126 for &ldquo;millions of years&rdquo;). Dates: Jorgenson (born Nov. 19, 1831; shot July 2, 1881, died Sept. 19). '
-     'The Denton story: eleven months before Darwin&rsquo;s <i>Origin</i>; both sides claimed the win; he then started a geology class at Hiram. '
+     'The Denton story: eleven months before Darwin&rsquo;s <i>Origin</i> (published Nov. 24, 1859); both sides claimed the win; he then started a geology class at Hiram. '
      'Photo: Brady-Handy studio, 1870s (Library of Congress).'), GARFIELD))
 A(SIDE(LIST('Chagrin Falls, Ohio &middot; December 27&ndash;31, 1858', 'The debate', [
     'William Denton: English-born geologist, freethinker and Spiritualist lecturer, challenging &ldquo;all comers&rdquo;',
     'Garfield, 27, principal at Hiram, took him up',
     'Five days, twenty half-hour speeches each',
     'Eleven months before Darwin&rsquo;s <i>Origin of Species</i>',
-  ], '[ai] wording. Sources: research vault note 03 (&ldquo;Garfield and Denton, 1858&rdquo;). Hinsdale, <i>President Garfield and Education</i> (1882): Denton&rsquo;s challenge &ldquo;to all comers&rdquo;; his &ldquo;favorite weapon was the discoveries of science, especially geology.&rdquo; Garfield to Rhodes, Jan. 8, 1859 (Smith I, p. 124): two sessions a day, twenty speeches each, Monday to Friday; it was Denton&rsquo;s fortieth debate on the subject. '
+  ], 'Darwin&rsquo;s <i>On the Origin of Species</i> was published Nov. 24, 1859, eleven months after the debate. [ai] wording. Sources: research vault note 03 (&ldquo;Garfield and Denton, 1858&rdquo;). Hinsdale, <i>President Garfield and Education</i> (1882): Denton&rsquo;s challenge &ldquo;to all comers&rdquo;; his &ldquo;favorite weapon was the discoveries of science, especially geology.&rdquo; Garfield to Rhodes, Jan. 8, 1859 (Smith I, p. 124): two sessions a day, twenty speeches each, Monday to Friday; it was Denton&rsquo;s fortieth debate on the subject. '
      'Photo: Brady-Handy studio, 1870s (LOC); Micah chose it for all the Garfield slides. No portrait of Denton found.'), GARFIELD))
 A(SIDE(Q('&ldquo;' + 'Man, animals and vegetables came into existence by the operation of the laws of spontaneous generation and progressive development, and there is ' + G('no evidence that there was ever any exertion of direct creative power') + ' on this planet.' + '&rdquo;',
     'The proposition: Denton affirmed, Garfield denied &middot; Smith, <i>Life and Letters of James Abram Garfield</i> I (1925), p. 123', 'The proposition')
