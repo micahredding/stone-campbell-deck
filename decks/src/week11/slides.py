@@ -114,14 +114,14 @@ def SKY(img, title, note, fit='cover', credit=ROMAN):
             '<div style="position:absolute;right:3vw;bottom:3.4vh;font-family:Spectral,Georgia,serif;color:var(--bone-dim);'
             'font-size:clamp(10px,1.4vmin,16px);text-shadow:0 1px 8px #000">%s</div>'
             '<aside class=notes>%s</aside></section>' % (_b64(img), title, fit, title, credit, note))
+A(SKY('roman-carina.jpg', 'Carina Nebula',
+      'Roman&rsquo;s first images, released Dec. 7, 2026. A billion-pixel mosaic, about 2.5 million stars. Let them look.'))
 A(SKY('roman-orion-zoom.jpg', 'Orion Nebula', 'An eight-field mosaic: stars and planets forming. (Cropped to the core.)'))
 A(SKY('roman-milkyway-core-zoom.jpg', 'The heart of the Milky Way', 'Twenty-eight fields, about 300 million stars. (Cropped to the center and its dust lanes.)'))
 A(SKY('roman-fornax-a-zoom.jpg', 'Fornax A and NGC 1317', 'A galaxy pair; the shells around Fornax A record past mergers.'))
 A(SKY('roman-abell3128-zoom.jpg', 'Galaxy cluster Abell 3128',
       'About 800 million light-years away, with hundreds of thousands of galaxies behind it.',
       credit='NASA, Caltech/IPAC, STScI &middot; Nancy Grace Roman Space Telescope, Dec. 2026'))
-A(SKY('roman-carina.jpg', 'Carina Nebula',
-      'Roman&rsquo;s first images, released Dec. 7, 2026. A billion-pixel mosaic, about 2.5 million stars. Let them look.'))
 HIDE(SKY('roman-lmc.jpg', 'Large Magellanic Cloud', 'Optional: the crowded bar of the LMC. Unhide by changing HIDE to A.'))
 
 # ---------- 2. CAMPBELL AND THE FOSSILS ----------
