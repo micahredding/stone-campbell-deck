@@ -37,6 +37,17 @@ def _b64(rel):
     return 'data:image/%s;base64,' % ('png' if rel.endswith('.png') else 'jpeg') + base64.b64encode(open(os.path.join(_H, 'images', rel), 'rb').read()).decode()
 def LINES(*ls): return '<br>'.join(ls)
 
+def FULLBG(slide, img, dim=.38):
+    # a landscape photograph across the whole slide, darkened, the words over it (Micah, 2026-12-11: Freed-Hardeman)
+    i = slide.index('<section'); j = slide.index('>', i)
+    tag = slide[i:j]
+    tag = tag.replace('class="slide', 'class="slide withbg', 1) if 'class="slide' in tag else tag.replace('class=slide', 'class="slide withbg"', 1)
+    layer = ('<img class=bgl src="%s" alt="" style="position:absolute;inset:0;width:100%%;height:100%%;object-fit:cover;'
+             'filter:sepia(.35) brightness(%s);z-index:0">'
+             '<style>.withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px #000}</style>') % (_b64(img), dim)
+    return slide[:i] + tag + slide[j:j + 1] + layer + slide[j + 1:]
+
+
 def SIDE(slide, img, **kw):
     # Chapter 10's portrait at the left, fading into the dark, with the text moved right (Micah, 2026-12-11: Benedict "as we did with the last deck")
     # Micah, 2026-12-11: "brighten all the person photos that underlay text"; Benedict and Garfield "move to the right, fade in a little bit more"; "brighten Garrison"
@@ -114,13 +125,11 @@ A(SKY('roman-abell3128-zoom.jpg', 'Galaxy cluster Abell 3128',
 HIDE(SKY('roman-lmc.jpg', 'Large Magellanic Cloud', 'Optional: the crowded bar of the LMC. Unhide by changing HIDE to A.'))
 
 # ---------- 2. CAMPBELL AND THE FOSSILS ----------
-A(SKY('fhc-1919-building.jpg', 'Freed-Hardeman College, Henderson, Tenn.',
-      'Students before the building, frontispiece of the 1919&ndash;20 catalogue (<i>Bulletin</i> vol. I no. 1, July 1919), the same catalogue as the next slide. Scan: FHU Archives, https://fhu.edu/wp-content/uploads/fhc-1919-20.pdf (accessed 2026-12-11). The college was the successor of the National Teachers&rsquo; Normal and Business College (title page).',
-      fit='contain', credit='Freed-Hardeman College catalogue, 1919&ndash;20 &middot; FHU Archives'))
-A(Q('We must prepare for a new future.',
+A(FULLBG(Q('We must prepare for a new future.',
     'Freed-Hardeman College catalogue, July 1919, p. 24', 'Freed-Hardeman, 1919')
   + N('Same catalogue: &ldquo;&lsquo;The War&rsquo; is over. We are entering the &lsquo;Reconstruction.&rsquo;&rdquo;',
-      'Later catalogues, &ldquo;Atmosphere of Optimism&rdquo;: &ldquo;They go out believing there is no height to which they may not climb&rdquo; (1920&ndash;21, p. 22). The student paper was <i>The Sky-Rocket</i> (1924).'))
+      'Later catalogues, &ldquo;Atmosphere of Optimism&rdquo;: &ldquo;They go out believing there is no height to which they may not climb&rdquo; (1920&ndash;21, p. 22). The student paper was <i>The Sky-Rocket</i> (1924).',
+      'Background: students before the college building, frontispiece of this same 1919&ndash;20 catalogue (<i>Bulletin</i> vol. I no. 1). Scan: FHU Archives, https://fhu.edu/wp-content/uploads/fhc-1919-20.pdf (accessed 2026-12-11).'), 'fhc-1919-building.jpg'))
 
 A(SIDE(LIST('Maysville, Kentucky &middot; March 25, 1839', 'Campbell addresses the Maysville Lyceum', [
     'A lyceum: the town&rsquo;s lecture and self-improvement society',
