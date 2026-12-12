@@ -261,6 +261,26 @@ A(SIDE(Q('&ldquo;' + 'This age&hellip; recognizes more fully than any other ' + 
 
 
 # ---------- 3b. BACON COLLEGE (own beat after Garfield, Micah 2026-12-11) ----------
+# Micah, 2026-12-12: "Make a vertical timeline that shows Hiram, Bethany, and Bacon, revealing each with a click, revealing Bacon as the first college"
+def _row(o, year, name, place, extra=''):
+    return ('<div class="frag" data-o="%d" style="display:flex;align-items:center;gap:3.2vmin;margin:0 0 5.2vmin;position:relative">'
+            '<div style="width:3.4vmin;height:3.4vmin;border-radius:50%%;background:var(--gold);flex:none;margin-left:-1.7vmin;box-shadow:0 0 0 1vmin #100d0a"></div>'
+            '<div style="font-family:\'IM Fell English SC\',Georgia,serif;color:var(--gold);font-size:6.4vmin;min-width:3.2em">%s</div>'
+            '<div><div style="font-size:5.4vmin;line-height:1.1">%s</div><div style="font-size:2.9vmin;color:var(--bone-dim);margin-top:.6vmin">%s</div>%s</div></div>') % (o, year, name, place, extra)
+A('<section class="slide" data-a=colleges-timeline><div style="text-align:left;width:min(78vw,1250px);margin:0 auto">'
+  '<div class=eyebrow style="margin-bottom:4vmin">Our colleges</div>'
+  '<div style="border-left:.5vmin solid var(--gold);padding-left:0;margin-left:2vmin">'
+  + _row(3, '1836', 'Bacon College', 'Georgetown, Kentucky',
+         '<div style="font-size:3.6vmin;color:var(--gold);font-style:italic;margin-top:1vmin">the first</div>')
+  + _row(2, '1840', 'Bethany College', 'Bethany, Virginia (now West Virginia) &middot; Alexander Campbell')
+  + _row(1, '1850', 'Western Reserve Eclectic Institute', 'Hiram, Ohio &middot; Hiram College from 1867 &middot; Garfield&rsquo;s school')
+  + '</div></div>'
+  + N('Three clicks, in reverse: Hiram (Garfield&rsquo;s school, just seen), then Bethany (Campbell&rsquo;s), then Bacon, the first.',
+      'Bacon College: &ldquo;the first true institution of higher learning to be founded by members of the Stone-Campbell Movement&rdquo;; opened 1836 in Georgetown, Kentucky (<i>Encyclopedia of the Stone-Campbell Movement</i>, &ldquo;Bacon College,&rdquo; p. 55).',
+      'Bethany: &ldquo;Founded in 1840 by Alexander Campbell&rdquo;; &ldquo;The oldest continuing institution of higher education established by the Stone-Campbell Movement&rdquo; (<i>Encyclopedia</i>, &ldquo;Bethany College,&rdquo; p. 74). Opened 1841.',
+      'Hiram: the Western Reserve Eclectic Institute, &ldquo;established in 1850&rdquo;, first term Nov. 27, 1850, a high-school-level institution at first; renamed Hiram College Feb. 20, 1867 (<i>Encyclopedia</i>, &ldquo;Hiram College,&rdquo; p. 394).',
+      'Checked against the vault extract of the <i>Encyclopedia</i>, 2026-12-12. [ai] layout and labels.'))
+
 A(SIDE(CARD('Bacon College<div class=cite style="margin-top:.9em;font-size:.32em">Georgetown, Kentucky &middot; November 1836</div>',
   'Micah: in this era Bacon is science, the way Newton stands for physics. Naming a college for Bacon is like naming it Science University. Bacon College, Georgetown, Ky., 1836. (The on-screen &ldquo;&asymp; Science University&rdquo; line was cut, Micah 2026-12-12; say it aloud if wanted.) Date: organized Nov. 10, 1836, classes Nov. 14 (Stevenson 1946, p. 164). '
   'Portrait: Walter Scott, invited &ldquo;by unanimous vote, to become the first president of Bacon College&rdquo; (Stevenson, <i>Voice of the Golden Oracle</i>, 1946, pp. 164&ndash;68).', ''), WSCOTT))
@@ -372,6 +392,13 @@ HIDE(CARD('We bound ourselves to Christ and to the facts.<br>' + G('Science can 
 
 # ---------- 4. THE QUESTION ----------
 A(CARD('Why were they so<br>' + G('invested in science?'), 'The question the rest of the chapter answers.'))
+# Micah, 2026-12-12: "Make a summary slide before Benedict"
+A(LIST('So far', 'In summary', [
+    'Nature could reveal God',
+    'Science was an evangelistic calling',
+    'Non-creedalism allowed us to be open to scientific discovery',
+    'The Enlightenment',
+  ], 'Micah&rsquo;s points, verbatim (2026-12-12). The fourth leads into the usual charge, next: the movement as a child of the Enlightenment.'))
 # ---------- 5. THE TURN: BENEDICT ----------
 A(Q('&ldquo;' + 'The symbolism of the name &lsquo;Bacon College&rsquo; pointed to the grounding of the Stone-Campbell Movement ' + G('in the rationalism of the Enlightenment.') + '&rdquo;',
     'Richard L. Harrison, Jr., &ldquo;Bacon College,&rdquo; <i>Encyclopedia of the Stone-Campbell Movement</i> (2004), p. 55', 'What we usually hear')
