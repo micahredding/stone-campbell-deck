@@ -362,21 +362,21 @@ A(SKY('luther-worms-von-werner-1877.jpg', 'Worms, April 1521',
 A(CARD('These are ' + G('One Reformation.'),
   'Micah: across church, government, education and research, for centuries; not accomplished once for all, but continually advanced. '
   'Coming out of Worms: the root of all of it.', ''))
-A(SIDE(Q('We are now living in the dawn of the future life&hellip; for we are now again beginning to have the knowledge of the creatures which we lost at Adam&rsquo;s Fall.',
+A(SIDE(Q('&ldquo;' + 'We are now living in the dawn of the future life&hellip; for we are now again beginning to have the knowledge of the creatures which we lost at Adam&rsquo;s Fall.' + '&rdquo;',
     'Martin Luther, <i>Table Talk</i> (WA TR 1, no. 1160), in Harrison, <i>The Bible, Protestantism, and the Rise of Natural Science</i> (1998), p. 106', 'Luther')
   + N('Luther anticipates the advance of science. English secondhand via Harrison (and Ebeling); the Latin was checked against the page image.'), LUTHER))
-A(SIDE(Q('priests of the most high God, with respect to the book of nature',
+A(SIDE(Q('&ldquo;' + 'priests of the most high God, with respect to the book of nature' + '&rdquo;',
     'Johannes Kepler to Herwart, 1598, in Harrison (1998), p. 198', 'Kepler')
   + N('Kepler sees himself as a priest. Also: &ldquo;I wished to be a theologian; for a long time I was troubled, but now see how God is also praised through my work in astronomy&rdquo; (Harrison 2015, p. 111). Cut if short.'), KEPLER))
 # Bacon introduced: science as the recovery of Christian thinking over pagan philosophy
-A(SIDE(Q('the ' + G('Luther') + ' of astrology',
+A(SIDE(Q('&ldquo;' + 'the ' + G('Luther') + ' of astrology' + '&rdquo;',
     'Johannes Kepler, of himself &middot; in Harrison, <i>The Bible, Protestantism, and the Rise of Natural Science</i> (1998), p. 106', 'Kepler')
   + N('&ldquo;Astrology&rdquo; then covered what we call astronomy. Harrison: Kepler &ldquo;had actually claimed for himself the designation &lsquo;the Luther of astrology&rsquo;&rdquo; (citing Webster, <i>From Paracelsus to Newton</i>, p. 4). Not yet checked in Kepler&rsquo;s own words.',
       'Same page, Harrison&rsquo;s paraphrase (not a quotation): for the Paracelsian Robert Bostocke, Copernicus and Paracelsus were &ldquo;the Luther and Calvin of natural philosophy.&rdquo; From Micah&rsquo;s Notational notes (2021).'), KEPLER))
-A(Q('I esteem the world a temple&hellip; ' + G('if the world be a temple, man sure must be the priest'),
+A(Q('&ldquo;' + 'I esteem the world a temple&hellip; ' + G('if the world be a temple, man sure must be the priest') + '&rdquo;',
     'Robert Boyle &middot; in Harrison (1998), p. 198', 'Robert Boyle, chemist')
   + N('Boyle (1627&ndash;1691): one of the founders of modern chemistry, a founding fellow of the Royal Society. Harrison cites Boyle, <i>The Usefulness of Experimental Natural Philosophy</i>. Quoted from Harrison, not yet checked in Boyle&rsquo;s <i>Works</i>.'))
-A(Q('discovering to others the perfections of God displayed in the creatures is ' + G('a more acceptable act of religion, than the burning of sacrifices'),
+A(Q('&ldquo;' + 'discovering to others the perfections of God displayed in the creatures is ' + G('a more acceptable act of religion, than the burning of sacrifices') + '&rdquo;',
     'Robert Boyle &middot; in Harrison (1998), p. 198', 'Robert Boyle')
   + N('Same passage: the study of nature is &ldquo;the first act of religion, and equally obliging in all religions.&rdquo; The priest&rsquo;s work is no longer ritual but showing people what God has made: a Protestant priesthood.'))
 A(SIDE(CARD('Bacon: science as a ' + G('recovery'),
