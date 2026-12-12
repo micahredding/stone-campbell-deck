@@ -370,27 +370,27 @@ HIDE(CARD('We bound ourselves to Christ and to the facts.<br>' + G('Science can 
 A(CARD('Why were they so<br>' + G('invested in science?'), 'The question the rest of the chapter answers.'))
 # ---------- 5. THE TURN: BENEDICT ----------
 A(SECT('The turn', 'Pope Benedict on the Enlightenment', '', 'Subiaco, April 1, 2005, the day before John Paul II died.'))
-A(SIDE(Q('From the beginning, Christianity has understood itself as the religion of the Logos, as ' + G('the religion according to reason.'),
+A(SIDE(Q('&ldquo;' + 'From the beginning, Christianity has understood itself as the religion of the Logos, as ' + G('the religion according to reason.') + '&rdquo;',
     'Joseph Ratzinger, Subiaco, 2005 &middot; <i>The Essential Pope Benedict XVI</i> (2008), p. 333', 'Benedict')
   + N('Logos: word, reason. The religion of reason.', 'He spoke at Subiaco as Cardinal Ratzinger, two and a half weeks before his election. Photo: Benedict XVI in Berlin, 2011, by WDKrause, Wikimedia Commons, CC BY-SA 3.0.'), BENEDICT))
-A(SIDE(Q('It has always defined men, all men without distinction, as creatures and images of God, proclaiming for them, in terms of principle&hellip; ' + G('the same dignity.'),
+A(SIDE(Q('&ldquo;' + 'It has always defined men, all men without distinction, as creatures and images of God, proclaiming for them, in terms of principle&hellip; ' + G('the same dignity.') + '&rdquo;',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'Reason and dignity')
   + N('Cut at the ellipsis (Micah, 2026-12-12): &ldquo;although within the imperative limits of social ordering,&rdquo;.', 'Micah: reason is about reasoning, a way of relating to another person as a fellow rational creature, appealing to their own conscience, which the church identified as the image of God, rather than to force or violence.'), BENEDICT))
 A(CARD('Not about being intellectual or smart:<br>' + G('about how we stand in relation to each other.'),
   'Micah&rsquo;s words (note 38 outline): how we talk to each other, and what we impose on each other.', 'What reason means'))
-A(SIDE(Q('In this connection, ' + G('the Enlightenment is of Christian origin,') + ' and it is no accident that it was born precisely and exclusively in the realm of the Christian faith',
+A(SIDE(Q('&ldquo;' + 'In this connection, ' + G('the Enlightenment is of Christian origin,') + ' and it is no accident that it was born precisely and exclusively in the realm of the Christian faith' + '&rdquo;',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'Benedict')
   + N('&ldquo;In this connection&rdquo;: the connection is the sentence before, all men images of God with the same dignity.'), BENEDICT))
-A(SIDE(Q('whenever Christianity, against its nature and unfortunately, had become a tradition and religion of the state',
+A(SIDE(Q('&ldquo;' + 'whenever Christianity, against its nature and unfortunately, had become a tradition and religion of the state' + '&rdquo;',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'The embarrassing admission')
   + N('Where the Enlightenment was born: in the realm of the faith, but where the faith had become a state religion.'), BENEDICT))
-A(SIDE(Q('the voice of reason had become too domesticated. &hellip; It was and is the merit of the Enlightenment to have again proposed ' + G('these original values of Christianity') + ' and of ' + G('having given back to reason its own voice.'),
+A(SIDE(Q('&ldquo;' + 'the voice of reason had become too domesticated. &hellip; It was and is the merit of the Enlightenment to have again proposed ' + G('these original values of Christianity') + ' and of ' + G('having given back to reason its own voice.') + '&rdquo;',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'The embarrassing admission')
   + N('The church had muzzled reason; the Enlightenment gave it back its voice.',
       'Like John Paul II on Galileo (1992): &ldquo;The error of the theologians of the time&rdquo;; &ldquo;a tragic mutual incomprehension&rdquo; (pas.va). It is an admission, not strictly an apology.',
       'Rome&rsquo;s own road (optional): Syllabus of Errors (1864) condemned no. 15, &ldquo;Every man is free to embrace and profess that religion&hellip;&rdquo;; <i>Dignitatis Humanae</i> (1965) affirms religious freedom. Say &ldquo;condemned in 1864, affirmed in 1965,&rdquo; not &ldquo;Rome contradicted itself&rdquo; (note 24).',
       'Why I quote Catholics: they often understand Christian history and its relation to doctrine better than many of us do (Micah).'), BENEDICT))
-A(SIDE(Q('Only ' + G('creative reason,') + ' which in the crucified God is manifested as love, can really show us the way.',
+A(SIDE(Q('&ldquo;' + 'Only ' + G('creative reason,') + ' which in the crucified God is manifested as love, can really show us the way.' + '&rdquo;',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 334', 'Creative reason')
   + N('Micah: the primacy of creative reason as the nature of the human person, and the ordering principle of how people relate in society.'), BENEDICT))
 A(CARD('When the church cannot give reason its voice,<br>' + G('reason goes on without it.'),
@@ -399,7 +399,7 @@ A(SIDE(Q('This creed system has been the fruitful source of all the corruptions 
     'Alexander Campbell, debating Robert Owen, 1829 &middot; <i>Debate on the Evidences of Christianity</i>, vol. II, p. 108', 'Our predecessors saw it')
   + N('Same page: &ldquo;Many of the sceptics, and even Mr. Owen himself, have been attacking anti-christ and thought they were opposing Christ.&rdquo;',
       'Also vol. I, p. 13: the sectarian spirit and absurd tenets &ldquo;afford more relevant reasons for the prevalence of scepticism than most of our professors are able to offer for their faith.&rdquo; Stone and Thomas Campbell say the same (note 11).'), CAMPBELL))
-A(SIDE(Q('it is necessary that both sides engage in self-reflection and be ' + G('willing to correct themselves.') + ' &hellip; to live a faith that comes from the Logos, from creative reason, which, because of this, is also ' + G('open to all that is truly rational.'),
+A(SIDE(Q('&ldquo;' + 'it is necessary that both sides engage in self-reflection and be ' + G('willing to correct themselves.') + ' &hellip; to live a faith that comes from the Logos, from creative reason, which, because of this, is also ' + G('open to all that is truly rational.') + '&rdquo;',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 334', 'Open to correction')
   + N('&ldquo;Both sides&rdquo;: the church and the Enlightenment. The second half closes the same paragraph as the creative-reason line.'), BENEDICT))
 A(CARD('The antidote to unbelief:<br>' + G('a church open to reform.'),
