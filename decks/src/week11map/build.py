@@ -10,6 +10,8 @@ import mapdeck, resources as R
 SIDE = [
     # (label, first-slide anchor, last-slide anchor)
     # Micah, 2026-12-11: the proposition, the reason-goes-on-without-the-church run, and Campbell to Rice go to side paths
+    ('The Iguanodon rebuilt', 'What the Iguanodon looked like', 'Its kind, mounted'),
+    ('The Megalosaurus', 'The Megalosaurus jaw, 1824', 'Crystal Palace, 1854'),
     ('The proposition', 'spontaneous generation and progressive development', 'spontaneous generation and progressive development'),
     ('Campbell to Rice', 'the march of mind has been onward and upward', 'the march of mind has been onward and upward'),
     ('The reform continues', 'The reform continues', 'ours to continue in our time'),

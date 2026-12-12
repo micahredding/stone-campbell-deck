@@ -164,9 +164,24 @@ A(SKY('nhm-maidstone-iguanodon.jpg', 'The Iguanodon slab today',
       'Wikipedia&rsquo;s <i>Mantellisaurus</i> article captions this photo as the Maidstone specimen; the Commons page itself says only &ldquo;Mantellisaurus bones NHM&rdquo;; the match to Dinkel&rsquo;s lithograph checked by eye 2026-12-12 [ai]. '
       'The Museum bought Mantell&rsquo;s collection in 1838 (more came in 1853), so this is very probably what Campbell saw in 1847 (NHM, &ldquo;Dinosaur collection&rdquo;; not confirmed from a primary source).',
       fit='contain', credit='Natural History Museum, London &middot; photo the paleobear, Flickr, via Wikimedia Commons, CC BY 2.0'))
+# Side path (Micah, 2026-12-12): the Iguanodon rebuilt
+A(SKY('mantellisaurus-restoration.jpg', 'What the Iguanodon looked like',
+      '[ai] The Maidstone animal is now classed as <i>Mantellisaurus</i>: McDonald (2012) &ldquo;cf. <i>Mantellisaurus</i>&rdquo;; Paul (2012) made it <i>Mantellodon carpenteri</i>; Norman (2013) put it back in <i>Mantellisaurus atherfieldensis</i> (Wikipedia, &ldquo;Mantellisaurus,&rdquo; accessed 2026-12-12). '
+      'Size: about 7 m (23 ft) long (Dinosaur Isle / dinowight.org.uk, tertiary); about 750 kg (1,650 lb) (Paul 2008, as cited in Wikipedia). '
+      'Then: Mantell in 1825, scaling up from the teeth, guessed it &ldquo;might have been up to 18 metres (59 feet) long&rdquo; (Wikipedia, &ldquo;Iguanodon,&rdquo; citing Mantell 1825). The giants of 1847 were bigger in the mind than in life. '
+      'Restoration: TotalDino, 2025, CC BY 4.0 (Wikimedia Commons, File:Mantellisaurus_TD.png).',
+      fit='contain', credit='Restoration by TotalDino, 2025 &middot; Wikimedia Commons, CC BY 4.0'))
+A(SKY('mantellisaurus-nhm-mount.jpg', 'Its kind, mounted',
+      '[ai] A near-complete skeleton of the same species, <i>Mantellisaurus atherfieldensis</i> (the holotype, NHMUK PV R5764), in the Dinosaur Gallery of the Natural History Museum, London. Not the Maidstone animal: this one was found later. About 7 m long. '
+      'Photo: bryansjs (Flickr), Feb. 20, 2018, CC BY-SA 2.0 (Wikimedia Commons, File:Mantellisaurus_left_side.jpeg).',
+      fit='contain', credit='Natural History Museum, London &middot; photo bryansjs, Flickr, via Wikimedia Commons, CC BY-SA 2.0'))
 A(SKY('nhm-anning-plesiosaur.jpg', 'A plesiosaur like those he saw',
       'Campbell: &ldquo;the plesiosaurs and ichthyosaurs.&rdquo; This one, found by Mary Anning at Lyme Regis, is in the marine reptile gallery of the Natural History Museum, London. [ai] Not the one he saw: this 1823 skeleton belonged to the Duke of Buckingham and reached the British Museum only in 1848, a year after his visit (Geological Society, &ldquo;Plesiosaurus dolichodeirus, found 1823,&rdquo; accessed 2026-12-12). What he saw were Thomas Hawkins&rsquo;s plesiosaurs and ichthyosaurs, bought by the Museum in 1834 and 1840 (Geological Society, &ldquo;Thomas Hawkins,&rdquo; accessed 2026-12-12).',
       credit='Natural History Museum, London &middot; photo Matt Brown, Wikimedia Commons, CC BY 2.0'))
+A(SKY('thalassiodracon-nhm.jpg', 'A plesiosaur he probably saw',
+      '[ai] <i>Thalassiodracon hawkinsii</i>, from Street, Somerset: Thomas Hawkins acquired it before 1834 (Wikipedia, &ldquo;Thalassiodracon,&rdquo; accessed 2026-12-12), and Hawkins sold his collection to the British Museum &ldquo;in two parts&hellip; in 1834 and 1840&rdquo; (Geological Society, &ldquo;Sea Dragons, 1832&ndash;1834&rdquo;). So it was very probably in the room in 1847. Not confirmed: the Museum&rsquo;s accession record. '
+      'The photo is matched to the lectotype (NHMUK PV OR 2018) only by Wikipedia&rsquo;s caption; Wikipedia also gives OR 2020 once. Photo: the paleobear (Flickr), June 4, 2017, CC BY 2.0.',
+      fit='contain', credit='Natural History Museum, London &middot; photo the paleobear, Flickr, via Wikimedia Commons, CC BY 2.0'))
 A(SKY('nhm-ichthyosaurus.jpg', 'An ichthyosaur',
       'An <i>Ichthyosaurus</i> in the Natural History Museum, London: the &ldquo;fish-lizard&rdquo; of the Jurassic seas.',
       fit='contain', credit='Natural History Museum, London &middot; photo Gary Todd, Wikimedia Commons, CC0'))
@@ -185,6 +200,20 @@ A(SIDE(Q('&ldquo;' + 'Though some may be startled at the annunciation, it is nev
   + N('Micah, 2026-12-12: placed after the fossil pictures as their summation, though written at sea, before London. Next page: fossils from microscopic shells &ldquo;up to the crocodile <i>Megalosaurus</i> seventy feet long&rdquo; (p. 457).',
       'Page image checked 2026-12-11 (archive.org millennialharbinger1847, leaf 470).'), CAMPBELL))
 
+# Side path (Micah, 2026-12-12): the Megalosaurus he names at sea
+A(SKY('megalosaurus-buckland-1824.jpg', 'The Megalosaurus jaw, 1824',
+      'Campbell at sea, 1847: the fossils run from microscopic shells &ldquo;up to the crocodile Megalosaurus seventy feet long, and to that ancient monster of the main called the Dinotherium gigantium, the largest yet discovered&rdquo; (<i>MH</i> 1847, p. 457; checked against the archive.org text 2026-12-12). He knew it from reading: the bones are at Oxford, not in his British Museum list. '
+      'The plate: William Buckland, &ldquo;Notice on the Megalosaurus or great Fossil Lizard of Stonesfield,&rdquo; <i>Transactions of the Geological Society of London</i>, 2nd ser., vol. 1 (1824), pl. 40, drawn by Mary Morland (later Mary Buckland). The paper that named the first dinosaur. Public domain.',
+      fit='contain', credit='Mary Morland, in Buckland, <i>Trans. Geol. Soc.</i> 1824 &middot; Wikimedia Commons, public domain'))
+A(SKY('megalosaurus-oumnh-display.jpg', 'The Megalosaurus bones at Oxford',
+      '[ai] Oxford University Museum of Natural History: Buckland&rsquo;s bones, with the jaw (OUMNH J13505) among them per Wikipedia&rsquo;s caption. '
+      'How long? Buckland repeated Cuvier&rsquo;s 40 feet, then in print &ldquo;60 to 70 feet&rdquo;; Owen (1841&ndash;42) cut it to 30 feet; today about 6 m (20 ft) and 700 kg (Wikipedia, &ldquo;Megalosaurus,&rdquo; accessed 2026-12-12). Campbell&rsquo;s &ldquo;seventy feet&rdquo; is Buckland&rsquo;s top figure. '
+      'Photo: Ballista (English Wikipedia), 2006, CC BY-SA 3.0.',
+      fit='contain', credit='Oxford University Museum of Natural History &middot; photo Ballista, Wikimedia Commons, CC BY-SA 3.0'))
+A(SKY('crystal-palace-megalosaurus.jpg', 'Crystal Palace, 1854',
+      '[ai] Benjamin Waterhouse Hawkins&rsquo;s life-size concrete Megalosaurus, commissioned in 1852 for the Crystal Palace grounds (Wikipedia, &ldquo;Megalosaurus&rdquo;), still in Crystal Palace Park, London. Seven years after Campbell&rsquo;s letter: how his generation pictured it, a giant four-legged lizard. '
+      'Photo: Chris Sampson (Flickr), May 22, 2011, CC BY 2.0.',
+      credit='Crystal Palace Park, London &middot; photo Chris Sampson, Flickr, via Wikimedia Commons, CC BY 2.0'))
 # ---------- 3. GARFIELD ----------
 A(SIDE(LIST('James A. Garfield, 1831&ndash;1881', 'A preacher who became president', [
     'Lawyer', 'Mathematician', 'Christian college president', 'Civil War general',
