@@ -147,10 +147,6 @@ A(SIDE(LIST('Eight years later, 1847', 'Letters home to his daughter', [
     'At sea: what geology shows about the age of the earth',
     'In London: the British Museum&rsquo;s fossil room',
   ], 'Twelve years before <i>On the Origin of Species</i> (1859). Letters at <i>MH</i> 1847, p. 456 (at sea) and pp. 692&ndash;94 (London, &ldquo;Letters from Europe&mdash;No. XVIII&rdquo;).'), CAMPBELL))
-A(SIDE(Q('&ldquo;' + 'Though some may be startled at the annunciation, it is nevertheless ' + G('demonstrable from the revelations of geology,') + ' from the silent developments of rocks and mountains and from the depths of the seas, that before the Lord created, replenished, and adorned the present earth, he had ' + G('for untold ages') + ' been preparing a comfortable habitation for man.' + '&rdquo;',
-    'Alexander Campbell to his daughter Clarinda, at sea, 1847 &middot; &ldquo;Letters from Europe,&rdquo; <i>Millennial Harbinger</i> 1847, p. 456', 'A letter to his daughter')
-  + N('Written crossing the Atlantic, before London. Next page: fossils from microscopic shells &ldquo;up to the crocodile <i>Megalosaurus</i> seventy feet long&rdquo; (p. 457).',
-      'Page image checked 2026-12-11 (archive.org millennialharbinger1847, leaf 470).'), CAMPBELL))
 A(SIDE(Q('&ldquo;' + 'In this, too, because of its relation to the science of geology, I took ' + G('more interest than in any of the treasures') + ' of the rooms already noted.' + '&rdquo;',
     'Alexander Campbell to his daughter Clarinda, London, 1847 &middot; &ldquo;Letters from Europe,&rdquo; <i>Millennial Harbinger</i> 1847, p. 693', 'A letter to his daughter')
   + N('The British Museum, 1847, after the Egyptian rooms (the idols, the mummies). &ldquo;This&rdquo; is the room of fossils, &ldquo;the remains of worlds passed away.&rdquo;',
@@ -163,8 +159,8 @@ A(SIDE(Q('&ldquo;' + 'In contemplating these huge lizards, inhabitants of climes
 A(SKY('dinkel-maidstone-iguanodon.jpg', 'The Iguanodon',
       'Campbell lists it first (&ldquo;Iquanodon&rdquo;). This is the &ldquo;Mantell-piece&rdquo;: Iguanodon bones in a block of stone quarried at Maidstone, Kent, drawn by Mantell&rsquo;s artist Joseph Dinkel. [ai] Background, not checked here: the British Museum bought Mantell&rsquo;s collection, this slab included, in 1838, so it was probably in the room Campbell saw. It is in the Natural History Museum today. Now classed as <i>Mantellisaurus</i> or <i>Mantellodon</i>.',
       fit='contain', credit='Joseph Dinkel, lithograph, 1840s &middot; Wikimedia Commons, public domain'))
-A(SKY('nhm-anning-plesiosaur.jpg', 'A plesiosaur',
-      'Campbell: &ldquo;the plesiosaurs and ichthyosaurs.&rdquo; This one, found by Mary Anning at Lyme Regis, is in the marine reptile gallery of the Natural History Museum, London. [ai] The British Museum had bought Thomas Hawkins&rsquo;s collection of these sea reptiles in 1834 (background, not checked here).',
+A(SKY('nhm-anning-plesiosaur.jpg', 'A plesiosaur like those he saw',
+      'Campbell: &ldquo;the plesiosaurs and ichthyosaurs.&rdquo; This one, found by Mary Anning at Lyme Regis, is in the marine reptile gallery of the Natural History Museum, London. [ai] Not the one he saw: this 1823 skeleton belonged to the Duke of Buckingham and reached the British Museum only in 1848, a year after his visit (Geological Society, &ldquo;Plesiosaurus dolichodeirus, found 1823,&rdquo; accessed 2026-12-12). What he saw were Thomas Hawkins&rsquo;s plesiosaurs and ichthyosaurs, bought by the Museum in 1834 and 1840 (Geological Society, &ldquo;Thomas Hawkins,&rdquo; accessed 2026-12-12).',
       credit='Natural History Museum, London &middot; photo Matt Brown, Wikimedia Commons, CC BY 2.0'))
 A(SKY('nhm-ichthyosaurus.jpg', 'An ichthyosaur',
       'An <i>Ichthyosaurus</i> in the Natural History Museum, London: the &ldquo;fish-lizard&rdquo; of the Jurassic seas.',
@@ -179,6 +175,10 @@ A(SKY('nhm-american-mastodon.jpg', '&ldquo;The skeleton of the American Mastodon
       'The skeleton Campbell names in the letter is still standing. It is Albert Koch&rsquo;s &ldquo;Missourium,&rdquo; dug up in Missouri; the British Museum bought it in 1844 and Richard Owen had it taken apart and rebuilt as a proper mastodon (NHM, &ldquo;The making of an American mastodon&rdquo;). It now stands in Hintze Hall, Natural History Museum, London, almost exactly as Owen made it.'
       ' Mantell&rsquo;s 1851 handbook to the same gallery puts it in Room VI, beyond the Megatherium: &ldquo;9 feet 7 inches high, and 20 feet long&rdquo; (<i>Petrifactions and their Teachings</i>, p. 465). [ai]',
       credit='Natural History Museum, London &middot; photo Ricardalovesmonuments, Wikimedia Commons, CC BY-SA 4.0'))
+A(SIDE(Q('&ldquo;' + 'Though some may be startled at the annunciation, it is nevertheless ' + G('demonstrable from the revelations of geology,') + ' from the silent developments of rocks and mountains and from the depths of the seas, that before the Lord created, replenished, and adorned the present earth, he had ' + G('for untold ages') + ' been preparing a comfortable habitation for man.' + '&rdquo;',
+    'Alexander Campbell to his daughter Clarinda, at sea, 1847 &middot; &ldquo;Letters from Europe,&rdquo; <i>Millennial Harbinger</i> 1847, p. 456', 'A letter to his daughter')
+  + N('Micah, 2026-12-12: placed after the fossil pictures as their summation, though written at sea, before London. Next page: fossils from microscopic shells &ldquo;up to the crocodile <i>Megalosaurus</i> seventy feet long&rdquo; (p. 457).',
+      'Page image checked 2026-12-11 (archive.org millennialharbinger1847, leaf 470).'), CAMPBELL))
 
 # ---------- 3. GARFIELD ----------
 A(SIDE(LIST('James A. Garfield, 1831&ndash;1881', 'A preacher who became president', [
