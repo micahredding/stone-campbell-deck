@@ -376,11 +376,11 @@ A(SIDE(Q('From the beginning, Christianity has understood itself as the religion
 A(SIDE(Q('It has always defined men, all men without distinction, as creatures and images of God, proclaiming for them, in terms of principle&hellip; ' + G('the same dignity.'),
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'Reason and dignity')
   + N('Cut at the ellipsis (Micah, 2026-12-12): &ldquo;although within the imperative limits of social ordering,&rdquo;.', 'Micah: reason is about reasoning, a way of relating to another person as a fellow rational creature, appealing to their own conscience, which the church identified as the image of God, rather than to force or violence.'), BENEDICT))
+A(CARD('Not about being intellectual or smart:<br>' + G('about how we stand in relation to each other.'),
+  'Micah&rsquo;s words (note 38 outline): how we talk to each other, and what we impose on each other.', 'What reason means'))
 A(SIDE(Q('In this connection, ' + G('the Enlightenment is of Christian origin,') + ' and it is no accident that it was born precisely and exclusively in the realm of the Christian faith',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'Benedict')
   + N('&ldquo;In this connection&rdquo;: the connection is the sentence before, all men images of God with the same dignity.'), BENEDICT))
-A(CARD('Not about being intellectual or smart:<br>' + G('about how we stand in relation to each other.'),
-  'Micah&rsquo;s words (note 38 outline): how we talk to each other, and what we impose on each other.', 'What reason means'))
 A(SIDE(Q('whenever Christianity, against its nature and unfortunately, had become a tradition and religion of the state',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'The embarrassing admission')
   + N('Where the Enlightenment was born: in the realm of the faith, but where the faith had become a state religion.'), BENEDICT))
