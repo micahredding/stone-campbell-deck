@@ -159,6 +159,11 @@ A(SIDE(Q('&ldquo;' + 'In contemplating these huge lizards, inhabitants of climes
 A(SKY('dinkel-maidstone-iguanodon.jpg', 'The Iguanodon',
       'Campbell lists it first (&ldquo;Iquanodon&rdquo;). This is the &ldquo;Mantell-piece&rdquo;: Iguanodon bones in a block of stone quarried at Maidstone, Kent, drawn by Mantell&rsquo;s artist Joseph Dinkel. [ai] Background, not checked here: the British Museum bought Mantell&rsquo;s collection, this slab included, in 1838, so it was probably in the room Campbell saw. It is in the Natural History Museum today. Now classed as <i>Mantellisaurus</i> or <i>Mantellodon</i>.',
       fit='contain', credit='Joseph Dinkel, lithograph, 1840s &middot; Wikimedia Commons, public domain'))
+A(SKY('nhm-maidstone-iguanodon.jpg', 'The Iguanodon slab today',
+      'The same Maidstone slab (NHMUK 3741), photographed at the Natural History Museum, London, June 4, 2017. Dinkel drew it turned on its side. '
+      'Wikipedia&rsquo;s <i>Mantellisaurus</i> article captions this photo as the Maidstone specimen; the Commons page itself says only &ldquo;Mantellisaurus bones NHM&rdquo;; the match to Dinkel&rsquo;s lithograph checked by eye 2026-12-12 [ai]. '
+      'The Museum bought Mantell&rsquo;s collection in 1838 (more came in 1853), so this is very probably what Campbell saw in 1847 (NHM, &ldquo;Dinosaur collection&rdquo;; not confirmed from a primary source).',
+      fit='contain', credit='Natural History Museum, London &middot; photo the paleobear, Flickr, via Wikimedia Commons, CC BY 2.0'))
 A(SKY('nhm-anning-plesiosaur.jpg', 'A plesiosaur like those he saw',
       'Campbell: &ldquo;the plesiosaurs and ichthyosaurs.&rdquo; This one, found by Mary Anning at Lyme Regis, is in the marine reptile gallery of the Natural History Museum, London. [ai] Not the one he saw: this 1823 skeleton belonged to the Duke of Buckingham and reached the British Museum only in 1848, a year after his visit (Geological Society, &ldquo;Plesiosaurus dolichodeirus, found 1823,&rdquo; accessed 2026-12-12). What he saw were Thomas Hawkins&rsquo;s plesiosaurs and ichthyosaurs, bought by the Museum in 1834 and 1840 (Geological Society, &ldquo;Thomas Hawkins,&rdquo; accessed 2026-12-12).',
       credit='Natural History Museum, London &middot; photo Matt Brown, Wikimedia Commons, CC BY 2.0'))

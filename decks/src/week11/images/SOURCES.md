@@ -43,6 +43,7 @@ Fossils Campbell names in his 1847 British Museum letter (Micah, 2026-12-11: "sh
 | File | What it is | Creator | Date | Source URL | License / public-domain basis |
 |---|---|---|---|---|---|
 | dinkel-maidstone-iguanodon.jpg | The Maidstone "Mantell-piece" Iguanodon (now *Mantellisaurus*/*Mantellodon*) slab, drawn (greyscale) | Joseph Dinkel | 1840s (Commons title: 1840) | https://commons.wikimedia.org/wiki/File:Maidstone_fossil_Iguanodon_1840.jpg | Public domain |
+| nhm-maidstone-iguanodon.jpg | The Maidstone "Mantell-piece" Iguanodon slab itself (NHMUK 3741), photographed at the Natural History Museum, London; not resized (1461×1024) | the paleobear (Flickr) | 2017-06-04 | https://commons.wikimedia.org/wiki/File:Mantellodon_bones_NHM.jpg (original: https://www.flickr.com/photos/paleo_bear/36189239203/); downloaded 2026-12-12 | CC BY 2.0 |
 | nhm-anning-plesiosaur.jpg | A plesiosaur found by Mary Anning, in its case at the Natural History Museum, London | Matt Brown | 2025-02-16 | https://commons.wikimedia.org/wiki/File:One_of_Mary_Anning%27s_fossils_at_Natural_History_Museum_2025-02-16.jpg | CC BY 2.0 |
 | nhm-ichthyosaurus.jpg | *Ichthyosaurus communis*, Natural History Museum, London | Gary Todd | — | https://commons.wikimedia.org/wiki/File:Ichthyosaurus_communis_in_London.jpg | CC0 |
 | nhm-megatherium.jpg | *Megatherium americanum* skeleton, Natural History Museum, London | APK | — | https://commons.wikimedia.org/wiki/File:Megatherium_americanum_skeleton_at_the_Natural_History_Museum,_London.jpg | CC BY 4.0 |
