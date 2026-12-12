@@ -405,6 +405,11 @@ A(Q('&ldquo;' + 'The symbolism of the name &lsquo;Bacon College&rsquo; pointed t
   + N('Micah, 2026-12-12: the charge the talk answers. Stone-Campbell is often criticized as a child of the Enlightenment, which presumably we have moved beyond.<br>'
       'Checked against the vault extract of the <i>Encyclopedia</i>. The sentence before it: John Locke &ldquo;was frequently referred to by Alexander Campbell as &lsquo;the Christian philosopher.&rsquo;&rdquo;<br>'
       'The sharper form, from inside Churches of Christ: C. Leonard Allen, <i>Things Unseen</i> (2004), p. 185: the tradition &ldquo;has been notably shaped and compromised by the spirit of its founding age: the moderate Enlightenment and American democracy.&rdquo; Also the <i>Encyclopedia</i>, &ldquo;Mormonism&rdquo; (Richard T. Hughes), p. 545: the Campbell movement &ldquo;combined the restoration vision with Enlightenment rationalism.&rdquo;'))
+# Micah, 2026-12-12: "before Pope Benedict and the Enlightenment, have a slide just introducing the pope"
+A(SIDE(CARD('Pope Benedict XVI<div class=cite style="margin-top:.9em;font-size:.32em">Joseph Ratzinger &middot; 1927&ndash;2022<br>Pope, 2005&ndash;2013</div>',
+  'Born April 16, 1927 (Holy Saturday), Marktl am Inn, Bavaria; ordained priest 1951; archbishop of Munich and Freising 1977; from Nov. 25, 1981 prefect of the Congregation for the Doctrine of the Faith under John Paul II; elected pope April 19, 2005, taking the name Benedict XVI (<i>The Essential Pope Benedict XVI</i>, 2008, chronology, pp. 37&ndash;41). '
+  'Resigned: announced Feb. 11, 2013, effective Feb. 28, 2013, the first pope to resign in some 600 years; died Dec. 31, 2022, aged 95, at the Mater Ecclesiae Monastery in the Vatican (Vatican News, official biography and obituary, Dec. 31, 2022, https://www.vaticannews.va/en/vatican-city/news/2022-12/pope-emeritus-benedict-xvi-official-biography.html ; accessed 2026-12-12). '
+  '[ai] slide wording.', ''), BENEDICT))
 A(SECT('The turn', 'Pope Benedict on the Enlightenment', '', 'Subiaco, April 1, 2005, the day before John Paul II died.'))
 A(SIDE(Q('&ldquo;' + 'From the beginning, Christianity has understood itself as the religion of the Logos, as ' + G('the religion according to reason.') + '&rdquo;',
     'Joseph Ratzinger, Subiaco, 2005 &middot; <i>The Essential Pope Benedict XVI</i> (2008), p. 333', 'Benedict')
