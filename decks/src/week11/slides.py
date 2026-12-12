@@ -447,9 +447,9 @@ A(SIDE(Q('&ldquo;' + 'when it pleased God to call the Church of Rome to account&
   + N('Checked against the Spedding text in the Library (bacon1857works). Before the quotation: &ldquo;in the age of ourselves and our fathers,&rdquo;. Cut at the ellipsis: &ldquo;for their degenerate manners and ceremonies, and sundry doctrines obnoxious and framed to uphold the same abuses;&rdquo;.<br>'
       'Harrison (1998), p. 103 quotes it (as &ldquo;a renovation and a new spring&rdquo;) and adds: the corruption of religion came from forsaking scripture, the corruption of natural philosophy from forsaking nature; Bacon, <i>The Interpretation of Nature</i>: searchers were &ldquo;ever inclined to leave the oracles of God&rsquo;s word&rdquo;, and &ldquo;in the inquisition of nature they have ever left the oracles of God&rsquo;s works&rdquo; (Harrison, p. 104).'), BACON))
 # Bacon introduced: science as the recovery of Christian thinking over pagan philosophy
-A(SIDE(Q('&ldquo;' + 'the ' + G('Luther') + ' of astrology' + '&rdquo;',
+A(SIDE(Q('&ldquo;' + 'the ' + G('Luther') + ' of [astronomy]' + '&rdquo;',
     'Johannes Kepler, of himself &middot; in Harrison, <i>The Bible, Protestantism, and the Rise of Natural Science</i> (1998), p. 106', 'Kepler')
-  + N('&ldquo;Astrology&rdquo; then covered what we call astronomy. Harrison: Kepler &ldquo;had actually claimed for himself the designation &lsquo;the Luther of astrology&rsquo;&rdquo; (citing Webster, <i>From Paracelsus to Newton</i>, p. 4). Not yet checked in Kepler&rsquo;s own words.',
+  + N('Kepler&rsquo;s word is &ldquo;astrology&rdquo;; the slide puts [astronomy] in brackets (Micah, 2026-12-12). &ldquo;Astrology&rdquo; then covered what we call astronomy. Harrison: Kepler &ldquo;had actually claimed for himself the designation &lsquo;the Luther of astrology&rsquo;&rdquo; (citing Webster, <i>From Paracelsus to Newton</i>, p. 4). Not yet checked in Kepler&rsquo;s own words.',
       'Same page, Harrison&rsquo;s paraphrase (not a quotation): for the Paracelsian Robert Bostocke, Copernicus and Paracelsus were &ldquo;the Luther and Calvin of natural philosophy.&rdquo; From Micah&rsquo;s Notational notes (2021).'), KEPLER))
 A(LIST('1650s England', 'Reform the universities next', [
     'Thomas Culpeper, 1655: dethrone &ldquo;the pope in philosophy&rdquo;',
