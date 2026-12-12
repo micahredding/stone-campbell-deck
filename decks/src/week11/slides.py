@@ -125,12 +125,6 @@ A(SKY('roman-abell3128-zoom.jpg', 'Galaxy cluster Abell 3128',
 HIDE(SKY('roman-lmc.jpg', 'Large Magellanic Cloud', 'Optional: the crowded bar of the LMC. Unhide by changing HIDE to A.'))
 
 # ---------- 2. CAMPBELL AND THE FOSSILS ----------
-A(FULLBG(Q('We must prepare for a new future.',
-    'Freed-Hardeman College catalogue, July 1919, p. 24', 'Freed-Hardeman, 1919')
-  + N('Same catalogue: &ldquo;&lsquo;The War&rsquo; is over. We are entering the &lsquo;Reconstruction.&rsquo;&rdquo;',
-      'Later catalogues, &ldquo;Atmosphere of Optimism&rdquo;: &ldquo;They go out believing there is no height to which they may not climb&rdquo; (1920&ndash;21, p. 22). The student paper was <i>The Sky-Rocket</i> (1924).',
-      'Background: students before the college building, frontispiece of this same 1919&ndash;20 catalogue (<i>Bulletin</i> vol. I no. 1). Scan: FHU Archives, https://fhu.edu/wp-content/uploads/fhc-1919-20.pdf (accessed 2026-12-11).'), 'fhc-1919-building.jpg'))
-
 A(SIDE(LIST('Maysville, Kentucky &middot; March 25, 1839', 'Campbell addresses the Maysville Lyceum', [
     'A lyceum: the town&rsquo;s lecture and self-improvement society',
     'He spoke the day his six-month preaching tour ended',
@@ -511,6 +505,13 @@ A(CARD('&ldquo;My sheep ' + G('know my voice.&rdquo;'), 'John 10:27. Micah&rsquo
 A(SIDE(Q('perpetual progress in the knowledge of our Lord Jesus Christ',
     'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 453', 'Garrison, 1891')
   + N('Garrison: the movement must keep investigating &ldquo;or it must cease to be a movement and become only a monument&rdquo; (pp. 455&ndash;56). &ldquo;We help it by facing the future, not the past&rdquo; (p. 455).'), GARRISON))
+
+# Micah, 2026-12-12: moved here from after the space images, to the forward ending.
+A(FULLBG(Q('We must prepare for a new future.',
+    'Freed-Hardeman College catalogue, July 1919, p. 24', 'Freed-Hardeman, 1919')
+  + N('Same catalogue: &ldquo;&lsquo;The War&rsquo; is over. We are entering the &lsquo;Reconstruction.&rsquo;&rdquo;',
+      'Later catalogues, &ldquo;Atmosphere of Optimism&rdquo;: &ldquo;They go out believing there is no height to which they may not climb&rdquo; (1920&ndash;21, p. 22). The student paper was <i>The Sky-Rocket</i> (1924).',
+      'Background: students before the college building, frontispiece of this same 1919&ndash;20 catalogue (<i>Bulletin</i> vol. I no. 1). Scan: FHU Archives, https://fhu.edu/wp-content/uploads/fhc-1919-20.pdf (accessed 2026-12-11).'), 'fhc-1919-building.jpg'))
 
 # ---------- 13. GLOVER AND COMMUNION ----------
 A(SIDE(LIST('Victor Glover', 'Astronaut, at the Lord&rsquo;s table', [
