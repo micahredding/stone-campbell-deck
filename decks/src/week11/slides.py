@@ -251,8 +251,7 @@ A(SIDE(LIST('After the debate', 'Science at Hiram', [
     'A geology class that &ldquo;recited at five o&rsquo;clock in the morning&rdquo;',
     'A natural history society to survey &ldquo;Hiram Hill&rdquo;',
     '&ldquo;Geology and Religion&rdquo; lectures in the nearby towns',
-    'Elected to the Ohio Senate, 1859',
-  ], '[ai] wording. Hinsdale (1882) for the five o&rsquo;clock class; Garfield to Hinsdale, Jan. 10, 1859 and Smith I, pp. 126, 136 for the society and lectures (note 03). Smith dates the start of his public career to &ldquo;the hall at Chagrin Falls.&rdquo; Ten years later, the next slide.'), GARFIELD))
+  ], '[ai] wording. Hinsdale (1882) for the five o&rsquo;clock class; Garfield to Hinsdale, Jan. 10, 1859 and Smith I, pp. 126, 136 for the society and lectures (note 03). Smith dates the start of his public career to &ldquo;the hall at Chagrin Falls.&rdquo; (Ohio Senate, 1859: cut from the list, Micah 2026-12-12.) Ten years later, the next slide.'), GARFIELD))
 A(SIDE(Q('&ldquo;' + 'This age&hellip; recognizes more fully than any other ' + G('the reign of law;') + ' that not physical nature alone, but man and great communities of men, are modified and controlled by laws which are as old as creation. It is a part of that great reform which Bacon applied to science, and which modern nations are applying to politics.' + '&rdquo;',
     'James A. Garfield, April 6, 1869 &middot; <i>Works</i>, ed. Hinsdale, I, p. 444', 'Garfield')
   + N('&ldquo;It&rdquo; is the age&rsquo;s recognition of the reign of law, the sentence before, now on screen (Micah asked, 2026-12-11). Speech in the House on the bill for the ninth census. The ellipsis drops &ldquo;is pre-eminently distinguished by the fact that it&rdquo;. Checked against the vault text of <i>Works</i> I, p. 444.',
