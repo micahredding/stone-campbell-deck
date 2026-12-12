@@ -75,7 +75,7 @@ A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="m
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
 A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">Secure, is life from mortal mind, God holds the germ within His hand, Though men may search, they cannot find, for God alone does understand.</h2>'
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
-A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">Write here 4</h2>'
+A('<section class="slide breath"><div class=eyebrow>The lyrics</div><h2 style="max-width:none">Our God, whose Son upon a tree, A life was willing there to give, That He from sin might set man free, And evermore with Him could live.</h2>'
   '<aside class=notes>Blank for Micah to write into (added 2026-12-11).</aside></section>')
 A(SIDE(LIST('Aaron Wesley Dicus, 1888&ndash;1978', 'A preacher and a physicist', [
     'Gospel preacher in Indiana',
