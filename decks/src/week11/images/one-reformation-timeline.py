@@ -1,10 +1,9 @@
 import sys
 AX=480; FS=21
-lanes=[('Reformation','#d9b25c','#c89b3c',165),('Science','#8fbcab','#6f9c8c',335),
+lanes=[('Reformation','#d9b25c','#c89b3c',210),('Science','#8fbcab','#6f9c8c',335),
        ('Republics and states','#d07a5c','#b5553a',625),('Freedom and rights','#ada0cc','#8c7bb0',790)]
 # (lane, x, dotxs, row_y, anchor, labelx, year, text)
-ev=[(0,351.7,[351.7],135,'middle',351.7,'1517',"Luther's 95 Theses"),
-    (0,366.2,[366.2],205,'middle',366.2,'1521','Luther at Worms'),
+ev=[(0,351.7,[351.7],165,'start',339.7,'1517','Luther starts the Protestant Reformation'),
     (1,446.0,[446.0],300,'middle',446.0,'1543','Copernicus'),
     (1,725.4,[725.4],300,'middle',725.4,'1620','Bacon, Novum Organum'),
     (1,968.5,[968.5],300,'start',980.5,'1687','Newton, Principia'),
@@ -18,7 +17,7 @@ ev=[(0,351.7,[351.7],135,'middle',351.7,'1517',"Luther's 95 Theses"),
     (3,576.7,[576.7],755,'middle',576.7,'1579','Utrecht: freedom of conscience'),
     (3,975.8,[975.8],755,'middle',975.8,'1689','Toleration Act; Locke'),
     (3,783.5,[783.5],815,'middle',783.5,'1636','Roger Williams, Providence'),
-    (3,1337.4,[1327.8,1338.7,1345.9],860,'end',1325.4,'1786–91','Virginia Statute; Rights of Man; First Amendment'),
+    (3,1345.9,[1345.9],815,'middle',1345.9,'1791','Bill of Rights'),
 ]
 o=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Spectral, Georgia, serif">',
    '<rect width="1600" height="900" fill="#100d0a"/>',
