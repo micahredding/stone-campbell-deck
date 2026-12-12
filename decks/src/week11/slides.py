@@ -399,11 +399,11 @@ A(SIDE(Q('This creed system has been the fruitful source of all the corruptions 
     'Alexander Campbell, debating Robert Owen, 1829 &middot; <i>Debate on the Evidences of Christianity</i>, vol. II, p. 108', 'Our predecessors saw it')
   + N('Same page: &ldquo;Many of the sceptics, and even Mr. Owen himself, have been attacking anti-christ and thought they were opposing Christ.&rdquo;',
       'Also vol. I, p. 13: the sectarian spirit and absurd tenets &ldquo;afford more relevant reasons for the prevalence of scepticism than most of our professors are able to offer for their faith.&rdquo; Stone and Thomas Campbell say the same (note 11).'), CAMPBELL))
+A(CARD('The antidote to unbelief:<br>' + G('a church open to reform.'),
+  'Micah: open, as Benedict says, to all that is truly rational. Fully open to correction and change and evolution in its understanding of the Word of God and the work of God in creation.', ''))
 A(SIDE(Q('&ldquo;' + 'it is necessary that both sides engage in self-reflection and be ' + G('willing to correct themselves.') + ' &hellip; to live a faith that comes from the Logos, from creative reason, which, because of this, is also ' + G('open to all that is truly rational.') + '&rdquo;',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 334', 'Open to correction')
   + N('&ldquo;Both sides&rdquo;: the church and the Enlightenment. The second half closes the same paragraph as the creative-reason line.'), BENEDICT))
-A(CARD('The antidote to unbelief:<br>' + G('a church open to reform.'),
-  'Micah: open, as Benedict says, to all that is truly rational. Fully open to correction and change and evolution in its understanding of the Word of God and the work of God in creation.', ''))
 
 # ---------- 6. PROTESTANTS USED TO BELIEVE THIS ----------
 A(CARD('Protestants used to<br>' + G('believe this.'),

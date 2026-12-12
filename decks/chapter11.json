@@ -489,14 +489,14 @@
   {
    "index": 69,
    "n": 70,
-   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
-   "path": "spine",
+   "title": "The antidote to unbelief: a church open to reform.",
+   "path": "Our predecessors saw it",
    "doc": null
   },
   {
    "index": 70,
    "n": 71,
-   "title": "The antidote to unbelief: a church open to reform.",
+   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
    "path": "spine",
    "doc": null
   },
@@ -970,7 +970,6 @@
   65,
   66,
   67,
-  69,
   70,
   71,
   73,
@@ -1038,7 +1037,8 @@
    "label": "Our predecessors saw it",
    "fork": 67,
    "slides": [
-    68
+    68,
+    69
    ]
   },
   {
@@ -1233,11 +1233,11 @@
    "text": "Only creative reason, which in the crucified God is manifested as love, can really show us the way."
   },
   {
-   "slide": 69,
+   "slide": 70,
    "text": "it is necessary that both sides engage in self-reflection and be willing to correct themselves."
   },
   {
-   "slide": 69,
+   "slide": 70,
    "text": "to live a faith that comes from the Logos, from creative reason, which, because of this, is also open to all that is truly rational."
   },
   {
