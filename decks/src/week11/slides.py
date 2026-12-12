@@ -259,7 +259,7 @@ A(LIST('What Bacon College became', 'One college, three institutions', [
 
 # ---------- 4. WHY WE COULD BE OPEN TO SCIENCE (moved before the question, Micah 2026-12-11) ----------
 A(SECT('Why we could be open to science', 'Science of Scripture', '', 'Micah (2026-12-12): Campbell read Scripture the way you would read any ancient text, with a scientific mind. Quotes: Facts and Story (Campbell and Wright) note 01 &sect;3.'))
-A(SIDE(Q('&ldquo;' + 'The Bible is a book of facts, not of opinions, theories, abstract generalities, nor of verbal definitions' + '&rdquo;',
+HIDE(SIDE(Q('&ldquo;' + 'The Bible is a book of facts, not of opinions, theories, abstract generalities, nor of verbal definitions' + '&rdquo;',
     'Alexander Campbell, <i>The Christian System</i>, ch. II &sect;VII, p. 19', 'Scripture read like evidence')
   + N('Campbell reads Scripture the way science reads evidence. The same literal, historical reading freed the study of nature (Harrison).',
       'Tammany Hall (speaker&rsquo;s note): in New York, 1834, Campbell asked to address the skeptics of the &ldquo;Halls of Science&rdquo;; Thanksgiving evening, an hour and a half. &ldquo;Christianity, a religion of facts, and not of opinions, was to be tried in the proper court, as other questions of fact are to be tried&rdquo;; it &ldquo;submits to the common judges, laws, and witnesses&rdquo; (MH 1834, pp. 39&ndash;40). A faith that asks to be tried by evidence cannot refuse the court when geology testifies.'), CAMPBELL))
