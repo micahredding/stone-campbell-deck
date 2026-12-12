@@ -369,6 +369,11 @@ HIDE(CARD('We bound ourselves to Christ and to the facts.<br>' + G('Science can 
 # ---------- 4. THE QUESTION ----------
 A(CARD('Why were they so<br>' + G('invested in science?'), 'The question the rest of the chapter answers.'))
 # ---------- 5. THE TURN: BENEDICT ----------
+A(Q('&ldquo;' + 'The symbolism of the name &lsquo;Bacon College&rsquo; pointed to the grounding of the Stone-Campbell Movement ' + G('in the rationalism of the Enlightenment.') + '&rdquo;',
+    'Richard L. Harrison, Jr., &ldquo;Bacon College,&rdquo; <i>Encyclopedia of the Stone-Campbell Movement</i> (2004), p. 55', 'What we usually hear')
+  + N('Micah, 2026-12-12: the charge the talk answers. Stone-Campbell is often criticized as a child of the Enlightenment, which presumably we have moved beyond.<br>'
+      'Checked against the vault extract of the <i>Encyclopedia</i>. The sentence before it: John Locke &ldquo;was frequently referred to by Alexander Campbell as &lsquo;the Christian philosopher.&rsquo;&rdquo;<br>'
+      'The sharper form, from inside Churches of Christ: C. Leonard Allen, <i>Things Unseen</i> (2004), p. 185: the tradition &ldquo;has been notably shaped and compromised by the spirit of its founding age: the moderate Enlightenment and American democracy.&rdquo; Also the <i>Encyclopedia</i>, &ldquo;Mormonism&rdquo; (Richard T. Hughes), p. 545: the Campbell movement &ldquo;combined the restoration vision with Enlightenment rationalism.&rdquo;'))
 A(SECT('The turn', 'Pope Benedict on the Enlightenment', '', 'Subiaco, April 1, 2005, the day before John Paul II died.'))
 A(SIDE(Q('&ldquo;' + 'From the beginning, Christianity has understood itself as the religion of the Logos, as ' + G('the religion according to reason.') + '&rdquo;',
     'Joseph Ratzinger, Subiaco, 2005 &middot; <i>The Essential Pope Benedict XVI</i> (2008), p. 333', 'Benedict')
