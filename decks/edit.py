@@ -19,7 +19,9 @@ os.chdir(ROOT)
 # Lock 1. Only chapters not yet taught. Add a chapter here when its deck is started; take it out once it is taught.
 CHAPTERS = {
     '11': {'src': 'decks/src/week11/slides.py', 'build': ['decks/src/week11map/build.py'],
-           'out': 'decks/chapter11.html', 'queue': 'decks/src/week11/EDITS_PENDING.md', 'also': []},
+           'out': 'decks/chapter11.html', 'queue': 'decks/src/week11/EDITS_PENDING.md', 'also': [],
+           # Micah's local research copy (gitignored, never pushed), also editable: same slides, plus Benedict's text (Micah, 2026-12-12)
+           'research': 'decks/chapter11-research.html'},
     '12': {'src': 'decks/src/week12/slides.py', 'build': ['decks/src/week12/build_sources.py', 'decks/src/week12map/build.py'],
            'out': 'decks/chapter12.html', 'queue': 'decks/src/week12/EDITS_PENDING.md', 'also': ['decks/src/week12/sources/']},
 }
@@ -298,11 +300,13 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.end_headers(); self.wfile.write(body); return
         if path == '/':
             self.send_response(302); self.send_header('Location', '/' + CH['out']); self.end_headers(); return
-        if path in ('/' + CH['out'], '/__edit/edit.js'):
+        page = CH['out']
+        if CH.get('research') and path == '/' + CH['research'] and os.path.exists(CH['research']): page = CH['research']
+        if path in ('/' + page, '/__edit/edit.js'):
             if path == '/__edit/edit.js':
                 body, ctype = open(CLIENT, 'rb').read(), 'text/javascript'
             else:
-                h = open(CH['out'], encoding='utf-8').read()
+                h = open(page, encoding='utf-8').read()
                 i = h.rfind('</html>'); i = len(h) if i < 0 else i
                 h = h[:i] + '<script>window.EDIT_CHAPTER=%s</script><script src="/__edit/edit.js"></script>' % json.dumps(ARGS.chapter) + h[i:]
                 body, ctype = h.encode('utf-8'), 'text/html; charset=utf-8'
@@ -331,6 +335,7 @@ if __name__ == '__main__':
     ap.add_argument('--no-commit', action='store_true', help='save and rebuild, but leave committing to you')
     ap.add_argument('--no-build', action='store_true', help='skip the build at start')
     ap.add_argument('--no-open', action='store_true', help='do not open the browser')
+    ap.add_argument('--research', action='store_true', help='open the local research copy (Chapter 11) instead of the deck')
     ARGS = ap.parse_args()
     ARGS.port = ARGS.port or 8000 + int(ARGS.chapter)
     CH = CHAPTERS[ARGS.chapter]
@@ -338,7 +343,7 @@ if __name__ == '__main__':
         print('building Chapter %s…' % ARGS.chapter, flush=True)
         e = build()
         if e: sys.exit('build failed:\n' + '\n'.join(e))
-    url = 'http://localhost:%d/%s' % (ARGS.port, CH['out'])
+    url = 'http://localhost:%d/%s' % (ARGS.port, CH['research'] if ARGS.research and CH.get('research') else CH['out'])
     try: srv = http.server.ThreadingHTTPServer(('127.0.0.1', ARGS.port), Handler)
     except OSError:   # the port is taken: if by an older edit server (say, one started before an update), replace it
         import signal, time

@@ -6,6 +6,14 @@ python3 decks/edit.py 11
 
 This builds Chapter 11, starts a small server on this Mac only, and opens the deck at `http://localhost:8011/decks/chapter11.html`. Leave the terminal running; Ctrl-C stops it.
 
+**Chapter 11's research copy** (local only, with Benedict's full Subiaco text in the document view) is editable the same way:
+
+```bash
+python3 decks/edit.py 11 --research
+```
+
+It opens `http://localhost:8011/decks/chapter11-research.html`. That address also works while the ordinary edit server is running. Edits save into the same slide file, and the rebuild remakes both the deck and the research copy. The research copy is gitignored, so it is never committed or pushed.
+
 ## In the page
 
 - **Esc** (or **e**) edits the slide on screen. A gold bar appears, every reveal is shown, and the slide's notes open in a panel at the bottom.
