@@ -552,22 +552,22 @@
   {
    "index": 78,
    "n": 79,
-   "title": "Protestants used to believe this.",
+   "title": "(black)",
    "path": "spine",
    "doc": null
   },
   {
    "index": 79,
    "n": 80,
-   "title": "Campbell to Rice From that moment to the present, the march of mind has been onward and up",
-   "path": "Campbell to Rice",
+   "title": "Protestants used to believe this.",
+   "path": "spine",
    "doc": null
   },
   {
    "index": 80,
    "n": 81,
-   "title": "(black)",
-   "path": "spine",
+   "title": "Campbell to Rice From that moment to the present, the march of mind has been onward and up",
+   "path": "Campbell to Rice",
    "doc": null
   },
   {
@@ -1121,7 +1121,7 @@
   76,
   77,
   78,
-  80,
+  79,
   81,
   82,
   83,
@@ -1224,9 +1224,9 @@
   },
   {
    "label": "Campbell to Rice",
-   "fork": 78,
+   "fork": 79,
    "slides": [
-    79
+    80
    ]
   },
   {

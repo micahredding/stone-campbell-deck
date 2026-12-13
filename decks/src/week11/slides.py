@@ -470,12 +470,6 @@ A(LIST('Benedict', 'In summary', [
   ], 'Merged (Micah, 2026-12-12: &ldquo;realizing that &lsquo;unity dignity and reason&rsquo; is the same point as One Reform&rdquo;; he chose &ldquo;One Reform: reason, dignity, religion, society&rdquo;, [ai] wording offered as option B). Micah&rsquo;s points, verbatim (2026-12-12; revised the same day: &ldquo;new point 1: Christianity is the religion of Reason&rdquo;; &ldquo;One Reform: reason, religion, society&rdquo;). His first wording of One Reform: &ldquo;Equal Dignity calls for reform of all society, including freedom of religion, separation of church and state&rdquo;. The eyebrow and title are [ai] wording.'))
 
 # ---------- 6. PROTESTANTS USED TO BELIEVE THIS ----------
-A(CARD('Protestants used to<br>' + G('believe this.'),
-  'Micah: not long ago, Protestants believed what Benedict is saying.', ''))
-A(SIDE(Q('From that moment to the present, the march of mind has been onward and upward&hellip; learning awoke from the slumber of centuries; ' + G('science assumed her proper rank') + '&hellip;',
-    'Alexander Campbell, opening the Rice debate, 1843 &middot; <i>Millennial Harbinger</i> 1843, pp. 529&ndash;30', 'Campbell to Rice')
-  + N('&ldquo;That moment&rdquo; is the Reformation. Same passage: it asserted &ldquo;the rights of man,&mdash;liberty of thought, liberty of speech, and liberty of action.&rdquo;',
-      'Rice, his opponent: &ldquo;With regard to the reformation of the sixteenth century and its glorious results, I perfectly agree with my friend.&rdquo; Common ground, not a Campbell quirk (quote bank C33&ndash;C36). Cut if short.'), CAMPBELL))
 A('<section class="slide" style="padding:0;background:#100d0a"><img src="%s" alt="One Reformation timeline, 1500 to 1800" '
   'style="position:absolute;inset:0;width:100%%;height:100%%;object-fit:contain"><aside class=notes>'
   '&bull; These didn&rsquo;t happen alongside each other by coincidence. They are one reformation.<br>'
@@ -483,6 +477,13 @@ A('<section class="slide" style="padding:0;background:#100d0a"><img src="%s" alt
   '&bull; Simplified (Micah, 2026-12-12): the 95 Theses (1517) and Worms (1521) are one entry, &ldquo;Luther starts the Protestant Reformation&rdquo;; the Virginia Statute (1786), Rights of Man (1789) and First Amendment (1791) are one entry, the Bill of Rights (ratified Dec. 15, 1791 [ai, standard date]).<br>'
   '&bull; Dates checked 2026-12-10 against Britannica and others (note 38). Cautions: the 1517 door posting is &ldquo;according to tradition&rdquo;; the Toleration Act covered dissenting Protestants only; &ldquo;Westphalia: sovereign states&rdquo; is a debated reading.'
   '</aside></section>' % _b64('one-reformation-timeline.png'))
+# Micah, 2026-12-13: "swap 66 67" (the timeline now comes before this card)
+A(CARD('Protestants used to<br>' + G('believe this.'),
+  'Micah: not long ago, Protestants believed what Benedict is saying.', ''))
+A(SIDE(Q('From that moment to the present, the march of mind has been onward and upward&hellip; learning awoke from the slumber of centuries; ' + G('science assumed her proper rank') + '&hellip;',
+    'Alexander Campbell, opening the Rice debate, 1843 &middot; <i>Millennial Harbinger</i> 1843, pp. 529&ndash;30', 'Campbell to Rice')
+  + N('&ldquo;That moment&rdquo; is the Reformation. Same passage: it asserted &ldquo;the rights of man,&mdash;liberty of thought, liberty of speech, and liberty of action.&rdquo;',
+      'Rice, his opponent: &ldquo;With regard to the reformation of the sixteenth century and its glorious results, I perfectly agree with my friend.&rdquo; Common ground, not a Campbell quirk (quote bank C33&ndash;C36). Cut if short.'), CAMPBELL))
 A(LIST('In 300 years', 'Not an accident', [
     'The scientific revolution', 'Modern republics and democracies', 'The nation-state',
     'Freedom of religion', 'Human rights',
