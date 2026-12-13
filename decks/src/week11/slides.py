@@ -663,6 +663,13 @@ A(FULLBG(Q('We must prepare for a new future.',
       'Later catalogues, &ldquo;Atmosphere of Optimism&rdquo;: &ldquo;They go out believing there is no height to which they may not climb&rdquo; (1920&ndash;21, p. 22). The student paper was <i>The Sky-Rocket</i> (1924).',
       'Background: students before the college building, frontispiece of this same 1919&ndash;20 catalogue (<i>Bulletin</i> vol. I no. 1). Scan: FHU Archives, https://fhu.edu/wp-content/uploads/fhc-1919-20.pdf (accessed 2026-12-11).'), 'fhc-1919-building.jpg'))
 
+# Micah, 2026-12-12: "the last turn, before the nice wrap-up with Glover, is that someone will carry on this reformation if we do not. It's the point that the pope highlights, it's the point from the author in 1891 reflecting on our movement."
+A(CARD('Someone will carry on this reformation<br>' + G('if we do not.'),
+  'Micah&rsquo;s words (2026-12-12). The pope&rsquo;s point: when the church becomes closed to reason, reason finds another voice. Garrison&rsquo;s, in 1891, next.', ''))
+A(SIDE(Q('God will raise up others who will carry on this work of reformation until there is a purified and united church in the world.',
+    'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 455', 'If we do not')
+  + N('Moved here from the close (Micah, 2026-12-12: &ldquo;the last turn, before the nice wrap-up with Glover, is that someone will carry on this reformation if we do not&rdquo;). The pope&rsquo;s point too: when the church becomes closed to reason, reason finds another voice (the Benedict summary). Garrison: the work so far is &ldquo;only the beginning of the Reformation which the church needs&rdquo; (p. 455).'), GARRISON))
+
 # ---------- 13. GLOVER AND COMMUNION ----------
 # Micah, 2026-12-12: "make this more into a narrative, not just his quote out of context. Give slides that tell the story about him we're telling."
 A(SIDE(LIST('Victor Glover', 'One of ours', [
@@ -709,9 +716,6 @@ A(SIDE(LIST('April 2026', 'Around the Moon', [
      'No source says he took communion on Artemis II: do not say so. On Easter Sunday, to CBS, from Orion (secondhand, Ross): &ldquo;you&rsquo;re on a spaceship called Earth that was created to give us a place to live in the universe.&rdquo;'), GLOVER_OFFICIAL))
 
 # ---------- 14. CLOSE ----------
-A(SIDE(Q('God will raise up others who will carry on this work of reformation until there is a purified and united church in the world.',
-    'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 455', 'The melody is not finished')
-  + N('Garrison: the work so far is &ldquo;only the beginning of the Reformation which the church needs&rdquo; (p. 455).'), GARRISON))
 A(CARD('Our movement is an expression of<br>' + G('the pursuits of the universal church.'),
   'The manifesto&rsquo;s opening line (live: stone-campbell.micahredding.com/manifesto/). The melody is not ours to finish.', 'The manifesto'))
 A(CARD('Next week: ' + G('every voice.'),
