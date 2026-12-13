@@ -563,9 +563,9 @@ A(SIDE(Q('&ldquo;&hellip;' + 'a Luther had been required in regard to the first;
   + N('Cut at the start (Micah, 2026-12-13): &ldquo;If, therefore,&rdquo;. ', 'Cut (Micah, 2026-12-12): &ldquo;by the one,&rdquo; after &ldquo;to the works of God&rdquo;.', 'The sentence before: &ldquo;It was in science as it was in religion, the ministers of nature, like the ministers of revelation, had lost the key of knowledge.&rdquo;',
       'Scott&rsquo;s ordinals are loose (read literally they reverse); quote it whole and let &ldquo;works of God / words of God&rdquo; carry it. Same page: Luther and others &ldquo;had poured merited contempt upon the entitities and quidities&mdash;the verbiage of the Aristotelian philosophy.&rdquo;',
       'Source: SCRL retyped edition, archive.org scrl-christian-georgetown-ky-vol-1-1837 (quote bank E22).'), WSCOTT))
-A(SIDE(Q('They both may lay equal claim to the word ' + G('Reformation') + '; the one having compass&rsquo;d it in Religion, the other purposing it in Philosophy.',
+A(SIDE(Q('They both may lay equal claim to the word ' + G('Reformation') + '; the one having compass&rsquo;d it in Religion, the other purposing it in [Science].',  # Micah, 2026-12-13: replace philosophy with [Science]
     'Sprat, <i>History of the Royal-Society</i> (1667), p. 371', 'Church and Society')
-  + N('The Royal Society&rsquo;s own historian on our side. Page inferred from running heads.'), SPRAT))
+  + N('The Royal Society&rsquo;s own historian on our side. Page inferred from running heads.', 'Sprat wrote &ldquo;Philosophy&rdquo; (natural philosophy, what we call science); bracketed as [Science] (Micah, 2026-12-13).'), SPRAT))
 
 # ---------- 7b. THE REFORM CONTINUES ----------
 # (Micah 2026-12-11: "The reform was ongoing, and we understood it as ongoing, and needing to be continued in our time by us.")
