@@ -763,7 +763,7 @@ A(SIDE(Q('&ldquo;' + 'Wait, the beauty of communion is that when we take this, w
 A(SIDE(Q('&ldquo;' + 'And when I take communion now, I try to remember that it&rsquo;s just as special as when I did it in space &mdash; not because of where I am, but ' + G('because of who I am.') + '&rdquo;',
     'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Back on earth')
   + N('The end of his answer. We still have this, just as 728b does.'), GLOVER))
-A(SECT('Faith and science', '&ldquo;An ambassador to both sides&rdquo;', '', '[ai] section title wording (Micah, 2026-12-12: &ldquo;For everything after Benedict, put a section title between every real beat, to highlight the point being made&rdquo;).'))
+HIDE(SECT('Faith and science', '&ldquo;An ambassador to both sides&rdquo;', '', '[ai] section title wording (Micah, 2026-12-12: &ldquo;For everything after Benedict, put a section title between every real beat, to highlight the point being made&rdquo;).'))  # dropped, Micah 2026-12-13
 A(SIDE(Q('&ldquo;' + 'And my preacher used to say to me, &lsquo;Yeah, but ' + G('NASA is wrong') + ' because I know the Earth is about 10,000 years old.&rsquo; I said, &lsquo;How do you know that?&rsquo;' + '&rdquo;',
     'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Faith and science')
   + N('Same interview, earlier: &ldquo;it&rsquo;s this idea of &lsquo;creation versus evolution.&rsquo; And I&rsquo;m not a believer in that conflict.&rdquo; Before this line: the Earth is &ldquo;about 4.5 billion years&rdquo; old.', '[ai] Echoes Campbell&rsquo;s &ldquo;twenty-four thousand years&rdquo; and Garfield&rsquo;s &ldquo;millions of years&rdquo;; the pairing is ours, not the source&rsquo;s.'), GLOVER))
