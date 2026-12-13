@@ -134,35 +134,35 @@
    "n": 19,
    "title": "Campbell and the fossils \"There is no bribing of these fossil witnesses.\" Alexander Campbe",
    "path": "spine",
-   "doc": null
+   "doc": "csf"
   },
   {
    "index": 19,
    "n": 20,
    "title": "How long were the days? \"While, then, the last days of the creation-week may have been no ",
    "path": "spine",
-   "doc": null
+   "doc": "csf"
   },
   {
    "index": 20,
    "n": 21,
    "title": "Eight years later, 1847 Letters home to his daughter Campbell sails back to Britain, where",
    "path": "spine",
-   "doc": null
+   "doc": "cl3"
   },
   {
    "index": 21,
    "n": 22,
    "title": "A letter to his daughter \"In this, too, because of its relation to the science of geology,",
    "path": "spine",
-   "doc": null
+   "doc": "cl18"
   },
   {
    "index": 22,
    "n": 23,
    "title": "A letter to his daughter \"In contemplating these huge lizards, inhabitants of climes that ",
    "path": "spine",
-   "doc": null
+   "doc": "cl18"
   },
   {
    "index": 23,
@@ -225,14 +225,14 @@
    "n": 32,
    "title": "\"The skeleton of the American Mastodon\" Natural History Museum, London photo Ricardalovesm",
    "path": "spine",
-   "doc": null
+   "doc": "cl18"
   },
   {
    "index": 32,
    "n": 33,
    "title": "A letter to his daughter \"Though some may be startled at the annunciation, it is neverthel",
    "path": "spine",
-   "doc": null
+   "doc": "cl3"
   },
   {
    "index": 33,
@@ -1284,10 +1284,93 @@
    "key": "gwk",
    "title": "Garfield, “The Ninth Census,” House of Representatives, April 6, 1869, in The Works of James Abram Garfield, ed. B. A. Hinsdale, vol. I (1882), pp. 443–449",
    "short": "Garfield, <i>Works</i> I"
+  },
+  {
+   "index": 3,
+   "key": "csf",
+   "title": "Alexander Campbell, “Supernatural Facts,” an address to the Maysville Lyceum, 1839, in Popular Lectures and Addresses (Philadelphia, 1861; archive.org popularlecturesa00camp), pp. 141–164",
+   "short": "Campbell, “Supernatural Facts” (1839)"
+  },
+  {
+   "index": 4,
+   "key": "cl3",
+   "title": "Alexander Campbell, “Letters from Europe” No. III, to his daughter Clarinda, at sea, May 26, 1847, Millennial Harbinger 1847, pp. 453–463",
+   "short": "Campbell to Clarinda, at sea (1847)"
+  },
+  {
+   "index": 5,
+   "key": "cl18",
+   "title": "Alexander Campbell, “Letters from Europe” No. XVIII, to his daughter Clarinda, London, 1847, Millennial Harbinger 1847, pp. 686–695",
+   "short": "Campbell to Clarinda, London (1847)"
   }
  ],
  "doc_doors": [],
  "quotes": [
+  {
+   "slide": 18,
+   "doc": "csf",
+   "text": "There is no bribing of these fossil witnesses."
+  },
+  {
+   "slide": 18,
+   "doc": "csf",
+   "text": "Supernatural Facts,"
+  },
+  {
+   "slide": 19,
+   "doc": "csf",
+   "text": "While, then, the last days of the creation-week may have been no more than twenty-four hours, the first two or three may have been twenty-four thousand years, for any thing which science or the Bible avers on the subject."
+  },
+  {
+   "slide": 19,
+   "doc": "csf",
+   "text": "Supernatural Facts,"
+  },
+  {
+   "slide": 20,
+   "doc": "cl3",
+   "text": "Letters from Europe"
+  },
+  {
+   "slide": 21,
+   "doc": "cl18",
+   "text": "In this, too, because of its relation to the science of geology, I took more interest than in any of the treasures of the rooms already noted."
+  },
+  {
+   "slide": 21,
+   "doc": "cl3",
+   "text": "Letters from Europe,"
+  },
+  {
+   "slide": 22,
+   "doc": "cl18",
+   "text": "In contemplating these huge lizards, inhabitants of climes that have been, but are not"
+  },
+  {
+   "slide": 22,
+   "doc": "cl18",
+   "text": "we cannot but assent to the revelations of geology, and admit those deductions which assert the long series of ages"
+  },
+  {
+   "slide": 31,
+   "doc": "cl18",
+   "text": "The skeleton of the American Mastodon"
+  },
+  {
+   "slide": 31,
+   "doc": "cl18",
+   "text": "The skeleton of the American Mastodon"
+  },
+  {
+   "slide": 32,
+   "doc": "cl3",
+   "text": "Though some may be startled at the annunciation, it is nevertheless demonstrable from the revelations of geology, from the silent developments of rocks and mountains and from the depths of the seas, that before the Lord created, replenished, and adorned the present earth, he had for untold ages been preparing a comfortable habitation for man."
+  },
+  {
+   "slide": 32,
+   "doc": "cl3",
+   "text": "Letters from Europe,"
+  },
   {
    "slide": 38,
    "doc": "gsm",
@@ -1347,58 +1430,6 @@
   {
    "slide": 10,
    "text": "appealed to his analytical, scientific mind."
-  },
-  {
-   "slide": 18,
-   "text": "There is no bribing of these fossil witnesses."
-  },
-  {
-   "slide": 18,
-   "text": "Supernatural Facts,"
-  },
-  {
-   "slide": 19,
-   "text": "While, then, the last days of the creation-week may have been no more than twenty-four hours, the first two or three may have been twenty-four thousand years, for any thing which science or the Bible avers on the subject."
-  },
-  {
-   "slide": 19,
-   "text": "Supernatural Facts,"
-  },
-  {
-   "slide": 20,
-   "text": "Letters from Europe"
-  },
-  {
-   "slide": 21,
-   "text": "In this, too, because of its relation to the science of geology, I took more interest than in any of the treasures of the rooms already noted."
-  },
-  {
-   "slide": 21,
-   "text": "Letters from Europe,"
-  },
-  {
-   "slide": 22,
-   "text": "In contemplating these huge lizards, inhabitants of climes that have been, but are not"
-  },
-  {
-   "slide": 22,
-   "text": "we cannot but assent to the revelations of geology, and admit those deductions which assert the long series of ages"
-  },
-  {
-   "slide": 31,
-   "text": "The skeleton of the American Mastodon"
-  },
-  {
-   "slide": 31,
-   "text": "The skeleton of the American Mastodon"
-  },
-  {
-   "slide": 32,
-   "text": "Though some may be startled at the annunciation, it is nevertheless demonstrable from the revelations of geology, from the silent developments of rocks and mountains and from the depths of the seas, that before the Lord created, replenished, and adorned the present earth, he had for untold ages been preparing a comfortable habitation for man."
-  },
-  {
-   "slide": 32,
-   "text": "Letters from Europe,"
   },
   {
    "slide": 48,

@@ -2,7 +2,7 @@
 # Same builder as Chapters 4-12 (decks/src/mapdeck.py).
 #   python3 decks/src/week11map/build.py        ->  decks/chapter11.html
 # Edit text in the page: python3 decks/edit.py 11 (decks/EDIT_MODE.md)
-import os, sys
+import os, re, sys
 _H = os.path.dirname(os.path.abspath(__file__))
 _HERE = _H   # kept: the research-copy block below rebinds _H to the html module
 sys.path.insert(0, os.path.join(_H, '..'))
@@ -29,13 +29,17 @@ SECTIONS = [
 # Chapter 11's own documents: the Garfield sources, built by decks/src/week11/build_sources.py (public domain)
 # Micah, 2026-12-12: "find the documents for Garfield's letter, so I have access to them from the slides"
 _bs = open(os.path.join(_H, '..', 'week11', 'build_sources.py')).read()
-GROUPS = eval(_bs[_bs.index('GROUPS = [') + len('GROUPS = '):_bs.index(']\n\nHEAD') + 1])
+_g0 = _bs.index('GROUPS = [') + len('GROUPS = ')
+GROUPS = eval(_bs[_g0:_bs.index('\n]\n', _g0) + 2])
 def docs(between, clean):
     return [{'key': k, 'title': t.split(':')[0] if False else t, 'sub': 'Archive.org OCR text from the research vault; [p. N] marks the printed page',
              'html': clean(open(os.path.join(_HERE, '..', 'week11', 'sources', k + '.html')).read())}
             for k, _f, _a, _b, _p, t in GROUPS]
 def doc_order(vis, K):
     has = lambda *k: [K.index(x) for x in k if x in K]
+    if '<i>Popular Lectures</i>' in vis: return has('csf')
+    if re.search(r'Harbinger</i> 1847, pp?\. 69\d', vis): return has('cl18')
+    if re.search(r'Harbinger</i> 1847, pp?\. 45\d', vis): return has('cl3')
     if 'Smith I' in vis: return has('gsm')
     if '<i>Works</i>, ed. Hinsdale' in vis: return has('gwk')
     if 'Science at Hiram' in vis: return has('ghe', 'gsm')
@@ -44,7 +48,7 @@ CONF = {
     'part': '11', 'key': 'w11', 'chapter': 'Chapter 11', 'title': 'Chapter 11 &middot; Science &amp; Reason',
     'page_title': 'Chapter 11 &middot; Science &amp; Reason',
     'out': 'decks/chapter11.html', 'source': 'decks/src/week11/slides.py', 'built_by': 'decks/src/week11map/build.py',
-    'side': SIDE, 'sections': SECTIONS, 'docs': docs, 'short': dict(R.SHORT, gsm='Smith, <i>Life and Letters</i> I', ghe='Hinsdale, <i>Garfield and Education</i>', gwk='Garfield, <i>Works</i> I'), 'doc_doors': [], 'doc_order': doc_order,
+    'side': SIDE, 'sections': SECTIONS, 'docs': docs, 'short': dict(R.SHORT, gsm='Smith, <i>Life and Letters</i> I', ghe='Hinsdale, <i>Garfield and Education</i>', gwk='Garfield, <i>Works</i> I', csf='Campbell, &ldquo;Supernatural Facts&rdquo; (1839)', cl3='Campbell to Clarinda, at sea (1847)', cl18='Campbell to Clarinda, London (1847)'), 'doc_doors': [], 'doc_order': doc_order,
 }
 mapdeck.build(CONF)
 
