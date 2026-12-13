@@ -606,7 +606,7 @@ A(SIDE(Q('for the benefit and use of life; and that they perfect and ' + G('gove
 A(SIDE(Q('the entrance into&hellip; the sciences, being not much other than the entrance into the kingdom of heaven, whereinto none may enter except ' + G('as a little child.'),
     'Bacon, <i>Novum Organum</i> I.68', 'Bacon: humility')
   + N('Matt. 18:3. The scientist enters the way the disciple enters.', 'Shortened at Micah&rsquo;s request; the full text: &ldquo;the entrance into the kingdom of man, founded on the sciences, being not much other than the entrance into the kingdom of heaven&rdquo;.'), BACON))
-A(SIDE(Q('they have freely admitted Men of different Religions, Countries, and Professions of Life',
+HIDE(SIDE(Q('they have freely admitted Men of different Religions, Countries, and Professions of Life',
     'Thomas Sprat, <i>History of the Royal-Society</i> (1667), p. 63', 'The Royal Society')
   + N('Founded 1660; Boyle a founding fellow; Newton its president 1703&ndash;27.',
       'Say &ldquo;one of the oldest scientific societies in the world, still meeting today&rdquo; or &ldquo;which calls itself the oldest scientific academy in continuous existence&rdquo; (royalsociety.org). Not &ldquo;longest-running&rdquo;: the Leopoldina (1652) is older.',
@@ -648,16 +648,16 @@ A(LIST('In their own words', 'The Bible in their hands', [
     '&ldquo;It seems like a new book.&rdquo; <span style="color:var(--bone-dim);font-size:.6em">&mdash; Mrs. William Smith, Indiana, 1847</span>',
     '&ldquo;I have no education&hellip; I am a free man, and have a right to read any work I choose.&rdquo; <span style="color:var(--bone-dim);font-size:.6em">&mdash; H. O. Smith, 1853</span>',
   ], 'MH 1834, p. 186; MH 1848, p. 119; MH 1854, pp. 618&ndash;20 (note 26; page images read 2026-12-08). The third line joins two sentences on p. 620 with an ellipsis.'))
-A(CARD('&ldquo;My sheep ' + G('know my voice.&rdquo;'), 'John 10:27. Micah&rsquo;s link.', ''))
-A(SIDE(Q('&ldquo;' + 'It was and is the merit of the Enlightenment to have again proposed these ' + G('original values of Christianity') + ' and of having given back to reason its own voice.' + '&rdquo;',
+HIDE(CARD('&ldquo;My sheep ' + G('know my voice.&rdquo;'), 'John 10:27. Micah&rsquo;s link.', ''))
+HIDE(SIDE(Q('&ldquo;' + 'It was and is the merit of the Enlightenment to have again proposed these ' + G('original values of Christianity') + ' and of having given back to reason its own voice.' + '&rdquo;',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'A child of the Enlightenment?')
   + N('The callback to &ldquo;What we usually hear&rdquo; (the Encyclopedia, p. 55). Micah, 2026-12-12: &ldquo;do the callback. Don&rsquo;t say lineage not insult; say the Benedict line about proposing the original values of christianity back to itself.&rdquo;',
       'Same sentence as the earlier Benedict slide (&ldquo;The embarrassing admission&rdquo;), here whole. Checked against the Library text (ratzinger2008essential).'), BENEDICT))
 
 # ---------- 12. IT POINTS FORWARD ----------
-A(SIDE(Q('perpetual progress in the knowledge of our Lord Jesus Christ',
+A(SIDE(Q('In its efforts to free the human mind and conscience from the fetters forged by past generations, thereby making possible what God evidently intends, ' + G('perpetual progress in the knowledge of our Lord Jesus Christ') + ' and of his wonderful revelation.',
     'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 453', 'Garrison, 1891')
-  + N('Garrison: the movement must keep investigating &ldquo;or it must cease to be a movement and become only a monument&rdquo; (pp. 455&ndash;56). &ldquo;We help it by facing the future, not the past&rdquo; (p. 455).'), GARRISON))
+  + N('Fuller form (Micah, 2026-12-12). Item 7 of Garrison&rsquo;s list, &ldquo;What This Reformation Has Contributed to Religious Thought&rdquo;: &ldquo;In what respects has this reformatory movement contributed to the progress of religious thought&hellip;?&rdquo; (pp. 452&ndash;53). Checked against the vault transcription proofread against the page images.', 'Garrison: the movement must keep investigating &ldquo;or it must cease to be a movement and become only a monument&rdquo; (pp. 455&ndash;56). &ldquo;We help it by facing the future, not the past&rdquo; (p. 455).'), GARRISON))
 
 # Micah, 2026-12-12: moved here from after the space images, to the forward ending.
 A(FULLBG(Q('We must prepare for a new future.',
@@ -667,11 +667,11 @@ A(FULLBG(Q('We must prepare for a new future.',
       'Background: students before the college building, frontispiece of this same 1919&ndash;20 catalogue (<i>Bulletin</i> vol. I no. 1). Scan: FHU Archives, https://fhu.edu/wp-content/uploads/fhc-1919-20.pdf (accessed 2026-12-11).'), 'fhc-1919-building.jpg'))
 
 # Micah, 2026-12-12: "the last turn, before the nice wrap-up with Glover, is that someone will carry on this reformation if we do not. It's the point that the pope highlights, it's the point from the author in 1891 reflecting on our movement."
-A(CARD('Someone will carry on this reformation<br>' + G('if we do not.'),
-  'Micah&rsquo;s words (2026-12-12). The pope&rsquo;s point: when the church becomes closed to reason, reason finds another voice. Garrison&rsquo;s, in 1891, next.', ''))
 A(SIDE(Q('God will raise up others who will carry on this work of reformation until there is a purified and united church in the world.',
     'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 455', 'If we do not')
   + N('Moved here from the close (Micah, 2026-12-12: &ldquo;the last turn, before the nice wrap-up with Glover, is that someone will carry on this reformation if we do not&rdquo;). The pope&rsquo;s point too: when the church becomes closed to reason, reason finds another voice (the Benedict summary). Garrison: the work so far is &ldquo;only the beginning of the Reformation which the church needs&rdquo; (p. 455).'), GARRISON))
+A(CARD('Someone will carry on this reformation<br>' + G('if we do not.'),
+  'Micah&rsquo;s words (2026-12-12). The pope&rsquo;s point: when the church becomes closed to reason, reason finds another voice. Garrison&rsquo;s, in 1891, just before (order swapped, Micah, 2026-12-12).', ''))
 
 # ---------- 13. GLOVER AND COMMUNION ----------
 # Micah, 2026-12-12: "make this more into a narrative, not just his quote out of context. Give slides that tell the story about him we're telling."

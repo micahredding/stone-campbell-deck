@@ -20,7 +20,7 @@ SIDE = [
     ('Campbell to Rice', 'the march of mind has been onward and upward', 'the march of mind has been onward and upward'),
     ('More voices', 'The naturall Philosophie of Aristotle', 'the office of a true priest of the sense'),  # Micah 2026-12-12: V is evidence, no extra complexity
     ('The reform continues', 'The reform continues', 'ours to continue in our time'),
-    ('The Bible in their hands', 'The Bible in their hands', 'The Bible in their hands'),
+    ('The Bible in their hands', 'enshrouded in an impenetrable mystery', 'The Bible in their hands'),  # Micah 2026-12-12: Garrison's "Before" joins it
 ]
 SECTIONS = [
     # anchors: a data-a marker on the slide, not its words, so editing the words (decks/edit.py) never breaks the build
