@@ -415,11 +415,12 @@ def BULLETS(eyebrow, items, note, size='clamp(30px,7.2vmin,96px)'):   # a list w
     return LIST(eyebrow, '', [bul + it for it in items], note,
                 size=size + ';padding-left:1.1em;text-indent:-1.1em;line-height:1.2', gap='3.2vmin').replace('<h2 style="max-width:none"></h2>', '')
 A(BULLETS('So far', [
+    # Micah, 2026-12-13: reworded to match the left column of 'The mirror' (slide 64), gold on the same words
     'Nature reveals God',
-    'Science was evangelism',
-    'Non-creedalism meant openness to scientific discovery',
-    'The Enlightenment',
-  ], 'Micah&rsquo;s points, verbatim (2026-12-12). The fourth leads into the usual charge, next: the movement as a child of the Enlightenment.'))
+    'Science against ' + G('atheism'),
+    'No creed: ' + G('open') + ' to discovery',
+    'Children of the ' + G('Enlightenment') + '?',
+  ], 'Micah&rsquo;s points (2026-12-12), reworded 2026-12-13 to match the mirror&rsquo;s &ldquo;We said&rdquo; column (was: Science was evangelism; Non-creedalism meant openness to scientific discovery; The Enlightenment). The fourth leads into the usual charge, next: the movement as a child of the Enlightenment.'))
 # ---------- 5. THE TURN: BENEDICT ----------
 A(Q('&ldquo;' + 'The symbolism of the name &lsquo;Bacon College&rsquo; pointed to the grounding of the Stone-Campbell Movement ' + G('in the rationalism of the Enlightenment.') + '&rdquo;',
     'Richard L. Harrison, Jr., &ldquo;Bacon College,&rdquo; <i>Encyclopedia of the Stone-Campbell Movement</i> (2004), p. 55', 'What we usually hear')
