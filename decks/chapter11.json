@@ -258,100 +258,100 @@
   {
    "index": 36,
    "n": 37,
-   "title": "1831-1881 James A. Garfield Lawyer Mathematician Christian college president Civil War gen",
+   "title": "Why we could be open to science Science and Creeds",
    "path": "spine",
    "doc": null
   },
   {
    "index": 37,
    "n": 38,
-   "title": "Chagrin Falls, Ohio December 27-31, 1858 The debate William Denton: English-born geologist",
+   "title": "A Presbyterian admits it \"[The Westminster Confession] if rigidly enforced, would excommun",
    "path": "spine",
    "doc": null
   },
   {
    "index": 38,
    "n": 39,
+   "title": "No creed, so no \"six days\" clause to defend.",
+   "path": "spine",
+   "doc": null
+  },
+  {
+   "index": 39,
+   "n": 40,
+   "title": "1831-1881 James A. Garfield Lawyer Mathematician Christian college president Civil War gen",
+   "path": "spine",
+   "doc": null
+  },
+  {
+   "index": 40,
+   "n": 41,
+   "title": "Chagrin Falls, Ohio December 27-31, 1858 The debate William Denton: English-born geologist",
+   "path": "spine",
+   "doc": null
+  },
+  {
+   "index": 41,
+   "n": 42,
    "title": "The proposition \"Man, animals and vegetables came into existence by the operation of the l",
    "path": "The proposition",
    "doc": "gsm"
   },
   {
-   "index": 39,
-   "n": 40,
-   "title": "Getting ready \"that debate will be the greatest occasion of my life thus far and I must gi",
-   "path": "spine",
-   "doc": "gsm"
-  },
-  {
-   "index": 40,
-   "n": 41,
-   "title": "Getting ready \"The whole subject of Fossil Geology, Zoology Botany, Diversity of Language ",
-   "path": "spine",
-   "doc": "gsm"
-  },
-  {
-   "index": 41,
-   "n": 42,
-   "title": "The debate \"I refused to be swerved and continued my examination of the Development theory",
-   "path": "spine",
-   "doc": "gsm"
-  },
-  {
    "index": 42,
    "n": 43,
-   "title": "Millions of years \"Bro Collins says that a few Christians are quite unsettled because Dent",
+   "title": "Getting ready \"that debate will be the greatest occasion of my life thus far and I must gi",
    "path": "spine",
    "doc": "gsm"
   },
   {
    "index": 43,
    "n": 44,
-   "title": "After the debate \"I am bound to carry the war into Carthage and pursue that miserable athe",
+   "title": "Getting ready \"The whole subject of Fossil Geology, Zoology Botany, Diversity of Language ",
    "path": "spine",
    "doc": "gsm"
   },
   {
    "index": 44,
    "n": 45,
-   "title": "After the debate \"the battle of the evidences must now be fought on the field of the natur",
+   "title": "The debate \"I refused to be swerved and continued my examination of the Development theory",
    "path": "spine",
    "doc": "gsm"
   },
   {
    "index": 45,
    "n": 46,
+   "title": "Millions of years \"Bro Collins says that a few Christians are quite unsettled because Dent",
+   "path": "spine",
+   "doc": "gsm"
+  },
+  {
+   "index": 46,
+   "n": 47,
+   "title": "After the debate \"I am bound to carry the war into Carthage and pursue that miserable athe",
+   "path": "spine",
+   "doc": "gsm"
+  },
+  {
+   "index": 47,
+   "n": 48,
+   "title": "After the debate \"the battle of the evidences must now be fought on the field of the natur",
+   "path": "spine",
+   "doc": "gsm"
+  },
+  {
+   "index": 48,
+   "n": 49,
    "title": "After the debate Science at Hiram A geology class that \"recited at five o'clock in the mor",
    "path": "spine",
    "doc": "ghe"
   },
   {
-   "index": 46,
-   "n": 47,
+   "index": 49,
+   "n": 50,
    "title": "Garfield \"This age... recognizes more fully than any other the reign of law; that not phys",
    "path": "The reign of law",
    "doc": "gwk"
-  },
-  {
-   "index": 47,
-   "n": 48,
-   "title": "Why we could be open to science Science and Creeds",
-   "path": "spine",
-   "doc": null
-  },
-  {
-   "index": 48,
-   "n": 49,
-   "title": "A Presbyterian admits it \"[The Westminster Confession] if rigidly enforced, would excommun",
-   "path": "spine",
-   "doc": null
-  },
-  {
-   "index": 49,
-   "n": 50,
-   "title": "No creed, so no \"six days\" clause to defend.",
-   "path": "spine",
-   "doc": null
   },
   {
    "index": 50,
@@ -1102,16 +1102,16 @@
   32,
   36,
   37,
+  38,
   39,
   40,
-  41,
   42,
   43,
   44,
   45,
+  46,
   47,
   48,
-  49,
   50,
   51,
   52,
@@ -1224,16 +1224,16 @@
   },
   {
    "label": "The reign of law",
-   "fork": 45,
+   "fork": 48,
    "slides": [
-    46
+    49
    ]
   },
   {
    "label": "The proposition",
-   "fork": 37,
+   "fork": 40,
    "slides": [
-    38
+    41
    ]
   },
   {
@@ -1408,52 +1408,52 @@
    "text": "Letters from Europe,"
   },
   {
-   "slide": 38,
+   "slide": 41,
    "doc": "gsm",
    "text": "Man, animals and vegetables came into existence by the operation of the laws of spontaneous generation and progressive development, and there is no evidence that there was ever any exertion of direct creative power on this planet."
   },
   {
-   "slide": 39,
+   "slide": 42,
    "doc": "gsm",
    "text": "that debate will be the greatest occasion of my life thus far and I must give myself all the book advantages I can."
   },
   {
-   "slide": 40,
+   "slide": 43,
    "doc": "gsm",
    "text": "The whole subject of Fossil Geology, Zoology & Botany, Diversity of Language & Unity of the Human Race—all come in as parts and links in the Discussion."
   },
   {
-   "slide": 41,
+   "slide": 44,
    "doc": "gsm",
    "text": "I refused to be swerved and continued my examination of the Development theory till he was forced into the line of battle again."
   },
   {
-   "slide": 42,
+   "slide": 45,
    "doc": "gsm",
    "text": "Bro Collins says that a few Christians are quite unsettled because Denton said & I admitted that the world had existed millions of years. I am astonished at the ignorance of the masses on these subjects."
   },
   {
-   "slide": 43,
+   "slide": 46,
    "doc": "gsm",
    "text": "I am bound to carry the war into Carthage and pursue that miserable atheism to its hole."
   },
   {
-   "slide": 44,
+   "slide": 47,
    "doc": "gsm",
    "text": "the battle of the evidences must now be fought on the field of the natural sciences"
   },
   {
-   "slide": 45,
+   "slide": 48,
    "doc": "ghe",
    "text": "recited at five o’clock in the morning"
   },
   {
-   "slide": 45,
+   "slide": 48,
    "doc": "gsm",
    "text": "Geology and Religion"
   },
   {
-   "slide": 46,
+   "slide": 49,
    "doc": "gwk",
    "text": "recognizes more fully than any other the reign of law; that not physical nature alone, but man and great communities of men, are modified and controlled by laws which are as old as creation. It is a part of that great reform which Bacon applied to science, and which modern nations are applying to politics."
   }
@@ -1468,7 +1468,7 @@
    "text": "appealed to his analytical, scientific mind."
   },
   {
-   "slide": 48,
+   "slide": 37,
    "text": "if rigidly enforced, would excommunicate a large proportion of the United Presbyterian church herself, for some do not believe what is taught in the Westminster Confession, in the chapter on creation, in its geological bearings."
   },
   {

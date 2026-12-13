@@ -216,6 +216,21 @@ A(SKY('crystal-palace-megalosaurus.jpg', 'Crystal Palace, 1854',
       '[ai] Benjamin Waterhouse Hawkins&rsquo;s life-size concrete Megalosaurus, commissioned in 1852 for the Crystal Palace grounds (Wikipedia, &ldquo;Megalosaurus&rdquo;), still in Crystal Palace Park, London. Seven years after Campbell&rsquo;s letter: how his generation pictured it, a giant four-legged lizard. '
       'Photo: Chris Sampson (Flickr), May 22, 2011, CC BY 2.0.',
       credit='Crystal Palace Park, London &middot; photo Chris Sampson, Flickr, via Wikimedia Commons, CC BY 2.0'))
+# Micah, 2026-12-12: "Move the no creed section right after Garfield"
+A(SECT('Why we could be open to science', 'Science and Creeds', '', 'Micah (2026-12-12).'))
+HIDE(SIDE(Q('Were all students of the Bible taught to apply the same rules of interpretation to its pages, there would be ' + G('a greater uniformity in opinion and sentiment than ever resulted from the simple adoption of any written creed.'),
+    'Campbell, &ldquo;Tracts for the People No. III,&rdquo; <i>Millennial Harbinger</i> 1846, p. 13', 'Rules, not creeds')
+  + N('The tract reprints his 1835 treatise on interpretation from <i>Christianity Restored</i>. A shared method unites better than a shared conclusion.'), CAMPBELL))
+A(Q('&ldquo;' + '[The Westminster Confession] if rigidly enforced, would excommunicate a large proportion of the United Presbyterian church herself, for some do not believe what is taught in the Westminster Confession, ' + G('in the chapter on creation, in its geological bearings.') + '&rdquo;',
+    'W. C. McCune, a United Presbyterian pastor, quoted by C. L. Loos, &ldquo;Christian Union,&rdquo; <i>Millennial Harbinger</i> 1866, p. 172', 'A Presbyterian admits it')
+  + N('Our editors printed this as proof of their plea: &ldquo;human creeds are the true causes of divisions&rdquo; (Loos, same page). A Presbyterian had a creation chapter to defend against geology; we had none. Checked against the page image.',
+      'Also: Campbell, MH 1855, p. 68: &ldquo;No man ever had a mathematical creed, nor an astronomical, geological, or speculative creed.&rdquo; (He means creeds are for facts of the gospel, not systems.)'))
+A(CARD('No creed,<br>' + G('so no &ldquo;six days&rdquo; clause to defend.'),
+  'Westminster IV.1 binds &ldquo;in the space of six days&rdquo;; we bound no inference (note 37 B). Binding an inference is heresy (1832).', ''))
+HIDE(CARD('We bound ourselves to Christ and to the facts.<br>' + G('Science can cost us an opinion.<br>It cannot cost us the faith.'),
+  '[ai] draft wording for Micah (outline step 11).', ''))
+# Micah, 2026-12-13: "put Science and Creeds section after AC and before Garfield section"
+
 # ---------- 3. GARFIELD ----------
 A(SIDE(LIST('1831&ndash;1881', 'James A. Garfield', [
     'Lawyer', 'Mathematician', 'Christian college president', 'Civil War general',
@@ -264,21 +279,6 @@ A(SIDE(Q('&ldquo;' + 'This age&hellip; recognizes more fully than any other ' + 
   + N('&ldquo;It&rdquo; is the age&rsquo;s recognition of the reign of law, the sentence before, now on screen (Micah asked, 2026-12-11). Speech in the House on the bill for the ninth census. The ellipsis drops &ldquo;is pre-eminently distinguished by the fact that it&rdquo;. Checked against the vault text of <i>Works</i> I, p. 444.',
       'Garfield, a Disciples preacher before he was president; in 1858 he debated the materialist William Denton.',
       'Hold this sentence: it is the whole chapter in one line.'), GARFIELD))
-
-
-# Micah, 2026-12-12: "Move the no creed section right after Garfield"
-A(SECT('Why we could be open to science', 'Science and Creeds', '', 'Micah (2026-12-12).'))
-HIDE(SIDE(Q('Were all students of the Bible taught to apply the same rules of interpretation to its pages, there would be ' + G('a greater uniformity in opinion and sentiment than ever resulted from the simple adoption of any written creed.'),
-    'Campbell, &ldquo;Tracts for the People No. III,&rdquo; <i>Millennial Harbinger</i> 1846, p. 13', 'Rules, not creeds')
-  + N('The tract reprints his 1835 treatise on interpretation from <i>Christianity Restored</i>. A shared method unites better than a shared conclusion.'), CAMPBELL))
-A(Q('&ldquo;' + '[The Westminster Confession] if rigidly enforced, would excommunicate a large proportion of the United Presbyterian church herself, for some do not believe what is taught in the Westminster Confession, ' + G('in the chapter on creation, in its geological bearings.') + '&rdquo;',
-    'W. C. McCune, a United Presbyterian pastor, quoted by C. L. Loos, &ldquo;Christian Union,&rdquo; <i>Millennial Harbinger</i> 1866, p. 172', 'A Presbyterian admits it')
-  + N('Our editors printed this as proof of their plea: &ldquo;human creeds are the true causes of divisions&rdquo; (Loos, same page). A Presbyterian had a creation chapter to defend against geology; we had none. Checked against the page image.',
-      'Also: Campbell, MH 1855, p. 68: &ldquo;No man ever had a mathematical creed, nor an astronomical, geological, or speculative creed.&rdquo; (He means creeds are for facts of the gospel, not systems.)'))
-A(CARD('No creed,<br>' + G('so no &ldquo;six days&rdquo; clause to defend.'),
-  'Westminster IV.1 binds &ldquo;in the space of six days&rdquo;; we bound no inference (note 37 B). Binding an inference is heresy (1832).', ''))
-HIDE(CARD('We bound ourselves to Christ and to the facts.<br>' + G('Science can cost us an opinion.<br>It cannot cost us the faith.'),
-  '[ai] draft wording for Micah (outline step 11).', ''))
 
 
 # ---------- 3b. BACON COLLEGE (own beat after Garfield, Micah 2026-12-11) ----------
