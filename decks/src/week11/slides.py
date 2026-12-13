@@ -757,7 +757,7 @@ A(SIDE(Q('&ldquo;' + '[When] I finally found my communion supplies and had commu
 A(SIDE(Q('&ldquo;' + 'And when I finished that prayer, what I realized was ' + G('being in space doesn&rsquo;t make taking communion special.') + '&rdquo;',
     'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'The realization')
   + N('The next sentence: &ldquo;The fact that God said not just, &lsquo;Remember me, remember what I did for you&rsquo; &mdash; he said, &lsquo;Do this, take this action&hellip;&rsquo;&rdquo;'), GLOVER))
-A(SIDE(Q('&ldquo;' + 'Wait, the beauty of communion is that when we take this, we&rsquo;re all together in God&rsquo;s presence, thinking about the sacrifice that was made, the lives that we&rsquo;re supposed to live now ' + G('and his return.') + '&rdquo;',
+A(SIDE(Q('&ldquo;' + 'the beauty of communion is that when we take this, we&rsquo;re all together in God&rsquo;s presence, thinking about the sacrifice that was made, the lives that we&rsquo;re supposed to live now ' + G('and his return.') + '&rdquo;',  # Micah 2026-12-13: cut "Wait, "
     'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Communion in orbit')
   + N('Past, present and future at one table. The future the whole chapter has pointed at is in the bread and cup.', 'Then: &ldquo;Wow, I should have known that before getting here. But now I know that in my bones because I&rsquo;m doing this in space.&rdquo;'), GLOVER))
 A(SIDE(Q('&ldquo;' + 'And when I take communion now, I try to remember that it&rsquo;s just as special as when I did it in space &mdash; not because of where I am, but ' + G('because of who I am.') + '&rdquo;',
