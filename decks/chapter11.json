@@ -917,7 +917,7 @@
    "index": 130,
    "n": 131,
    "title": "Garrison, 1891 In its efforts to free the human mind and conscience from the fetters forge",
-   "path": "spine",
+   "path": "Garrison, 1891",
    "doc": null
   },
   {
@@ -979,7 +979,7 @@
   {
    "index": 139,
    "n": 140,
-   "title": "Victor Glover One of ours NASA astronaut and U.S. Navy captain Southeast Church of Christ,",
+   "title": "Victor Glover NASA astronaut and U.S. Navy captain Southeast Church of Christ, Friendswood",
    "path": "spine",
    "doc": null
   },
@@ -1158,7 +1158,6 @@
   127,
   128,
   129,
-  130,
   131,
   132,
   133,
@@ -1265,6 +1264,13 @@
     108,
     109,
     110
+   ]
+  },
+  {
+   "label": "Garrison, 1891",
+   "fork": 129,
+   "slides": [
+    130
    ]
   },
   {

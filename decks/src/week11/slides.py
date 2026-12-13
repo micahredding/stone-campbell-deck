@@ -706,7 +706,7 @@ A(SIDE(Q('It was but carrying out to its legitimate results the Protestant battl
 A(SIDE(Q('<i>We</i> may, indeed, fail through faithlessness to these truths which it has been our mission to emphasize, but if so, and in <i>any</i> event, ' + G('God will raise up others who will carry on this work of reformation') + ' until there is a purified and united church in the world.',
     'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 455', 'If we do not')
   + N('Fuller form (Micah, 2026-12-12). The sentence before: &ldquo;This is not saying that the success of the gospel depends on <i>our</i> advocacy of these principles, but only that the principles themselves are so vital, so fundamental, that they cannot fail if Christianity succeeds.&rdquo; Checked against the vault transcription proofread against the page images (91 Extracted Text, Manifesto Evidence, garrison-1891).'), GARRISON))
-A(SIDE(Q('We help it by ' + G('recognizing for what purpose God has raised us up,') + ' and by discerning the times in which we live. We help it by facing the future, not the past.',
+A(SIDE(Q('We help it by ' + G('recognizing for what purpose God has raised us up,') + ' and by discerning the times in which we live. ' + G('We help it by facing the future, not the past.'),  # Micah 2026-12-13: highlight
     'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 455', 'Why we were raised up')
   + N('&ldquo;It&rdquo; is &ldquo;such a glorious consummation&rdquo;: a purified and united church (the sentence before: &ldquo;It is ours to help or to hinder such a glorious consummation&rdquo;). He goes on: we hinder it &ldquo;by failing to see that what has been accomplished is only the beginning of the Reformation which the church needs,&rdquo; and the movement must keep investigating &ldquo;or it must cease to be a <i>movement</i> and become only a <i>monument</i>&rdquo; (pp. 455&ndash;56). Checked against the vault transcription proofread against the page images (91 Extracted Text, Manifesto Evidence, garrison-1891).'), GARRISON))
 A(CARD('Someone will carry on this reformation<br>' + G('if we do not.'),
@@ -737,7 +737,7 @@ A(Q('&ldquo;' + 'I want to be able to take ' + G('the talents that God has bless
 
 # ---------- 13. GLOVER AND COMMUNION ----------
 # Micah, 2026-12-12: "make this more into a narrative, not just his quote out of context. Give slides that tell the story about him we're telling."
-A(SIDE(LIST('Victor Glover', 'One of ours', [
+A(SIDE(LIST('', 'Victor Glover', [  # Micah 2026-12-13: "replace One of Ours with Victor Glover" (eyebrow, which also said Victor Glover, cleared)
     'NASA astronaut and U.S. Navy captain',
     'Southeast Church of Christ, Friendswood, Texas, about six miles from Space Center Houston',
     'November 2020: launches to the space station, for 168 days',
