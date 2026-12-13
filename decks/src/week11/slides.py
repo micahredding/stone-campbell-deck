@@ -17,6 +17,10 @@ PATDEFS, CHRISTENDOM_CSS = w8.PATDEFS, w8.CHRISTENDOM_CSS
 QK, LIST, K = w8.QK, w8.LIST, w8.K
 SIDEBG, SECT = w10.SIDEBG, w10.SECT
 
+# The public copy (CH11_PUBLIC=1, built for the class site; Micah, 2026-12-13: "this is how it was taught... push a copy to the live s-c site"):
+# leaves out the two images not cleared for publication (the Dicus portrait; Christianity Today's reactor image, replaced by its citation)
+# and shows the CC BY-SA credit on the Benedict photo (images/SOURCES.md).
+PUBLIC = os.environ.get('CH11_PUBLIC') == '1'
 S = []
 A = S.append
 def HIDE(slide): pass
@@ -49,6 +53,9 @@ def FULLBG(slide, img, dim=.38):
 
 
 def SIDE(slide, img, **kw):
+    if PUBLIC and img == DICUS: return slide   # not cleared for publication: the slide without the portrait
+    if PUBLIC and img == BENEDICT:   # CC BY-SA 3.0: the credit on the slide itself
+        slide = slide.replace('<aside class=notes>', '<div class=cite style="position:absolute;right:2.2vmin;bottom:5.4vmin;font-size:clamp(10px,1.5vmin,16px);opacity:.8">Photo: WDKrause, Wikimedia Commons, CC BY-SA 3.0</div><aside class=notes>', 1)
     # Chapter 10's portrait at the left, fading into the dark, with the text moved right (Micah, 2026-12-11: Benedict "as we did with the last deck")
     # Micah, 2026-12-11: "brighten all the person photos that underlay text"; Benedict and Garfield "move to the right, fade in a little bit more"; "brighten Garrison"
     kw.setdefault('dim', LOOK.get(img, {}).get('dim', .62))
@@ -778,7 +785,9 @@ A(FULLBG(Q('We must prepare for a new future.',
 
 # ---------- 12b. ABILENE CHRISTIAN'S REACTOR (Micah, 2026-12-13: "then a thing about the ACU nuclear reactor, then Glover") ----------
 # Micah, 2026-12-13: sent CT's post image (screenshot of the Christianity Today Facebook post, Dec. 2026)
-A('<section class="slide" style="padding:0;background:#100d0a"><img src="%s" alt="Christianity Today: As data centers strain the grid, a Christian college builds a nuclear reactor" '
+A(CARD('<i>Christianity Today</i>, December 10, 2026:<br>' + G('&ldquo;As Data Centers Strain the Grid, a Christian College Builds a Nuclear Reactor&rdquo;'),
+  'Public copy: the article&rsquo;s image is not shown here (&copy; <i>Christianity Today</i>). Adam MacInnis, Dec. 10, 2026.', '', ';font-size:5.6vmin;line-height:1.25') if PUBLIC else
+  '<section class="slide" style="padding:0;background:#100d0a"><img src="%s" alt="Christianity Today: As data centers strain the grid, a Christian college builds a nuclear reactor" '
   'style="position:absolute;inset:0;width:100%%;height:100%%;object-fit:contain"><aside class=notes>'
   '&bull; <i>Christianity Today</i>, December 2026: Adam MacInnis, &ldquo;As Data Centers Strain the Grid, a Christian College Builds a Nuclear Reactor&rdquo; (Dec. 10, 2026).<br>'
   '&bull; Image: CT&rsquo;s own post of the story (cropped from a screenshot Micah supplied, 2026-12-13). The worker in the photo is not named in the post.'

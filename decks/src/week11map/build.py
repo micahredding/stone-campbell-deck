@@ -61,6 +61,15 @@ i = src.index('def slim('); j = src.index("slim('decks/chapter8.html')")
 exec(src[i:j])
 slim('decks/chapter11.html')
 
+# The taught Chapter 11 for the public site (Micah, 2026-12-13: "Ok this is how it was taught. Save it as is, push a copy to the live s-c site."):
+# the spine only, images slimmed to 960 px; CH11_PUBLIC drops the two images not cleared for publication and credits the Benedict photo. Not committed here.
+# Publish with stone-campbell's scripts/strip-deck-notes.mjs decks/chapter11-taught.html site/decks/week-11.html.
+os.environ['CH11_PUBLIC'] = '1'
+sys.modules.pop('slides', None)
+mapdeck.build(dict(CONF, key='w11t', out='decks/chapter11-taught.html', doc_doors=[], drop_side=True))
+del os.environ['CH11_PUBLIC']; sys.modules.pop('slides', None)
+slim('decks/chapter11-taught.html', max_side=960)
+
 # ---- Micah's research copy (local only; gitignored, never pushed) -------------------------------
 # Micah, 2026-12-12: "pull the document into the slideshow material so I can view the quotes in the deck itself";
 # "This isn't part of what goes on the live site. It's just for my research and evaluation purposes."
