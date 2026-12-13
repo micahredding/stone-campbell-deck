@@ -594,28 +594,28 @@
   {
    "index": 84,
    "n": 85,
-   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
-   "path": "spine",
+   "title": "A reformation of medicine \"The naturall Philosophie of Aristotle doth differ from the true",
+   "path": "More voices",
    "doc": null
   },
   {
    "index": 85,
    "n": 86,
-   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
-   "path": "spine",
+   "title": "1650s England Reform the universities next Thomas Culpeper, 1655: dethrone \"the pope in ph",
+   "path": "More voices",
    "doc": null
   },
   {
    "index": 86,
    "n": 87,
-   "title": "A reformation of medicine \"The naturall Philosophie of Aristotle doth differ from the true",
+   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
    "path": "More voices",
    "doc": null
   },
   {
    "index": 87,
    "n": 88,
-   "title": "1650s England Reform the universities next Thomas Culpeper, 1655: dethrone \"the pope in ph",
+   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
    "path": "More voices",
    "doc": null
   },
@@ -658,14 +658,14 @@
    "index": 93,
    "n": 94,
    "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
-   "path": "More voices",
+   "path": "spine",
    "doc": null
   },
   {
    "index": 94,
    "n": 95,
    "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
-   "path": "More voices",
+   "path": "spine",
    "doc": null
   },
   {
@@ -1083,8 +1083,8 @@
   81,
   82,
   83,
-  84,
-  85,
+  93,
+  94,
   95,
   96,
   110,
@@ -1180,17 +1180,17 @@
   },
   {
    "label": "More voices",
-   "fork": 85,
+   "fork": 83,
    "slides": [
+    84,
+    85,
     86,
     87,
     88,
     89,
     90,
     91,
-    92,
-    93,
-    94
+    92
    ]
   },
   {
@@ -1408,68 +1408,68 @@
    "text": "we Christians must be very careful to remain faithful to this fundamental line: to live a faith that comes from the Logos, from creative reason, which, because of this, is also open to all that is truly rational."
   },
   {
-   "slide": 81,
-   "text": "We are now living in the dawn of the future life"
-  },
-  {
-   "slide": 81,
-   "text": "for we are now again beginning to acquire the knowledge of the creatures which we lost at Adam’s Fall. We can see the creatures properly now, more than was ever possible under the papacy."
-  },
-  {
    "slide": 82,
    "text": "priests of the most high God, with respect to the book of nature"
   },
   {
-   "slide": 84,
-   "text": "when it pleased God to call the Church of Rome to account"
-  },
-  {
-   "slide": 84,
-   "text": "at one and the same time it was ordained by the Divine Providence that there should attend withal a renovation and new spring of all other knowledges"
-  },
-  {
-   "slide": 85,
+   "slide": 83,
    "text": "I esteem the world a temple"
   },
   {
-   "slide": 85,
+   "slide": 83,
    "text": "if the world be a temple, man sure must be the priest"
   },
   {
-   "slide": 86,
+   "slide": 84,
    "text": "The naturall Philosophie of Aristotle doth differ from the trueth of Gods worde"
   },
   {
-   "slide": 86,
+   "slide": 84,
    "text": "and is iniurious to sounde doctrine."
   },
   {
-   "slide": 87,
+   "slide": 85,
    "text": "the pope in philosophy"
   },
   {
-   "slide": 87,
+   "slide": 85,
    "text": "reformation from Antichristianisme"
   },
   {
-   "slide": 87,
+   "slide": 85,
    "text": "all progressive Reformations"
   },
   {
-   "slide": 87,
+   "slide": 85,
    "text": "this last peece of Reformation"
   },
   {
-   "slide": 88,
+   "slide": 86,
    "text": "discovering to others the perfections of God displayed in the creatures is a more acceptable act of religion, than the burning of sacrifices"
   },
   {
-   "slide": 93,
+   "slide": 91,
    "text": "Inductive Philosophy"
   },
   {
-   "slide": 94,
+   "slide": 92,
    "text": "The Plan of the Work"
+  },
+  {
+   "slide": 93,
+   "text": "We are now living in the dawn of the future life"
+  },
+  {
+   "slide": 93,
+   "text": "for we are now again beginning to acquire the knowledge of the creatures which we lost at Adam’s Fall. We can see the creatures properly now, more than was ever possible under the papacy."
+  },
+  {
+   "slide": 94,
+   "text": "when it pleased God to call the Church of Rome to account"
+  },
+  {
+   "slide": 94,
+   "text": "at one and the same time it was ordained by the Divine Providence that there should attend withal a renovation and new spring of all other knowledges"
   },
   {
    "slide": 98,

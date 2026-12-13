@@ -4,6 +4,7 @@
 # Edit text in the page: python3 decks/edit.py 11 (decks/EDIT_MODE.md)
 import os, sys
 _H = os.path.dirname(os.path.abspath(__file__))
+_HERE = _H   # kept: the research-copy block below rebinds _H to the html module
 sys.path.insert(0, os.path.join(_H, '..'))
 import mapdeck, resources as R
 
@@ -31,7 +32,7 @@ _bs = open(os.path.join(_H, '..', 'week11', 'build_sources.py')).read()
 GROUPS = eval(_bs[_bs.index('GROUPS = [') + len('GROUPS = '):_bs.index(']\n\nHEAD') + 1])
 def docs(between, clean):
     return [{'key': k, 'title': t.split(':')[0] if False else t, 'sub': 'Archive.org OCR text from the research vault; [p. N] marks the printed page',
-             'html': clean(open(os.path.join(_H, '..', 'week11', 'sources', k + '.html')).read())}
+             'html': clean(open(os.path.join(_HERE, '..', 'week11', 'sources', k + '.html')).read())}
             for k, _f, _a, _b, _p, t in GROUPS]
 def doc_order(vis, K):
     has = lambda *k: [K.index(x) for x in k if x in K]
