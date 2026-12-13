@@ -703,7 +703,7 @@ A(SIDE(Q('&ldquo;' + 'I actually sent up ' + G('communion cups and a Bible,') + 
   + N('Bobby Ross Jr., &ldquo;Christian astronaut &mdash; and his communion cups &mdash; lifting off on space mission,&rdquo; <i>Christian Chronicle</i>, Nov. 10, 2020. Rechecked on the page 2026-12-12. The context: on the station &ldquo;there is no physical church building.&rdquo;'), GLOVER_OFFICIAL))
 A(SIDE(CARD('&ldquo;What is it like to take the ' + G('Lord&rsquo;s Supper in space?') + '&rdquo;',
   'The interviewer&rsquo;s question, B. T. Irwin, <i>Christian Chronicle</i> podcast (published June 14, 2023). The next slides are Glover&rsquo;s answer, in order.', 'The question'), GLOVER))
-A(SIDE(Q('&ldquo;' + 'It was ' + G('special and not special') + ' at the same time.' + '&rdquo;',
+HIDE(SIDE(Q('&ldquo;' + 'It was ' + G('special and not special') + ' at the same time.' + '&rdquo;',  # hidden, Micah 2026-12-12 (special and not special)
     'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'His answer')
   + N('B. T. Irwin, &ldquo;&lsquo;There are no atheists &hellip; on top of rockets,&rsquo;&rdquo; <i>Christian Chronicle</i>, June 14, 2023: edited excerpts of the <i>Chronicle</i> podcast, ep. 20, &ldquo;lightly edited for clarity and style.&rdquo; Rechecked on the page 2026-12-12; the audio was not heard.', 'He goes on: &ldquo;First of all, it felt amazing.&rdquo;'), GLOVER))
 A(SIDE(Q('&ldquo;' + 'But when I finally found my communion supplies and had communion the first time, I prayed. My prayer was that ' + G('every time I take communion that it would feel as special as this.') + '&rdquo;',
@@ -725,10 +725,10 @@ A(SIDE(Q('&ldquo;' + 'And my preacher used to say to me, &lsquo;Yeah, but ' + G(
 A(SIDE(Q('&ldquo;' + 'the power of the Gospel is ' + G('not in a timeline.') + ' It&rsquo;s in that message, in that promise, and that promise being kept.' + '&rdquo;',
     'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Faith and science')
   + N('Before it: the preacher walked him through the biblical genealogies; Glover: &ldquo;But that doesn&rsquo;t mark any specific time period.&rdquo; &ldquo;And it doesn&rsquo;t need to because&hellip;&rdquo;'), GLOVER))
-A(SIDE(Q('&ldquo;' + 'I believe in both, and I don&rsquo;t find them to be in conflict. And I think it&rsquo;s helped me to be ' + G('an ambassador to both sides.') + '&rdquo;',
+HIDE(SIDE(Q('&ldquo;' + 'I believe in both, and I don&rsquo;t find them to be in conflict. And I think it&rsquo;s helped me to be ' + G('an ambassador to both sides.') + '&rdquo;',  # hidden, Micah 2026-12-12 (after Glover's answer to the preacher)
     'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Faith and science')
   + N('Both = his faith and science (&ldquo;because of my faith and my belief in science&rdquo;).'), GLOVER))
-A(SIDE(LIST('April 2026', 'Around the Moon', [
+HIDE(SIDE(LIST('April 2026', 'Around the Moon', [  # hidden, Micah 2026-12-12 (after Glover's answer to the preacher)
     'Pilot of Artemis II, launched April 1, 2026',
     'A record 252,756 miles from Earth',
     'From Orion: &ldquo;we love you from the moon.&rdquo;',
