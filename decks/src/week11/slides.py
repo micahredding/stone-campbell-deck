@@ -741,6 +741,12 @@ A(Q('&ldquo;' + 'I want to be able to take ' + G('the talents that God has bless
   + N('Adam MacInnis, <i>Christianity Today</i>, Dec. 10, 2026 (read 2026-12-13). The article says the lab&rsquo;s mission is tied to Matthew 25:35 (&ldquo;I was thirsty and you gave me drink&rdquo;), which Towell cites at orientation; and Towell: &ldquo;How can we literally purify water to give the world water?&rdquo;',
       'Natura&rsquo;s CEO, Jordan Robison, same article: &ldquo;we can bless the world with this technology by providing abundant energy, clean water, and medical isotopes.&rdquo;'))
 
+# Micah, 2026-12-13: "There's a quote in that article where he talks about medicine for the sick"
+A(Q('&ldquo;' + 'How can we raise the standard of living of people around the world by giving them clean, safe, affordable energy? ' + G('How can we address their ills with medical isotopes?') + ' How can we literally purify water to give the world water?' + '&rdquo;',
+    'Rusty Towell, director of ACU&rsquo;s NEXT Lab &middot; <i>Christianity Today</i>, Dec. 10, 2026', 'Abilene Christian')
+  + N('Adam MacInnis, <i>Christianity Today</i>, Dec. 10, 2026 (read 2026-12-13). Untrimmed. Just before: &ldquo;Our mission statement is really addressing those type of things,&rdquo; Towell said. The article ties that mission to Matthew 25:35.',
+      'From the article&rsquo;s narration: &ldquo;Some medical isotopes form as a natural byproduct of the nuclear fission process.&rdquo; Natura&rsquo;s CEO, Jordan Robison: &ldquo;we can bless the world with this technology by providing abundant energy, clean water, and medical isotopes.&rdquo;'))
+
 # ---------- 13. GLOVER AND COMMUNION ----------
 # Micah, 2026-12-12: "make this more into a narrative, not just his quote out of context. Give slides that tell the story about him we're telling."
 A(SIDE(LIST('', 'Victor Glover', [  # Micah 2026-12-13: "replace One of Ours with Victor Glover" (eyebrow, which also said Victor Glover, cleared)
