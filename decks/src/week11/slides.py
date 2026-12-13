@@ -488,9 +488,9 @@ A(SIDE(Q('&ldquo;' + 'the ' + G('Luther') + ' of [astronomy]' + '&rdquo;',
 A(SIDE(Q('&ldquo;' + 'priests of the most high God, with respect to the book of nature' + '&rdquo;',
     'Johannes Kepler to Herwart, 1598, in Harrison (1998), p. 198', 'Kepler')
   + N('Kepler sees himself as a priest. Also: &ldquo;I wished to be a theologian; for a long time I was troubled, but now see how God is also praised through my work in astronomy&rdquo; (Harrison 2015, p. 111). Cut if short.'), KEPLER))
-A(SIDE(Q('&ldquo;' + 'I esteem the world a temple&hellip; ' + G('if the world be a temple, man sure must be the priest') + '&rdquo;',
+A(SIDE(Q('&ldquo;' + 'discovering to others the perfections of God displayed in the creatures is ' + G('a more acceptable act of religion, than the burning of sacrifices') + '&rdquo;',
     'Robert Boyle &middot; in Harrison (1998), p. 198', 'Robert Boyle, chemist')
-  + N('Boyle (1627&ndash;1691): one of the founders of modern chemistry, a founding fellow of the Royal Society. Harrison cites Boyle, <i>The Usefulness of Experimental Natural Philosophy</i>. Quoted from Harrison, not yet checked in Boyle&rsquo;s <i>Works</i>.'), BOYLE))
+  + N('Boyle (1627&ndash;1691): one of the founders of modern chemistry, a founding fellow of the Royal Society. Same passage: the study of nature is &ldquo;the first act of religion, and equally obliging in all religions.&rdquo; The priest&rsquo;s work is no longer ritual but showing people what God has made: a Protestant priesthood. Swapped onto the main path (Micah, 2026-12-12: &ldquo;swap 70 boyle quote for side 3 boyle quote&rdquo;). Quoted from Harrison, not yet checked in Boyle&rsquo;s <i>Works</i>.'), BOYLE))
 A(Q('&ldquo;' + 'The naturall Philosophie of Aristotle doth differ from the trueth of Gods worde&hellip; and is ' + G('iniurious to sounde doctrine.') + '&rdquo;',
     'Robert Bostocke, Paracelsian, 1585 &middot; in Harrison, <i>The Bible, Protestantism, and the Rise of Natural Science</i> (1998), p. 105', 'A reformation of medicine')
   + N('Bostocke, <i>The Difference between the auncient Phisicke&hellip; and the Latter Phisicke</i> (London, 1585), per Harrison&rsquo;s bibliography. Harrison quotes the two halves with his own words between (&ldquo;alleged paracelsian controversialist Robert Bostocke&rdquo;); the ellipsis marks that join.<br>'
@@ -504,9 +504,9 @@ A(LIST('1650s England', 'Reform the universities next', [
      'Culpeper, <i>Morall Discourses and Essayes</i> (1655), p. 63: the reformations in religion and philosophy could only be fully accomplished when &ldquo;the pope in philosophy&rdquo; (Aristotle) was dethroned along with the other Pope. '
      'Hartlib (Milton&rsquo;s friend), petition to Parliament: once religion was set on its true course, the next step was the &ldquo;reformation and advancement of learning&rdquo; (Hartlib Papers XLVIII 17, in Webster, <i>Great Instauration</i>, app. 1). '
      'Hall, Presbyterian, petition to Parliament (<i>Vindiciae literarum</i>, 1654). Harrison, p. 105 (Webster): this talk of general reformation looked forward, to the millennium, as much as back to Luther.'))
-A(SIDE(Q('&ldquo;' + 'discovering to others the perfections of God displayed in the creatures is ' + G('a more acceptable act of religion, than the burning of sacrifices') + '&rdquo;',
+A(SIDE(Q('&ldquo;' + 'I esteem the world a temple&hellip; ' + G('if the world be a temple, man sure must be the priest') + '&rdquo;',
     'Robert Boyle &middot; in Harrison (1998), p. 198', 'Robert Boyle')
-  + N('Same passage: the study of nature is &ldquo;the first act of religion, and equally obliging in all religions.&rdquo; The priest&rsquo;s work is no longer ritual but showing people what God has made: a Protestant priesthood.'), BOYLE))
+  + N('Harrison cites Boyle, <i>The Usefulness of Experimental Natural Philosophy</i>. Quoted from Harrison, not yet checked in Boyle&rsquo;s <i>Works</i>.'), BOYLE))
 A(SIDE(CARD('Bacon: science as a ' + G('recovery'),
   'Micah&rsquo;s point: Bacon and the Royal Society framed their science as the recovery of Christian thinking over paganism, and Protestants received it that way. '
   'Caution: neither Bacon nor Sprat uses the word &ldquo;pagan&rdquo; in these lines. Bacon says &ldquo;the Greeks&rdquo;; Sprat says the &ldquo;Peripatetick&rdquo; (Aristotelian) opinions. &ldquo;Heathen&rdquo; is our people&rsquo;s word (J. T. Johnson, 1837).', 'Francis Bacon, 1561&ndash;1626'), BACON))

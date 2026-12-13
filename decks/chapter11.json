@@ -587,7 +587,7 @@
   {
    "index": 83,
    "n": 84,
-   "title": "Robert Boyle, chemist \"I esteem the world a temple... if the world be a temple, man sure m",
+   "title": "Robert Boyle, chemist \"discovering to others the perfections of God displayed in the creat",
    "path": "spine",
    "doc": null
   },
@@ -608,7 +608,7 @@
   {
    "index": 86,
    "n": 87,
-   "title": "Robert Boyle \"discovering to others the perfections of God displayed in the creatures is a",
+   "title": "Robert Boyle \"I esteem the world a temple... if the world be a temple, man sure must be th",
    "path": "More voices",
    "doc": null
   },
@@ -1413,11 +1413,7 @@
   },
   {
    "slide": 83,
-   "text": "I esteem the world a temple"
-  },
-  {
-   "slide": 83,
-   "text": "if the world be a temple, man sure must be the priest"
+   "text": "discovering to others the perfections of God displayed in the creatures is a more acceptable act of religion, than the burning of sacrifices"
   },
   {
    "slide": 84,
@@ -1445,7 +1441,11 @@
   },
   {
    "slide": 86,
-   "text": "discovering to others the perfections of God displayed in the creatures is a more acceptable act of religion, than the burning of sacrifices"
+   "text": "I esteem the world a temple"
+  },
+  {
+   "slide": 86,
+   "text": "if the world be a temple, man sure must be the priest"
   },
   {
    "slide": 91,
