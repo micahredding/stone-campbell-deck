@@ -595,7 +595,7 @@ A(CARD('The reform was ongoing,<br>' + G('and ours to continue in our time.'),
   'Micah (2026-12-11): the reform was ongoing, and we understood it as ongoing, and needing to be continued in our time by us.', ''))
 
 # ---------- 7c. BACONIAN SCIENCE WAS A REFORM OF COMMUNITY ----------
-A(SECT('Baconian science', 'A reform of community before a reform of beliefs', '', 'Micah, 2026-12-11 outline. Title changed from &ldquo;A reform of community, not of beliefs&rdquo; (Micah, 2026-12-12).))
+A(SECT('Baconian science', 'A reform of community before a reform of beliefs', '', 'Micah, 2026-12-11 outline. Title changed from &ldquo;A reform of community, not of beliefs&rdquo; (Micah, 2026-12-12).'))
 A(SIDE(Q('places all wits and understandings ' + G('nearly on a level.'),
     'Francis Bacon, <i>Novum Organum</i> I.61 (Spedding trans.)', 'Bacon: equal dignity')
   + N('Bacon&rsquo;s claim is about method: the work no longer depends on one great mind. Equality as participants in a common work.',
