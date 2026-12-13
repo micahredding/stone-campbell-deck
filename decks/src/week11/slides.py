@@ -751,7 +751,7 @@ A(SIDE(CARD('&ldquo;What is it like to take the ' + G('Lord&rsquo;s Supper in sp
 HIDE(SIDE(Q('&ldquo;' + 'It was ' + G('special and not special') + ' at the same time.' + '&rdquo;',  # hidden, Micah 2026-12-12 (special and not special)
     'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'His answer')
   + N('B. T. Irwin, &ldquo;&lsquo;There are no atheists &hellip; on top of rockets,&rsquo;&rdquo; <i>Christian Chronicle</i>, June 14, 2023: edited excerpts of the <i>Chronicle</i> podcast, ep. 20, &ldquo;lightly edited for clarity and style.&rdquo; Rechecked on the page 2026-12-12; the audio was not heard.', 'He goes on: &ldquo;First of all, it felt amazing.&rdquo;'), GLOVER))
-A(SIDE(Q('&ldquo;' + 'But when I finally found my communion supplies and had communion the first time, I prayed. My prayer was that ' + G('every time I take communion that it would feel as special as this.') + '&rdquo;',
+A(SIDE(Q('&ldquo;' + '[When] I finally found my communion supplies and had communion the first time, I prayed. My prayer was that ' + G('every time I take communion that it would feel as special as this.') + '&rdquo;',  # Micah 2026-12-13: "But when" -> "[When]"
     'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'The first time')
   + N('Same answer, a little later. Before it: he was &ldquo;in constant prayer and thanksgiving&rdquo; for the mission going well.'), GLOVER))
 A(SIDE(Q('&ldquo;' + 'And when I finished that prayer, what I realized was ' + G('being in space doesn&rsquo;t make taking communion special.') + '&rdquo;',
