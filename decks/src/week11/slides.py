@@ -481,11 +481,12 @@ A(SIDE(Q('&ldquo;' + 'Only ' + G('creative reason,') + ' which in the crucified 
   + N('Micah: the primacy of creative reason as the nature of the human person, and the ordering principle of how people relate in society.'), BENEDICT))
 # Micah, 2026-12-13: "Same for 63" (as slide 49: drop 'In summary'; bullets, larger)
 A(BULLETS('Benedict', [
-    'Christianity is the religion of Reason',
-    'One Reform: reason, dignity, religion, society',
-    'When the church becomes closed to Reason, Reason finds a way',  # Micah 2026-12-13: was 'Reason finds another voice'
-    'We must become open to all that is truly rational',  # Micah 2026-12-13: "drop the line about antidote" (was: <br>&mdash; (this is the antidote to secularism and atheism))
-  ], 'Merged (Micah, 2026-12-12: &ldquo;realizing that &lsquo;unity dignity and reason&rsquo; is the same point as One Reform&rdquo;; he chose &ldquo;One Reform: reason, dignity, religion, society&rdquo;, [ai] wording offered as option B). Micah&rsquo;s points, verbatim (2026-12-12; revised the same day: &ldquo;new point 1: Christianity is the religion of Reason&rdquo;; &ldquo;One Reform: reason, religion, society&rdquo;). His first wording of One Reform: &ldquo;Equal Dignity calls for reform of all society, including freedom of religion, separation of church and state&rdquo;. The eyebrow is [ai] wording; its title &ldquo;In summary&rdquo; was dropped (Micah, 2026-12-13).'))
+    # Micah, 2026-12-13: "make 63 match the Benedict column of the mirror" (slide 64), gold on the same words
+    'Christianity is the religion of the ' + G('Logos'),
+    'Close the church to reason, and reason ' + G('finds a way'),
+    '&ldquo;' + G('open') + ' to all that is truly rational&rdquo;',
+    '&ldquo;the ' + G('Enlightenment') + ' is of Christian origin&rdquo;',
+  ], 'Reworded 2026-12-13 to match the mirror&rsquo;s &ldquo;Benedict says&rdquo; column (was: Christianity is the religion of Reason; One Reform: reason, dignity, religion, society; When the church becomes closed to Reason, Reason finds a way; We must become open to all that is truly rational). Quotation marks only on Benedict&rsquo;s own words (Subiaco, pp. 333&ndash;34). Earlier: merged (Micah, 2026-12-12: &ldquo;realizing that &lsquo;unity dignity and reason&rsquo; is the same point as One Reform&rdquo;; he chose &ldquo;One Reform: reason, dignity, religion, society&rdquo;, [ai] wording offered as option B). Micah&rsquo;s points, verbatim (2026-12-12; revised the same day: &ldquo;new point 1: Christianity is the religion of Reason&rdquo;; &ldquo;One Reform: reason, religion, society&rdquo;). His first wording of One Reform: &ldquo;Equal Dignity calls for reform of all society, including freedom of religion, separation of church and state&rdquo;. The eyebrow is [ai] wording; its title &ldquo;In summary&rdquo; was dropped (Micah, 2026-12-13).'))
 
 # Micah, 2026-12-13: "Build the mirror": the Churches of Christ arc and the Benedict arc, pair by pair (wording [ai], from the reply Micah accepted)
 def MIRROR(pairs, note):
