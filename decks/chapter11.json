@@ -160,70 +160,70 @@
   {
    "index": 22,
    "n": 23,
-   "title": "A letter to his daughter \"In contemplating these huge lizards, inhabitants of climes that ",
+   "title": "The Iguanodon Joseph Dinkel, lithograph, 1840s Wikimedia Commons, public domain",
    "path": "spine",
-   "doc": "cl18"
+   "doc": null
   },
   {
    "index": 23,
    "n": 24,
-   "title": "The Iguanodon Joseph Dinkel, lithograph, 1840s Wikimedia Commons, public domain",
+   "title": "The Iguanodon slab today Natural History Museum, London photo the paleobear, Flickr, via W",
    "path": "spine",
    "doc": null
   },
   {
    "index": 24,
    "n": 25,
-   "title": "The Iguanodon slab today Natural History Museum, London photo the paleobear, Flickr, via W",
-   "path": "spine",
+   "title": "What the Iguanodon looked like Restoration by TotalDino, 2025 Wikimedia Commons, CC BY 4.0",
+   "path": "The Iguanodon rebuilt",
    "doc": null
   },
   {
    "index": 25,
    "n": 26,
-   "title": "What the Iguanodon looked like Restoration by TotalDino, 2025 Wikimedia Commons, CC BY 4.0",
+   "title": "Its kind, mounted Natural History Museum, London photo bryansjs, Flickr, via Wikimedia Com",
    "path": "The Iguanodon rebuilt",
    "doc": null
   },
   {
    "index": 26,
    "n": 27,
-   "title": "Its kind, mounted Natural History Museum, London photo bryansjs, Flickr, via Wikimedia Com",
-   "path": "The Iguanodon rebuilt",
+   "title": "A plesiosaur like those he saw Natural History Museum, London photo Matt Brown, Wikimedia ",
+   "path": "spine",
    "doc": null
   },
   {
    "index": 27,
    "n": 28,
-   "title": "A plesiosaur like those he saw Natural History Museum, London photo Matt Brown, Wikimedia ",
+   "title": "A plesiosaur he probably saw Natural History Museum, London photo the paleobear, Flickr, v",
    "path": "spine",
    "doc": null
   },
   {
    "index": 28,
    "n": 29,
-   "title": "A plesiosaur he probably saw Natural History Museum, London photo the paleobear, Flickr, v",
+   "title": "An ichthyosaur Natural History Museum, London photo Gary Todd, Wikimedia Commons, CC0",
    "path": "spine",
    "doc": null
   },
   {
    "index": 29,
    "n": 30,
-   "title": "An ichthyosaur Natural History Museum, London photo Gary Todd, Wikimedia Commons, CC0",
+   "title": "The Megatherium Natural History Museum, London photo APK, Wikimedia Commons, CC BY 4.0",
    "path": "spine",
    "doc": null
   },
   {
    "index": 30,
    "n": 31,
-   "title": "The Megatherium Natural History Museum, London photo APK, Wikimedia Commons, CC BY 4.0",
+   "title": "\"The skeleton of the American Mastodon\" Natural History Museum, London photo Ricardalovesm",
    "path": "spine",
-   "doc": null
+   "doc": "cl18"
   },
   {
    "index": 31,
    "n": 32,
-   "title": "\"The skeleton of the American Mastodon\" Natural History Museum, London photo Ricardalovesm",
+   "title": "A letter to his daughter \"In contemplating these huge lizards, inhabitants of climes that ",
    "path": "spine",
    "doc": "cl18"
   },
@@ -1093,7 +1093,7 @@
   21,
   22,
   23,
-  24,
+  26,
   27,
   28,
   29,
@@ -1195,10 +1195,10 @@
   },
   {
    "label": "The Iguanodon rebuilt",
-   "fork": 24,
+   "fork": 23,
    "slides": [
-    25,
-    26
+    24,
+    25
    ]
   },
   {
@@ -1384,24 +1384,24 @@
    "text": "Letters from Europe,"
   },
   {
-   "slide": 22,
+   "slide": 30,
+   "doc": "cl18",
+   "text": "The skeleton of the American Mastodon"
+  },
+  {
+   "slide": 30,
+   "doc": "cl18",
+   "text": "The skeleton of the American Mastodon"
+  },
+  {
+   "slide": 31,
    "doc": "cl18",
    "text": "In contemplating these huge lizards, inhabitants of climes that have been, but are not"
   },
   {
-   "slide": 22,
+   "slide": 31,
    "doc": "cl18",
    "text": "we cannot but assent to the revelations of geology, and admit those deductions which assert the long series of ages"
-  },
-  {
-   "slide": 31,
-   "doc": "cl18",
-   "text": "The skeleton of the American Mastodon"
-  },
-  {
-   "slide": 31,
-   "doc": "cl18",
-   "text": "The skeleton of the American Mastodon"
   },
   {
    "slide": 32,
