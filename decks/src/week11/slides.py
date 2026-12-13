@@ -721,6 +721,12 @@ A(FULLBG(Q('We must prepare for a new future.',
       'Background: students before the college building, frontispiece of this same 1919&ndash;20 catalogue (<i>Bulletin</i> vol. I no. 1). Scan: FHU Archives, https://fhu.edu/wp-content/uploads/fhc-1919-20.pdf (accessed 2026-12-11).'), 'fhc-1919-building.jpg'))
 
 # ---------- 12b. ABILENE CHRISTIAN'S REACTOR (Micah, 2026-12-13: "then a thing about the ACU nuclear reactor, then Glover") ----------
+# Micah, 2026-12-13: sent CT's post image (screenshot of the Christianity Today Facebook post, Dec. 2026)
+A('<section class="slide" style="padding:0;background:#100d0a"><img src="%s" alt="Christianity Today: As data centers strain the grid, a Christian college builds a nuclear reactor" '
+  'style="position:absolute;inset:0;width:100%%;height:100%%;object-fit:contain"><aside class=notes>'
+  '&bull; <i>Christianity Today</i>, December 2026: Adam MacInnis, &ldquo;As Data Centers Strain the Grid, a Christian College Builds a Nuclear Reactor&rdquo; (Dec. 10, 2026).<br>'
+  '&bull; Image: CT&rsquo;s own post of the story (cropped from a screenshot Micah supplied, 2026-12-13). The worker in the photo is not named in the post.'
+  '</aside></section>' % _b64('acu-reactor-ct-2026.jpg'))
 A(LIST('Abilene Christian University', 'A nuclear reactor on campus', [
     'A molten salt research reactor, built with Natura Resources',
     'September 2024: the NRC grants the construction permit',
