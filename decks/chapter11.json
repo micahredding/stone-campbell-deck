@@ -322,91 +322,91 @@
    "index": 45,
    "n": 46,
    "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
-   "path": "spine",
+   "path": "The reign of law",
    "doc": null
   },
   {
    "index": 46,
    "n": 47,
-   "title": "Our colleges 1836 Bacon College Georgetown, Kentucky the first 1840 Bethany College Bethan",
+   "title": "Why we could be open to science Science and Creeds",
    "path": "spine",
    "doc": null
   },
   {
    "index": 47,
    "n": 48,
-   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
+   "title": "A Presbyterian admits it \"[The Westminster Confession] if rigidly enforced, would excommun",
    "path": "spine",
    "doc": null
   },
   {
    "index": 48,
    "n": 49,
-   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
+   "title": "No creed, so no \"six days\" clause to defend.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 49,
    "n": 50,
-   "title": "What Bacon College became Bacon College Kentucky University Transylvania University, Lexin",
+   "title": "Our colleges 1836 Bacon College Georgetown, Kentucky the first 1840 Bethany College Bethan",
    "path": "spine",
    "doc": null
   },
   {
    "index": 50,
    "n": 51,
-   "title": "Morrison Hall, Transylvania, Lexington Lester Jones, Historic American Buildings Survey, J",
+   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
    "path": "spine",
    "doc": null
   },
   {
    "index": 51,
    "n": 52,
-   "title": "Why we could be open to science Science of Scripture",
-   "path": "Science of Scripture",
+   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
+   "path": "spine",
    "doc": null
   },
   {
    "index": 52,
    "n": 53,
-   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
-   "path": "Science of Scripture",
+   "title": "What Bacon College became Bacon College Kentucky University Transylvania University, Lexin",
+   "path": "spine",
    "doc": null
   },
   {
    "index": 53,
    "n": 54,
-   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
-   "path": "Science of Scripture",
+   "title": "Morrison Hall, Transylvania, Lexington Lester Jones, Historic American Buildings Survey, J",
+   "path": "spine",
    "doc": null
   },
   {
    "index": 54,
    "n": 55,
-   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
+   "title": "Why we could be open to science Science of Scripture",
    "path": "Science of Scripture",
    "doc": null
   },
   {
    "index": 55,
    "n": 56,
-   "title": "Why we could be open to science Science and Creeds",
-   "path": "spine",
+   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
+   "path": "Science of Scripture",
    "doc": null
   },
   {
    "index": 56,
    "n": 57,
-   "title": "A Presbyterian admits it \"[The Westminster Confession] if rigidly enforced, would excommun",
-   "path": "spine",
+   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
+   "path": "Science of Scripture",
    "doc": null
   },
   {
    "index": 57,
    "n": 58,
-   "title": "No creed, so no \"six days\" clause to defend.",
-   "path": "spine",
+   "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
+   "path": "Science of Scripture",
    "doc": null
   },
   {
@@ -1052,15 +1052,14 @@
   42,
   43,
   44,
-  45,
   46,
   47,
   48,
   49,
   50,
-  55,
-  56,
-  57,
+  51,
+  52,
+  53,
   58,
   59,
   60,
@@ -1150,12 +1149,19 @@
   },
   {
    "label": "Science of Scripture",
-   "fork": 50,
+   "fork": 53,
    "slides": [
-    51,
-    52,
-    53,
-    54
+    54,
+    55,
+    56,
+    57
+   ]
+  },
+  {
+   "label": "The reign of law",
+   "fork": 44,
+   "slides": [
+    45
    ]
   },
   {
@@ -1321,20 +1327,20 @@
    "text": "recognizes more fully than any other the reign of law; that not physical nature alone, but man and great communities of men, are modified and controlled by laws which are as old as creation. It is a part of that great reform which Bacon applied to science, and which modern nations are applying to politics."
   },
   {
-   "slide": 48,
+   "slide": 47,
+   "text": "if rigidly enforced, would excommunicate a large proportion of the United Presbyterian church herself, for some do not believe what is taught in the Westminster Confession, in the chapter on creation, in its geological bearings."
+  },
+  {
+   "slide": 51,
    "text": "Collegiate Institute and School for Civil Engineers"
   },
   {
-   "slide": 49,
+   "slide": 52,
    "text": "Lexington Theological Seminary"
   },
   {
-   "slide": 53,
-   "text": "On the Laws of Interpretation, No. I,"
-  },
-  {
    "slide": 56,
-   "text": "if rigidly enforced, would excommunicate a large proportion of the United Presbyterian church herself, for some do not believe what is taught in the Westminster Confession, in the chapter on creation, in its geological bearings."
+   "text": "On the Laws of Interpretation, No. I,"
   },
   {
    "slide": 60,
