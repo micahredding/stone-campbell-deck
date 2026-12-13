@@ -25,9 +25,9 @@ def HIDE(slide): pass
 A(w3b.S[0])   # the class title (Chapter 3b's slide, borrowed: edit mode will not change it here)
 
 A('<section class="slide" data-a=title><div class=eyebrow>Our Wild Democracy &middot; Chapter 11</div>'
-  '<h1>Science &amp; Restoration</h1><div class=table-line></div>'
-  '<div class=sub>Even more real subtitle</div>'
-  '<aside class=notes>Placeholder notes for the title slide. And some more notes too.</aside></section>')
+  '<h1>Science &amp; Reason</h1><div class=table-line></div>'
+  '<div class=sub>and religious reformation</div>'
+  '<aside class=notes>Title and subtitle: Micah, 2026-12-12 (was &ldquo;Science &amp; Restoration&rdquo;).</aside></section>')
 
 # ---------- DRAFT 1 (2026-12-10), built from outline revision 3 (research vault, note 38) ----------
 # Quotes come from notes where they were already checked (quote bank = note 19; notes 26, 32, 34-38).
@@ -485,6 +485,7 @@ A(CARD('These are ' + G('One Reformation.'),
   'Micah: across church, government, education and research, for centuries; not accomplished once for all, but continually advanced. '
   'Coming out of Worms: the root of all of it.', ''))
 # Micah, 2026-12-12: "70 moves to after 67 / the luther quote on 68 will move before the Bacon quote on 71, which will move before 73"
+A(SECT('The scientists', 'Science saw itself as reformation', '', '[ai] section title wording (Micah, 2026-12-12: &ldquo;For everything after Benedict, put a section title between every real beat, to highlight the point being made&rdquo;).'))
 A(SIDE(Q('&ldquo;' + 'the ' + G('Luther') + ' of [astronomy]' + '&rdquo;',
     'Johannes Kepler, of himself &middot; in Harrison, <i>The Bible, Protestantism, and the Rise of Natural Science</i> (1998), p. 106', 'Kepler')
   + N('Kepler&rsquo;s word is &ldquo;astrology&rdquo;; the slide puts [astronomy] in brackets (Micah, 2026-12-12). &ldquo;Astrology&rdquo; then covered what we call astronomy. Harrison: Kepler &ldquo;had actually claimed for himself the designation &lsquo;the Luther of astrology&rsquo;&rdquo; (citing Webster, <i>From Paracelsus to Newton</i>, p. 4). Not yet checked in Kepler&rsquo;s own words.',
@@ -532,6 +533,7 @@ A(SIDE(Q('And thus I conceive that I perform ' + G('the office of a true priest 
     'Francis Bacon, <i>The Great Instauration</i>, &ldquo;The Plan of the Work&rdquo; (Spedding trans.)', 'Bacon: a priest')
   + N('Micah (2026-12-11): priest, not interpretation (&ldquo;interpreter&rdquo; would sound like our facts-versus-interpretations contrast). The cut words: &ldquo;and a not unskillful interpreter of its oracles.&rdquo;',
       'Bacon sees the experimenter as a priest. From Micah&rsquo;s Notational note &ldquo;Scientist as Priest&rdquo; (2021), which also has the Latin <i>Novum Organum</i> version: the senses as &ldquo;sacred high priests of nature.&rdquo;'), BACON))
+A(SECT('The reformers', 'They called it the same Reformation', '', '[ai] section title wording (Micah, 2026-12-12: &ldquo;For everything after Benedict, put a section title between every real beat, to highlight the point being made&rdquo;).'))
 A(SIDE(Q('&ldquo;' + 'We are now living in the dawn of the future life&hellip; for we are now again beginning to acquire the knowledge of the creatures which we lost at Adam&rsquo;s Fall. We can see the creatures properly now, more than was ever possible under the papacy.' + '&rdquo;',
     'Martin Luther, <i>Table Talk</i> (WA TR 1, no. 1160, pp. 573&ndash;74)', 'Luther')
   + N('Luther anticipates the advance of science.',
@@ -555,15 +557,6 @@ A(SIDE(Q('They both may lay equal claim to the word ' + G('Reformation') + '; th
 # ---------- 7b. THE REFORM CONTINUES ----------
 # (Micah 2026-12-11: "The reform was ongoing, and we understood it as ongoing, and needing to be continued in our time by us.")
 A(SECT('One Reformation', 'The reform continues', '', 'Micah (2026-12-11): the reform was ongoing, and we understood it as ongoing, and needing to be continued in our time by us.'))
-A(SIDE(Q('A farther reformation is needed, or, at least, ' + G('a carrying fully out of the Protestant principles to the legitimate issue,') + ' as is confessed by all intelligent and pious Protestants. For that effort we plead',
-    'A. C., &ldquo;Aspects of Romanism,&rdquo; <i>Millennial Harbinger</i> 1837, p. 250', 'A farther reformation')
-  + N('[ai] Checked against the vault OCR of MH 1837 (OCR slips only: &ldquo;atleast&rdquo;, &ldquo;carrytne&rdquo;, &ldquo;levitimate&rdquo;); page image not yet viewed.'), CAMPBELL))
-A(Q('I am verily persuaded &mdash; I am very confident &mdash; that ' + G('the Lord has more truth to break forth out of his Holy Word.') + ' For my part I cannot sufficiently bewail the condition of the reformed churches, who are come to a period in religion, and will go at present no farther than the instruments of their reformation.',
-    'John Robinson, farewell to the Pilgrims, Leiden, July 1620 &middot; as printed in the <i>Christian-Evangelist</i>, July 5, 1900, p. 833', 'Protestants knew it')
-  + N('Robinson goes on: &ldquo;The Lutheran cannot be drawn to go beyond what Luther saw&hellip; the Calvinists, you see, stick fast where they were left by that great man of God, who yet saw not all things.&rdquo;',
-      'Our own paper printed it for the Fourth of July, 1900, and asked: &ldquo;Have WE all truth? Is there more truth to be found?&rdquo;',
-      '[ai] Robinson&rsquo;s words survive only as reported, first by Edward Winslow, <i>Hypocrisie Unmasked</i> (1646); this wording is the later, smoothed version. Checked against the vault OCR of the 1900 issue; Winslow not checked. Page 833 inferred from the next page&rsquo;s number.',
-      'The 1909 Centennial Convention (Proceedings, p. 516): &ldquo;Truth is a flowing stream. There is more truth yet to break out of this Word.&rdquo;'))
 A(Q('God is decreeing to begin some new and great period in his Church, ' + G('ev&rsquo;n to the reforming of Reformation it self'),
     'John Milton, <i>Areopagitica</i> (1644)', 'Protestants knew it')
   + N('Checked against the Dartmouth Milton Reading Room text (Luxon, ed.).',
@@ -578,10 +571,6 @@ A(SIDE(Q('Reformation, however, became the order of the day&hellip; It was a rev
       'Same page iv: &ldquo;Tired of new creeds and new parties in religion, and of the numerous abortive efforts to reform the reformation.&rdquo;'), CAMPBELL))
 A(CARD('&ldquo;as pleaded in<br>' + G('the current Reformation') + '&rdquo;',
   'The full title: <i>The Christian System, in reference to the union of Christians, and a restoration of primitive Christianity, as pleaded in the current Reformation</i>. Campbell names his own movement a reformation still under way.', 'Campbell&rsquo;s title page'))
-A(SIDE(Q('But the revolution had gone too far to be stopped. Men soon outgrew their creed&hellip; and with the growth of mind, ' + G('reformation succeeded reformation; nor has the work yet ceased.'),
-    'I. E. [Isaac Errett], &ldquo;A Plea for Reformation&rdquo; No. 3, <i>Millennial Harbinger</i> 1861, p. 132', 'Reformation succeeded reformation')
-  + N('Page image checked 2026-12-11 (archive.org millennialharbinger1861, n138). Exact; the ellipsis drops &ldquo;and a new creed and a new party necessarily succeeded;&rdquo;.',
-      'Same page: the Calvinists, Anglicans, Nonconformists, Baptists, Quakers, Methodists: &ldquo;We recognize a need for all of them, and a good work which every one has in turn accomplished.&rdquo;'), ERRETT))
 A(SIDE(Q('the divine plan has been, by ' + G('successive and progressive reformations,') + ' to restore his people ultimately to the purity and integrity of Primitive Christianity; and that the highest claim which any past reformation can sustain, is to have contributed ' + G('partially and imperfectly') + ' to this grand result',
     'I. E. [Isaac Errett], &ldquo;A Plea for Reformation&rdquo; No. 3, <i>Millennial Harbinger</i> 1861, p. 132', 'Successive and progressive')
   + N('Page image checked 2026-12-11. Every past reformation, ours included, is partial: the work is handed on.', 'Haynes, <i>History of the Disciples in Illinois</i> (1915), pp. 15&ndash;16, of Wycliffe through Luther, Calvin, Robinson and Wesley: &ldquo;Severally and successively they led the generations to higher planes of Christian truth and life.&rdquo;'), ERRETT))
@@ -589,9 +578,6 @@ A(SIDE(Q('carrying out the true Protestant principle to its legitimate issue',
     'A. C., &ldquo;Address to Non-Subscribers,&rdquo; <i>Millennial Harbinger</i> 1837, p. 48', 'The Protestant principle')
   + N('Campbell, 1837 (p. 250): &ldquo;A farther reformation is needed, or, at least, a carrying fully out of the Protestant principles to the legitimate issue.&rdquo;',
       'Campbell, 1856, on Rice: &ldquo;We, indeed, carry the Protestant principle out, while Mr. Rice does not and dare not.&rdquo;'), CAMPBELL))
-A(SIDE(Q('that Protestant principle which, striking down priestly tyranny, and recognizing ' + G('the dignity of human nature,') + ' gives the Bible to the people as the common property of all.',
-    'I. E. [Isaac Errett], &ldquo;A Plea for Reformation&rdquo; No. 8, <i>Millennial Harbinger</i> 1861, p. 495', 'The Protestant principle')
-  + N('Page image checked 2026-12-10. The surrounding article is a sectarian Protestant-vs-Catholic comparison; quote the sentence, not the argument.'), ERRETT))
 A(Q('Since the days of Bacon our scientific men have adopted the practical and truly scientific mode&hellip; We plead for the same principle in the contemplation of religious truth.',
     'Unsigned, &ldquo;Speculation in Religion,&rdquo; <i>Christian Baptist</i> IV (June 4, 1827), p. 218', 'They knew it')
   + N('Say &ldquo;the <i>Christian Baptist</i>&rdquo; unless authorship is confirmed.'))
@@ -599,7 +585,7 @@ A(CARD('The reform was ongoing,<br>' + G('and ours to continue in our time.'),
   'Micah (2026-12-11): the reform was ongoing, and we understood it as ongoing, and needing to be continued in our time by us.', ''))
 
 # ---------- 7c. BACONIAN SCIENCE WAS A REFORM OF COMMUNITY ----------
-A(SECT('Baconian science', 'A reform of community before a reform of beliefs', '', 'Micah, 2026-12-11 outline. Title changed from &ldquo;A reform of community, not of beliefs&rdquo; (Micah, 2026-12-12).'))
+A(SECT('What Bacon brought', 'A reform of community before a reform of beliefs', '', 'Micah, 2026-12-11 outline. Title changed from &ldquo;A reform of community, not of beliefs&rdquo; (Micah, 2026-12-12).'))
 A(SIDE(Q('places all wits and understandings ' + G('nearly on a level.'),
     'Francis Bacon, <i>Novum Organum</i> I.61 (Spedding trans.)', 'Bacon: equal dignity')
   + N('Bacon&rsquo;s claim is about method: the work no longer depends on one great mind. Equality as participants in a common work.',
@@ -619,7 +605,7 @@ A(CARD('We order the community<br>' + G('before we order the knowledge.'),
   'Micah&rsquo;s thesis (2026-12-10). The breakthrough was a new way of standing toward each other before it was a new theory.', 'What Bacon teaches'))
 
 # ---------- 8. OUR REFORM WAS A REFORM OF COMMUNITY ----------
-A(SECT('Our reform', 'A reform of community before a reform of beliefs', '', 'The hinge of the chapter. Title changed from &ldquo;not of beliefs&rdquo; to &ldquo;before&rdquo; (Micah, 2026-12-12: &ldquo;Fix this to before across the board&rdquo;).'))
+A(SECT('Our reform', 'Precisely what our movement was seeking', '', 'Title: Micah, 2026-12-12: &ldquo;we argued this is precisely what Campbell and our movement were seeking&rdquo;. The hinge of the chapter. Title changed from &ldquo;not of beliefs&rdquo; to &ldquo;before&rdquo; (Micah, 2026-12-12: &ldquo;Fix this to before across the board&rdquo;).'))
 A(SIDE(Q('&ldquo;' + 'One of the two great Reformers ' + G('attacked the <i>practices,</i>') + ' and the other the <i>opinions</i> of the earlier part of the sixteenth century. The former was by far the most useful reformer. He gave the deadliest blow to the Beast. The other, intent on making men think right, only made converts from among the converted.' + '&rdquo;',
     'Alexander Campbell, <i>Millennial Harbinger</i> 1, no. 1 (January 1830), pp. 6&ndash;7', 'Luther and Calvin')
   + N('Cut (Micah, 2026-12-12): &ldquo;and puissant&rdquo; after &ldquo;the most useful&rdquo;; Campbell wrote &ldquo;the most useful and puissant reformer.&rdquo;', 'The next sentence names them: &ldquo;As Luther excelled Calvin, so did Wesley excel the Erskines.&rdquo; Luther attacked the practices; Calvin, the opinions. The italics are Campbell&rsquo;s.',
@@ -642,6 +628,9 @@ A(CARD('Before a reform of beliefs,<br>rightly ordering the people of God:<br>' 
 A(CARD('Science reformed toward ' + G('the equal dignity of all.') + '<br>Our reform made the same move:<br>' + G('the priesthood of all believers.'),
   'Micah (2026-12-12): &ldquo;Scientists reformed their community around&hellip;what? Evidence isn&rsquo;t a parallel to communion. I think the parallels don&rsquo;t work. What science did was reform towards the equal dignity of all. This is the priesthood move in our reform.&rdquo; [ai] slide wording from his words. '
   'Bacon earlier: &ldquo;places all wits and understandings nearly on a level&rdquo; (slide 77). Garrison 1891 counts among the movement&rsquo;s contributions &ldquo;the common priesthood of all Christians and the absolute equality of all believers in rights, privileges and spiritual prerogatives&rdquo; (item 14, p. 454).', 'The priesthood'))
+A(SIDE(Q('that Protestant principle which, striking down priestly tyranny, and recognizing ' + G('the dignity of human nature,') + ' gives the Bible to the people as the common property of all.',
+    'I. E. [Isaac Errett], &ldquo;A Plea for Reformation&rdquo; No. 8, <i>Millennial Harbinger</i> 1861, p. 495', 'The Protestant principle')
+  + N('Page image checked 2026-12-10. The surrounding article is a sectarian Protestant-vs-Catholic comparison; quote the sentence, not the argument.'), ERRETT))
 HIDE(CARD('&ldquo;Who said so?&rdquo;<br>' + G('&ldquo;Is it so?&rdquo;'),
   'Acts 17:11, the Bereans searched the scriptures &ldquo;whether those things were so.&rdquo; The table is also the future: the chain of ideas begins &ldquo;The table is eschatological.&rdquo;', ''))
 
@@ -660,14 +649,27 @@ HIDE(SIDE(Q('&ldquo;' + 'It was and is the merit of the Enlightenment to have ag
   + N('The callback to &ldquo;What we usually hear&rdquo; (the Encyclopedia, p. 55). Micah, 2026-12-12: &ldquo;do the callback. Don&rsquo;t say lineage not insult; say the Benedict line about proposing the original values of christianity back to itself.&rdquo;',
       'Same sentence as the earlier Benedict slide (&ldquo;The embarrassing admission&rdquo;), here whole. Checked against the Library text (ratzinger2008essential).'), BENEDICT))
 
-# ---------- 12. IT POINTS FORWARD ----------
+A(SECT('The reform continues', 'The Reformation was never finished', '', '[ai] section title wording (Micah, 2026-12-12: &ldquo;For everything after Benedict, put a section title between every real beat, to highlight the point being made&rdquo;).'))
+A(SIDE(Q('A farther reformation is needed, or, at least, ' + G('a carrying fully out of the Protestant principles to the legitimate issue,') + ' as is confessed by all intelligent and pious Protestants. For that effort we plead',
+    'A. C., &ldquo;Aspects of Romanism,&rdquo; <i>Millennial Harbinger</i> 1837, p. 250', 'A farther reformation')
+  + N('[ai] Checked against the vault OCR of MH 1837 (OCR slips only: &ldquo;atleast&rdquo;, &ldquo;carrytne&rdquo;, &ldquo;levitimate&rdquo;); page image not yet viewed.'), CAMPBELL))
+A(Q('I am verily persuaded &mdash; I am very confident &mdash; that ' + G('the Lord has more truth to break forth out of his Holy Word.') + ' For my part I cannot sufficiently bewail the condition of the reformed churches, who are come to a period in religion, and will go at present no farther than the instruments of their reformation.',
+    'John Robinson, farewell to the Pilgrims, Leiden, July 1620 &middot; as printed in the <i>Christian-Evangelist</i>, July 5, 1900, p. 833', 'Protestants knew it')
+  + N('Robinson goes on: &ldquo;The Lutheran cannot be drawn to go beyond what Luther saw&hellip; the Calvinists, you see, stick fast where they were left by that great man of God, who yet saw not all things.&rdquo;',
+      'Our own paper printed it for the Fourth of July, 1900, and asked: &ldquo;Have WE all truth? Is there more truth to be found?&rdquo;',
+      '[ai] Robinson&rsquo;s words survive only as reported, first by Edward Winslow, <i>Hypocrisie Unmasked</i> (1646); this wording is the later, smoothed version. Checked against the vault OCR of the 1900 issue; Winslow not checked. Page 833 inferred from the next page&rsquo;s number.',
+      'The 1909 Centennial Convention (Proceedings, p. 516): &ldquo;Truth is a flowing stream. There is more truth yet to break out of this Word.&rdquo;'))
+A(SIDE(Q('But the revolution had gone too far to be stopped. Men soon outgrew their creed&hellip; and with the growth of mind, ' + G('reformation succeeded reformation; nor has the work yet ceased.'),
+    'I. E. [Isaac Errett], &ldquo;A Plea for Reformation&rdquo; No. 3, <i>Millennial Harbinger</i> 1861, p. 132', 'Reformation succeeded reformation')
+  + N('Page image checked 2026-12-11 (archive.org millennialharbinger1861, n138). Exact; the ellipsis drops &ldquo;and a new creed and a new party necessarily succeeded;&rdquo;.',
+      'Same page: the Calvinists, Anglicans, Nonconformists, Baptists, Quakers, Methodists: &ldquo;We recognize a need for all of them, and a good work which every one has in turn accomplished.&rdquo;'), ERRETT))
 A(SIDE(Q('In its efforts to free the human mind and conscience from the fetters forged by past generations, thereby making possible what God evidently intends, ' + G('perpetual progress in the knowledge of our Lord Jesus Christ') + ' and of his wonderful revelation.',
     'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 453', 'Garrison, 1891')
   + N('Fuller form (Micah, 2026-12-12). Item 7 of Garrison&rsquo;s list, &ldquo;What This Reformation Has Contributed to Religious Thought&rdquo;: &ldquo;In what respects has this reformatory movement contributed to the progress of religious thought&hellip;?&rdquo; (pp. 452&ndash;53). Checked against the vault transcription proofread against the page images.', 'Garrison: the movement must keep investigating &ldquo;or it must cease to be a movement and become only a monument&rdquo; (pp. 455&ndash;56). &ldquo;We help it by facing the future, not the past&rdquo; (p. 455).'), GARRISON))
-
-
+# ---------- 12. IT POINTS FORWARD ----------
 # Micah, 2026-12-12: "the last turn, before the nice wrap-up with Glover, is that someone will carry on this reformation if we do not. It's the point that the pope highlights, it's the point from the author in 1891 reflecting on our movement."
 # Micah, 2026-12-12: "We need a bit more from Garrison, on how he sees our movement as having been raised up by God to carry on this reformation"
+A(SECT('Raised up', 'God raised us up to carry it on', '', '[ai] section title wording (Micah, 2026-12-12: &ldquo;For everything after Benedict, put a section title between every real beat, to highlight the point being made&rdquo;).'))
 A(SIDE(Q('It was but carrying out to its legitimate results the Protestant battle-cry of the 16th century&hellip; The time was ripe for such a movement. The world needed it&hellip; ' + G('God&rsquo;s providence had opened up the way and raised up the men for it') + ' and it must needs be.',
     'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 423', 'Raised up')
   + N('The battle-cry: &ldquo;The Bible and the Bible alone is the religion of Protestants.&rdquo; First cut: that quotation. Second cut: &ldquo;a growing sense of the evil of a divided church demanded it.&rdquo; The page before: the movement&rsquo;s &ldquo;providential character&rdquo; stands despite its mistakes (p. 422). Checked against the vault transcription proofread against the page images (91 Extracted Text, Manifesto Evidence, garrison-1891).'), GARRISON))
@@ -680,6 +682,7 @@ A(SIDE(Q('We help it by ' + G('recognizing for what purpose God has raised us up
 A(CARD('Someone will carry on this reformation<br>' + G('if we do not.'),
   'Micah&rsquo;s words (2026-12-12). The pope&rsquo;s point: when the church becomes closed to reason, reason finds another voice. Garrison&rsquo;s, in 1891, just before (order swapped, Micah, 2026-12-12).', ''))
 
+A(SECT('The future', 'Science is part of our mission, and our future', '', '[ai] section title wording (Micah, 2026-12-12: &ldquo;For everything after Benedict, put a section title between every real beat, to highlight the point being made&rdquo;).'))
 # Micah, 2026-12-12: moved here from after the space images, to the forward ending. Then after the "if we do not" card, just before Glover (Micah, 2026-12-12: "move 86, after 90").
 A(FULLBG(Q('We must prepare for a new future.',
     'Freed-Hardeman College catalogue, July 1919, p. 24', 'Freed-Hardeman, 1919')
@@ -715,6 +718,7 @@ A(SIDE(Q('&ldquo;' + 'Wait, the beauty of communion is that when we take this, w
 A(SIDE(Q('&ldquo;' + 'And when I take communion now, I try to remember that it&rsquo;s just as special as when I did it in space &mdash; not because of where I am, but ' + G('because of who I am.') + '&rdquo;',
     'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Back on earth')
   + N('The end of his answer. We still have this, just as 728b does.'), GLOVER))
+A(SECT('Faith and science', '&ldquo;An ambassador to both sides&rdquo;', '', '[ai] section title wording (Micah, 2026-12-12: &ldquo;For everything after Benedict, put a section title between every real beat, to highlight the point being made&rdquo;).'))
 A(SIDE(Q('&ldquo;' + 'And my preacher used to say to me, &lsquo;Yeah, but ' + G('NASA is wrong') + ' because I know the Earth is about 10,000 years old.&rsquo; I said, &lsquo;How do you know that?&rsquo;' + '&rdquo;',
     'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Faith and science')
   + N('Same interview, earlier: &ldquo;it&rsquo;s this idea of &lsquo;creation versus evolution.&rsquo; And I&rsquo;m not a believer in that conflict.&rdquo; Before this line: the Earth is &ldquo;about 4.5 billion years&rdquo; old.', '[ai] Echoes Campbell&rsquo;s &ldquo;twenty-four thousand years&rdquo; and Garfield&rsquo;s &ldquo;millions of years&rdquo;; the pairing is ours, not the source&rsquo;s.'), GLOVER))

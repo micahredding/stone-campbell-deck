@@ -41,8 +41,8 @@ def doc_order(vis, K):
     if 'Science at Hiram' in vis: return has('ghe', 'gsm')
     return R.doc_order(vis, K)
 CONF = {
-    'part': '11', 'key': 'w11', 'chapter': 'Chapter 11', 'title': 'Chapter 11 &middot; Restoration and Science',
-    'page_title': 'Chapter 11 &middot; Restoration and Science',
+    'part': '11', 'key': 'w11', 'chapter': 'Chapter 11', 'title': 'Chapter 11 &middot; Science &amp; Reason',
+    'page_title': 'Chapter 11 &middot; Science &amp; Reason',
     'out': 'decks/chapter11.html', 'source': 'decks/src/week11/slides.py', 'built_by': 'decks/src/week11map/build.py',
     'side': SIDE, 'sections': SECTIONS, 'docs': docs, 'short': dict(R.SHORT, gsm='Smith, <i>Life and Letters</i> I', ghe='Hinsdale, <i>Garfield and Education</i>', gwk='Garfield, <i>Works</i> I'), 'doc_doors': [], 'doc_order': doc_order,
 }
