@@ -430,7 +430,7 @@ A(SIDE(Q('&ldquo;' + 'As a religion of the persecuted, a universal religion beyo
 A(SIDE(Q('&ldquo;' + 'It has always defined men, all men without distinction, as creatures and images of God, proclaiming for them, in terms of principle&hellip; ' + G('the same dignity.') + '&rdquo;',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'Reason and dignity')
   + N('Cut at the ellipsis (Micah, 2026-12-12): &ldquo;although within the imperative limits of social ordering,&rdquo;.', 'Micah: reason is about reasoning, a way of relating to another person as a fellow rational creature, appealing to their own conscience, which the church identified as the image of God, rather than to force or violence.'), BENEDICT))
-A(CARD('Not being intellectual or smart:<br>' + G('How we stand in relation to each other.'),
+A(CARD('Not being intellectual:<br>' + G('How we stand in relation to each other.'),  # Micah 2026-12-13: cut " or smart"
   'Micah&rsquo;s words (note 38 outline): how we talk to each other, and what we impose on each other.', 'What reason means'))
 A(SIDE(Q('&ldquo;' + 'In this connection, ' + G('the Enlightenment is of Christian origin,') + ' and it is no accident that it was born precisely and exclusively in the realm of the Christian faith' + '&rdquo;',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 333', 'Benedict')
