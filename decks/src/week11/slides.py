@@ -244,9 +244,13 @@ A(SIDE(Q('&ldquo;' + 'Bro Collins says that a few Christians are quite unsettled
     'Garfield, letter, early Jan. 1859 &middot; Smith I, p. 126', 'Millions of years')
   + N('He did not defend a young earth: Campbell&rsquo;s fossil witnesses, one generation on.',
       'Who won? Both sides claimed it. Garfield: Denton called him &ldquo;the strongest opponent he had ever met&rdquo;; Denton in 1880 called the campaign biographers&rsquo; story &ldquo;utterly false.&rdquo; No transcript survives (note 03).'), GARFIELD))
+# Micah, 2026-12-12: "add a slide before 38 with this part of the quote"
+A(SIDE(Q('&ldquo;' + 'I am bound to ' + G('carry the war into Carthage') + ' and pursue that miserable atheism to its hole.' + '&rdquo;',
+    'Garfield, letter, early Jan. 1859 &middot; Smith I, p. 126', 'After the debate')
+  + N('The letter&rsquo;s first sentence as Smith quotes it; &ldquo;Bro Collins says&hellip;&rdquo; (millions of years) and &ldquo;the battle of the evidences&rdquo; follow in the same letter. Carthage: Cato&rsquo;s &ldquo;Carthage must be destroyed&rdquo;; carry the war to the enemy&rsquo;s home ground. Checked against the vault text of Smith, 2026-12-12.'), GARFIELD))
 A(SIDE(Q('&ldquo;' + 'the battle of the evidences must now be fought on ' + G('the field of the natural sciences') + '&rdquo;',
     'Garfield, same letter, after Hugh Miller &middot; Smith I, p. 126', 'After the debate')
-  + N('Garfield&rsquo;s words, introduced &ldquo;Hugh Miller has it right when he says&rdquo;: a paraphrase of Miller, not Miller&rsquo;s own words. He goes on: &ldquo;I am bound to carry the war into Carthage.&rdquo;'), GARFIELD))
+  + N('Garfield&rsquo;s words, introduced &ldquo;Hugh Miller has it right when he says&rdquo;: a paraphrase of Miller, not Miller&rsquo;s own words. The letter opens: &ldquo;I am bound to carry the war into Carthage&rdquo; (previous slide).'), GARFIELD))
 A(SIDE(LIST('After the debate', 'Science at Hiram', [
     'A geology class that &ldquo;recited at five o&rsquo;clock in the morning&rdquo;',
     'A natural history society to survey &ldquo;Hiram Hill&rdquo;',
