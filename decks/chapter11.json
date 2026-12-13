@@ -504,7 +504,7 @@
    "index": 71,
    "n": 72,
    "title": "Benedict What has universal validity \"religion cannot be imposed by the state but can only",
-   "path": "spine",
+   "path": "Universal validity",
    "doc": null
   },
   {
@@ -1129,7 +1129,6 @@
   68,
   69,
   70,
-  71,
   72,
   73,
   76,
@@ -1272,6 +1271,13 @@
     108,
     109,
     110
+   ]
+  },
+  {
+   "label": "Universal validity",
+   "fork": 70,
+   "slides": [
+    71
    ]
   },
   {

@@ -20,6 +20,7 @@ SIDE = [
     ('Campbell to Rice', 'the march of mind has been onward and upward', 'the march of mind has been onward and upward'),
     ('More voices', 'The naturall Philosophie of Aristotle', 'the office of a true priest of the sense'),  # Micah 2026-12-12: V is evidence, no extra complexity
     ('The reform continues', 'The reform continues', 'ours to continue in our time'),
+    ('Universal validity', 'What has universal validity', 'What has universal validity'),  # Micah 2026-12-13: "61 side path"
     ('Garrison, 1891', 'perpetual progress in the knowledge of our Lord Jesus Christ', 'perpetual progress in the knowledge of our Lord Jesus Christ'),  # Micah 2026-12-13: "side path garrison's first slide"
     ('The Bible in their hands', 'enshrouded in an impenetrable mystery', 'The Bible in their hands'),  # Micah 2026-12-12: Garrison's "Before" joins it
 ]
