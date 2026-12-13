@@ -65,8 +65,10 @@ BENEDICT = 'benedict-berlin-2011.jpg'
 # portraits behind every quoted person (Micah, 2026-12-11: "pictures for all the characters invoked"; sources in images/SOURCES.md)
 LUTHER = 'luther-cranach-1526.jpg'; KEPLER = 'kepler-von-aachen-1612.jpg'; BACON = 'bacon-van-somer-1617.jpg'; BOYLE = 'boyle-kerseboom-1689.jpg'
 SPRAT = 'sprat-dahl-1683.jpg'; WSCOTT = 'walter-scott.jpg'; ERRETT = 'errett-portrait.jpg'; TCAMPBELL = 'tcampbell.jpg'
+ROBINSON = 'robinson-weir-1857.jpg'   # conjectural (no portrait from life exists); Weir, Brooklyn Museum version
 JTJOHNSON = 'jt-johnson-1861.jpg'; GARRISON = 'jh-garrison-at-72.jpg'; GLOVER = 'glover-iss-2021.jpg'
 LOOK = {   # brightness (Chapter 10 used .42) and, for two, the image moved right (Chapter 10 used left -9vw)
+    ROBINSON: {'dim': .74, 'left': '4vw'},   # face into view (2026-12-13)
     BENEDICT: {'dim': .74, 'left': '-1vw'}, GARFIELD: {'dim': .74, 'left': '-1vw'}, GARFIELD_YOUNG: {'dim': .74, 'left': '-1vw'},
     GARRISON: {'dim': 1.0}, GLOVER_OFFICIAL: {'dim': .85},
     WSCOTT: {'left': '-1vw'}, BACON: {'left': '-1vw'}, SPRAT: {'left': '-1vw'}, TCAMPBELL: {'left': '-1vw'},
@@ -664,16 +666,19 @@ HIDE(SIDE(Q('&ldquo;' + 'It was and is the merit of the Enlightenment to have ag
       'Same sentence as the earlier Benedict slide (&ldquo;The embarrassing admission&rdquo;), here whole. Checked against the Library text (ratzinger2008essential).'), BENEDICT))
 
 A(SECT('The reform continues', 'The Reformation was never finished', '', '[ai] section title wording (Micah, 2026-12-12: &ldquo;For everything after Benedict, put a section title between every real beat, to highlight the point being made&rdquo;).'))
-A(SIDE(Q('A farther reformation is needed, or, at least, ' + G('a carrying fully out of the Protestant principles to the legitimate issue,') + ' as is confessed by all intelligent and pious Protestants. For that effort we plead',
-    'A. C., &ldquo;Aspects of Romanism,&rdquo; <i>Millennial Harbinger</i> 1837, p. 250', 'A farther reformation')
-  + N('[ai] Checked against the vault OCR of MH 1837 (OCR slips only: &ldquo;atleast&rdquo;, &ldquo;carrytne&rdquo;, &ldquo;levitimate&rdquo;); page image not yet viewed.'), CAMPBELL))
-A(Q('I am verily persuaded &mdash; I am very confident &mdash; that ' + G('the Lord has more truth to break forth out of his Holy Word.') + ' For my part I cannot sufficiently bewail the condition of the reformed churches, who are come to a period in religion, and will go at present no farther than the instruments of their reformation.',
+# Micah, 2026-12-13: "move the robinson slide to the beginning of that section"
+# Micah, 2026-12-13: "can we find a picture of John Robinson?"
+A(SIDE(Q('I am verily persuaded &mdash; I am very confident &mdash; that ' + G('the Lord has more truth to break forth out of his Holy Word.') + ' For my part I cannot sufficiently bewail the condition of the reformed churches, who are come to a period in religion, and will go at present no farther than the instruments of their reformation.',
     'John Robinson, farewell to the Pilgrims, Leiden, July 1620 &middot; as printed in the <i>Christian-Evangelist</i>, July 5, 1900, p. 833', 'Protestants knew it')
   + N('Robinson goes on: &ldquo;The Lutheran cannot be drawn to go beyond what Luther saw&hellip; the Calvinists, you see, stick fast where they were left by that great man of God, who yet saw not all things.&rdquo;',
       'Our own paper printed it for the Fourth of July, 1900, and asked: &ldquo;Have WE all truth? Is there more truth to be found?&rdquo;',
       '[ai] Robinson&rsquo;s words survive only as reported, first by Edward Winslow, <i>Hypocrisie Unmasked</i> (1646); this wording is the later, smoothed version. Checked against the vault OCR of the 1900 issue; Winslow not checked. Page 833 inferred from the next page&rsquo;s number.',
-      'The 1909 Centennial Convention (Proceedings, p. 516): &ldquo;Truth is a flowing stream. There is more truth yet to break out of this Word.&rdquo;'))
-A(SIDE(Q('But the revolution had gone too far to be stopped. Men soon outgrew their creed&hellip; and with the growth of mind, ' + G('reformation succeeded reformation; nor has the work yet ceased.'),
+      'The 1909 Centennial Convention (Proceedings, p. 516): &ldquo;Truth is a flowing stream. There is more truth yet to break out of this Word.&rdquo;',
+      'Picture: no portrait of Robinson from life exists. This is Robert W. Weir&rsquo;s imagined Robinson, praying, in <i>Embarkation of the Pilgrims</i> (Brooklyn Museum version, 1857; the large version is in the U.S. Capitol Rotunda). Say &ldquo;as an American painter imagined him.&rdquo;'), ROBINSON))
+A(SIDE(Q('A farther reformation is needed, or, at least, ' + G('a carrying fully out of the Protestant principles to the legitimate issue,') + ' as is confessed by all intelligent and pious Protestants. For that effort we plead',
+    'A. C., &ldquo;Aspects of Romanism,&rdquo; <i>Millennial Harbinger</i> 1837, p. 250', 'A farther reformation')
+  + N('[ai] Checked against the vault OCR of MH 1837 (OCR slips only: &ldquo;atleast&rdquo;, &ldquo;carrytne&rdquo;, &ldquo;levitimate&rdquo;); page image not yet viewed.'), CAMPBELL))
+HIDE(SIDE(Q('But the revolution had gone too far to be stopped. Men soon outgrew their creed&hellip; and with the growth of mind, ' + G('reformation succeeded reformation; nor has the work yet ceased.'),  # dropped, Micah 2026-12-13 ("drop 94")
     'I. E. [Isaac Errett], &ldquo;A Plea for Reformation&rdquo; No. 3, <i>Millennial Harbinger</i> 1861, p. 132', 'Reformation succeeded reformation')
   + N('Page image checked 2026-12-11 (archive.org millennialharbinger1861, n138). Exact; the ellipsis drops &ldquo;and a new creed and a new party necessarily succeeded;&rdquo;.',
       'Same page: the Calvinists, Anglicans, Nonconformists, Baptists, Quakers, Methodists: &ldquo;We recognize a need for all of them, and a good work which every one has in turn accomplished.&rdquo;'), ERRETT))
@@ -683,7 +688,7 @@ A(SIDE(Q('In its efforts to free the human mind and conscience from the fetters 
 # ---------- 12. IT POINTS FORWARD ----------
 # Micah, 2026-12-12: "the last turn, before the nice wrap-up with Glover, is that someone will carry on this reformation if we do not. It's the point that the pope highlights, it's the point from the author in 1891 reflecting on our movement."
 # Micah, 2026-12-12: "We need a bit more from Garrison, on how he sees our movement as having been raised up by God to carry on this reformation"
-A(SECT('Raised up', 'God raised us up to carry it on', '', '[ai] section title wording (Micah, 2026-12-12: &ldquo;For everything after Benedict, put a section title between every real beat, to highlight the point being made&rdquo;).'))
+HIDE(SECT('Raised up', 'God raised us up to carry it on', '', '[ai] section title wording (Micah, 2026-12-12: &ldquo;For everything after Benedict, put a section title between every real beat, to highlight the point being made&rdquo;).'))  # dropped, Micah 2026-12-13
 A(SIDE(Q('It was but carrying out to its legitimate results the Protestant battle-cry of the 16th century&hellip; The time was ripe for such a movement. The world needed it&hellip; ' + G('God&rsquo;s providence had opened up the way and raised up the men for it') + ' and it must needs be.',
     'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 423', 'Raised up')
   + N('The battle-cry: &ldquo;The Bible and the Bible alone is the religion of Protestants.&rdquo; First cut: that quotation. Second cut: &ldquo;a growing sense of the evil of a divided church demanded it.&rdquo; The page before: the movement&rsquo;s &ldquo;providential character&rdquo; stands despite its mistakes (p. 422). Checked against the vault transcription proofread against the page images (91 Extracted Text, Manifesto Evidence, garrison-1891).'), GARRISON))
