@@ -229,6 +229,11 @@ A(CARD('No creed,<br>' + G('so no &ldquo;six days&rdquo; clause to defend.'),
   'Westminster IV.1 binds &ldquo;in the space of six days&rdquo;; we bound no inference (note 37 B). Binding an inference is heresy (1832).', ''))
 HIDE(CARD('We bound ourselves to Christ and to the facts.<br>' + G('Science can cost us an opinion.<br>It cannot cost us the faith.'),
   '[ai] draft wording for Micah (outline step 11).', ''))
+# Micah, 2026-12-13: "Copy the AC slide on a side path about Deism, Atheism, Skepticism, after 34" (the same quotation is also in 'Our predecessors saw it', after Benedict)
+A(SIDE(Q('This creed system has been the fruitful source of all the corruptions in morals, as well as the parent of all the religious discords now in Christendom. ' + G('But for it Deism, Atheism, and Scepticism would have found no resting place amongst us.'),
+    'Alexander Campbell, debating Robert Owen, 1829 &middot; <i>Debate on the Evidences of Christianity</i>, vol. II, p. 108', 'Alexander Campbell')
+  + N('Same page: &ldquo;Many of the sceptics, and even Mr. Owen himself, have been attacking anti-christ and thought they were opposing Christ.&rdquo;',
+      'Also vol. I, p. 13: the sectarian spirit and absurd tenets &ldquo;afford more relevant reasons for the prevalence of scepticism than most of our professors are able to offer for their faith.&rdquo; Stone and Thomas Campbell say the same (note 11).'), CAMPBELL).replace('<section class="slide', '<section data-a=deism class="slide', 1))
 # Micah, 2026-12-13: "put Science and Creeds section after AC and before Garfield section"
 
 # ---------- 3. GARFIELD ----------

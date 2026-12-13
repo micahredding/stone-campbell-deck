@@ -11,9 +11,10 @@ import mapdeck, resources as R
 SIDE = [
     # (label, first-slide anchor, last-slide anchor)
     # Micah, 2026-12-11: the proposition, the reason-goes-on-without-the-church run, and Campbell to Rice go to side paths
+    ('Deism, Atheism, Skepticism', 'data-a=deism', 'data-a=deism'),  # Micah 2026-12-13: a copy of Campbell 1829 (Owen debate) off 'No creed' (slide 34)
     ('The Iguanodon rebuilt', 'What the Iguanodon looked like', 'Its kind, mounted'),
     ('The Megalosaurus', 'The Megalosaurus jaw, 1824', 'Crystal Palace, 1854'),
-    ('Our predecessors saw it', 'This creed system has been the fruitful source', 'The antidote to unbelief'),
+    ('Our predecessors saw it', 'Our predecessors saw it', 'The antidote to unbelief'),
     ('Science of Scripture', 'Science of Scripture', 'the historical circumstances of the book'),  # Micah 2026-12-12: "science of the bible goes into side path"
     ('The reign of law', 'the reign of law;', 'the reign of law;'),  # Micah 2026-12-12: "40 on law goes into side path"
     ('The proposition', 'spontaneous generation and progressive development', 'spontaneous generation and progressive development'),
