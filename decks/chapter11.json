@@ -503,35 +503,35 @@
   {
    "index": 71,
    "n": 72,
-   "title": "Creative reason \"Only creative reason, which in the crucified God is manifested as love, c",
+   "title": "When the church stops giving reason its voice, Reason finds a way.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 72,
    "n": 73,
-   "title": "When the church stops giving reason its voice, Reason finds a way.",
-   "path": "spine",
+   "title": "Our predecessors saw it This creed system has been the fruitful source of all the corrupti",
+   "path": "Our predecessors saw it",
    "doc": null
   },
   {
    "index": 73,
    "n": 74,
-   "title": "Our predecessors saw it This creed system has been the fruitful source of all the corrupti",
+   "title": "The antidote to unbelief: a church open to reform.",
    "path": "Our predecessors saw it",
    "doc": null
   },
   {
    "index": 74,
    "n": 75,
-   "title": "The antidote to unbelief: a church open to reform.",
-   "path": "Our predecessors saw it",
+   "title": "Open to correction \"we Christians must be very careful to remain faithful to this fundamen",
+   "path": "spine",
    "doc": null
   },
   {
    "index": 75,
    "n": 76,
-   "title": "Open to correction \"we Christians must be very careful to remain faithful to this fundamen",
+   "title": "Creative reason \"Only creative reason, which in the crucified God is manifested as love, c",
    "path": "spine",
    "doc": null
   },
@@ -1122,7 +1122,7 @@
   68,
   69,
   71,
-  72,
+  74,
   75,
   76,
   77,
@@ -1198,10 +1198,10 @@
   },
   {
    "label": "Our predecessors saw it",
-   "fork": 72,
+   "fork": 71,
    "slides": [
-    73,
-    74
+    72,
+    73
    ]
   },
   {
@@ -1528,12 +1528,12 @@
    "text": "the deepest patrimony of the Church"
   },
   {
-   "slide": 71,
-   "text": "Only creative reason, which in the crucified God is manifested as love, can really show us the way."
+   "slide": 74,
+   "text": "we Christians must be very careful to remain faithful to this fundamental line: to live a faith that comes from the Logos, from creative reason, which, because of this, is also open to all that is truly rational."
   },
   {
    "slide": 75,
-   "text": "we Christians must be very careful to remain faithful to this fundamental line: to live a faith that comes from the Logos, from creative reason, which, because of this, is also open to all that is truly rational."
+   "text": "Only creative reason, which in the crucified God is manifested as love, can really show us the way."
   },
   {
    "slide": 85,
