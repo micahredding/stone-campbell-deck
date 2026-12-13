@@ -599,6 +599,10 @@ A(CARD('The reform was ongoing,<br>' + G('and ours to continue in our time.'),
 
 # ---------- 7c. BACONIAN SCIENCE WAS A REFORM OF COMMUNITY ----------
 A(SECT('What Bacon brought', 'A reform of community before a reform of beliefs', '', 'Micah, 2026-12-11 outline. Title changed from &ldquo;A reform of community, not of beliefs&rdquo; (Micah, 2026-12-12).'))
+# Micah, 2026-12-13: "move 83 before 81" (humility first)
+A(SIDE(Q('the entrance into&hellip; the sciences, being not much other than the entrance into the kingdom of heaven, whereinto none may enter except ' + G('as a little child.'),
+    'Bacon, <i>Novum Organum</i> I.68', 'Bacon: humility')
+  + N('Matt. 18:3. The scientist enters the way the disciple enters.', 'Shortened at Micah&rsquo;s request; the full text: &ldquo;the entrance into the kingdom of man, founded on the sciences, being not much other than the entrance into the kingdom of heaven&rdquo;.'), BACON))
 A(SIDE(Q('places all wits and understandings ' + G('nearly on a level.'),
     'Francis Bacon, <i>Novum Organum</i> I.61 (Spedding trans.)', 'Bacon: equal dignity')
   + N('Bacon&rsquo;s claim is about method: the work no longer depends on one great mind. Equality as participants in a common work.',
@@ -606,9 +610,6 @@ A(SIDE(Q('places all wits and understandings ' + G('nearly on a level.'),
 A(SIDE(Q('for the benefit and use of life; and that they perfect and ' + G('govern it in charity.'),
     'Bacon, <i>The Great Instauration</i>, Preface (Spedding, p. 21)', 'Bacon: love')
   + N('Next sentence: &ldquo;of charity there can be no excess.&rdquo;'), BACON))
-A(SIDE(Q('the entrance into&hellip; the sciences, being not much other than the entrance into the kingdom of heaven, whereinto none may enter except ' + G('as a little child.'),
-    'Bacon, <i>Novum Organum</i> I.68', 'Bacon: humility')
-  + N('Matt. 18:3. The scientist enters the way the disciple enters.', 'Shortened at Micah&rsquo;s request; the full text: &ldquo;the entrance into the kingdom of man, founded on the sciences, being not much other than the entrance into the kingdom of heaven&rdquo;.'), BACON))
 HIDE(SIDE(Q('they have freely admitted Men of different Religions, Countries, and Professions of Life',
     'Thomas Sprat, <i>History of the Royal-Society</i> (1667), p. 63', 'The Royal Society')
   + N('Founded 1660; Boyle a founding fellow; Newton its president 1703&ndash;27.',
