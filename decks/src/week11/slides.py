@@ -516,6 +516,9 @@ A(MIRROR([
      '&bull; Quotation marks only on Benedict&rsquo;s own words (slides 61 and 57); the other cells summarize slides 53 and 60 and the Churches of Christ arc. Wording [ai] (2026-12-13).'))
 
 # ---------- 6. PROTESTANTS USED TO BELIEVE THIS ----------
+# Micah, 2026-12-13: "the One Reform thesis moves from this list [slide 63] into a separate slide before 'Not an accident'"
+A(CARD('One Reform:<br>' + G('reason, dignity, religion, society.'),
+  'Micah&rsquo;s words (2026-12-12; on the Benedict summary until 2026-12-13). Where the two arcs of the mirror meet. His first wording: &ldquo;Equal Dignity calls for reform of all society, including freedom of religion, separation of church and state.&rdquo;', ''))
 A(LIST('In 300 years', 'Not an accident', [
     'The scientific revolution', 'Modern republics and democracies', 'The nation-state',
     'Freedom of religion', 'Human rights',
