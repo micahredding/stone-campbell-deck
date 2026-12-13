@@ -18,7 +18,7 @@ QK, LIST, K = w8.QK, w8.LIST, w8.K
 SIDEBG, SECT = w10.SIDEBG, w10.SECT
 
 # The public copy (CH11_PUBLIC=1, built for the class site; Micah, 2026-12-13: "this is how it was taught... push a copy to the live s-c site"):
-# leaves out the two images not cleared for publication (the Dicus portrait; Christianity Today's reactor image, replaced by its citation)
+# leaves out the image not cleared for publication (Christianity Today's reactor image, replaced by its citation; the Dicus portrait was cleared by Micah, 2026-12-13)
 # and shows the CC BY-SA credit on the Benedict photo (images/SOURCES.md).
 PUBLIC = os.environ.get('CH11_PUBLIC') == '1'
 S = []
@@ -53,7 +53,6 @@ def FULLBG(slide, img, dim=.38):
 
 
 def SIDE(slide, img, **kw):
-    if PUBLIC and img == DICUS: return slide   # not cleared for publication: the slide without the portrait
     if PUBLIC and img == BENEDICT:   # CC BY-SA 3.0: the credit on the slide itself
         slide = slide.replace('<aside class=notes>', '<div class=cite style="position:absolute;right:2.2vmin;bottom:5.4vmin;font-size:clamp(10px,1.5vmin,16px);opacity:.8">Photo: WDKrause, Wikimedia Commons, CC BY-SA 3.0</div><aside class=notes>', 1)
     # Chapter 10's portrait at the left, fading into the dark, with the text moved right (Micah, 2026-12-11: Benedict "as we did with the last deck")

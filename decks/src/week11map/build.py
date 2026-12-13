@@ -62,7 +62,7 @@ exec(src[i:j])
 slim('decks/chapter11.html')
 
 # The taught Chapter 11 for the public site (Micah, 2026-12-13: "Ok this is how it was taught. Save it as is, push a copy to the live s-c site."):
-# the spine only, images slimmed to 960 px; CH11_PUBLIC drops the two images not cleared for publication and credits the Benedict photo. Not committed here.
+# the spine only, images slimmed to 960 px; CH11_PUBLIC drops CT's reactor image (not cleared) and credits the Benedict photo. Not committed here.
 # Publish with stone-campbell's scripts/strip-deck-notes.mjs decks/chapter11-taught.html site/decks/week-11.html.
 os.environ['CH11_PUBLIC'] = '1'
 sys.modules.pop('slides', None)
