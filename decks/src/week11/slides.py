@@ -619,7 +619,7 @@ A(CARD('We order the community<br>' + G('before we order the knowledge.'),
   'Micah&rsquo;s thesis (2026-12-10). The breakthrough was a new way of standing toward each other before it was a new theory.', 'What Bacon teaches'))
 
 # ---------- 8. OUR REFORM WAS A REFORM OF COMMUNITY ----------
-A(SECT('Our reform', 'A reform of community, not of beliefs', '', 'The hinge of the chapter. Wraps with the table.'))
+A(SECT('Our reform', 'A reform of community before a reform of beliefs', '', 'The hinge of the chapter. Title changed from &ldquo;not of beliefs&rdquo; to &ldquo;before&rdquo; (Micah, 2026-12-12: &ldquo;Fix this to before across the board&rdquo;).'))
 A(SIDE(Q('&ldquo;' + 'One of the two great Reformers ' + G('attacked the <i>practices,</i>') + ' and the other the <i>opinions</i> of the earlier part of the sixteenth century. The former was by far the most useful reformer. He gave the deadliest blow to the Beast. The other, intent on making men think right, only made converts from among the converted.' + '&rdquo;',
     'Alexander Campbell, <i>Millennial Harbinger</i> 1, no. 1 (January 1830), pp. 6&ndash;7', 'Luther and Calvin')
   + N('Cut (Micah, 2026-12-12): &ldquo;and puissant&rdquo; after &ldquo;the most useful&rdquo;; Campbell wrote &ldquo;the most useful and puissant reformer.&rdquo;', 'The next sentence names them: &ldquo;As Luther excelled Calvin, so did Wesley excel the Erskines.&rdquo; Luther attacked the practices; Calvin, the opinions. The italics are Campbell&rsquo;s.',
@@ -635,11 +635,13 @@ HIDE(SIDE(Q('should consider each other as the precious saints of God, should ' 
 HIDE(SIDE(Q('not formally binding upon the consciences of Christians farther than they perceive the connection, and evidently see that they are so',
     '<i>Declaration and Address</i>, Proposition 6, of inferences', 'Declaration and Address')
   + N('Opinions demoted. (The grammar is Campbell&rsquo;s: &ldquo;are they not formally binding&hellip;&rdquo;)'), TCAMPBELL))
-A(CARD('Not a reform of beliefs,<br>but rightly ordering the people of God:<br>' + G('to each other, to Christ, to God&rsquo;s future.'),
+A(CARD('Before a reform of beliefs,<br>rightly ordering the people of God:<br>' + G('to each other, to Christ, to God&rsquo;s future.'),
   'Micah (2026-12-10): unlike many reformations, theirs was not focused on correcting specific beliefs, but on rightly ordering the people of God in relationship to each other, and to Christ, and to God&rsquo;s future, and allowing advancement in knowledge to proceed from that. '
-  '[ai] Contrast: Augsburg (1530) and Westminster (1646) fixed beliefs in confessions.', ''))
-A(CARD('The scientists rebuilt their community around the evidence.<br>' + G('Our fathers rebuilt the church around a person and a table.'),
-  '[ai] draft wording (note 37). Every believer an equal and a priest. The table is where the reordered relationships are enacted every week.', 'The table'))
+  '[ai] Contrast: Augsburg (1530) and Westminster (1646) fixed beliefs in confessions. Wording changed from &ldquo;Not a reform of beliefs, but&rdquo; (Micah, 2026-12-12: &ldquo;Fix this to before across the board&rdquo;).', ''))
+# Micah, 2026-12-12: "What science did was reform towards the equal dignity of all. This is the priesthood move in our reform." (replaces the [ai] evidence/table parallel, which "doesn't work")
+A(CARD('Science reformed toward ' + G('the equal dignity of all.') + '<br>Our reform made the same move:<br>' + G('the priesthood of all believers.'),
+  'Micah (2026-12-12): &ldquo;Scientists reformed their community around&hellip;what? Evidence isn&rsquo;t a parallel to communion. I think the parallels don&rsquo;t work. What science did was reform towards the equal dignity of all. This is the priesthood move in our reform.&rdquo; [ai] slide wording from his words. '
+  'Bacon earlier: &ldquo;places all wits and understandings nearly on a level&rdquo; (slide 77). Garrison 1891 counts among the movement&rsquo;s contributions &ldquo;the common priesthood of all Christians and the absolute equality of all believers in rights, privileges and spiritual prerogatives&rdquo; (item 14, p. 454).', 'The priesthood'))
 HIDE(CARD('&ldquo;Who said so?&rdquo;<br>' + G('&ldquo;Is it so?&rdquo;'),
   'Acts 17:11, the Bereans searched the scriptures &ldquo;whether those things were so.&rdquo; The table is also the future: the chain of ideas begins &ldquo;The table is eschatological.&rdquo;', ''))
 
@@ -731,7 +733,7 @@ A(SIDE(LIST('April 2026', 'Around the Moon', [
      'No source says he took communion on Artemis II: do not say so. On Easter Sunday, to CBS, from Orion (secondhand, Ross): &ldquo;you&rsquo;re on a spaceship called Earth that was created to give us a place to live in the universe.&rdquo;'), GLOVER_OFFICIAL))
 
 # ---------- 14. CLOSE ----------
-A(CARD('Our movement is an expression of<br>' + G('the pursuits of the universal church.'),
+HIDE(CARD('Our movement is an expression of<br>' + G('the pursuits of the universal church.'),  # dropped, Micah 2026-12-12
   'The manifesto&rsquo;s opening line (live: stone-campbell.micahredding.com/manifesto/). The melody is not ours to finish.', 'The manifesto'))
 A(CARD('Next week: ' + G('every voice.'),
   'Chapter 12: the congregation takes up the melody, &ldquo;not by proxy, but in person&rdquo; (Campbell, <i>MH</i> 1849, p. 299).', 'Chapter 12'))
