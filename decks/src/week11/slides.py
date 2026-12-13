@@ -682,13 +682,28 @@ A(SIDE(Q('We help it by ' + G('recognizing for what purpose God has raised us up
 A(CARD('Someone will carry on this reformation<br>' + G('if we do not.'),
   'Micah&rsquo;s words (2026-12-12). The pope&rsquo;s point: when the church becomes closed to reason, reason finds another voice. Garrison&rsquo;s, in 1891, just before (order swapped, Micah, 2026-12-12).', ''))
 
-A(SECT('The future', 'Science is part of our mission, and our future', '', '[ai] section title wording (Micah, 2026-12-12: &ldquo;For everything after Benedict, put a section title between every real beat, to highlight the point being made&rdquo;).'))
+A(SECT('The future', 'Do we still have this spirit?', '', 'Micah&rsquo;s words (2026-12-13): &ldquo;This section could be, Do we still have this spirit? It could lead in with the Freed Hardeman photo, then a thing about the ACU nuclear reactor, then Glover.&rdquo; Earlier [ai] title: &ldquo;Science is part of our mission, and our future&rdquo;.'))
 # Micah, 2026-12-12: moved here from after the space images, to the forward ending. Then after the "if we do not" card, just before Glover (Micah, 2026-12-12: "move 86, after 90").
 A(FULLBG(Q('We must prepare for a new future.',
     'Freed-Hardeman College catalogue, July 1919, p. 24', 'Freed-Hardeman, 1919')
   + N('Same catalogue: &ldquo;&lsquo;The War&rsquo; is over. We are entering the &lsquo;Reconstruction.&rsquo;&rdquo;',
       'Later catalogues, &ldquo;Atmosphere of Optimism&rdquo;: &ldquo;They go out believing there is no height to which they may not climb&rdquo; (1920&ndash;21, p. 22). The student paper was <i>The Sky-Rocket</i> (1924).',
       'Background: students before the college building, frontispiece of this same 1919&ndash;20 catalogue (<i>Bulletin</i> vol. I no. 1). Scan: FHU Archives, https://fhu.edu/wp-content/uploads/fhc-1919-20.pdf (accessed 2026-12-11).'), 'fhc-1919-building.jpg'))
+
+# ---------- 12b. ABILENE CHRISTIAN'S REACTOR (Micah, 2026-12-13: "then a thing about the ACU nuclear reactor, then Glover") ----------
+A(LIST('Abilene Christian University', 'A nuclear reactor on campus', [
+    'A molten salt research reactor, built with Natura Resources',
+    'September 2024: the NRC grants the construction permit',
+    'The first advanced reactor test facility in the U.S. outside a national laboratory',
+    'Expected to go live in 2028',
+  ], '[ai] wording. Permit: ACU news, Sept. 16, 2024, https://acu.edu/2024/09/16/nrc-issues-construction-permit-for-natura-resources-molten-salt-reactor-at-acu/ (vault note 06 &sect;6). '
+     'First outside a national lab, and 2028: Adam MacInnis, &ldquo;As Data Centers Strain the Grid, a Christian College Builds a Nuclear Reactor,&rdquo; <i>Christianity Today</i>, Dec. 10, 2026 (read 2026-12-13): &ldquo;the first advanced reactor test facility in the US located outside a national laboratory&rdquo;; &ldquo;expected to go live in 2028&rdquo;; it &ldquo;has run into some regulatory delays&rdquo;; the building is finished. '
+     'Earlier targets were late 2026, then 2027 (Natura, Jan. 2026): say 2028 and no more. It has not gone critical. Do not call it the first university or first liquid-fueled reactor: the CT article does not say so. '
+     'Its aims, from ACU (2024, Schubert): &ldquo;reliable energy, medical isotopes, and clean water.&rdquo;'))
+A(Q('&ldquo;' + 'I want to be able to take ' + G('the talents that God has blessed me with') + ' and make the world a better place' + '&rdquo;',
+    'Rusty Towell, director of ACU&rsquo;s NEXT Lab &middot; <i>Christianity Today</i>, Dec. 10, 2026', 'Abilene Christian')
+  + N('Adam MacInnis, <i>Christianity Today</i>, Dec. 10, 2026 (read 2026-12-13). The article says the lab&rsquo;s mission is tied to Matthew 25:35 (&ldquo;I was thirsty and you gave me drink&rdquo;), which Towell cites at orientation; and Towell: &ldquo;How can we literally purify water to give the world water?&rdquo;',
+      'Natura&rsquo;s CEO, Jordan Robison, same article: &ldquo;we can bless the world with this technology by providing abundant energy, clean water, and medical isotopes.&rdquo;'))
 
 # ---------- 13. GLOVER AND COMMUNION ----------
 # Micah, 2026-12-12: "make this more into a narrative, not just his quote out of context. Give slides that tell the story about him we're telling."
