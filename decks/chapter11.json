@@ -274,56 +274,56 @@
    "n": 39,
    "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
    "path": "The proposition",
-   "doc": null
+   "doc": "gsm"
   },
   {
    "index": 39,
    "n": 40,
    "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
    "path": "spine",
-   "doc": null
+   "doc": "gsm"
   },
   {
    "index": 40,
    "n": 41,
    "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
    "path": "spine",
-   "doc": null
+   "doc": "gsm"
   },
   {
    "index": 41,
    "n": 42,
    "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
    "path": "spine",
-   "doc": null
+   "doc": "gsm"
   },
   {
    "index": 42,
    "n": 43,
    "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
    "path": "spine",
-   "doc": null
+   "doc": "gsm"
   },
   {
    "index": 43,
    "n": 44,
    "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
    "path": "spine",
-   "doc": null
+   "doc": "gsm"
   },
   {
    "index": 44,
    "n": 45,
    "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
    "path": "spine",
-   "doc": null
+   "doc": "ghe"
   },
   {
    "index": 45,
    "n": 46,
    "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
    "path": "The reign of law",
-   "doc": null
+   "doc": "gwk"
   },
   {
    "index": 46,
@@ -1226,9 +1226,74 @@
    "at": 1
   }
  ],
- "docs": [],
+ "docs": [
+  {
+   "index": 0,
+   "key": "gsm",
+   "title": "Theodore Clarke Smith, The Life and Letters of James Abram Garfield, vol. I (1925), pp. 122–137: the Denton debate, Dec. 1858 – Jan. 1859, in Garfield’s letters",
+   "short": "Smith, <i>Life and Letters</i> I"
+  },
+  {
+   "index": 1,
+   "key": "ghe",
+   "title": "B. A. Hinsdale, President Garfield and Education (1882), pp. 36–53: Garfield the Hiram student and principal",
+   "short": "Hinsdale, <i>Garfield and Education</i>"
+  },
+  {
+   "index": 2,
+   "key": "gwk",
+   "title": "Garfield, “The Ninth Census,” House of Representatives, April 6, 1869, in The Works of James Abram Garfield, ed. B. A. Hinsdale, vol. I (1882), pp. 443–449",
+   "short": "Garfield, <i>Works</i> I"
+  }
+ ],
  "doc_doors": [],
- "quotes": [],
+ "quotes": [
+  {
+   "slide": 38,
+   "doc": "gsm",
+   "text": "Man, animals and vegetables came into existence by the operation of the laws of spontaneous generation and progressive development, and there is no evidence that there was ever any exertion of direct creative power on this planet."
+  },
+  {
+   "slide": 39,
+   "doc": "gsm",
+   "text": "that debate will be the greatest occasion of my life thus far and I must give myself all the book advantages I can."
+  },
+  {
+   "slide": 40,
+   "doc": "gsm",
+   "text": "The whole subject of Fossil Geology, Zoology & Botany, Diversity of Language & Unity of the Human Race—all come in as parts and links in the Discussion."
+  },
+  {
+   "slide": 41,
+   "doc": "gsm",
+   "text": "I refused to be swerved and continued my examination of the Development theory till he was forced into the line of battle again."
+  },
+  {
+   "slide": 42,
+   "doc": "gsm",
+   "text": "Bro Collins says that a few Christians are quite unsettled because Denton said & I admitted that the world had existed millions of years. I am astonished at the ignorance of the masses on these subjects."
+  },
+  {
+   "slide": 43,
+   "doc": "gsm",
+   "text": "the battle of the evidences must now be fought on the field of the natural sciences"
+  },
+  {
+   "slide": 44,
+   "doc": "ghe",
+   "text": "recited at five o’clock in the morning"
+  },
+  {
+   "slide": 44,
+   "doc": "gsm",
+   "text": "Geology and Religion"
+  },
+  {
+   "slide": 45,
+   "doc": "gwk",
+   "text": "recognizes more fully than any other the reign of law; that not physical nature alone, but man and great communities of men, are modified and controlled by laws which are as old as creation. It is a part of that great reform which Bacon applied to science, and which modern nations are applying to politics."
+  }
+ ],
  "unmatched": [
   {
    "slide": 10,
@@ -1289,42 +1354,6 @@
   {
    "slide": 32,
    "text": "Letters from Europe,"
-  },
-  {
-   "slide": 38,
-   "text": "Man, animals and vegetables came into existence by the operation of the laws of spontaneous generation and progressive development, and there is no evidence that there was ever any exertion of direct creative power on this planet."
-  },
-  {
-   "slide": 39,
-   "text": "that debate will be the greatest occasion of my life thus far and I must give myself all the book advantages I can."
-  },
-  {
-   "slide": 40,
-   "text": "The whole subject of Fossil Geology, Zoology & Botany, Diversity of Language & Unity of the Human Race—all come in as parts and links in the Discussion."
-  },
-  {
-   "slide": 41,
-   "text": "I refused to be swerved and continued my examination of the Development theory till he was forced into the line of battle again."
-  },
-  {
-   "slide": 42,
-   "text": "Bro Collins says that a few Christians are quite unsettled because Denton said & I admitted that the world had existed millions of years. I am astonished at the ignorance of the masses on these subjects."
-  },
-  {
-   "slide": 43,
-   "text": "the battle of the evidences must now be fought on the field of the natural sciences"
-  },
-  {
-   "slide": 44,
-   "text": "recited at five o’clock in the morning"
-  },
-  {
-   "slide": 44,
-   "text": "Geology and Religion"
-  },
-  {
-   "slide": 45,
-   "text": "recognizes more fully than any other the reign of law; that not physical nature alone, but man and great communities of men, are modified and controlled by laws which are as old as creation. It is a part of that great reform which Bacon applied to science, and which modern nations are applying to politics."
   },
   {
    "slide": 47,

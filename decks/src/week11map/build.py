@@ -25,13 +25,25 @@ SECTIONS = [
     # anchors: a data-a marker on the slide, not its words, so editing the words (decks/edit.py) never breaks the build
     ('Opening', 'data-a=title'),
 ]
+# Chapter 11's own documents: the Garfield sources, built by decks/src/week11/build_sources.py (public domain)
+# Micah, 2026-12-12: "find the documents for Garfield's letter, so I have access to them from the slides"
+_bs = open(os.path.join(_H, '..', 'week11', 'build_sources.py')).read()
+GROUPS = eval(_bs[_bs.index('GROUPS = [') + len('GROUPS = '):_bs.index(']\n\nHEAD') + 1])
 def docs(between, clean):
-    return []   # the source documents for the document view (z), once the chapter quotes them
+    return [{'key': k, 'title': t.split(':')[0] if False else t, 'sub': 'Archive.org OCR text from the research vault; [p. N] marks the printed page',
+             'html': clean(open(os.path.join(_H, '..', 'week11', 'sources', k + '.html')).read())}
+            for k, _f, _a, _b, _p, t in GROUPS]
+def doc_order(vis, K):
+    has = lambda *k: [K.index(x) for x in k if x in K]
+    if 'Smith I' in vis: return has('gsm')
+    if '<i>Works</i>, ed. Hinsdale' in vis: return has('gwk')
+    if 'Science at Hiram' in vis: return has('ghe', 'gsm')
+    return R.doc_order(vis, K)
 CONF = {
     'part': '11', 'key': 'w11', 'chapter': 'Chapter 11', 'title': 'Chapter 11 &middot; Restoration and Science',
     'page_title': 'Chapter 11 &middot; Restoration and Science',
     'out': 'decks/chapter11.html', 'source': 'decks/src/week11/slides.py', 'built_by': 'decks/src/week11map/build.py',
-    'side': SIDE, 'sections': SECTIONS, 'docs': docs, 'short': dict(R.SHORT), 'doc_doors': [], 'doc_order': R.doc_order,
+    'side': SIDE, 'sections': SECTIONS, 'docs': docs, 'short': dict(R.SHORT, gsm='Smith, <i>Life and Letters</i> I', ghe='Hinsdale, <i>Garfield and Education</i>', gwk='Garfield, <i>Works</i> I'), 'doc_doors': [], 'doc_order': doc_order,
 }
 mapdeck.build(CONF)
 
@@ -69,10 +81,10 @@ if os.path.exists(BEN):
     def docs_r(between, clean):
         return [{'key': 'ben', 'title': 'Joseph Ratzinger, &ldquo;Europe&rsquo;s Crisis of Culture&rdquo; (Subiaco, April 1, 2005)',
                  'sub': 'In <i>The Essential Pope Benedict XVI</i> (2008), pp. 325&ndash;336 &middot; Micah&rsquo;s Library copy, machine-read; [p. N] marks the printed page &middot; research copy only, not on the site',
-                 'html': clean(ben_html())}]
+                 'html': clean(ben_html())}] + docs(between, clean)
     def order_r(vis, K):
-        return [K.index('ben')] if ('Subiaco' in vis and 'ben' in K) else []
+        return [K.index('ben')] if ('Subiaco' in vis and 'ben' in K) else doc_order(vis, K)
     mapdeck.build(dict(CONF, out='decks/chapter11-research.html', docs=docs_r,
-                       short=dict(R.SHORT, ben='Benedict at Subiaco'), doc_order=order_r,
+                       short=dict(CONF['short'], ben='Benedict at Subiaco'), doc_order=order_r,
                        page_title='Chapter 11 &middot; research copy'))
     slim('decks/chapter11-research.html')
