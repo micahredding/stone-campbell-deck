@@ -500,7 +500,7 @@ def MIRROR(pairs, note):
         'font-family:\'IM Fell English\',Georgia,serif;font-size:clamp(22px,4.8vmin,64px);line-height:1.15;color:var(--bone);text-align:center;align-items:start">'
         '<div>%s%s</div><div>%s%s</div></div>' % (l, cite % lc, r, cite % rc) for l, lc, r, rc in pairs)
     return ('<section class="slide" data-a=mirror><div class=eyebrow>The mirror</div>%s%s<aside class=notes>%s</aside></section>' % (head, rows, note))
-A(MIRROR([
+_MIRROR = MIRROR([
     ('Nature reveals God', 'Dicus',
      'Christianity is the religion of the ' + G('Logos'), 'Subiaco'),
     ('Science against ' + G('atheism'), 'Campbell &middot; Garfield',
@@ -513,12 +513,21 @@ A(MIRROR([
      '&bull; The hinge of pair 2: Campbell, 1829, &ldquo;But for it Deism, Atheism, and Scepticism would have found no resting place amongst us&rdquo; (Owen debate II, p. 108; side paths off 34 and 60). Campbell already said Benedict&rsquo;s point: a church that shuts out reason drives reason into unbelief.<br>'
      '&bull; Pair 4, said aloud: they call us children of the Enlightenment; Benedict says the Enlightenment is a child of the church.<br>'
      '&bull; Next: One Reform, where the two arcs meet.<br>'
-     '&bull; Quotation marks only on Benedict&rsquo;s own words (slides 61 and 57); the other cells summarize slides 53 and 60 and the Churches of Christ arc. Wording [ai] (2026-12-13).'))
+     '&bull; Quotation marks only on Benedict&rsquo;s own words (slides 61 and 57); the other cells summarize slides 53 and 60 and the Churches of Christ arc. Wording [ai] (2026-12-13).')
+A(_MIRROR)
 
 # ---------- 6. PROTESTANTS USED TO BELIEVE THIS ----------
 # Micah, 2026-12-13: "the One Reform thesis moves from this list [slide 63] into a separate slide before 'Not an accident'"
-A(CARD('One Reform:<br>' + G('reason, dignity, religion, society.'),
-  'Micah&rsquo;s words (2026-12-12; on the Benedict summary until 2026-12-13). Where the two arcs of the mirror meet. His first wording: &ldquo;Equal Dignity calls for reform of all society, including freedom of religion, separation of church and state.&rdquo;', ''))
+# Micah, 2026-12-13: "I actually like it with a faded mirror behind it": the whole mirror (all four pairs), faded, behind the card
+def FADED(section, opacity=.16):   # a slide's body as a faded backdrop: its notes, anchors and build-ins removed
+    body = re.sub(r'<aside.*?</aside>', '', section, flags=re.S)
+    body = body[body.index('>') + 1:body.rindex('</section>')].replace('class=frag ', '')
+    body = re.sub(r'<div class=eyebrow>.*?</div>', '', body)   # its label off: the faded copy is only the backdrop
+    return ('<div aria-hidden=true style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;'
+            'opacity:%s;pointer-events:none">%s</div>' % (opacity, body))
+A('<section class="slide breath">' + FADED(_MIRROR)
+  + '<h2 style="max-width:none;position:relative;z-index:1;text-shadow:0 0 30px #100d0a,0 0 12px #100d0a">One Reform:<br>' + G('reason, dignity, religion, society.') + '</h2>'
+  + '<aside class=notes>Micah&rsquo;s words (2026-12-12; on the Benedict summary until 2026-12-13). Where the two arcs of the mirror meet: the mirror stays behind it, faded (Micah, 2026-12-13). His first wording: &ldquo;Equal Dignity calls for reform of all society, including freedom of religion, separation of church and state.&rdquo;</aside></section>')
 A(LIST('In 300 years', 'Not an accident', [
     'The scientific revolution', 'Modern republics and democracies', 'The nation-state',
     'Freedom of religion', 'Human rights',
