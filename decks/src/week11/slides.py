@@ -404,14 +404,16 @@ HIDE(Q('It pleased God the Father, Son, and Holy Ghost&hellip; in the beginning,
 A(CARD('Why were they so<br>' + G('invested in science?'), 'The question the rest of the chapter answers.'))
 # Micah, 2026-12-12: "Make a summary slide before Benedict"
 # Micah, 2026-12-13: "49, drop 'in summary', and then make these items bullets and larger"
-_BUL = '<span style="display:inline-block;width:1.1em;text-indent:0;color:var(--gold)">&bull;</span>'
-A(LIST('So far', '', [_BUL + it for it in [
+def BULLETS(eyebrow, items, note, size='clamp(30px,7.2vmin,96px)'):   # a list with gold bullets, no title, one item per click
+    bul = '<span style="display:inline-block;width:1.1em;text-indent:0;color:var(--gold)">&bull;</span>'
+    return LIST(eyebrow, '', [bul + it for it in items], note,
+                size=size + ';padding-left:1.1em;text-indent:-1.1em;line-height:1.2', gap='3.2vmin').replace('<h2 style="max-width:none"></h2>', '')
+A(BULLETS('So far', [
     'Nature reveals God',
     'Science was evangelism',
     'Non-creedalism meant openness to scientific discovery',
     'The Enlightenment',
-  ]], 'Micah&rsquo;s points, verbatim (2026-12-12). The fourth leads into the usual charge, next: the movement as a child of the Enlightenment.',
-  size='clamp(30px,7.2vmin,96px);padding-left:1.1em;text-indent:-1.1em;line-height:1.2', gap='3.2vmin').replace('<h2 style="max-width:none"></h2>', ''))
+  ], 'Micah&rsquo;s points, verbatim (2026-12-12). The fourth leads into the usual charge, next: the movement as a child of the Enlightenment.'))
 # ---------- 5. THE TURN: BENEDICT ----------
 A(Q('&ldquo;' + 'The symbolism of the name &lsquo;Bacon College&rsquo; pointed to the grounding of the Stone-Campbell Movement ' + G('in the rationalism of the Enlightenment.') + '&rdquo;',
     'Richard L. Harrison, Jr., &ldquo;Bacon College,&rdquo; <i>Encyclopedia of the Stone-Campbell Movement</i> (2004), p. 55', 'What we usually hear')
@@ -469,12 +471,13 @@ A(CARD('The antidote to unbelief:<br>' + G('a church open to reform.'),
 A(SIDE(Q('&ldquo;' + 'we Christians must be very careful to remain faithful to this fundamental line: to live a faith that comes from the Logos, from creative reason, which, because of this, is also ' + G('open to all that is truly rational.') + '&rdquo;',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 334', 'Open to correction')
   + N('Cut (Micah, 2026-12-12): &ldquo;it is necessary that both sides engage in self-reflection and be willing to correct themselves.&rdquo; The quote now starts at &ldquo;we Christians must be very careful&rdquo; (Micah, 2026-12-12), the start of the sentence in the book (p. 334); the full sentence begins &ldquo;In the so-necessary dialogue between secularists and Catholics, we Christians&hellip;&rdquo;. &ldquo;Both sides&rdquo;: the church and the Enlightenment. The second half closes the same paragraph as the creative-reason line.'), BENEDICT))
-A(LIST('Benedict', 'In summary', [
+# Micah, 2026-12-13: "Same for 63" (as slide 49: drop 'In summary'; bullets, larger)
+A(BULLETS('Benedict', [
     'Christianity is the religion of Reason',
     'One Reform: reason, dignity, religion, society',
     'When the church becomes closed to Reason, Reason finds another voice',
     'We must become open to all that is truly rational',  # Micah 2026-12-13: "drop the line about antidote" (was: <br>&mdash; (this is the antidote to secularism and atheism))
-  ], 'Merged (Micah, 2026-12-12: &ldquo;realizing that &lsquo;unity dignity and reason&rsquo; is the same point as One Reform&rdquo;; he chose &ldquo;One Reform: reason, dignity, religion, society&rdquo;, [ai] wording offered as option B). Micah&rsquo;s points, verbatim (2026-12-12; revised the same day: &ldquo;new point 1: Christianity is the religion of Reason&rdquo;; &ldquo;One Reform: reason, religion, society&rdquo;). His first wording of One Reform: &ldquo;Equal Dignity calls for reform of all society, including freedom of religion, separation of church and state&rdquo;. The eyebrow and title are [ai] wording.'))
+  ], 'Merged (Micah, 2026-12-12: &ldquo;realizing that &lsquo;unity dignity and reason&rsquo; is the same point as One Reform&rdquo;; he chose &ldquo;One Reform: reason, dignity, religion, society&rdquo;, [ai] wording offered as option B). Micah&rsquo;s points, verbatim (2026-12-12; revised the same day: &ldquo;new point 1: Christianity is the religion of Reason&rdquo;; &ldquo;One Reform: reason, religion, society&rdquo;). His first wording of One Reform: &ldquo;Equal Dignity calls for reform of all society, including freedom of religion, separation of church and state&rdquo;. The eyebrow is [ai] wording; its title &ldquo;In summary&rdquo; was dropped (Micah, 2026-12-13).'))
 
 # ---------- 6. PROTESTANTS USED TO BELIEVE THIS ----------
 A(LIST('In 300 years', 'Not an accident', [
