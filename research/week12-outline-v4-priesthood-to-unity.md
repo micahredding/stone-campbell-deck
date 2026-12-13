@@ -1,0 +1,144 @@
+# Chapter 12 outline, fourth pass: the thesis, and the arc from priesthood to unity (2026-12-13)
+
+[ai] Draft for Micah, written from his words in conversation on 2026-12-13 (below). This is now the single working outline for Chapter 12. It replaces the third pass (`week12-outline-v3-equal-privilege.md`), whose singing material supplies the lead-in, and it supersedes the critique (`week12-outline-critique.md`, A–H) and "making it powerful" (`week12-making-it-powerful.md`) where they differ. Those files are kept. The deck (`decks/chapter12.html`) and the teacher page (`week12.md`) have not been rebuilt to this shape.
+
+## Micah's words (2026-12-13)
+
+- **The change of plan:** "I want the final session to close a bunch of open loops from this class. The singing will be a lead-in, but then we need to pick up and wrap up and connect different themes we've introduced but left hanging until now."
+- **The purpose:** "present a vision of what the Church of Christ is and what it could be. And that's how I want to wrap up all these open threads."
+- **The center and the angle:** "I've increasingly come to see priesthood as the center. And future as the angle. Priesthood entails freedom of conscience. Priesthood embodies the future now. Priesthood embodied in the table, in how we approach scripture, in how we relate to reason and governance. Priesthood reflected in our practices including baptism. And unity—the embrace of that priesthood in the widest possible way. Also taking positions that allow us to embrace the whole of the Body of Christ."
+- **What we are an expression of:** "Our movement is an expression of the enlightenment, of Protestant Reformation, and through Benedict, the values of Christianity as a whole. It is Catholic."
+- **The arc:** "The arc is priesthood -> unity. Unity with the whole church, as an embodiment of the values of the whole church."
+- **The thesis:** "What is the Church of Christ? In Thomas Campbell's sense, it is all those in every place… And what is 'our' Church of Christ, the tradition we've been exploring? It is an embodiment of the deepest values of that universal church, an attempt to express the true values of the Christian tradition, rooted in the priesthood of all believers, taken to a radical extent. And that is a church that is open to all that is truly rational, that is open to the whole body of Christ, that embodies the future in its practices of an open table, baptism, scripture as a shared ground and story, and every voice raised in song."
+- **The unity of the Church of Christ** (earlier the same day): unity is "not on the basis of opinions or ideas," but "on the ordering of our community towards one another with equal dignity, with this recognition of our standing as priests." This is Campbell on Luther and Calvin, which Micah has connected to Bacon (Chapter 11).
+
+## The thesis
+
+**What is the Church of Christ?** Thomas Campbell's answer: "all those in every place that profess their faith in Christ" (*Declaration and Address*, Proposition 1).
+
+**And what is *our* Church of Christ?** An embodiment of the deepest values of that universal church: the priesthood of all believers, taken to a radical extent. A church that is
+- open to all that is truly rational,
+- open to the whole Body of Christ,
+- and embodies God's future in its practices: an open table, baptism, Scripture as shared ground and story, and every voice raised in song.
+
+The name carries both meanings. The Prologue: our name is "not a founder's name, not a doctrine's name, just whose church it is."
+
+## The arc: priesthood → unity
+
+- **Center: priesthood.** Every believer a priest.
+- **Angle: the future.** Priesthood is God's future given early: "And hast made us unto our God kings and priests: and we shall reign on the earth" (Revelation 5:10, KJV).
+- **Part I, Priesthood (who we are):** what priesthood entails (freedom of conscience), and where it is embodied (baptism, the table, Scripture, reason, governance, song).
+- **Part II, Unity (with the whole church):** none of these values was ours alone. They are the Reformation's, the Enlightenment's, and the whole church's. So unity is recognition: recognizing that priesthood across the whole Body of Christ. Where we narrowed it (division over opinions, women, race), we failed to recognize fellow priests.
+- **The last word:** catholic, in the Creed's sense, and the Last Will: "sink into union with the Body of Christ at large."
+- **Singing frames both parts:** the story of who may have the Word in their own mouth opens Part I; the room singing Psalm 100 and the Doxology, sung across the whole church, closes Part II.
+
+## The open loops this closes
+
+| Open loop | Where the class left it | Where it lands |
+|---|---|---|
+| "The hardest part of the story, which we will not skip": the foretaste faded, the practices became law, our divisions | Prologue (`week0.md`); Chapter 3b, "We have kept dividing. Does that mean Thomas Campbell was wrong?" | Part II, where we narrowed it: opinions made terms of communion (Propositions 3 and 6) |
+| Eschatology as the root: "unity, priesthood, freedom may belong here" | Chapter 7's teacher page (open question) | The angle: priesthood is the future now |
+| "Sons and daughters, kings and priests": the ideal voiced, not yet extended to women | Notes in Chapters 6, 7, 10, 12 | Part II, where we narrowed it; singing is where it was always extended (Lipscomb 1907) |
+| Slavery, the war, race; Lipscomb unplaced | Chapter 7's shadow; `unscheduled-lipscomb.md`; `CARRY_FORWARD.md` "where Lipscomb goes" | Part II, where we narrowed it: Burlington and Jane; Lipscomb 1878 |
+| Who counts as a Christian? Catholics? unity or uniformity? | Chapter 5's "Your questions"; Chapter 10's Lunenburg side path | Part II: Lunenburg, on the spine |
+| The practices promised but dropped: studying Scripture, governing | Prologue; `unscheduled-studying-scripture.md`, `unscheduled-governance.md` | Part I, one slide each |
+| Learning from Christians beyond our walls | Chapters 10–11 (Williams, Benedict); CLAUDE.md | Part II: the three streams; "It is catholic" |
+| "What is beautiful here? What do we carry forward?" | Asked at the end of every chapter | The thesis, and the song |
+
+Already closed elsewhere, so left out: 728b (Chapter 11), "No creed but…" (Chapter 8), "This world is not my home" (Chapter 7), Cane Ridge's wildness and reason (Chapters 1 and 11), communion from Cane Ridge to space (Chapter 11).
+
+## Outline (about 50 slides with the song)
+
+Marks: † checked against the source with `quote_check.py` (OCR-only differences read by eye); ‡ not yet checked (verify before class); ◊ already checked in an earlier deck, rerun before class. Build-in rule: a click adds only more of the same kind; claims, quotations and punchlines get their own slides.
+
+### Opening (3)
+1. Class title.
+2. Quiz: "What are these? Extra points if you can sing this." (the shape notes; `quizzes.md`). Hold the answer for the lead-in.
+3. Recap of Chapter 11: Science & Reason. "When the church stops giving reason its voice, reason finds a way."
+
+### Lead-in: who may have the Word in their own mouth? (about 9)
+*Purpose:* the people's song as the priesthood's voice; short, story-first, from the third pass (Acts I–IV). Full sources and notes there.
+4. Title: the morning's question, *Who may have the Word in their own mouth?*
+5. **Story card + quote** †: Maldon, about 1538: "I will learne to read engelyshe, & then will I haue the newe testament & read ther on myselfe." (The Book.)
+6. **Quote** ~†: Luther, 1523: "For who doubts that these were once the voices of the whole people, which now the choir alone sings?"
+7. **Story card:** London, 1559–60. **Quote** †: Jewel: "six thousand persons, old and young, of both sexes, all singing together and praising God." *The room sings stanza 1 of "All people that on earth do dwell."* (Optional: Machyn †, "men and women all do syng, and boys.")
+8. **Quote** †: Keach, 1691: "the whole Church is that spiritual Priesthood."
+9. **Quote** †: Austintown, 1828: "each member, with his right hand clasping the left of the one next him, so stood, that he could see all the rest" (Hayden).
+10. **Quote** †: Campbell, 1833 (*Christian System*, 1839): "their songs, their praises, are incense ascending to heaven." Back to the quiz: the shape notes taught everyone to sing their part.
+11. **Card, the turn:** "Singing is what priests do. So who is a priest?"
+
+### Part I. Priesthood: who we are (about 14)
+12. **Section title:** *Priesthood.*
+13. **Card, the center:** "Every believer a priest."
+14. **Quote, the angle** (Scripture): "And hast made us unto our God kings and priests: and we shall reign on the earth" (Revelation 5:10, KJV). Notes: Elias Smith put it on the title page of his 1804 hymnbook † (third pass, slide 32). Priesthood is a future status, given now.
+15. **Card:** "Priesthood is God's future, now." Notes: Brush Run's first Supper, "an emblem of the millennial state of the Church" ◊ (Richardson, *Memoirs*); the *Millennial Harbinger* (Chapter 7). This answers Chapter 7's open question: unity, freedom and priesthood all sit under the future.
+
+**What priesthood entails: conscience**
+16. **Quote** ◊: Luther, 1520: "whoever comes out of the water of baptism can boast that he is already a consecrated priest, bishop, and pope" (*To the Christian Nobility*, *LW* 44; Chapter 3b).
+17. **Quote** † (class site full text): Thomas Campbell, Proposition 6: inferences "are not formally binding upon the consciences of Christians farther than they perceive the connection." Notes: "no such deductions can be made terms of communion." No one stands between a priest and God, so no one may bind a priest's conscience. (Chapter 9: Raines kept his opinion.)
+
+**Where priesthood is embodied: the practices (one slide each, each recalling its chapter)**
+18. **Baptism. Quote** †: Campbell, 1830: "so soon as they have believingly been immersed into the name of the Lord Jesus for the remission of their sins, they are all made sons and daughters, kings and priests to God" (*MH* 1830, p. 368 ◊ page). Notes: baptism as ordination (Chapter 10).
+19. **The table. Quote** †: the same passage continues: "Being a royal priesthood, all children of a King, they have a right to meet in his name to break the loaf of blessing, to drink the cup of blessing, without the intervention of a mediator, priest, or prophet, consecrated by human hands." Notes: Cane Ridge (Chapter 1); any member may serve (Brush Run, Chapter 6).
+20. **Scripture. Card:** "The Bible in every priest's hand, read together as one story." Notes: Chapter 3 (the Bible in every hand); Chapter 9 (the Bible read as a story, and the story doing the work); this is the Scripture practice taken off the schedule (`unscheduled-studying-scripture.md`). Not a source of rules to divide over: shared ground.
+21. **Reason. Quote** ◊: Sprat (1667): they escaped "the prejudices that use to arise from Authority, from unequality of Persons" (p. 92). Then **card:** "We order the community before we order the knowledge." (Chapter 11.)
+22. **Governance. Card:** "The people ordain." Notes: Brush Run (Chapter 6); the Last Will gives the presbytery's authority back to the people (Chapter 4); `unscheduled-governance.md`, the resource deck "The Assembly Governs".
+23. **Song. Card:** "No one sings for you." Notes: the lead-in; Campbell 1846–55, worship "not by proxy" (third pass, 36b).
+24. **Build-in list, one per click:** "In the water. / At the table. / In the Book. / In reason. / In the assembly. / In song." Gold line on its own slide (25): "One priesthood."
+
+### Part II. Unity: with the whole church (about 14)
+26. **Section title:** *Unity.*
+27. **Card, the hinge:** "None of this was ours alone."
+28. **Build-in list, three streams:** "The Reformation: every believer a priest. / The Enlightenment: reason, and equal dignity. / The whole church: …" (one per click). Notes: Chapter 3b (Luther), Chapter 11 (Bacon, Sprat), Chapters 10–11 (Williams, Benedict).
+29. **Quote** †: Ratzinger, Subiaco, 2005: "From the beginning, Christianity has understood itself as the religion of the Logos, as the religion according to reason."
+30. **Quote** †: Ratzinger, Subiaco: "the Enlightenment is of Christian origin." Notes: the sentence before grounds it in "all men without distinction, as creatures and images of God… the same dignity." *The Essential Pope Benedict XVI* (2008), p. 333.
+31. **Quote** †: Vatican II, 1963 (*SC* 14): participation by "a royal priesthood" is "their right and duty by reason of their baptism." Notes: Rome says what Otter Creek said. Benedict's candor (Chapter 11's side path): he would not call us catholic; the claim is ours.
+32. **Card:** "Unity is recognizing that priesthood in the whole Body of Christ." Notes: Micah: not unity of opinions but "the ordering of our community towards one another with equal dignity." Campbell 1830 on Luther and Calvin † (Chapter 11): "One of the two great Reformers attacked the *practices,* and the other the *opinions*… The former was by far the most useful."
+33. **Quote** †: Campbell, the Lunenburg letter, 1837: "It is the image of Christ the Christian looks for and loves; and this does not consist in being exact in a few items, but in general devotion to the whole truth as far as known" (*MH* 1837, p. 412). Notes: answers Chapter 5's "Your questions" (Catholics? unity or uniformity?) and the hard edge of Chapter 10.
+
+**Where we narrowed it**
+34. **Card:** "Where we narrowed it, we failed to recognize fellow priests."
+35. **Division. Card** (Chapter 3b's line): "Make anything else a term of communion, and it will not make us one. It will divide us again." Notes: the split over the instrument (in 1906 the census counted us as two bodies ‡); one cup, classes, institutions, the millennium. Thomas Campbell's answer is Proposition 6 (slide 17): an inference may be held and taught, but not "made terms of communion." Both sides could cite Proposition 3; the argument from silence is itself an inference. The Prologue's sympathetic reading: "not pettiness, but a body defending the only skeleton it had."
+36. **Women. Card:** "Sons and daughters, kings and priests: voiced, not yet extended." Notes: Campbell 1830 (slide 18); Campbell 1835, "sister Phebe" as acceptable as "His Grace" the Archbishop † (third pass, 36c). In one practice it was extended: Lipscomb, 1907, "Women have been singing in the service of God ever since Moses led them through the Red Sea" ◊.
+37. **Race. Story card:** Burlington, 1819: Thomas Campbell lines out hymns for enslaved people in his schoolroom; the next day he is told it is against the law; he leaves Kentucky (Richardson 1:494–496 †; third pass, slides 5–8, 39–40).
+38. **Quote** †: Jane Campbell McKeever, 1854: "those who profess to take the Bible alone for their rule of faith and practice… should be riveting the fetters of ignorance, oppression, and degradation upon those for whom Christ died." Notes: Lipscomb, 1878, "Race Prejudice": "We believe it sinful to have two congregations in the same community for persons of separate and distinct races now" ◊ (`unscheduled-lipscomb.md`). Honest limit: Campbell 1845 on "Bible slavery" †. The widest embrace is still ahead of us.
+39. **Quote** ◊: the Last Will (1804): "We will, that this body die, be dissolved, and sink into union with the Body of Christ at large."
+40. **Card:** "It is catholic." Notes: lowercase, in the Creed's sense, "one holy catholic and apostolic church" (Chapter 10, from the Orthodox baptismal service); belonging to the whole. Say so aloud: not "Roman Catholic."
+
+### The thesis (6)
+41. **Question:** *What is the Church of Christ?*
+42. **Quote** † (class site full text): Thomas Campbell, Proposition 1: "The Church of Christ upon earth is essentially, intentionally, and constitutionally one; consisting of all those in every place that profess their faith in Christ…" Notes: the sentence continues "and obedience to him in all things according to the Scriptures, and that manifest the same by their tempers and conduct, and of none else."
+43. **Question:** *And what is our Church of Christ?*
+44. **Claim:** "An embodiment of the deepest values of that universal church: the priesthood of all believers, taken to a radical extent."
+45. **Build-in list, one per click:** "Open to all that is truly rational. / Open to the whole Body of Christ. / Embodying God's future: an open table, baptism, Scripture as shared ground and story, every voice raised in song." Notes: "open to all that is truly rational" is Benedict's phrase for Christianity † (Subiaco); Chapter 11's mirror. What he says of the whole church, we set out to be.
+46. Today's ideas (three), and discussion. Prompts: Where do we still narrow the priesthood? Whom have we not yet recognized? What do we carry forward?
+
+### We sing (from the third pass, 55–60)
+47. **Card:** "We sing the whole church's song." Kethe's Psalm 100 (1561) to Old Hundredth.
+48–51. "All people that on earth do dwell…" (the remaining stanzas; stanza 1 was sung in the lead-in). Notes on "All people": "all those in every place."
+52. The Doxology. Black.
+
+## Today's ideas (draft)
+1. **Priesthood is the center.** Every practice we have is the priesthood of all believers, embodied: in the water, at the table, in the Book, in reason, in the assembly, in song.
+2. **The future is the angle.** Priesthood is God's future given now; our gathering is a small picture of it.
+3. **Unity is recognition.** We hold the whole church's deepest values, so we belong to the whole church, and we recognize the priesthood wherever Christ's image is found. That is what "catholic" means.
+
+## Choices for Micah
+1. **Title:** "All Those in Every Place" (Proposition 1), "One Priesthood", "The Church of Christ", or keep "The People's Song".
+2. **How long the lead-in runs:** about 9 slides as here, or shorter (Maldon, Jewel, Austintown).
+3. **Whether to name the instrument split on screen** (slide 35) or keep it in the notes.
+4. **Burlington's weight:** as here, one story card and Jane's quotation in Part II; or the third pass's frame (open with it, pay it off).
+5. **Where the room sings:** once at the end, or also stanza 1 in the lead-in (slide 7), as "making it powerful" suggested.
+
+## Still to check before class
+- The 1906 census claim (slide 35), if it goes on screen.
+- Rerun `quote_check.py` on every ◊ quotation, and the Richardson page numbers for Burlington.
+- From the third pass: Hatch pp. 68, 152 and King p. 61, only if those slides return; Jane's letter against the page scan.
+
+## Checked today (2026-12-13)
+Run with `~/projects/agent-framework/tools/quote_check.py` against the research database's `91 Extracted Text/`:
+- Campbell 1830, "so soon as they have believingly been immersed… kings and priests to God" and the "royal priesthood… without the intervention of a mediator, priest, or prophet" sentence: *MH* 1830 (OCR "sre" for "are").
+- Lunenburg, "It is the image of Christ the Christian looks for and loves": *MH* 1837, p. 412.
+- Campbell on Luther and Calvin: *MH* 1830, no. 1 (site transcription; italics his).
+- Ratzinger, Subiaco 2005 (ZENIT translation): "the religion of the Logos", "the Enlightenment is of Christian origin", "open to all that is truly rational".
+- *Declaration and Address*, Propositions 1, 3, 6 and 10: the class site's full text (`src/documents/declaration-and-address-fulltext.njk`).
