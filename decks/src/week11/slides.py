@@ -486,6 +486,33 @@ A(BULLETS('Benedict', [
     'We must become open to all that is truly rational',  # Micah 2026-12-13: "drop the line about antidote" (was: <br>&mdash; (this is the antidote to secularism and atheism))
   ], 'Merged (Micah, 2026-12-12: &ldquo;realizing that &lsquo;unity dignity and reason&rsquo; is the same point as One Reform&rdquo;; he chose &ldquo;One Reform: reason, dignity, religion, society&rdquo;, [ai] wording offered as option B). Micah&rsquo;s points, verbatim (2026-12-12; revised the same day: &ldquo;new point 1: Christianity is the religion of Reason&rdquo;; &ldquo;One Reform: reason, religion, society&rdquo;). His first wording of One Reform: &ldquo;Equal Dignity calls for reform of all society, including freedom of religion, separation of church and state&rdquo;. The eyebrow is [ai] wording; its title &ldquo;In summary&rdquo; was dropped (Micah, 2026-12-13).'))
 
+# Micah, 2026-12-13: "Build the mirror": the Churches of Christ arc and the Benedict arc, pair by pair (wording [ai], from the reply Micah accepted)
+def MIRROR(pairs, note):
+    cite = '<div style="font-family:\'IM Fell English SC\',Georgia,serif;font-size:.5em;letter-spacing:.08em;color:var(--bone-dim);margin-top:.35em">%s</div>'
+    head = ('<div style="display:grid;grid-template-columns:1fr 1fr;column-gap:6vw;width:min(90vw,1700px);margin:0 auto 2.6vmin;'
+            'font-family:\'IM Fell English SC\',Georgia,serif;font-size:clamp(18px,3.4vmin,44px);letter-spacing:.12em;color:var(--gold);text-align:center">'
+            '<div style="border-bottom:1px solid rgba(201,162,74,.5);padding-bottom:.4em">We said</div>'
+            '<div style="border-bottom:1px solid rgba(201,162,74,.5);padding-bottom:.4em">Benedict says</div></div>')
+    rows = ''.join(
+        '<div class=frag style="display:grid;grid-template-columns:1fr 1fr;column-gap:6vw;width:min(90vw,1700px);margin:0 auto 3vmin;'
+        'font-family:\'IM Fell English\',Georgia,serif;font-size:clamp(22px,4.8vmin,64px);line-height:1.15;color:var(--bone);text-align:center;align-items:start">'
+        '<div>%s%s</div><div>%s%s</div></div>' % (l, cite % lc, r, cite % rc) for l, lc, r, rc in pairs)
+    return ('<section class="slide" data-a=mirror><div class=eyebrow>The mirror</div>%s%s<aside class=notes>%s</aside></section>' % (head, rows, note))
+A(MIRROR([
+    ('Nature reveals God', 'Dicus',
+     'Christianity is the religion of the ' + G('Logos'), 'Subiaco'),
+    ('Science against ' + G('atheism'), 'Campbell &middot; Garfield',
+     'Close the church to reason, and reason ' + G('finds a way'), 'Subiaco'),
+    ('No creed: ' + G('open') + ' to discovery', 'No &ldquo;six days&rdquo; clause',
+     '&ldquo;' + G('open') + ' to all that is truly rational&rdquo;', 'Subiaco, p. 334'),
+    ('Children of the ' + G('Enlightenment') + '?', 'The usual charge',
+     '&ldquo;the ' + G('Enlightenment') + ' is of Christian origin&rdquo;', 'Subiaco, p. 333'),
+  ], '&bull; One click per pair. Each pair shares a word: Logos/God, atheism/finds a way, open, Enlightenment.<br>'
+     '&bull; The hinge of pair 2: Campbell, 1829, &ldquo;But for it Deism, Atheism, and Scepticism would have found no resting place amongst us&rdquo; (Owen debate II, p. 108; side paths off 34 and 60). Campbell already said Benedict&rsquo;s point: a church that shuts out reason drives reason into unbelief.<br>'
+     '&bull; Pair 4, said aloud: they call us children of the Enlightenment; Benedict says the Enlightenment is a child of the church.<br>'
+     '&bull; Next: One Reform, where the two arcs meet.<br>'
+     '&bull; Quotation marks only on Benedict&rsquo;s own words (slides 61 and 57); the other cells summarize slides 53 and 60 and the Churches of Christ arc. Wording [ai] (2026-12-13).'))
+
 # ---------- 6. PROTESTANTS USED TO BELIEVE THIS ----------
 A(LIST('In 300 years', 'Not an accident', [
     'The scientific revolution', 'Modern republics and democracies', 'The nation-state',
