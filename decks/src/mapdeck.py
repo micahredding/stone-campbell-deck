@@ -48,6 +48,7 @@ def build(cfg):
 
     def title(i):
         t = re.sub(r'<aside.*?</aside>', '', S[i], flags=re.S)
+        t = re.sub(r'<(style|script)\b.*?</\1>', '', t, flags=re.S)   # CSS in a slide is not its title
         t = re.sub(r'<[^>]+>', ' ', t)
         t = re.sub(r'&(rsquo|lsquo);', "'", t); t = re.sub(r'&(ldquo|rdquo);', '"', t)
         t = re.sub(r'&hellip;', '...', t); t = re.sub(r'&mdash;|&ndash;', '-', t); t = re.sub(r'&\w+;|&#\d+;', ' ', t)
