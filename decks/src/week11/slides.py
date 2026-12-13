@@ -659,12 +659,6 @@ A(SIDE(Q('In its efforts to free the human mind and conscience from the fetters 
     'J. H. Garrison, <i>The Old Faith Restated</i> (1891), p. 453', 'Garrison, 1891')
   + N('Fuller form (Micah, 2026-12-12). Item 7 of Garrison&rsquo;s list, &ldquo;What This Reformation Has Contributed to Religious Thought&rdquo;: &ldquo;In what respects has this reformatory movement contributed to the progress of religious thought&hellip;?&rdquo; (pp. 452&ndash;53). Checked against the vault transcription proofread against the page images.', 'Garrison: the movement must keep investigating &ldquo;or it must cease to be a movement and become only a monument&rdquo; (pp. 455&ndash;56). &ldquo;We help it by facing the future, not the past&rdquo; (p. 455).'), GARRISON))
 
-# Micah, 2026-12-12: moved here from after the space images, to the forward ending.
-A(FULLBG(Q('We must prepare for a new future.',
-    'Freed-Hardeman College catalogue, July 1919, p. 24', 'Freed-Hardeman, 1919')
-  + N('Same catalogue: &ldquo;&lsquo;The War&rsquo; is over. We are entering the &lsquo;Reconstruction.&rsquo;&rdquo;',
-      'Later catalogues, &ldquo;Atmosphere of Optimism&rdquo;: &ldquo;They go out believing there is no height to which they may not climb&rdquo; (1920&ndash;21, p. 22). The student paper was <i>The Sky-Rocket</i> (1924).',
-      'Background: students before the college building, frontispiece of this same 1919&ndash;20 catalogue (<i>Bulletin</i> vol. I no. 1). Scan: FHU Archives, https://fhu.edu/wp-content/uploads/fhc-1919-20.pdf (accessed 2026-12-11).'), 'fhc-1919-building.jpg'))
 
 # Micah, 2026-12-12: "the last turn, before the nice wrap-up with Glover, is that someone will carry on this reformation if we do not. It's the point that the pope highlights, it's the point from the author in 1891 reflecting on our movement."
 # Micah, 2026-12-12: "We need a bit more from Garrison, on how he sees our movement as having been raised up by God to carry on this reformation"
@@ -679,6 +673,13 @@ A(SIDE(Q('We help it by ' + G('recognizing for what purpose God has raised us up
   + N('&ldquo;It&rdquo; is &ldquo;such a glorious consummation&rdquo;: a purified and united church (the sentence before: &ldquo;It is ours to help or to hinder such a glorious consummation&rdquo;). He goes on: we hinder it &ldquo;by failing to see that what has been accomplished is only the beginning of the Reformation which the church needs,&rdquo; and the movement must keep investigating &ldquo;or it must cease to be a <i>movement</i> and become only a <i>monument</i>&rdquo; (pp. 455&ndash;56). Checked against the vault transcription proofread against the page images (91 Extracted Text, Manifesto Evidence, garrison-1891).'), GARRISON))
 A(CARD('Someone will carry on this reformation<br>' + G('if we do not.'),
   'Micah&rsquo;s words (2026-12-12). The pope&rsquo;s point: when the church becomes closed to reason, reason finds another voice. Garrison&rsquo;s, in 1891, just before (order swapped, Micah, 2026-12-12).', ''))
+
+# Micah, 2026-12-12: moved here from after the space images, to the forward ending. Then after the "if we do not" card, just before Glover (Micah, 2026-12-12: "move 86, after 90").
+A(FULLBG(Q('We must prepare for a new future.',
+    'Freed-Hardeman College catalogue, July 1919, p. 24', 'Freed-Hardeman, 1919')
+  + N('Same catalogue: &ldquo;&lsquo;The War&rsquo; is over. We are entering the &lsquo;Reconstruction.&rsquo;&rdquo;',
+      'Later catalogues, &ldquo;Atmosphere of Optimism&rdquo;: &ldquo;They go out believing there is no height to which they may not climb&rdquo; (1920&ndash;21, p. 22). The student paper was <i>The Sky-Rocket</i> (1924).',
+      'Background: students before the college building, frontispiece of this same 1919&ndash;20 catalogue (<i>Bulletin</i> vol. I no. 1). Scan: FHU Archives, https://fhu.edu/wp-content/uploads/fhc-1919-20.pdf (accessed 2026-12-11).'), 'fhc-1919-building.jpg'))
 
 # ---------- 13. GLOVER AND COMMUNION ----------
 # Micah, 2026-12-12: "make this more into a narrative, not just his quote out of context. Give slides that tell the story about him we're telling."
