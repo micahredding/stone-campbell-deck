@@ -436,7 +436,7 @@ A(SIDE(Q('&ldquo;' + 'the voice of reason had become too domesticated. &hellip; 
 A(SIDE(Q('&ldquo;' + 'Only ' + G('creative reason,') + ' which in the crucified God is manifested as love, can really show us the way.' + '&rdquo;',
     'Ratzinger, Subiaco &middot; <i>Essential Pope Benedict XVI</i>, p. 334', 'Creative reason')
   + N('Micah: the primacy of creative reason as the nature of the human person, and the ordering principle of how people relate in society.'), BENEDICT))
-A(CARD('When the church cannot give reason its voice,<br>' + G('reason goes on without it.'),
+A(CARD('When the church stops giving reason its voice,<br>' + G('Reason finds a way.'),
   'Micah (2026-12-11): if the church could not remain open to ongoing reform, reason would not stop. It would continue in the form of secularism and unbelief. Our predecessors understood this too.', ''))
 A(SIDE(Q('This creed system has been the fruitful source of all the corruptions in morals, as well as the parent of all the religious discords now in Christendom. ' + G('But for it Deism, Atheism, and Scepticism would have found no resting place amongst us.'),
     'Alexander Campbell, debating Robert Owen, 1829 &middot; <i>Debate on the Evidences of Christianity</i>, vol. II, p. 108', 'Our predecessors saw it')
