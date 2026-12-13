@@ -285,7 +285,7 @@ A(SIDE(CARD('Bacon College<div class=cite style="margin-top:.9em;font-size:.32em
   'Micah: in this era Bacon is science, the way Newton stands for physics. Naming a college for Bacon is like naming it Science University. Bacon College, Georgetown, Ky., 1836. (The on-screen &ldquo;&asymp; Science University&rdquo; line was cut, Micah 2026-12-12; say it aloud if wanted.) Date: organized Nov. 10, 1836, classes Nov. 14 (Stevenson 1946, p. 164). '
   'Portrait: Walter Scott, invited &ldquo;by unanimous vote, to become the first president of Bacon College&rdquo; (Stevenson, <i>Voice of the Golden Oracle</i>, 1946, pp. 164&ndash;68).', ''), WSCOTT))
 
-A(SIDE(LIST('The founding', 'Georgetown, Kentucky, 1836', [
+A(SIDE(LIST('The founding', 'Bacon College, 1836', [
     'Thornton F. Johnson, professor of mathematics and civil engineering, is pushed out of Baptist Georgetown College',
     'He starts a new college: organized Nov. 10, 1836; classes begin Nov. 14',
     'First proposed name: ' + G('&ldquo;Collegiate Institute and School for Civil Engineers&rdquo;'),
