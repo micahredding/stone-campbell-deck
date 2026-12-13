@@ -483,8 +483,8 @@ A('<section class="slide" style="padding:0;background:#100d0a"><img src="%s" alt
   '&bull; Dates checked 2026-12-10 against Britannica and others (note 38). Cautions: the 1517 door posting is &ldquo;according to tradition&rdquo;; the Toleration Act covered dissenting Protestants only; &ldquo;Westphalia: sovereign states&rdquo; is a debated reading.'
   '</aside></section>' % _b64('one-reformation-timeline.png'))
 # Micah, 2026-12-13: "swap 66 67", then "swap 67 68" (the timeline and the 300-years list now come before this card)
-A(CARD('Protestants used to<br>' + G('believe this.'),
-  'Micah: not long ago, Protestants believed what Benedict is saying.', ''))
+A(CARD('<span style="font-size:1.8em">' + G('Protestants') + '</span>',
+  'Micah: not long ago, Protestants believed what Benedict is saying. (Micah, 2026-12-13: &ldquo;68, just say, big letters: &lsquo;Protestants&rsquo;&rdquo;; was &ldquo;Protestants used to believe this.&rdquo;)', ''))
 A(SIDE(Q('From that moment to the present, the march of mind has been onward and upward&hellip; learning awoke from the slumber of centuries; ' + G('science assumed her proper rank') + '&hellip;',
     'Alexander Campbell, opening the Rice debate, 1843 &middot; <i>Millennial Harbinger</i> 1843, pp. 529&ndash;30', 'Campbell to Rice')
   + N('&ldquo;That moment&rdquo; is the Reformation. Same passage: it asserted &ldquo;the rights of man,&mdash;liberty of thought, liberty of speech, and liberty of action.&rdquo;',
