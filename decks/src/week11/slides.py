@@ -477,17 +477,17 @@ A('<section class="slide" style="padding:0;background:#100d0a"><img src="%s" alt
   '&bull; Simplified (Micah, 2026-12-12): the 95 Theses (1517) and Worms (1521) are one entry, &ldquo;Luther starts the Protestant Reformation&rdquo;; the Virginia Statute (1786), Rights of Man (1789) and First Amendment (1791) are one entry, the Bill of Rights (ratified Dec. 15, 1791 [ai, standard date]).<br>'
   '&bull; Dates checked 2026-12-10 against Britannica and others (note 38). Cautions: the 1517 door posting is &ldquo;according to tradition&rdquo;; the Toleration Act covered dissenting Protestants only; &ldquo;Westphalia: sovereign states&rdquo; is a debated reading.'
   '</aside></section>' % _b64('one-reformation-timeline.png'))
-# Micah, 2026-12-13: "swap 66 67" (the timeline now comes before this card)
+A(LIST('In 300 years', 'Not an accident', [
+    'The scientific revolution', 'Modern republics and democracies', 'The nation-state',
+    'Freedom of religion', 'Human rights',
+  ], 'Micah: it is no accident these all happened within about 300 years. They did not think it was an accident. They thought it was all part of one thing.'))
+# Micah, 2026-12-13: "swap 66 67", then "swap 67 68" (the timeline and the 300-years list now come before this card)
 A(CARD('Protestants used to<br>' + G('believe this.'),
   'Micah: not long ago, Protestants believed what Benedict is saying.', ''))
 A(SIDE(Q('From that moment to the present, the march of mind has been onward and upward&hellip; learning awoke from the slumber of centuries; ' + G('science assumed her proper rank') + '&hellip;',
     'Alexander Campbell, opening the Rice debate, 1843 &middot; <i>Millennial Harbinger</i> 1843, pp. 529&ndash;30', 'Campbell to Rice')
   + N('&ldquo;That moment&rdquo; is the Reformation. Same passage: it asserted &ldquo;the rights of man,&mdash;liberty of thought, liberty of speech, and liberty of action.&rdquo;',
       'Rice, his opponent: &ldquo;With regard to the reformation of the sixteenth century and its glorious results, I perfectly agree with my friend.&rdquo; Common ground, not a Campbell quirk (quote bank C33&ndash;C36). Cut if short.'), CAMPBELL))
-A(LIST('In 300 years', 'Not an accident', [
-    'The scientific revolution', 'Modern republics and democracies', 'The nation-state',
-    'Freedom of religion', 'Human rights',
-  ], 'Micah: it is no accident these all happened within about 300 years. They did not think it was an accident. They thought it was all part of one thing.'))
 A(SKY('luther-worms-von-werner-1877.jpg', 'Worms, April 1521',
   'Flashback. Luther before Emperor Charles V and the Diet: his conscience &ldquo;captive to the Word of God.&rdquo; This is the root of the list; then: these are One Reformation.',
   credit='Anton von Werner, <i>Luther at the Diet of Worms</i>, 1877 (public domain)'))

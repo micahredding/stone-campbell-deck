@@ -559,22 +559,22 @@
   {
    "index": 79,
    "n": 80,
-   "title": "Protestants used to believe this.",
+   "title": "In 300 years Not an accident The scientific revolution Modern republics and democracies Th",
    "path": "spine",
    "doc": null
   },
   {
    "index": 80,
    "n": 81,
-   "title": "Campbell to Rice From that moment to the present, the march of mind has been onward and up",
-   "path": "Campbell to Rice",
+   "title": "Protestants used to believe this.",
+   "path": "spine",
    "doc": null
   },
   {
    "index": 81,
    "n": 82,
-   "title": "In 300 years Not an accident The scientific revolution Modern republics and democracies Th",
-   "path": "spine",
+   "title": "Campbell to Rice From that moment to the present, the march of mind has been onward and up",
+   "path": "Campbell to Rice",
    "doc": null
   },
   {
@@ -1122,7 +1122,7 @@
   77,
   78,
   79,
-  81,
+  80,
   82,
   83,
   84,
@@ -1224,9 +1224,9 @@
   },
   {
    "label": "Campbell to Rice",
-   "fork": 79,
+   "fork": 80,
    "slides": [
-    80
+    81
    ]
   },
   {
