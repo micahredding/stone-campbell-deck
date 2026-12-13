@@ -13,6 +13,7 @@ SIDE = [
     ('The Iguanodon rebuilt', 'What the Iguanodon looked like', 'Its kind, mounted'),
     ('The Megalosaurus', 'The Megalosaurus jaw, 1824', 'Crystal Palace, 1854'),
     ('Our predecessors saw it', 'This creed system has been the fruitful source', 'The antidote to unbelief'),
+    ('Science of Scripture', 'Science of Scripture', 'the historical circumstances of the book'),  # Micah 2026-12-12: "science of the bible goes into side path"
     ('The proposition', 'spontaneous generation and progressive development', 'spontaneous generation and progressive development'),
     ('Campbell to Rice', 'the march of mind has been onward and upward', 'the march of mind has been onward and upward'),
     ('More voices', 'The naturall Philosophie of Aristotle', 'the office of a true priest of the sense'),  # Micah 2026-12-12: V is evidence, no extra complexity

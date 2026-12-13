@@ -364,28 +364,28 @@
    "index": 51,
    "n": 52,
    "title": "Why we could be open to science Science of Scripture",
-   "path": "spine",
+   "path": "Science of Scripture",
    "doc": null
   },
   {
    "index": 52,
    "n": 53,
    "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
-   "path": "spine",
+   "path": "Science of Scripture",
    "doc": null
   },
   {
    "index": 53,
    "n": 54,
    "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
-   "path": "spine",
+   "path": "Science of Scripture",
    "doc": null
   },
   {
    "index": 54,
    "n": 55,
    "title": ".withbg>*:not(.bgl):not(aside){position:relative;z-index:1}.withbg{text-shadow:0 2px 14px ",
-   "path": "spine",
+   "path": "Science of Scripture",
    "doc": null
   },
   {
@@ -1058,10 +1058,6 @@
   48,
   49,
   50,
-  51,
-  52,
-  53,
-  54,
   55,
   56,
   57,
@@ -1150,6 +1146,16 @@
    "slides": [
     71,
     72
+   ]
+  },
+  {
+   "label": "Science of Scripture",
+   "fork": 50,
+   "slides": [
+    51,
+    52,
+    53,
+    54
    ]
   },
   {
