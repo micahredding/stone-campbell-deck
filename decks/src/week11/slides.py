@@ -767,7 +767,7 @@ A(SECT('Faith and science', '&ldquo;An ambassador to both sides&rdquo;', '', '[a
 A(SIDE(Q('&ldquo;' + 'And my preacher used to say to me, &lsquo;Yeah, but ' + G('NASA is wrong') + ' because I know the Earth is about 10,000 years old.&rsquo; I said, &lsquo;How do you know that?&rsquo;' + '&rdquo;',
     'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Faith and science')
   + N('Same interview, earlier: &ldquo;it&rsquo;s this idea of &lsquo;creation versus evolution.&rsquo; And I&rsquo;m not a believer in that conflict.&rdquo; Before this line: the Earth is &ldquo;about 4.5 billion years&rdquo; old.', '[ai] Echoes Campbell&rsquo;s &ldquo;twenty-four thousand years&rdquo; and Garfield&rsquo;s &ldquo;millions of years&rdquo;; the pairing is ours, not the source&rsquo;s.'), GLOVER))
-A(SIDE(Q('&ldquo;' + 'the power of the Gospel is ' + G('not in a timeline.') + ' It&rsquo;s in that message, in that promise, and that promise being kept.' + '&rdquo;',
+A(SIDE(Q('&ldquo;' + 'the power of the Gospel is ' + G('not in a timeline.') + ' It&rsquo;s in that message, in that promise, ' + G('and that promise being kept.') + '&rdquo;',  # Micah 2026-12-13: highlight
     'Victor Glover &middot; <i>Christian Chronicle</i>, June 14, 2023', 'Faith and science')
   + N('Before it: the preacher walked him through the biblical genealogies; Glover: &ldquo;But that doesn&rsquo;t mark any specific time period.&rdquo; &ldquo;And it doesn&rsquo;t need to because&hellip;&rdquo;'), GLOVER))
 HIDE(SIDE(Q('&ldquo;' + 'I believe in both, and I don&rsquo;t find them to be in conflict. And I think it&rsquo;s helped me to be ' + G('an ambassador to both sides.') + '&rdquo;',  # hidden, Micah 2026-12-12 (after Glover's answer to the preacher)
