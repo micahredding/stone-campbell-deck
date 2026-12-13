@@ -396,9 +396,9 @@ HIDE(Q('It pleased God the Father, Son, and Holy Ghost&hellip; in the beginning,
 A(CARD('Why were they so<br>' + G('invested in science?'), 'The question the rest of the chapter answers.'))
 # Micah, 2026-12-12: "Make a summary slide before Benedict"
 A(LIST('So far', 'In summary', [
-    'Nature could reveal God',
-    'Science was an evangelistic calling',
-    'Non-creedalism allowed us to be open to scientific discovery',
+    'Nature reveals God',
+    'Science was evangelism',
+    'Non-creedalism meant openness to scientific discovery',
     'The Enlightenment',
   ], 'Micah&rsquo;s points, verbatim (2026-12-12). The fourth leads into the usual charge, next: the movement as a child of the Enlightenment.'))
 # ---------- 5. THE TURN: BENEDICT ----------
