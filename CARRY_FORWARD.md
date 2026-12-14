@@ -98,6 +98,17 @@ The three chapters were planned in one session, then split into their own deck s
 - **New chapter decks:** add the chapter's `PART` to the five tables in `decks/src/week3/build.py` (copy Chapter 11's entries), then a `weekNmap/build.py` modeled on `week11map`.
 - **Build needs:** the Chapter 8–12 builds import Pillow and numpy. Install them with `python3 -m pip install --user --break-system-packages Pillow numpy`.
 
+## From Chapter 11 (Dec. 12–14, 2026)
+
+- **Helpers in `decks/src/week11/slides.py`, ready to copy:**
+  - `BULLETS(eyebrow, items, note)`: a list with gold bullets and no title, one item per click, large. Used for the two summaries (49 "So far", 63 "Benedict").
+  - `MIRROR(pairs, note)`: two columns, "We said" and "Benedict says", one row per click, each side with a small citation. It makes two arcs visibly answer each other. Word the summary slides that come before it exactly as its columns, with gold on the shared words, so the room recognizes its own words coming back.
+  - `FADED(section)`: any slide's body as a faded backdrop behind a card (its notes, eyebrow and build-ins removed). The One Reform card sits on the whole mirror faded.
+- **A quotation used twice breaks a side path's anchor.** `find()` returns the first slide containing the anchor text. When a slide is copied onto a second path, anchor both paths on markers (`data-a=deism`) or on an eyebrow, not on the quotation.
+- **The public copy after class:** a `CHn_PUBLIC` switch in the slides, and a second `mapdeck.build` call in the chapter's `build.py` with `drop_side=True`, `doc_doors=[]` and its own `key` and `out`. Then `slim(..., max_side=960)`, and `node scripts/strip-deck-notes.mjs` in the site repo into `site/decks/week-N.html`. Under the switch, an image not cleared becomes a citation card (*Christianity Today*'s reactor image), and a CC BY-SA photo gets its credit on the slide itself. Add the site's `decks.json` entry and mark the week taught in `classWeeks.json`. Record the as-taught commit in `CLAUDE.md`: the proxy refuses tag pushes.
+- **Screenshots of a map deck:** the URL hash `#N` counts every section, side paths included, so it matches the on-screen counter only on a deck without side paths. Step with the arrow keys until the counter matches, and wait about two seconds after each move, or the screenshot catches the crossfade.
+- **After class:** move the planning page to `research/weekN-earlier-material.md` and rewrite `weekN.md` as the deck was taught (summary, outline, narrative). Bring the talk-through log in the database up to date with Micah's words verbatim, and give the site's week title the deck's title.
+
 ## How things work now (learned this round)
 
 **Slide helpers** (`decks/src/week5/slides.py`):
