@@ -137,43 +137,62 @@ A(QK('&ldquo;each member, with his right hand clasping the left of the one next 
 A(SIDE(QK('&ldquo;Are they priests? Jesus is their High Priest; the church is their temple; the Saviour is their altar; ' + GOLDQ('their songs, their praises are incense ascending to heaven') + '&rdquo;',
      'Alexander Campbell, <i>Millennial Harbinger</i> Extra (1833), p. 350', 'Singing is what priests do', 'mh33',
      'Keach had said it in 1691: &ldquo;the whole Church is that spiritual Priesthood&rdquo; (<i>The Breach Repaired</i>; his church voted to sing every Lord&rsquo;s Day). From his essay on the kingdom of heaven, later in <i>The Christian System</i> (1839, where it is punctuated &ldquo;the church, their temple&rdquo;). The sentence goes on: &ldquo;and their oblations to the poor, their works of love, are sacrifices most acceptable to God.&rdquo; Back to the quiz: the singing schools and their shape notes taught everyone to sing their part. (OCR &ldquo;Jesusis&rdquo;, &ldquo;18&rdquo; for &ldquo;is&rdquo;.)'), AC))
-A(CARD('Singing is what priests do.<br>' + G('So who is a priest?'),
-  'The turn from the lead-in to the center of the morning.', 'The turn'))
+A(CARD('Singing is what priests do.<br>' + G('How did we become a church of priests?'),
+  'The turn from the lead-in. The answer begins with what we set out to be: a unity movement.', 'The turn'))
 
-# ---------- PART I. PRIESTHOOD ----------
-A(SECT('Part I', 'Priesthood', 'Who we are', 'Priesthood is the center of everything we have looked at this semester; the future is the angle.'))
-A(CARD('Every believer<br>' + G('a priest.'), 'The center. The class&rsquo;s third theme, and the one under all the others.', 'The center'))
-A(QK('&ldquo;And hast made us unto our God ' + GOLDQ('kings and priests:') + ' and we shall reign on the earth.&rdquo;',
-     'Revelation 5:10 (KJV)', 'The angle', 'none',
-     'Elias Smith put it on the title page of his 1804 hymn book. A song in heaven about a priesthood on earth: given now, finished in God&rsquo;s future. KJV text checked by eye (as in the resource &ldquo;The Priesthood of All Believers&rdquo;).', size='clamp(48px,10vmin,128px)', width='20ch'))
-A(CARD('Priesthood is<br>' + G('God&rsquo;s future, now.'),
-  'This answers Chapter 7&rsquo;s open question, whether unity, freedom and priesthood all belong under the future. Brush Run&rsquo;s first Supper, in Richardson&rsquo;s words: &ldquo;an emblem of the millennial state of the Church.&rdquo; The <i>Millennial Harbinger</i>. Our gatherings are a small picture of what God is bringing.', 'The angle'))
-A(SIDE(QK('&ldquo;whoever comes out of the water of baptism can boast that he is already ' + GOLDQ('a consecrated priest, bishop, and pope') + '&rdquo;',
-     'Martin Luther, <i>To the Christian Nobility of the German Nation</i>, 1520 &middot; <i>Luther&rsquo;s Works</i> 44', 'What priesthood entails: conscience', 'none',
-     'As shown in Chapter 3. A year before Worms: &ldquo;we are all consecrated priests through baptism, as St. Peter says in I Peter 2[:9].&rdquo; No one stands between a priest and God. The sentence goes on: &ldquo;although of course it is not seemly that just anybody should exercise such office&rdquo;: the radical stance, the limited practice.'), 'luther-cranach-1526.jpg'))
+# ---------- PART I. A UNITY MOVEMENT (Micah's summation, 2026-12-14) ----------
+# "We started out as a unity movement, and unity is defined by what you're willing to sacrifice for that unity. We were not,
+# as it turned out, willing to sacrifice radical freedom of conscience, nor the priesthood of all believers."
+A(SECT('Part I', 'A Unity Movement', 'What would we give up for it?', 'Micah&rsquo;s summation (2026-12-14): we started out as a unity movement; unity is defined by what you are willing to sacrifice for it; we would not sacrifice radical freedom of conscience, nor the priesthood of all believers; so that became our defining character.'))
+A(CARD('We started out as<br>' + G('a unity movement.'),
+  'Cane Ridge, 1801: Presbyterians, Methodists and Baptists at one table (Chapter 1). The Last Will, 1804 (Chapter 4). The <i>Declaration and Address</i>, 1809: the church is &ldquo;essentially, intentionally, and constitutionally one&rdquo; (Chapter 3b). The union of Stone&rsquo;s and Campbell&rsquo;s people, 1832.', 'Where we began'))
+A(CARD('Unity is defined by<br>' + G('what you are willing to sacrifice for it.'), 'Micah (2026-12-14). Every unity movement gives something up. What did ours give up, and what would it not?', 'The test'))
+A(QK('&ldquo;We will, that this body die, be dissolved, and ' + GOLDQ('sink into union with the Body of Christ at large') + '&rdquo;',
+     'The Last Will and Testament of the Springfield Presbytery, 1804', '1804: they gave up their own body', 'lw',
+     'Chapter 4. The Springfield Presbytery, a year old, dissolved itself for the sake of unity: what they were willing to sacrifice was their own authority. The sentence goes on: &ldquo;for there is but one body, and one Spirit, even as we are called in one hope of our calling.&rdquo;', size='clamp(44px,9vmin,116px)', width='22ch'))
+A(BULLETS('What we would not sacrifice', ['Radical ' + G('freedom of conscience.'), 'The ' + G('priesthood of all believers.')],
+  'Two clicks. Micah (2026-12-14): &ldquo;We were not, as it turned out, willing to sacrifice radical freedom of conscience, nor the priesthood of all believers.&rdquo; They kept seeking union with the Seceders, the Presbyterians and the Baptists, and each time parted rather than give these up. Next, one witness for each.'))
 A(SIDE(QK('&ldquo;inferences and deductions from Scripture premises, when fairly inferred, may be truly called the doctrine of God&rsquo;s holy word, yet are they ' + GOLDQ('not formally binding upon the consciences of Christians farther than they perceive the connection') + '&rdquo;',
-     DA + ', Proposition 6', 'No one binds a priest&rsquo;s conscience', 'da',
+     DA + ', Proposition 6', 'We would not sacrifice: conscience', 'da',
      'The proposition goes on: &ldquo;Therefore, no such deductions can be made terms of communion.&rdquo; No one stands between a priest and God, so no one may bind a priest&rsquo;s conscience. Chapter 9: Raines kept his opinion and his place at the table. Check against the class site&rsquo;s full text before class (the checker uses the database copy).'), TC))
-A(SIDE(QK('&ldquo;so soon as they have believingly been immersed into the name of the Lord Jesus for the remission of their sins, they are all made ' + GOLDQ('sons and daughters, kings and priests to God') + '&rdquo;',
-     'Alexander Campbell, <i>Millennial Harbinger</i> (1830), p. 368', 'In the water', 'mh30',
-     'Baptism as ordination (Chapter 10). Sons and daughters: the ideal voiced, not yet extended. OCR &ldquo;sre&rdquo; for &ldquo;are&rdquo;.'), AC))
-A(SIDE(QK('&ldquo;Being a royal priesthood, all children of a King, they have a right to meet in his name to break the loaf of blessing, to drink the cup of blessing, ' + GOLDQ('without the intervention of a mediator, priest, or prophet, consecrated by human hands.') + '&rdquo;',
-     'Alexander Campbell, <i>Millennial Harbinger</i> (1830), p. 368', 'At the table', 'mh30',
-     'The same passage continues. Cane Ridge&rsquo;s open table (Chapter 1); at Brush Run any member may serve it (Chapter 6). OCR &ldquo;havea&rdquo;.'), AC))
-A(CARD('The Bible in every priest&rsquo;s hand,<br>' + G('read together as one story.'),
-  'Chapter 3: the Bible in every hand. Chapter 9: the Bible read as a story, and the story doing the work. Not a source of rules to divide over: shared ground. (This is the practice of studying Scripture together that came off the schedule.)', 'In the Book'))
-A(CARD('We order the community<br>' + G('before we order the knowledge.'),
-  'Chapter 11. Thomas Sprat on the early Royal Society (1667): they escaped &ldquo;the prejudices that use to arise from Authority, from unequality of Persons&rdquo; (p. 92). Reason as a way of standing toward each other: as fellow rational creatures, appealing to conscience, not to force.', 'In reason'))
-A(CARD('The people<br>' + G('ordain.'),
-  'Brush Run, 1811: Alexander Campbell ordained by the choice of the congregation (Chapter 6). The Last Will gives the presbytery&rsquo;s authority back to the people (Chapter 4). Governance flows from the priesthood. (The governance session that came off the schedule; the resource deck &ldquo;The Assembly Governs&rdquo;.)', 'In the assembly'))
-A(CARD('No one sings<br>' + G('for you.'),
-  'The lead-in. Campbell (1846&ndash;55): worship &ldquo;not by proxy, but in person.&rdquo; Our a cappella singing, whatever else is said for it, keeps the oldest form of the people&rsquo;s song: everyone singing, anyone may lead, no one standing in.', 'In song'))
-A(BULLETS('One priesthood', ['In the water.', 'At the table.', 'In the Book.', 'In reason.', 'In the assembly.', 'In song.'],
-  'Six clicks. Every practice we have looked at this semester is the priesthood of all believers, embodied.', size='clamp(30px,6.6vmin,88px)'))
-A(CARD(G('One priesthood.'), 'The center, said once more. Next: whose priesthood is it?', ''))
+A(CARD('The people<br>' + G('ordained their own minister.'),
+  'Brush Run, 1811: Alexander Campbell ordained by the choice of the congregation (Chapter 6). The Last Will gives the presbytery&rsquo;s authority back to the people (Chapter 4). Governance flows from the priesthood. (The governance session that came off the schedule; the resource deck &ldquo;The Assembly Governs&rdquo;.)', 'We would not sacrifice: the priesthood'))
+A(CARD('So this became<br>' + G('our defining character.'), 'What we would not give up for unity is what we became.', 'The turn'))
 
-# ---------- PART II. UNITY ----------
-A(SECT('Part II', 'Unity', 'With the whole church', 'The arc goes from priesthood to unity: the embrace of that priesthood in the widest possible way.'))
+# ---------- PART II. PRIESTHOOD: OUR DEFINING CHARACTER ----------
+A(SECT('Part II', 'Priesthood', 'Our defining character', 'Priesthood at the center (Micah, 2026-12-14): the practices, in the order of his summation.'))
+A(CARD('Every believer<br>' + G('a priest.'), 'The center. The class&rsquo;s third theme, and the one under all the others.', 'The center'))
+A(SIDE(QK('&ldquo;whoever comes out of the water of baptism can boast that he is already ' + GOLDQ('a consecrated priest, bishop, and pope') + '&rdquo;',
+     'Martin Luther, <i>To the Christian Nobility of the German Nation</i>, 1520 &middot; <i>Luther&rsquo;s Works</i> 44', 'The tradition behind it', 'none',
+     'As shown in Chapter 3. A year before Worms: &ldquo;we are all consecrated priests through baptism, as St. Peter says in I Peter 2[:9].&rdquo; No one stands between a priest and God. The sentence goes on: &ldquo;although of course it is not seemly that just anybody should exercise such office&rdquo;: the radical stance, the limited practice.'), 'luther-cranach-1526.jpg'))
+A(BULLETS('Our defining character', ['Anyone may be ' + G('invited to the table.'), 'Anyone may ' + G('serve at the table.'),
+  'The Bible: ' + G('common ground, a narrative, a shared history,') + ' not a rulebook.', 'The future: ' + G('renewal, practiced today.')],
+  'Four clicks. Micah&rsquo;s list (2026-12-14). One slide on each follows.', size='clamp(28px,6.2vmin,82px)'))
+A(CARD('Anyone may be invited<br>' + G('to the table.'),
+  'Cane Ridge, 1801: the sacrament open across denominational lines (Chapter 1). Lunenburg: &ldquo;the image of Christ.&rdquo; The table is the Lord&rsquo;s, not ours to fence.', 'The table'))
+A(SIDE(QK('&ldquo;Being a royal priesthood, all children of a King, they have a right to meet in his name to break the loaf of blessing, to drink the cup of blessing, ' + GOLDQ('without the intervention of a mediator, priest, or prophet, consecrated by human hands.') + '&rdquo;',
+     'Alexander Campbell, <i>Millennial Harbinger</i> (1830), p. 368', 'Anyone may serve at the table', 'mh30',
+     'The same passage continues. Cane Ridge&rsquo;s open table (Chapter 1); at Brush Run any member may serve it (Chapter 6). OCR &ldquo;havea&rdquo;.'), AC))
+A(CARD('The Bible: common ground,<br>' + G('a narrative and a shared history, not a rulebook.'),
+  'Chapter 3: the Bible in every hand. Chapter 9: the Bible read as a story, the story doing the work. Shared ground to stand on together, not rules to divide over. (The practice of studying Scripture together that came off the schedule.)', 'Scripture'))
+A(QK('&ldquo;And hast made us unto our God ' + GOLDQ('kings and priests:') + ' and we shall reign on the earth.&rdquo;',
+     'Revelation 5:10 (KJV)', 'The future', 'none',
+     'Elias Smith put it on the title page of his 1804 hymn book. A song in heaven about a priesthood on earth: given now, finished in God&rsquo;s future. KJV text checked by eye (as in the resource &ldquo;The Priesthood of All Believers&rdquo;).', size='clamp(48px,10vmin,128px)', width='20ch'))
+A(CARD('The future: renewal,<br>' + G('practiced today as a microcosm.'),
+  'This answers Chapter 7&rsquo;s open question, whether unity, freedom and priesthood all belong under the future. Brush Run&rsquo;s first Supper, in Richardson&rsquo;s words: &ldquo;an emblem of the millennial state of the Church.&rdquo; The <i>Millennial Harbinger</i>. Our gatherings are a small picture of what God is bringing.', 'The future'))
+A(SIDE(QK('&ldquo;so soon as they have believingly been immersed into the name of the Lord Jesus for the remission of their sins, they are all made ' + GOLDQ('sons and daughters, kings and priests to God') + '&rdquo;',
+     'Alexander Campbell, <i>Millennial Harbinger</i> (1830), p. 368', 'Baptism', 'mh30',
+     'Baptism as ordination (Chapter 10). Sons and daughters: the ideal voiced, not yet extended. OCR &ldquo;sre&rdquo; for &ldquo;are&rdquo;.'), AC))
+A(CARD('No one sings<br>' + G('for you.'),
+  'The lead-in. Campbell (1846&ndash;55): worship &ldquo;not by proxy, but in person.&rdquo; Our a cappella singing, whatever else is said for it, keeps the oldest form of the people&rsquo;s song: everyone singing, anyone may lead, no one standing in.', 'Singing'))
+A(BULLETS('Our practices', ['Singing.', 'Baptism.', 'Scripture.', 'Communion.'],
+  'Four clicks. Every practice we have looked at this semester is the priesthood of all believers, embodied.', size='clamp(34px,8vmin,104px)'))
+A(CARD('An openness to the future,<br>' + G('to discovery, to science.'),
+  'Chapter 11. Thomas Sprat on the early Royal Society (1667): they escaped &ldquo;the prejudices that use to arise from Authority, from unequality of Persons&rdquo; (p. 92). No creed: open to discovery. Benedict: open &ldquo;to all that is truly rational.&rdquo;', 'Openness'))
+A(CARD('But mostly,<br>' + G('the priesthood of all believers.'), 'Micah&rsquo;s summation ends here. Next: none of it was ours alone.', ''))
+
+# ---------- PART III. UNITY ----------
+A(SECT('Part III', 'Unity', 'With the whole church', 'The arc goes from priesthood to unity: the embrace of that priesthood in the widest possible way.'))
 A(CARD('None of this<br>' + G('was ours alone.'), 'The hinge. Every value we have named, we received.', 'The hinge'))
 A(BULLETS('Three streams', ['The Reformation: ' + G('every believer a priest.'), 'The Enlightenment: ' + G('reason, and equal dignity.'), 'The whole church: ' + G('one body.')],
   'Three clicks. Chapter 3b (Luther); Chapter 11 (Bacon, Sprat, the Enlightenment); Chapters 10&ndash;11 (Williams, Benedict). Micah (2026-12-13): &ldquo;Our movement is an expression of the enlightenment, of Protestant Reformation, and through Benedict, the values of Christianity as a whole.&rdquo;'))
@@ -206,11 +225,8 @@ A(ST('His daughter Jane had taught beside him<br>' + G('in that schoolroom.'),
 A(QK('&ldquo;those who profess to take ' + GOLDQ('the Bible alone') + ' for their rule of faith and practice&hellip; should be riveting the fetters of ignorance, oppression, and degradation upon ' + GOLDQ('those for whom Christ died.') + '&rdquo;',
      'Jane Campbell McKeever, <i>North-Western Christian Magazine</i>, November 1854, pp. 153&ndash;154', 'Aimed at her own people', 'jane',
      'Omitted: &ldquo;and knowing that the Saviour has commanded them &lsquo;to do to others as they would have others to do to them,&rsquo;&rdquo;. Just before: &ldquo;denying them the unspeakable privilege of being permitted to learn to read the word of God.&rdquo; Let it land; hold the silence. Lipscomb (1878): &ldquo;We believe it sinful to have two congregations in the same community for persons of separate and distinct races now.&rdquo; Honest limit: her father in 1845 defended &ldquo;Bible slavery&rdquo; while calling for its end. The widest embrace is still ahead of us. Read her letter against the page scan before class.', size='clamp(36px,7.4vmin,96px)', width='30ch'))
-A(QK('&ldquo;We will, that this body die, be dissolved, and ' + GOLDQ('sink into union with the Body of Christ at large') + '&rdquo;',
-     'The Last Will and Testament of the Springfield Presbytery, 1804', 'Where it ends', 'lw',
-     'Chapter 4. The sentence goes on: &ldquo;for there is but one body, and one Spirit, even as we are called in one hope of our calling.&rdquo; Not a sect: a body that gives itself to the whole.', size='clamp(44px,9vmin,116px)', width='22ch'))
 A(CARD(G('It is catholic.'),
-  'Lowercase, in the Creed&rsquo;s sense: &ldquo;one holy catholic and apostolic church&rdquo; (Chapter 10, from the Orthodox baptismal service). Belonging to the whole. Say so aloud: not &ldquo;Roman Catholic.&rdquo; Micah (2026-12-13): &ldquo;It is Catholic.&rdquo;', ''))
+  'Lowercase, in the Creed&rsquo;s sense: &ldquo;one holy catholic and apostolic church&rdquo; (Chapter 10, from the Orthodox baptismal service). Belonging to the whole. The Last Will (Part I) pointed here: &ldquo;sink into union with the Body of Christ at large.&rdquo; Say so aloud: not &ldquo;Roman Catholic.&rdquo; Micah (2026-12-13): &ldquo;It is Catholic.&rdquo;', ''))
 
 # ---------- THE THESIS ----------
 A(CARD('What is<br>' + G('the Church of Christ?'), 'The question the class began with, in our name.', 'The thesis'))
@@ -226,8 +242,8 @@ A(BULLETS('A church', ['Open to ' + G('all that is truly rational.'), 'Open to '
 
 # ---------- IDEAS AND DISCUSSION ----------
 IDEAS = [
+    ('Unity is defined by what we would not sacrifice.', 'We would not give up freedom of conscience or the priesthood of all believers, and that became our defining character.'),
     ('Priesthood is the center.', 'Every practice we have is the priesthood of all believers, embodied: in the water, at the table, in the Book, in reason, in the assembly, in song.'),
-    ('The future is the angle.', 'Priesthood is God&rsquo;s future given now; our gathering is a small picture of it.'),
     ('Unity is recognition.', 'We hold the whole church&rsquo;s deepest values, so we belong to the whole church, and we recognize the priesthood wherever Christ&rsquo;s image is found. That is what &ldquo;catholic&rdquo; means.'),
 ]
 A('<section class="slide room"><div class=eyebrow>Today&rsquo;s ideas</div>'

@@ -12,8 +12,9 @@ SIDE = []   # no side paths in the rebuild (2026-12-14); the earlier ones stay i
 SECTIONS = [
     ('Opening', 'What are these?'),
     ('Who may have the Word?', 'in their own mouth?'),
-    ('I. Priesthood', 'Priesthood</h1>'),
-    ('II. Unity', 'Unity</h1>'),
+    ('I. A Unity Movement', 'A Unity Movement</h1>'),
+    ('II. Priesthood', 'Priesthood</h1>'),
+    ('III. Unity', 'With the whole church'),
     ('The thesis', 'the Church of Christ?'),
     ('Close', 'Today&rsquo;s ideas'),
 ]
