@@ -14,14 +14,14 @@ SRC = cq['SRC']
 spec = importlib.util.spec_from_file_location('w12', os.path.join(H, 'slides.py')); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
 
 GROUPS = [   # (doc key, title, sub, source keys)
-    ('w12reform', 'The Reformation and the hymn: Tyndale, the 1538 Injunctions, the Prayer Book, Luther, Jewel, Watts, the Wesleys', 'The passages quoted this morning, in their context &middot; machine-read and transcribed texts', ['tyn', 'inj', 'bcp', 'luth', 'jew', 'wd', 'w07', 'kw', 'wes']),
-    ('w12ours', 'Our people: Davidson, Hayden, Campbell, Scott, Williams, Errett, the <i>Gospel Advocate</i>', 'The passages quoted this morning, in their context &middot; machine-read', ['davi', 'hay', 'mh44', 'scott39', 'wil', 'lam2', 'ga09', 'ga99', 'mh30', 'keach']),
-    ('w12church', 'Historians and voices beyond our walls', 'Hatch (1989), King (1964), Reagon (1977), <i>Christianity Today</i> (2025), Scripture &middot; short excerpts', ['hatch', 'king', 'reag', 'ct25', 'scr']),
+    ('w12reform', 'The people&rsquo;s voice: Maldon, Jewel, Keach', 'The passages quoted this morning, in their context &middot; machine-read and transcribed texts', ['mald', 'jew', 'keach']),
+    ('w12ours', 'Our people: Hayden, Alexander and Thomas Campbell, Richardson, Jane McKeever, the Last Will', 'The passages quoted this morning, in their context &middot; machine-read', ['hay', 'mh33', 'mh30', 'mh37', 'da', 'rich', 'jane', 'lw']),
+    ('w12church', 'Beyond our walls: the Second Vatican Council', '<i>Sacrosanctum Concilium</i> (1963) &middot; the Vatican&rsquo;s English text', ['sc']),
 ]
 NAMES = {'tyn': 'Tyndale (1530)', 'inj': 'Royal Injunctions (1538)', 'bcp': 'Book of Common Prayer (1549)', 'luth': 'Luther&rsquo;s letters', 'jew': 'Jewel to Peter Martyr (1560)',
          'wd': 'Westminster <i>Directory</i> (1645)', 'w07': 'Watts (1707)', 'kw': 'Charles Wesley (1740)', 'wes': 'John Wesley (1780)', 'davi': 'Davidson (1847)', 'hay': 'Hayden (1875)',
          'mh44': 'Campbell (1844)', 'scott39': 'Scott (1839)', 'wil': 'Williams (1870)', 'lam2': 'Lamar (1893)', 'ga09': '<i>Gospel Advocate</i> (1909)', 'ga99': '<i>Gospel Advocate</i> (1899)',
-         'mh30': 'Campbell (1830)', 'keach': 'Keach (1691)', 'hatch': 'Hatch (1989)', 'king': 'King (1964)', 'reag': 'Reagon (1977)', 'ct25': '<i>Christianity Today</i> (2025)', 'scr': 'Scripture (KJV, ASV)'}
+         'mh30': 'Campbell (1830)', 'keach': 'Keach (1691)', 'hatch': 'Hatch (1989)', 'king': 'King (1964)', 'reag': 'Reagon (1977)', 'ct25': '<i>Christianity Today</i> (2025)', 'scr': 'Scripture (KJV, ASV)', 'mald': 'William Maldon (c. 1538)', 'mh33': 'Campbell (1833)', 'mh37': 'Campbell (1837)', 'da': '<i>Declaration and Address</i> (1809)', 'rich': 'Richardson (1868)', 'jane': 'Jane McKeever (1854)', 'lw': 'The Last Will (1804)', 'sc': '<i>Sacrosanctum Concilium</i> (1963)'}
 
 def items(s):
     pairs = re.findall(r'<span class=q data-chk="([^"]+)">(.*?)</span></p>', s, re.S)

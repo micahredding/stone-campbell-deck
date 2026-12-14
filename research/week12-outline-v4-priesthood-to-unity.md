@@ -1,6 +1,6 @@
 # Chapter 12 outline, fourth pass: the thesis, and the arc from priesthood to unity (2026-12-13)
 
-[ai] Draft for Micah, written from his words in conversation on 2026-12-13 (below). This is now the single working outline for Chapter 12. It replaces the third pass (`week12-outline-v3-equal-privilege.md`), whose singing material supplies the lead-in, and it supersedes the critique (`week12-outline-critique.md`, A–H) and "making it powerful" (`week12-making-it-powerful.md`) where they differ. Those files are kept. The deck (`decks/chapter12.html`) and the teacher page (`week12.md`) have not been rebuilt to this shape.
+[ai] Draft for Micah, written from his words in conversation on 2026-12-13 (below). This is now the single working outline for Chapter 12. It replaces the third pass (`week12-outline-v3-equal-privilege.md`), whose singing material supplies the lead-in, and it supersedes the critique (`week12-outline-critique.md`, A–H) and "making it powerful" (`week12-making-it-powerful.md`) where they differ. Those files are kept. The deck (`decks/chapter12.html`) and the teacher page (`week12.md`) were rebuilt to this shape on 2026-12-14, with the defaults listed under "Choices for Micah" (marked there). Changes from the outline as built: the lead-in story is set in Chelmsford (William Maldon lived there; Maldon is his name, not the place); Benedict and Campbell on Luther and Calvin are Chapter 11's slides borrowed as taught; Sprat is in the notes of the reason card (his words are not in the database to check); Burlington runs four slides plus Jane's.
 
 ## Micah's words (2026-12-13)
 
@@ -133,7 +133,7 @@ Marks: † checked against the source with `quote_check.py` (OCR-only difference
 3. **Unity is recognition.** We hold the whole church's deepest values, so we belong to the whole church, and we recognize the priesthood wherever Christ's image is found. That is what "catholic" means.
 
 ## Choices for Micah
-1. **Title:** "All Those in Every Place" (Proposition 1), "One Priesthood", "The Church of Christ", or keep "The People's Song".
+1. **Title** (built with the first): "All Those in Every Place" (Proposition 1), "One Priesthood", "The Church of Christ", or keep "The People's Song".
 2. **How long the lead-in runs:** about 9 slides as here, or shorter (Maldon, Jewel, Austintown).
 3. **Whether to name the instrument split on screen** (slide 35) or keep it in the notes.
 4. **Burlington's weight:** as here, one story card and Jane's quotation in Part II; or the third pass's frame (open with it, pay it off).

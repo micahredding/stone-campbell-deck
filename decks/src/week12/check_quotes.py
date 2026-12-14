@@ -47,6 +47,15 @@ SRC = {
     'thur': os.path.join(T, 'thurston-elevation-1909.txt'),
     'ivi': os.path.join(T, 'ivimey-1814-vol2-maze-pond.txt'),
     'usccb': os.path.join(T, 'usccb-sing-to-the-lord-2007.txt'),
+    # added for the rebuild to outline v4 (2026-12-14)
+    'mald': os.path.join(T, 'maldon-c1538.txt'),
+    'mh33': os.path.join(T, 'campbell-mh1833-p350.txt'),
+    'jane': os.path.join(T, 'jane-mckeever-1854.txt'),
+    'mh37': os.path.join(P, 'Millennial Harbinger', 'Millennial Harbinger 1837.md'),
+    'sc': os.path.join(TD, '35 Vatican II, Sacrosanctum Concilium 1963 (vatican.va English).txt'),
+    'rich': os.path.join(X, 'Memoirs of Alexander Campbell Volumes 1-2 (Richardson, archive.org memoirsofalexand12rich).txt'),
+    'da': os.path.join(X, 'declaration-and-address-1809_fulltext.md'),
+    'lw': os.path.join(X, 'last-will-and-testament-springfield-presbytery.md'),
 }
 spec = importlib.util.spec_from_file_location('w12', os.path.join(H, 'slides.py')); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
 bad = 0
