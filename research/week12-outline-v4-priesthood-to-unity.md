@@ -139,6 +139,8 @@ Marks: † checked against the source with `quote_check.py` (OCR-only difference
 4. **Burlington's weight:** as here, one story card and Jane's quotation in Part II; or the third pass's frame (open with it, pay it off).
 5. **Where the room sings:** once at the end, or also stanza 1 in the lead-in (slide 7), as "making it powerful" suggested.
 
+**Answered (2026-12-14):** Micah forwarded a side session's suggestions, now built: (1) "All Those in Every Place"; (2) a short lead-in: the question, Maldon, Luther, Jewel and the room singing stanza 1, Austintown and Campbell's "incense", the turn (the Chelmsford, London, Keach and Austintown cards are hidden, their context in the notes; Keach in the notes of Campbell's slide); (3) the instrument split in the notes, said aloud, so the 1906 census claim need not be checked; (4) Burlington one scene in Part II; (5) the room sings stanza 1 in the lead-in and the rest at the end.
+
 ## Still to check before class
 - The 1906 census claim (slide 35), if it goes on screen.
 - Rerun `quote_check.py` on every ◊ quotation, and the Richardson page numbers for Burlington.
