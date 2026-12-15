@@ -16,6 +16,7 @@ SECTIONS = [
     ('II. Priesthood', 'Priesthood</h1>'),
     ('III. Unity', 'With the whole church'),
     ('The thesis', 'the Church of Christ?'),
+    ('Open questions', 'The threads we left hanging'),
     ('Close', 'Today&rsquo;s ideas'),
 ]
 _src = open(os.path.join(_H, '..', 'week12', 'build_sources.py')).read()

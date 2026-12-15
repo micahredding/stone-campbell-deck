@@ -46,7 +46,7 @@ Our last morning closes the loops the class left open, with a vision of what the
 - Benedict: the religion of the Logos; the Enlightenment "of Christian origin"
 - Vatican II: "a royal priesthood… their right and duty by reason of their baptism"
 - Unity is recognizing that priesthood; Campbell on Luther and Calvin; Lunenburg, "the image of Christ"
-- Where we narrowed it: division; women; race (Burlington, 1819; Jane McKeever, 1854)
+- Where we narrowed it: race (Burlington, 1819; Jane McKeever, 1854)
 - It is catholic
 
 **The thesis**
@@ -54,9 +54,16 @@ Our last morning closes the loops the class left open, with a vision of what the
 - And what is our Church of Christ? The priesthood of all believers, taken to a radical extent
 - Open to all that is truly rational; open to the whole Body of Christ; embodying God's future
 
+**Open questions**
+- What about women? Campbell's deaconesses in the Ancient Order (1827); women exhorting at Cane Ridge; "voiced, not yet extended"; a timeline working backwards from 2023 to Clara Babcock (1889); "as quiet as the rising sun"
+- What went wrong? Five candidates (debating; slogans turned around; the future lost; reform assumed finished; splits over sociology); J. H. Garrison on the motto (1891); "Make anything else a term of communion…"
+- What did the generation after Stone and Campbell think? Errett: "All Christians are royal priests to God"; Richardson: the Bible made "a rubric"; Garrison: "premature fossilization"; Lipscomb: "a more fearful sin than dividing the children of God"
+
 **Close**
-- Today's ideas; discussion; the class site
-- We sing: Psalm 100, stanzas 2–4, and the Doxology
+- Today's ideas
+- What's beautiful here? The priesthood of all believers: to serve the table and baptize, to ordain, to choose and hold leaders accountable; practiced in communion, baptism, Scripture and song
+- What's worth carrying forward? How do we embody God's future in a microcosm in our churches today?
+- The class site; we sing Psalm 100, stanzas 2–4, and the Doxology
 
 ## Narrative
 
@@ -72,4 +79,4 @@ None of this was ours alone. The Reformation taught every believer a priest; the
 
 Where we narrowed it, we failed to recognize fellow priests. We made other things terms of communion, and they divided us. We said "sons and daughters, kings and priests" and did not extend it to women, except in song. In 1819 Thomas Campbell invited enslaved people into his Burlington schoolroom, read them Scripture and lined out hymns, and the next day learned it was against the law; he left Kentucky. In 1854 his daughter Jane, who had taught beside him, wrote that "those who profess to take the Bible alone" were "riveting the fetters of ignorance, oppression, and degradation upon those for whom Christ died." The widest embrace is still ahead of us. It is catholic.
 
-So what is the Church of Christ? Thomas Campbell's answer: "all those in every place that profess their faith in Christ." And what is our Church of Christ? An embodiment of that universal church's deepest values, the priesthood of all believers taken to a radical extent: open to all that is truly rational, open to the whole Body of Christ, and embodying God's future in an open table, baptism, Scripture as shared ground and story, and every voice raised in song. Then we sing the rest of the psalm, and the Doxology.
+So what is the Church of Christ? Thomas Campbell's answer: "all those in every place that profess their faith in Christ." And what is our Church of Christ? An embodiment of that universal church's deepest values, the priesthood of all believers taken to a radical extent: open to all that is truly rational, open to the whole Body of Christ, and embodying God's future in an open table, baptism, Scripture as shared ground and story, and every voice raised in song. Then the questions the class left open. What about women? Campbell put deaconesses in his "Ancient Order"; at Cane Ridge "women, small children, slaves… all exhorted"; the movement voiced "sons and daughters, kings and priests" and did not yet extend it, until churches began to, from Clara Babcock at Erie in 1889 to elders in Abilene in 2023. What went wrong? Perhaps we got good at debating, turned our slogans around (J. H. Garrison: a principle that broke "the shackles of bondage to human creeds" became "an instrument for binding on the minds and consciences of men"), lost the future, decided the reformation had arrived, and split over sociology. The next generation saw much of it: Errett kept "All Christians are royal priests to God," Richardson feared a Bible made "a rubric," Garrison warned of "premature fossilization," and Lipscomb, who knew no "more fearful sin than dividing the children of God," divided all the same. What is beautiful here? The priesthood of all believers: empowered to serve the table and baptize, to ordain our ministers and so recognize ordinations across the whole church, to choose our leaders and hold them accountable. What is worth carrying forward? A question: how do we embody God's future, the priesthood of all believers, the unity of God's people, the renewal of creation and openness to all that is truly rational, in a microcosm in our churches today? Then we sing the rest of the psalm, and the Doxology.

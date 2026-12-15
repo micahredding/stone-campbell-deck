@@ -208,11 +208,7 @@ A(SIDE(QK('&ldquo;It is ' + GOLDQ('the image of Christ the Christian looks for a
      'Alexander Campbell, the Lunenburg letter &middot; <i>Millennial Harbinger</i> (1837), p. 412', 'Who is a Christian?', 'mh37',
      'The sentence the class has heard all semester. It answers Chapter 5&rsquo;s &ldquo;Your questions&rdquo; (did they mean to include Catholics? unity or uniformity?) and the hard edge of Chapter 10: he would not regard the unimmersed as &ldquo;aliens from Christ.&rdquo;'), AC))
 A(CARD('Where we narrowed it,<br>' + G('we failed to recognize fellow priests.'),
-  'The hardest part of the story, which the Prologue promised we would not skip.', 'Where we narrowed it'))
-A('<section class="slide breath"><div class=eyebrow>Division</div><h2 style="max-width:none">Make anything else a term of communion,<br><span style="color:var(--gold)">and it will not make us one.<br>It will divide us again.</span></h2>'
-  '<aside class=notes>Chapter 3b&rsquo;s line. Cups, classes, institutions, the millennium, and the instrument: in 1906 the government&rsquo;s census of religious bodies counted us as two (check before saying it). Thomas Campbell&rsquo;s answer is Proposition 6: an inference may be held and taught, but not &ldquo;made terms of communion.&rdquo; Both sides could cite Proposition 3; the argument from silence is itself an inference. The Prologue&rsquo;s kinder reading: &ldquo;not pettiness, but a body defending the only skeleton it had.&rdquo;</aside></section>')
-A(CARD('Sons and daughters, kings and priests:<br>' + G('voiced, not yet extended.'),
-  'Campbell 1830 (the water slide). Campbell 1835: &ldquo;the prayers, thanksgivings, and spiritual sacrifices of sister Phebe, are as acceptable to God as those of &lsquo;His Grace&rsquo; the Archbishop of Canterbury.&rdquo; In one practice it was always extended: Lipscomb (1907), &ldquo;Women have been singing in the service of God ever since Moses led them through the Red Sea.&rdquo;', 'Women'))
+  'The hardest part of the story, which the Prologue promised we would not skip. Here, race; women and our divisions come back among the open questions.', 'Where we narrowed it'))
 A(SIDE(ST('Burlington, Kentucky, 1819.<br>' + G('Thomas Campbell invites the enslaved people from a nearby grove into his schoolroom.'),
   'He was running a flourishing school there, his daughter Jane teaching with him; the family &ldquo;had never before been placed in circumstances so agreeable&rdquo; (Richardson 1:494). One Sunday afternoon he saw them in a grove nearby, walked out, and invited them in. He read them Scripture and &ldquo;occupied some time in giving out hymns&rdquo;: he lined them out.', 'Race'), TC))
 A(SIDE(QK('&ldquo;as they sung these with their sweet melodious voices, and seemed greatly to enjoy this exercise&hellip; ' + GOLDQ('his own heart was filled with inexpressible delight') + '&rdquo;',
@@ -240,6 +236,68 @@ A(BULLETS('A church', ['Open to ' + G('all that is truly rational.'), 'Open to '
   'Embodying ' + G('God&rsquo;s future:') + ' an open table, baptism, Scripture as shared ground and story, every voice raised in song.'],
   'Three clicks. &ldquo;Open to all that is truly rational&rdquo; is Benedict&rsquo;s phrase for Christianity (Subiaco; Chapter 11&rsquo;s mirror): what he says of the whole church, we set out to be.', size='clamp(28px,6vmin,80px)'))
 
+# ---------- OPEN QUESTIONS (Micah, 2026-12-15) ----------
+# "Open questions we'd like to address": women; what went wrong; the generation after Stone and Campbell;
+# what's beautiful here; what's worth carrying forward. His words verbatim: research/week12-outline-v4-priesthood-to-unity.md.
+A(SECT('Open Questions', 'Open Questions', 'The threads we left hanging', 'Micah&rsquo;s five (2026-12-15): What about women? What went wrong? What did the generation after Stone and Campbell think? What&rsquo;s beautiful here? What&rsquo;s worth carrying forward?'))
+
+# What about women?
+A(CARD('What about<br>' + G('women?'), 'The first open question. Three things to point out, then a timeline.', 'Open question'))
+A(SIDE(QK('&ldquo;' + GOLDQ('female deacons, or deaconesses,') + ' were appointed to visit and wait upon the sisters. Of this sort was Phebe of Cenchrea&rdquo;',
+     'Alexander Campbell, &ldquo;A Restoration of the Ancient Order of Things, No. XIX,&rdquo; <i>Christian Baptist</i> 4 (1827), p. 212', 'Part of the Ancient Order', 'cb4',
+     'Campbell put deaconesses in his restoration of the ancient order. Before: &ldquo;Amongst the Greeks who paid so much regard to differences of sex,&rdquo;. After: &ldquo;and other persons mentioned in the New Testament, who labored in the gospel.&rdquo; Elsewhere he says the word minister &ldquo;belongs to sister Phoebe, as well as to any apostle or bishop&rdquo; (<i>CB</i> 2, p. 193). The Encyclopedia: &ldquo;Virtually all Stone-Campbell writers of the nineteenth century advocated female deacons.&rdquo; Wellsburg named five deaconesses in 1853; Illinois churches resolved in 1835 to &ldquo;choose Bishops, Deacons, and deaconesses.&rdquo; The limit: their work was among women.'), AC))
+A(BG(QK('&ldquo;Women, small children, slaves, shy people, illiterate people, ' + GOLDQ('all exhorted with great effect.') + '&rdquo;',
+     'Paul K. Conkin, <i>Cane Ridge: America&rsquo;s Pentecost</i> (1990), on the exhortations at the great revivals, pp. 94&ndash;95', 'Cane Ridge, 1801', 'conk',
+     'A historian&rsquo;s summary of the eyewitnesses. Stone himself, of the meetings that summer: &ldquo;With astonishment did I hear men, women and children declaring the wonderful works of God&rdquo; (<i>Biography</i>, p. 35). Conkin: traditional Presbyterians &ldquo;were horrified when slaves or women began exhorting as equals.&rdquo; (Page from the extract&rsquo;s markers; check in print.)', size='clamp(40px,8vmin,104px)', width='26ch'), 'camp-meeting.jpg', .25))
+A(CARD('Sons and daughters, kings and priests:<br>' + G('voiced, not yet extended.'),
+  'Campbell 1830 (the baptism slide): &ldquo;all made sons and daughters, kings and priests to God.&rdquo; Campbell 1835: &ldquo;the prayers, thanksgivings, and spiritual sacrifices of sister Phebe, are as acceptable to God as those of &lsquo;His Grace&rsquo; the Archbishop of Canterbury.&rdquo; But in print he held women back from speaking in the assembly (&ldquo;[I] submit to Paul,&rdquo; 1840). In one practice it was always extended: Lipscomb (1907), &ldquo;Women have been singing in the service of God ever since Moses led them through the Red Sea.&rdquo; Then the churches began, one by one, to extend it.', 'Women'))
+_TL = [
+    ('2023', 'Highland Church of Christ, Abilene: six women among its new elders'),
+    ('2019', 'Minter Lane Church of Christ, Abilene: two women elders'),
+    ('2017', 'Teresa Hord Owens leads the Disciples'),
+    ('2005', 'Sharon Watkins leads the Disciples'),
+    ('1998', 'Culver Palms Church of Christ: women serve communion, lead singing, baptize'),
+    ('1987', 'Brookline Church of Christ: a woman pulpit minister'),
+    ('1980', 'Churches of Christ in Britain ordain women'),
+    ('1968', 'The Disciples&rsquo; <i>Design</i>: ministry of &ldquo;men and women&rdquo;'),
+    ('1923', 'Ellen Moore Warren, ordained with a divinity degree'),
+    ('1889', 'Clara Babcock ordained, Erie, Illinois'),
+]
+A('<section class="slide"><div class=eyebrow>Working backwards</div>'
+  '<div class=litany style="text-align:left;gap:1.1vmin;max-width:92vw">'
+  + ''.join('<div class="no frag" style="font-size:clamp(22px,4.7vmin,60px);line-height:1.15;padding-left:3.2em;text-indent:-3.2em"><span style="color:var(--gold);display:inline-block;width:3.2em;text-indent:0">%s</span>%s</div>' % y for y in _TL)
+  + '</div><aside class=notes>Ten clicks, newest first, back to Clara Babcock. Sources: Highland, <i>Abilene Reporter-News</i>, March 4, 2023 (elders ordained Feb. 19, 2023). Minter Lane, ordained Dec. 8, 2019 (<i>Christian Chronicle</i>, Feb. 24, 2020); not the first Church of Christ with women elders, by its own account. Owens, General Minister and President, 2017, the first African American and second woman. Watkins, 2005, &ldquo;the first woman to serve as head of a major American denomination&rdquo; (<i>Global History</i>, p. 216). Culver Palms, Los Angeles, 1998 service (<i>Christian Chronicle</i>, Feb. 24, 2020); women elders there by 2018. Brookline, Massachusetts, 1987, &ldquo;probably the first Church of Christ to do so&rdquo; (Encyclopedia, p. 779). Britain: Daphne Jones and Nellie Smith, 1980 (<i>Global History</i>, p. 250). The 1968 <i>Design</i> (Encyclopedia, &ldquo;Ministry&rdquo;). Warren: College of the Bible 1916, ordained 1923 (Encyclopedia, pp. 778&ndash;779). Babcock: preached at Erie from November 1888, ordained Aug. 2, 1889 (Encyclopedia, p. 54; Haynes, 1915, says 1888). Also: 1891&ndash;97 Monser, Crank, Bostick, Fuller, Hazelrigg; earlier, Melissa Terrell (Ohio, 1867) and Ellen Gustin (1873) in Christian Connection conferences, so &ldquo;first&rdquo; is hard to fix. Research: database, <i>Women in the Early Movement</i>.</aside></section>')
+A(QK('&ldquo;The entrance of women into the public ministry of the churches of Christ in Illinois was ' + GOLDQ('as quiet as the rising sun.') + '&rdquo;',
+     'N. S. Haynes, <i>History of the Disciples of Christ in Illinois</i> (1915), p. 650', 'Clara Babcock', 'hay15',
+     'Next: &ldquo;To Mrs. C. C. Babcock, of the Sterling Church, belongs the honor of having been the pioneer in this service.&rdquo; Haynes (p. 466): &ldquo;Being in Erie on a Sunday, she was induced to speak to the Christian congregation in the forenoon. The presence and approval of God were so manifest that she was led to continue in the service of that congregation.&rdquo; She baptized 1,502 people in thirty-six years. As a Methodist, about the mourners&rsquo; bench, as Haynes reports her (p. 465): &ldquo;How much does the church teach that is not in the Bible?&rdquo; The online newsletter for ordained Disciples women is called &ldquo;Daughters of Clara.&rdquo;', size='clamp(44px,9vmin,116px)', width='22ch'))
+
+# What went wrong?
+A(CARD('What<br>' + G('went wrong?'), 'The second open question. Micah: &ldquo;I&rsquo;m not sure my thesis.&rdquo; Five candidates.', 'Open question'))
+A(BULLETS('Candidates', ['We got good at ' + G('debating.'), 'We took our slogans ' + G('almost opposite') + ' to their intent.',
+  'We lost the future: from microcosm of the future ' + G('to legalism of the present.'), 'We concluded the reformation ' + G('had fully arrived.'),
+  'We split over ' + G('sociological issues,') + ' including the instrument.'],
+  'Five clicks, Micah&rsquo;s points (2026-12-15). On debating, J. H. Garrison (1891, p. 450): if our preachers had had the same zeal &ldquo;for prayer-meetings and missionary collections&hellip; which many of them have displayed for religious debates,&rdquo; the cause would be &ldquo;far more widely and favorably known.&rdquo; Richardson (1857): &ldquo;controversy is the most fruitful parent of opinionism.&rdquo; On sociology, Lipscomb himself (1907): &ldquo;As they increased in number and wealth, many desired to become popular also.&rdquo; Complication: Lipscomb kept the strongest hope of God&rsquo;s coming kingdom and still drew strict lines; the loss of the future fits the 1930s better than the 1860s.', size='clamp(26px,5.6vmin,74px)'))
+A(QK('&ldquo;a principle potent and all-puissant in the hands of our honored pioneers, in breaking the shackles of bondage to human creeds and traditions, has become, in other hands, ' + GOLDQ('an instrument for binding on the minds and consciences of men') + ' the traditions and limitations of a past age&rdquo;',
+     'J. H. Garrison, &ldquo;Lessons from Our Past Experience,&rdquo; <i>The Old Faith Restated</i> (1891), p. 434', 'The motto turned around', 'jhg',
+     'The motto: Thomas Campbell&rsquo;s &ldquo;Where the Scriptures speak, we speak; and where the Scriptures are silent, we are silent.&rdquo; Garrison (p. 432): &ldquo;It was a declaration of independence from human authority in religion.&rdquo; The sentence begins: &ldquo;If the motto used by our fathers, as a slogan of liberty from religious tyranny, has become with some in our day a wail of lamentation over the progress of truth; if&hellip;&rdquo; and ends &ldquo;history is only repeating itself.&rdquo; Next: its abuse has been &ldquo;the most fruitful source of bitter and unprofitable controversy.&rdquo; Garrison aimed this at the anti-organ, anti-society side.', size='clamp(30px,6vmin,78px)', width='34ch'))
+A('<section class="slide breath"><div class=eyebrow>Division</div><h2 style="max-width:none">Make anything else a term of communion,<br><span style="color:var(--gold)">and it will not make us one.<br>It will divide us again.</span></h2>'
+  '<aside class=notes>Chapter 3b&rsquo;s line. Cups, classes, institutions, the millennium, and the instrument: in 1906 the census counted us as two bodies (say it aloud; it is not on the slide). Thomas Campbell&rsquo;s answer is Proposition 6: an inference may be held and taught, but not &ldquo;made terms of communion.&rdquo; Both sides could cite Proposition 3; the argument from silence is itself an inference. The Prologue&rsquo;s kinder reading: &ldquo;not pettiness, but a body defending the only skeleton it had.&rdquo;</aside></section>')
+
+# What did the generation after Stone and Campbell think?
+A(CARD('What did the generation<br>' + G('after Stone and Campbell think?'), 'The third open question. Four voices, 1857&ndash;1908: they kept the priesthood, feared the rulebook, warned against fossilizing, and hated division, even while dividing.', 'Open question'))
+A(QK('&ldquo;The distinction of clergy and laity is not known among us. ' + GOLDQ('All Christians are royal priests to God.') + '&rdquo;',
+     'Isaac Errett, <i>Our Position</i> (about 1873) &middot; in Young, <i>Historical Documents Advocating Christian Union</i> (1904), p. 312', 'They kept the priesthood', 'err',
+     'Errett edited the <i>Christian Standard</i>. Next: &ldquo;Preachers, teachers and rulers are not a caste in any sense.&rdquo; Without elders, &ldquo;our members are taught to meet, to keep the ordinances&hellip; and may baptize, administer the Lord&rsquo;s Supper.&rdquo; Also: in matters of opinion &ldquo;we allow the largest liberty&rdquo; (p. 300); and the return &ldquo;is incomplete so long as rival and jarring sects are found in place of the one catholic apostolical church&rdquo; (p. 319). Checked against Young&rsquo;s reprint (OCR); the original is not in the database.', size='clamp(44px,8.6vmin,112px)', width='24ch'))
+A(QK('&ldquo;makes the Bible either ' + GOLDQ('a rubric which prescribes forms and ordinances,') + ' or a species of mere logical machinery&rdquo;',
+     'Robert Richardson, &ldquo;Faith versus Philosophy,&rdquo; <i>Millennial Harbinger</i> (1857)', 'They feared the rulebook', 'fvp',
+     'Richardson, Campbell&rsquo;s physician, co-editor and biographer, in 1857, while Campbell was alive, describing the &ldquo;word alone&rdquo; party. Also: &ldquo;controversy is the most fruitful parent of opinionism.&rdquo; And in 1853: &ldquo;It is preposterous to expect that men will ever agree in their religious opinions.&rdquo;', size='clamp(44px,8.6vmin,112px)', width='24ch'))
+A(QK('&ldquo;The mistake of all previous reforms had been ' + GOLDQ('premature fossilization.') + '&rdquo;',
+     'J. H. Garrison, <i>The Old Faith Restated</i> (1891), pp. 430&ndash;431', 'They warned against stopping', 'jhg',
+     'Garrison names as a mark of party spirit &ldquo;the tendency to abandon the quest for truth and to rest satisfied with what has been gained.&rdquo; Complication: Errett&rsquo;s <i>Our Position</i> says there has been &ldquo;no doubt and no controversy&rdquo; on its points, as if the work were done. Pendleton, 1859, still spoke of &ldquo;Our Progress and Prospects.&rdquo;', size='clamp(48px,10vmin,128px)', width='20ch'))
+A(QK('&ldquo;' + GOLDQ('I do not know a more fearful sin than dividing the children of God.') + ' I have long since determined I would separate from no man of any name, kindred, color, or tongue, that walks with God.&rdquo;',
+     'David Lipscomb, <i>Gospel Advocate</i>, January 23, 1908, pp. 56&ndash;57', 'They hated division', 'ga08',
+     'And yet: the next sentence, &ldquo;To do this forces one to separate from every one that refuses to walk with God,&rdquo; and walking with God means &ldquo;walking in the laws and appointments of God.&rdquo; Two years later the census had counted us as two. Both sides hated division and divided. That is the honest picture.', size='clamp(36px,7.2vmin,94px)', width='30ch'))
+
 # ---------- IDEAS AND DISCUSSION ----------
 IDEAS = [
     ('Unity is defined by what we would not sacrifice.', 'We would not give up freedom of conscience or the priesthood of all believers, and that became our defining character.'),
@@ -250,8 +308,18 @@ A('<section class="slide room"><div class=eyebrow>Today&rsquo;s ideas</div>'
   '<div class="litany ideasum" style="text-align:left;gap:2vmin;margin-top:2vmin">'
   + ''.join('<div class="no frag" style="font-size:clamp(34px,7vmin,90px)"><span style="color:var(--gold);display:inline-block;width:1.4em">%d.</span>%s</div>' % (n, h) for n, (h, _) in enumerate(IDEAS, 1))
   + '</div><aside class=notes>Three clicks. ' + ' '.join('%d. %s' % (n, t) for n, (_, t) in enumerate(IDEAS, 1)) + '</aside></section>')
-A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>Prompts: Where do we still narrow the priesthood? Whom have we not yet recognized? What do we carry forward from this semester?</aside>',
-         w3b.pick('&#9670; for discussion', 0), flags=re.S).replace('&#9670; for discussion', '&#9670; for discussion &middot; Chapter 12', 1))
+A(CARD('What&rsquo;s<br>' + G('beautiful here?'), 'The question asked at the end of every chapter. Ask the room first; then Micah&rsquo;s own answer.', 'Open question'))
+A(BULLETS('The priesthood of all believers', [
+    'Empowered to ' + G('serve at the table,') + ' and to ' + G('baptize:') + ' the meaning of our baptism.',
+    'Empowered to ' + G('ordain our ministers,') + ' and so to recognize all ordinations across the church as valid.',
+    'Empowered to ' + G('select our leaders,') + ' and keep them accountable to us.',
+    'Practiced in communion, in baptism, in Scripture as common ground, ' + G('in singing.')],
+  'Four clicks. Micah&rsquo;s personal answer (2026-12-15): &ldquo;My personal answer is Priesthood of All Believers.&rdquo; Brush Run ordained by the choice of the people (Chapter 6); any member may serve the table and baptize (Errett: members &ldquo;may baptize, administer the Lord&rsquo;s Supper&rdquo;). Because a congregation can ordain, we can recognize every church&rsquo;s ordinations as valid.', size='clamp(24px,5vmin,66px)'))
+A('<section class="slide room"><div class=eyebrow>&#9670; What&rsquo;s worth carrying forward? &middot; for discussion</div>'
+  '<h2 style="max-width:none;font-size:clamp(36px,8vmin,104px);line-height:1.2">How do we embody <span style="color:var(--gold)">God&rsquo;s future</span></h2>'
+  '<div class="sub frag" style="max-width:none;font-size:clamp(26px,5.4vmin,70px);margin-top:2.4vmin">the priesthood of all believers, the unity of God&rsquo;s people, the renewal of creation, openness to all that is truly rational</div>'
+  '<h2 class=frag style="max-width:none;font-size:clamp(36px,8vmin,104px);margin-top:2.4vmin">in a microcosm, <span style="color:var(--gold)">in our churches today?</span></h2>'
+  '<aside class=notes>Two clicks: one question, built in its parts. Micah (2026-12-15): what is worth carrying forward is this question. Leave it open with the room; then the song.</aside></section>')
 A(re.sub(r'<aside class=notes>.*?</aside>', '<aside class=notes>The site: stone-campbell.micahredding.com. Every chapter&rsquo;s slides and sources are there.</aside>',
           w3b.pick('stone-campbell.micahredding.com'), flags=re.S).replace('<h2 class=url>stone-campbell.micahredding.com</h2>',
           '<h2 class=url style="letter-spacing:.02em"><span style="color:var(--gold)">stone-campbell</span><span style="color:#ede4d3;opacity:.75">.micahredding.com</span></h2>', 1))

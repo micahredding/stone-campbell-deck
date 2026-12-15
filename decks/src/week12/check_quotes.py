@@ -56,6 +56,14 @@ SRC = {
     'rich': os.path.join(X, 'Memoirs of Alexander Campbell Volumes 1-2 (Richardson, archive.org memoirsofalexand12rich).txt'),
     'da': os.path.join(X, 'declaration-and-address-1809_fulltext.md'),
     'lw': os.path.join(X, 'last-will-and-testament-springfield-presbytery.md'),
+    # added for the open questions (2026-12-15)
+    'cb4': os.path.join(P, 'Christian Baptist', 'Christian Baptist Volume 4.md'),
+    'conk': os.path.join(X, "Cane Ridge - America's Pentecost (Conkin).md"),
+    'hay15': os.path.join(X, 'Eschatology Sources (2026-11-09)', 'haynes1915.md'),
+    'jhg': os.path.join(X, 'Manifesto Evidence (2026-12-08)', 'garrison-1891', 'Garrison, Lessons from Our Past Experience (1891) ch17 - proofread against page images.md'),
+    'fvp': os.path.join(P, 'Millennial Harbinger', 'Faith versus Philosophy Exchange (1857-1858).md'),
+    'err': os.path.join(T, 'errett-our-position-young1904.txt'),
+    'ga08': os.path.join(T, 'lipscomb-ga1908-p56.txt'),
 }
 spec = importlib.util.spec_from_file_location('w12', os.path.join(H, 'slides.py')); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
 bad = 0
