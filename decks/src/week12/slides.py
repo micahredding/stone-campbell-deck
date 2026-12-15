@@ -335,6 +335,17 @@ A(BULLETS('The priesthood of all believers', [
     'Empowered to ' + G('select our leaders,') + ' and keep them accountable to us.',
     'Practiced in communion, in baptism, in Scripture as common ground, ' + G('in singing.')],
   'Four clicks. Micah&rsquo;s personal answer (2026-12-15): &ldquo;My personal answer is Priesthood of All Believers.&rdquo; Brush Run ordained by the choice of the people (Chapter 6); any member may serve the table and baptize (Errett: members &ldquo;may baptize, administer the Lord&rsquo;s Supper&rdquo;). Because a congregation can ordain, we can recognize every church&rsquo;s ordinations as valid.', size='clamp(24px,5vmin,66px)'))
+# Micah, 2026-12-15: "The other thing I find beautiful and worth carrying forward is 'openness to all that is truly rational', pulling from
+# Benedict and from our anti-creedal position. I might pull back in AC's idea about creeds as the source of all disbelief. I might point out that
+# in God's future, we will embrace the renewal of creation, and thus implicitly all science and technology."
+A(CARD('And:<br>' + G('openness to all that is truly rational.'),
+  'Micah (2026-12-15): the other thing beautiful here, and worth carrying forward. It comes from two places: Benedict, and our refusal of creeds.', 'What&rsquo;s beautiful here'))
+A(BORROW(w11, 'open to all that is truly rational.', 'Borrowed from Chapter 11 as taught. From Benedict.'))
+A(BORROW(w11, 'But for it Deism, Atheism, and Scepticism', 'Borrowed from Chapter 11 as taught. From our refusal of creeds: Campbell thought the creed system, not reason, was what drove people to unbelief. No creed, so nothing true for us to fear.'))
+A(CARD('Remain open.<br>' + G('Study for yourself.'),
+  'Micah&rsquo;s mother&rsquo;s takeaway from the class (Micah, 2026-12-15: &ldquo;That one connects to my mom&rsquo;s takeaway as well&rdquo;). Openness to all that is truly rational, said plainly: no creed to protect, so nothing true to fear; the Bible in your own hands (Chapter 3); Maldon, &ldquo;read ther on myselfe.&rdquo;', 'A takeaway'))
+A(CARD('In God&rsquo;s future, creation is renewed,<br>' + G('so all science and technology are ours to embrace.'),
+  'Micah (2026-12-15). &ldquo;Behold, I make all things new&rdquo; (Revelation 21:5); &ldquo;the creature itself also shall be delivered from the bondage of corruption into the glorious liberty of the children of God&rdquo; (Romans 8:21). If God means to renew creation, not discard it, then learning how creation works, and putting it to use, belongs to that future. Chapter 11: the church as the home of reason and science; Victor Glover taking communion in space (Chapter 10&rsquo;s close).', 'The future'))
 A('<section class="slide room"><div class=eyebrow>&#9670; What&rsquo;s worth carrying forward? &middot; for discussion</div>'
   '<h2 style="max-width:none;font-size:clamp(36px,8vmin,104px);line-height:1.2">How do we embody <span style="color:var(--gold)">God&rsquo;s future</span></h2>'
   '<div class="sub frag" style="max-width:none;font-size:clamp(26px,5.4vmin,70px);margin-top:2.4vmin">the priesthood of all believers, the unity of God&rsquo;s people, the renewal of creation, openness to all that is truly rational</div>'

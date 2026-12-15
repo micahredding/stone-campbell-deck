@@ -47,6 +47,13 @@ What's worth carrying forward?
 
 This question: How do we embody God's future (which includes the priesthood of all believers, and unity of God's people, and the renewal of creation, and the openness to all that is truly rational) in a microcosm in our churches today?"
 
+## Micah, 2026-12-15 (later), verbatim
+
+"The other thing I find beautiful and worth carrying forward is "openness to all that is truly rational", pulling from Benedict and from our anti-creedal position. I might pull back in AC's idea about creeds as the source of all disbelief. I might point out that in God's future, we will embrace the renewal of creation, and thus implicitly all science and technology."
+"That one connects to my mom's takeaway as well: Remain open, study for yourself"
+
+Built: after "What's beautiful here?" (the priesthood), a card "And: openness to all that is truly rational"; Benedict's "open to all that is truly rational" and Campbell's "creed system… But for it Deism, Atheism, and Scepticism would have found no resting place amongst us" (Owen debate, 1829, II p. 108), both Chapter 11's slides as taught; "Remain open. Study for yourself." (his mother's takeaway); "In God's future, creation is renewed, so all science and technology are ours to embrace."
+
 ## The thesis
 
 **What is the Church of Christ?** Thomas Campbell's answer: "all those in every place that profess their faith in Christ" (*Declaration and Address*, Proposition 1).
