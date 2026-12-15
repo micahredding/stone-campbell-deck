@@ -54,6 +54,12 @@ This question: How do we embody God's future (which includes the priesthood of a
 
 Built: after "What's beautiful here?" (the priesthood), a card "And: openness to all that is truly rational"; Benedict's "open to all that is truly rational" and Campbell's "creed system… But for it Deism, Atheism, and Scepticism would have found no resting place amongst us" (Owen debate, 1829, II p. 108), both Chapter 11's slides as taught; "Remain open. Study for yourself." (his mother's takeaway); "In God's future, creation is renewed, so all science and technology are ours to embrace."
 
+## The opening (Micah, 2026-12-15), verbatim
+
+"Ok, this week I open by playing the recording of him in space, saying with love from the moon, it includes Christ's greatest commands. I then say the class started with Cane Ridge communion service, and last week I closed with Victor Glover taking communion in the space station. That will lead in to the rest of the discussion"
+
+Built: after the class title, "Victor Glover, from the moon" (Artemis II, April 2026; play the recording; his words only in the notes, the transcripts being secondhand), "This class began at Cane Ridge, at the communion table," "Last week we ended with communion on the space station"; then the quiz and the chapter title. The old recap card is hidden.
+
 ## The thesis
 
 **What is the Church of Christ?** Thomas Campbell's answer: "all those in every place that profess their faith in Christ" (*Declaration and Address*, Proposition 1).

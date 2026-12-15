@@ -75,6 +75,16 @@ RICH = 'Robert Richardson, <i>Memoirs of Alexander Campbell</i>, vol. 1 (1868)'
 # ---------- OPENING ----------
 A(w3b.S[0])   # the class title
 
+# ---------- THE OPENING (Micah, 2026-12-15): "this week I open by playing the recording of him in space, saying with love from the moon,
+# it includes Christ's greatest commands. I then say the class started with Cane Ridge communion service, and last week I closed with
+# Victor Glover taking communion in the space station. That will lead in to the rest of the discussion." ----------
+A(w11.SIDE(CARD('Victor Glover,<br>' + G('from the moon.'),
+  'Play the recording. Artemis II, April 2026: Glover, a member of the Churches of Christ, piloted the first crewed flight around the moon in 53 years. His words on the slide are left out on purpose: the transcripts are secondhand. As quoted: &ldquo;To all of you down there on Earth and around Earth&hellip; we love you from the moon&rdquo; (<i>Christian Chronicle</i> editorial, Apr. 21, 2026). On Easter Sunday, to CBS News, as Bobby Ross Jr. quotes him (&ldquo;Love From The Moon: Artemis II Pilot Touts Jesus&rsquo; Greatest Command,&rdquo; <i>Religion Unplugged</i>, Apr. 10, 2026): &ldquo;love God with all that you are&rdquo;; &ldquo;you&rsquo;re on a spaceship called Earth that was created to give us a place to live&rdquo;; &ldquo;just trust me: You are special.&rdquo; Check the clip against these before class. Photo: NASA official portrait (Chapter 11).', 'Artemis II &middot; April 2026'), w11.GLOVER_OFFICIAL))
+A(BG(CARD('This class began at Cane Ridge,<br>' + G('at the communion table.'),
+  'Chapter 1: August 1801, the sacramental meeting at Cane Ridge, Kentucky, where Presbyterians, Methodists and Baptists came to one table, and where Stone heard &ldquo;men, women and children declaring the wonderful works of God.&rdquo;', 'Where we began'), 'camp-meeting.jpg', .25))
+A(w11.FULLBG(CARD('Last week we ended with communion<br>' + G('on the space station.'),
+  'Chapter 11&rsquo;s close: Glover on the International Space Station, 2020&ndash;21, with the communion cups he sent up: &ldquo;not because of where I am, but because of who I am&rdquo; (<i>Christian Chronicle</i>, June 14, 2023). Not on Artemis II: no source says he took it there. From Cane Ridge to orbit: the same table, served by the people. That leads into this morning.', 'Last week'), w11.GLOVER, .24))
+
 def _quiz_img():
     for n in ('shape-notes-rudiments.jpg', 'shape-notes.jpg'):
         if have(n):
@@ -86,7 +96,8 @@ A('<section class="slide"><div class=eyebrow>Quiz</div>'
   '<div class=sub style="margin-top:2vmin">Extra points if you can sing this.</div>'
   '<aside class=notes>From <code>quizzes.md</code>. Shape notes: the rudiments page of <i>The Southern Harmony</i> (1847): &ldquo;the me is a diamond, faw is triangle, sol is round, and law is square.&rdquo; Four shapes, so people who could not read music could sight-read four parts. Our churches&rsquo; gospel songbooks used seven shapes (do, re, mi&hellip;); same idea. Hold the answer: the singing schools taught everyone to sing their part.</aside></section>')
 
-A(CARD('Last week: Science &amp; Reason<br>' + G('When the church stops giving reason its voice, reason finds a way.'),
+# hidden 2026-12-15: the opening now recaps with Cane Ridge and Glover (Micah)
+HIDE(CARD('Last week: Science &amp; Reason<br>' + G('When the church stops giving reason its voice, reason finds a way.'),
   'Recap of Chapter 11 (December 13). Our movement as a child of the Enlightenment, and Benedict: &ldquo;the Enlightenment is of Christian origin.&rdquo; We pick that thread up again in Part II.', 'Recap'))
 
 A('<section class="slide" data-a=title><div class=eyebrow>Our Wild Democracy &middot; Chapter 12</div>'
