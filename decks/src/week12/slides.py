@@ -263,10 +263,30 @@ _TL = [
     ('1923', 'Ellen Moore Warren, ordained with a divinity degree'),
     ('1889', 'Clara Babcock ordained, Erie, Illinois'),
 ]
-A('<section class="slide"><div class=eyebrow>Working backwards</div>'
+# hidden 2026-12-15 (Micah: "I meant compare this to when women were first ordained in mainline American denominations"); replaced by the comparison below
+HIDE('<section class="slide"><div class=eyebrow>Working backwards</div>'
   '<div class=litany style="text-align:left;gap:1.1vmin;max-width:92vw">'
   + ''.join('<div class="no frag" style="font-size:clamp(22px,4.7vmin,60px);line-height:1.15;padding-left:3.2em;text-indent:-3.2em"><span style="color:var(--gold);display:inline-block;width:3.2em;text-indent:0">%s</span>%s</div>' % y for y in _TL)
   + '</div><aside class=notes>Ten clicks, newest first, back to Clara Babcock. Sources: Highland, <i>Abilene Reporter-News</i>, March 4, 2023 (elders ordained Feb. 19, 2023). Minter Lane, ordained Dec. 8, 2019 (<i>Christian Chronicle</i>, Feb. 24, 2020); not the first Church of Christ with women elders, by its own account. Owens, General Minister and President, 2017, the first African American and second woman. Watkins, 2005, &ldquo;the first woman to serve as head of a major American denomination&rdquo; (<i>Global History</i>, p. 216). Culver Palms, Los Angeles, 1998 service (<i>Christian Chronicle</i>, Feb. 24, 2020); women elders there by 2018. Brookline, Massachusetts, 1987, &ldquo;probably the first Church of Christ to do so&rdquo; (Encyclopedia, p. 779). Britain: Daphne Jones and Nellie Smith, 1980 (<i>Global History</i>, p. 250). The 1968 <i>Design</i> (Encyclopedia, &ldquo;Ministry&rdquo;). Warren: College of the Bible 1916, ordained 1923 (Encyclopedia, pp. 778&ndash;779). Babcock: preached at Erie from November 1888, ordained Aug. 2, 1889 (Encyclopedia, p. 54; Haynes, 1915, says 1888). Also: 1891&ndash;97 Monser, Crank, Bostick, Fuller, Hazelrigg; earlier, Melissa Terrell (Ohio, 1867) and Ellen Gustin (1873) in Christian Connection conferences, so &ldquo;first&rdquo; is hard to fix. Research: database, <i>Women in the Early Movement</i>.</aside></section>')
+_CMP = [   # (year, church, first woman ordained, ours?)
+    ('1987', 'Churches of Christ', 'Brookline, Mass.: a woman pulpit minister', True),
+    ('1977', 'Episcopal', 'Jacqueline Means (the Philadelphia Eleven, 1974, irregular)', False),
+    ('1970', 'Lutheran', 'Elizabeth Platz; Barbara Andrews', False),
+    ('1965', 'Presbyterian (southern)', 'Rachel Henderlite', False),
+    ('1964', 'Southern Baptist', 'Addie Davis', False),
+    ('1956', 'Methodist; Presbyterian (northern)', 'Maud Keister Jensen; Margaret Towner', False),
+    ('1889', 'Disciples of Christ', 'Clara Babcock', True),
+    ('1882', 'Northern Baptist', 'May C. Jones', False),
+    ('1880', 'Methodist Protestant', 'Anna Howard Shaw', False),
+    ('1871', 'Unitarian', 'Celia Burleigh', False),
+    ('1863', 'Universalist', 'Olympia Brown', False),
+    ('1853', 'Congregationalist', 'Antoinette Brown, by her own congregation', False),
+]
+A('<section class="slide"><div class=eyebrow>When each church first ordained a woman</div>'
+  '<div class=litany style="text-align:left;gap:.9vmin;max-width:94vw">'
+  + ''.join('<div class="no frag" style="font-size:clamp(18px,3.9vmin,50px);line-height:1.15;padding-left:3em;text-indent:-3em%s"><span style="color:var(--gold);display:inline-block;width:3em;text-indent:0">%s</span><b style="font-weight:600;color:inherit">%s:</b> %s</div>'
+            % (';color:var(--gold)' if ours else '', y, c, w) for y, c, w, ours in _CMP)
+  + '</div><aside class=notes>Twelve clicks, newest first; ours in gold. The Disciples were early: after the Congregationalists, Universalists, Unitarians, Methodist Protestants and Northern Baptists, and two generations before the Methodists and Presbyterians (1956), the Southern Baptists (1964), the Lutherans (1970) and the Episcopalians (1974/1977). The a cappella Churches of Christ came last: Brookline, 1987, &ldquo;probably the first Church of Christ to do so&rdquo; (Encyclopedia, p. 779); women elders at Culver Palms (2018), Minter Lane (2019), Highland (2023). Ambiguities: Antoinette Brown was ordained by her local church, never recognized by the denomination; Olympia Brown is usually called the first with denominational authority; Jensen 1956 was the first with full clergy rights in The Methodist Church (women local elders from 1924); Addie Davis was ordained by one congregation; the Episcopal Philadelphia Eleven (1974) were irregular until 1976&ndash;77. Babcock: Aug. 2, 1889 (some say 1888); some count Melissa Garrett Terrell (Ohio, 1867), but that may belong to the Christian Connection. Since then: Sharon Watkins led the Disciples from 2005, &ldquo;the first woman to serve as head of a major American denomination&rdquo;; Teresa Hord Owens from 2017. Sources: database, <i>The Whole Church Sings</i>/20.</aside></section>')
 A(QK('&ldquo;The entrance of women into the public ministry of the churches of Christ in Illinois was ' + GOLDQ('as quiet as the rising sun.') + '&rdquo;',
      'N. S. Haynes, <i>History of the Disciples of Christ in Illinois</i> (1915), p. 650', 'Clara Babcock', 'hay15',
      'Next: &ldquo;To Mrs. C. C. Babcock, of the Sterling Church, belongs the honor of having been the pioneer in this service.&rdquo; Haynes (p. 466): &ldquo;Being in Erie on a Sunday, she was induced to speak to the Christian congregation in the forenoon. The presence and approval of God were so manifest that she was led to continue in the service of that congregation.&rdquo; She baptized 1,502 people in thirty-six years. As a Methodist, about the mourners&rsquo; bench, as Haynes reports her (p. 465): &ldquo;How much does the church teach that is not in the Bible?&rdquo; The online newsletter for ordained Disciples women is called &ldquo;Daughters of Clara.&rdquo;', size='clamp(44px,9vmin,116px)', width='22ch'))

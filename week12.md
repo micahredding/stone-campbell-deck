@@ -55,7 +55,7 @@ Our last morning closes the loops the class left open, with a vision of what the
 - Open to all that is truly rational; open to the whole Body of Christ; embodying God's future
 
 **Open questions**
-- What about women? Campbell's deaconesses in the Ancient Order (1827); women exhorting at Cane Ridge; "voiced, not yet extended"; a timeline working backwards from 2023 to Clara Babcock (1889); "as quiet as the rising sun"
+- What about women? Campbell's deaconesses in the Ancient Order (1827); women exhorting at Cane Ridge; "voiced, not yet extended"; when each church first ordained a woman, from the Congregationalists (1853) to the Episcopalians (1977): the Disciples in 1889, two generations before the Methodists and Presbyterians, the a cappella Churches of Christ last (1987); "as quiet as the rising sun"
 - What went wrong? Five candidates (debating; slogans turned around; the future lost; reform assumed finished; splits over sociology); J. H. Garrison on the motto (1891); "Make anything else a term of communion…"
 - What did the generation after Stone and Campbell think? Errett: "All Christians are royal priests to God"; Richardson: the Bible made "a rubric"; Garrison: "premature fossilization"; Lipscomb: "a more fearful sin than dividing the children of God"
 
