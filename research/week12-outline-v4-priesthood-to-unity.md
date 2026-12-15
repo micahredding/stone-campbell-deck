@@ -27,6 +27,26 @@ Verbatim: "What I had decided to do with this class was to make it a wrap-up of 
 
 **Built 2026-12-14** (66 slides): the lead-in (its turn now "Singing is what priests do. How did we become a church of priests?"); **Part I, A Unity Movement:** we started out as a unity movement; unity is defined by what you are willing to sacrifice for it; the Last Will (they gave up their own body); what we would not sacrifice, radical freedom of conscience and the priesthood of all believers (Proposition 6; Brush Run, the people ordained their own minister); "So this became our defining character." **Part II, Priesthood, our defining character:** every believer a priest; Luther 1520; Micah's list (anyone invited to the table; anyone may serve, Campbell 1830; the Bible as common ground, narrative and shared history, not a rulebook; the future as renewal practiced today, Revelation 5:10); baptism (Campbell 1830); singing; "Singing. Baptism. Scripture. Communion."; an openness to the future, to discovery, to science; "But mostly, the priesthood of all believers." **Part III, Unity with the whole church** (as before, without the Last Will), the thesis, the close. Today's ideas: (1) Unity is defined by what we would not sacrifice; (2) Priesthood is the center; (3) Unity is recognition. Where this differs from the outline below, this governs.
 
+## Micah's open questions (2026-12-15), verbatim
+
+"Open questions we'd like to address:
+
+What about women?
+I'd like to point out these things: AC endorsed Female Deacons as part of the Ancient Order. Cane Ridge had women exhorting. Then, a reverse chronological timeline of when churches first ordained women, working backwards to Clara Babcock.
+
+What went wrong?
+I'm not sure my thesis. I think we got good at debating. As Garrison says, we started taking some of our slogans in almost the opposite of the way they were intended. We lost the eschatological future, and so our questions about how to organize a church dropped from microcosm of the future to legalism of the present. We stopped pursuing reformation and restoration, and concluded it had fully arrived. We split over sociological issues (including instrumental music).
+
+What did the generation after Stone and Campbell think?
+
+What's beautiful here?
+
+My personal answer is Priesthood of All Believers. Empowered to perform the sacraments: Serving at the communion table, Baptizing. As the meaning of our Baptism. Empowered to Ordain our ministers. And because we recognize this, we can recognize all ordinations across the church as valid. Empowered to Select our leaders, and keep them accountable to us. Practiced in communion, in baptism, in how we approach scripture as common ground, in singing.
+
+What's worth carrying forward?
+
+This question: How do we embody God's future (which includes the priesthood of all believers, and unity of God's people, and the renewal of creation, and the openness to all that is truly rational) in a microcosm in our churches today?"
+
 ## The thesis
 
 **What is the Church of Christ?** Thomas Campbell's answer: "all those in every place that profess their faith in Christ" (*Declaration and Address*, Proposition 1).
