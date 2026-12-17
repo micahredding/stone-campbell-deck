@@ -57,7 +57,7 @@ We open with Victor Glover's voice from Artemis II, "we love you from the moon."
 
 **Open questions**
 - What about women? Campbell's deaconesses in the Ancient Order (1827); women exhorting at Cane Ridge; "voiced, not yet extended"; when each church first ordained a woman, from the Congregationalists (1853) to the Episcopalians (1977): the Disciples in 1889, two generations before the Methodists and Presbyterians, the a cappella Churches of Christ last (1987); "as quiet as the rising sun"
-- The divorce: we lost women's ordination in it; how one movement became three churches (1849 missionary society; 1859 Midway; 1889 Sand Creek; 1906 census; 1927 North American Christian Convention; 1968 Restructure; 1971; 2006 centennial)
+- The divorce: we lost women's ordination in it; how one movement became three churches (1849 missionary society; 1859 Midway; 1889 Sand Creek; 1892 Nashville; 1899 Sherman, Texas, two churches and an organ, with "Bargains in Organs" on the same page of the *Gospel Advocate*; 1906 census; 1927 North American Christian Convention; 1968 Restructure; 1971; 2006 centennial)
 - What went wrong? Five candidates (debating; slogans turned around; the future lost; reform assumed finished; splits over sociology); J. H. Garrison on the motto (1891); "Make anything else a term of communion…"
 - What did the generation after Stone and Campbell think? Errett: "All Christians are royal priests to God"; Richardson: the Bible made "a rubric"; Garrison: "premature fossilization"; Lipscomb: "a more fearful sin than dividing the children of God"
 
