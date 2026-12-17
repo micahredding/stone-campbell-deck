@@ -60,6 +60,12 @@ Built: after "What's beautiful here?" (the priesthood), a card "And: openness to
 
 Built: after the class title, "Victor Glover, from the moon" (Artemis II, April 2026; play the recording; his words only in the notes, the transcripts being secondhand), "This class began at Cane Ridge, at the communion table," "Last week we ended with communion on the space station"; then the quiz and the chapter title. The old recap card is hidden.
 
+## The divorce (Micah, 2026-12-17), verbatim
+
+"within the topics for this week, I'll do the women's ordination one, leading into the question (we lost the women's ordination in the divorce) of how we split from the DoC and the CC. I think this was in 1906 over instruments and then later over the denominational structure"
+
+Built after the Babcock slide: "We lost it in the divorce."; "How one movement became three churches" (1849, 1859, 1889, 1906, 1927, 1968, 1971, 2006; sources: *Global History*, Encyclopedia); "One movement for unity, three churches." Refinements in the notes: Sand Creek named missionary societies, choirs, hired pastors and fund-raising as well as instruments; the second split grew from the 1920s and became formal after the 1968 Restructure (1971 separate listing).
+
 ## The thesis
 
 **What is the Church of Christ?** Thomas Campbell's answer: "all those in every place that profess their faith in Christ" (*Declaration and Address*, Proposition 1).

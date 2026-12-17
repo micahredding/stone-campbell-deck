@@ -302,6 +302,27 @@ A(QK('&ldquo;The entrance of women into the public ministry of the churches of C
      'N. S. Haynes, <i>History of the Disciples of Christ in Illinois</i> (1915), p. 650', 'Clara Babcock', 'hay15',
      'Next: &ldquo;To Mrs. C. C. Babcock, of the Sterling Church, belongs the honor of having been the pioneer in this service.&rdquo; Haynes (p. 466): &ldquo;Being in Erie on a Sunday, she was induced to speak to the Christian congregation in the forenoon. The presence and approval of God were so manifest that she was led to continue in the service of that congregation.&rdquo; She baptized 1,502 people in thirty-six years. As a Methodist, about the mourners&rsquo; bench, as Haynes reports her (p. 465): &ldquo;How much does the church teach that is not in the Bible?&rdquo; The online newsletter for ordained Disciples women is called &ldquo;Daughters of Clara.&rdquo;', size='clamp(44px,9vmin,116px)', width='22ch'))
 
+# The divorce (Micah, 2026-12-17: "I'll do the women's ordination one, leading into the question (we lost the women's ordination in the divorce)
+# of how we split from the DoC and the CC. I think this was in 1906 over instruments and then later over the denominational structure")
+A(CARD('We lost it<br>' + G('in the divorce.'),
+  'Micah (2026-12-17). Women&rsquo;s ordination went with the Disciples; the a cappella Churches of Christ came last (1987). The Encyclopedia (&ldquo;Women in Ministry&rdquo;) counts &ldquo;controversy over the proper role of women in the church and in the culture&rdquo; among the causes of the second split, in the 1920s. So how did one movement become three churches?', 'Women'))
+_SPLIT = [
+    ('1849', 'The American Christian Missionary Society, Campbell its president'),
+    ('1859', 'Midway, Kentucky: a melodeon in worship'),
+    ('1889', 'Sand Creek: no fellowship with instruments, choirs, missionary societies, hired pastors'),
+    ('1906', 'The census lists the Churches of Christ separately'),
+    ('1927', 'The North American Christian Convention: the conservatives&rsquo; own meeting'),
+    ('1968', 'Restructure: the Disciples organize as a denomination'),
+    ('1971', 'The Christian Churches ask to be listed separately'),
+    ('2006', 'The centennial: both sides mark it, some calling the division no longer in force'),
+]
+A('<section class="slide"><div class=eyebrow>How one movement became three churches</div>'
+  '<div class=litany style="text-align:left;gap:1vmin;max-width:94vw">'
+  + ''.join('<div class="no frag" style="font-size:clamp(20px,4.2vmin,54px);line-height:1.15;padding-left:3em;text-indent:-3em"><span style="color:var(--gold);display:inline-block;width:3em;text-indent:0">%s</span>%s</div>' % y for y in _SPLIT)
+  + '</div><aside class=notes>Eight clicks. Micah&rsquo;s summary is right in outline: 1906 over the instrument, and later over denominational structure. Two refinements. (1) The first split was over the missionary societies as much as the organ: Sand Creek (1889) named &ldquo;instrumental music and choirs in worship, missionary societies, hiring of preacher-pastors, raising money outside the Sunday contribution&rdquo; (<i>Global History</i>). The 1906 Census of Religious Bodies gave &ldquo;formal recognition&rdquo; to the first division; The director, S. N. D. North, wrote to Lipscomb on June 17, 1907, asking whether there was a religious body called &ldquo;Church of Christ&rdquo; not identified with the Disciples; Lipscomb&rsquo;s answer (<i>Gospel Advocate</i>, July 18, 1907) explained why there now was. That is the article with &ldquo;As they increased in number and wealth, many desired to become popular also&rdquo; (the &ldquo;What went wrong?&rdquo; notes). (2) The second split, the Christian Churches/Churches of Christ from the Disciples, grew from the 1920s (open membership, biblical criticism, the United Christian Missionary Society; the North American Christian Convention, Indianapolis, 1927) and became formal after the Disciples&rsquo; Restructure, adopted in Kansas City on Sept. 26, 1968 (the Provisional Design: congregational, regional and general &ldquo;manifestations&rdquo; of one church). In 1971 the conservatives asked the <i>Yearbook of American and Canadian Churches</i> to list them separately. Many of their congregations had stayed in the Disciples&rsquo; <i>Yearbook</i> until 1968. In 2006 both the Disciples and the North American Christian Convention marked the census centennial; the NACC, in Louisville, invited members of Churches of Christ and declared that for many the division was no longer in force. Midway: database <i>The Whole Church Sings</i>/15 (the documented story and the legend). Sources: <i>Global History</i>, the 1906 census chapter and the Restructure chapter; Encyclopedia, &ldquo;Christian Churches/Churches of Christ&rdquo; and &ldquo;North American Christian Convention.&rdquo;</aside></section>')
+A(CARD('One movement for unity,<br>' + G('three churches.'),
+  'Churches of Christ (a cappella); Christian Churches/Churches of Christ (independent); Christian Church (Disciples of Christ). Next: what went wrong?', 'The divorce'))
+
 # What went wrong?
 A(CARD('What<br>' + G('went wrong?'), 'The second open question. Micah: &ldquo;I&rsquo;m not sure my thesis.&rdquo; Five candidates.', 'Open question'))
 A(BULLETS('Candidates', ['We got good at ' + G('debating.'), 'We took our slogans ' + G('almost opposite') + ' to their intent.',
