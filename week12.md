@@ -73,6 +73,24 @@ We open with Victor Glover's voice from Artemis II, "we love you from the moon."
 - What's worth carrying forward? How do we embody God's future in a microcosm in our churches today?
 - The class site
 
+## Side paths
+
+Brought back from earlier chapters, as taught, for Micah to look over (2026-12-18):
+- Off the title: Who may have the Word? (the singing lead-in)
+- Off the Last Will: Two ways not to become a sect (Ch. 5)
+- Off Proposition 6: Creeds as tests (Ch. 5)
+- Off "The people ordained their own minister": Who may ordain? (Ch. 6)
+- Off "Anyone may serve at the table": Who may serve? (Ch. 6)
+- Off "The future: renewal, practiced today": The church as a microcosm; Practicing the future today (Ch. 7)
+- Off the baptism slide: Kings and priests, 1830 (Ch. 7)
+- Off "Unity is recognizing that priesthood": Your questions (Ch. 5)
+- Off Campbell on Luther and Calvin: Wright on unity; Campbell on unity (Ch. 9)
+- Off Lunenburg: Lunenburg (Ch. 10)
+- Off the split timeline: The whole history of division (Ch. 8)
+- Off Garrison's motto: Garrison, 1891 (Ch. 11)
+- Off "premature fossilization": The reform continues (Ch. 11)
+- Off Campbell on the creed system: Deism, Atheism, Skepticism (Ch. 11)
+
 ## Narrative
 
 We begin with a question the whole morning answers: who may have the Word in their own mouth? Around 1538 in Chelmsford, poor men sat at the back of the church reading the New Testament aloud, and a boy named William Maldon listened until his father dragged him off to Latin prayers. He decided he would learn to read English, buy a Testament and "read ther on myselfe"; his father beat him for it. Luther, fifteen years earlier, had said what had been lost in worship: the chants were once "the voices of the whole people, which now the choir alone sings." By 1560 the people had their voice back. Exiles home from Geneva sang the morning prayer, "men and women all do syng, and boys," and Bishop Jewel saw six thousand at Paul's Cross "all singing together." We sing the first stanza of the psalm they sang, Kethe's "All people that on earth do dwell."

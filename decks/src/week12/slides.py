@@ -64,6 +64,8 @@ def BORROW(mod, text, note_add=''):
         if text in s:
             return s.replace('<aside class=notes>', '<aside class=notes>' + note_add + ' ', 1) if note_add else s
     raise KeyError(text)
+def MARK(tag, slide):   # an invisible anchor for the map build (data-a=tag on the section)
+    return slide.replace('<section ', '<section data-a=%s ' % tag, 1)
 def BULLETS(eyebrow, items, note, size='clamp(30px,7.2vmin,96px)'):   # Chapter 11's helper: gold bullets, one item per click
     bul = '<span style="display:inline-block;width:1.1em;text-indent:0;color:var(--gold)">&bull;</span>'
     return LIST(eyebrow, '', [bul + it for it in items], note,
@@ -239,7 +241,7 @@ A(CARD(G('It is catholic.'),
   'Lowercase, in the Creed&rsquo;s sense: &ldquo;one holy catholic and apostolic church&rdquo; (Chapter 10, from the Orthodox baptismal service). Belonging to the whole. The Last Will (Part I) pointed here: &ldquo;sink into union with the Body of Christ at large.&rdquo; Say so aloud: not &ldquo;Roman Catholic.&rdquo; Micah (2026-12-13): &ldquo;It is Catholic.&rdquo;', ''))
 
 # ---------- THE THESIS ----------
-A(CARD('What is<br>' + G('the Church of Christ?'), 'The question the class began with, in our name.', 'The thesis'))
+A(CARD('What is<br>' + G('the Church of Christ?'), 'The question the class began with, in our name.', 'The thesis').replace('<section class="slide', '<section data-a=sec-thesis class="slide', 1))
 A(SIDE(QK('&ldquo;That the Church of Christ upon earth is essentially, intentionally, and constitutionally one; consisting of ' + GOLDQ('all those in every place that profess their faith in Christ') + '&hellip;&rdquo;',
      DA + ', Proposition 1', 'Thomas Campbell&rsquo;s answer', 'da',
      'The sentence continues: &ldquo;and obedience to him in all things according to the Scriptures, and that manifest the same by their tempers and conduct, and of none else.&rdquo; The Prologue: our name is &ldquo;not a founder&rsquo;s name, not a doctrine&rsquo;s name, just whose church it is.&rdquo; Check against the class site&rsquo;s full text before class.'), TC))
@@ -379,7 +381,7 @@ A(QK('&ldquo;' + GOLDQ('I do not know a more fearful sin than dividing the child
      'And yet: the next sentence, &ldquo;To do this forces one to separate from every one that refuses to walk with God,&rdquo; and walking with God means &ldquo;walking in the laws and appointments of God.&rdquo; Two years later the census had counted us as two. Both sides hated division and divided. That is the honest picture.', size='clamp(36px,7.2vmin,94px)', width='30ch'))
 
 # Toward each other again (proposed 2026-12-18 from the research push; Micah: "The rest with your additions is fine")
-A(CARD('Toward each other<br>' + G('again.'), 'From the wound toward repentance. Research: database, <i>The Division of 1906</i>, &ldquo;Second Split and Reconciliation (2026-12-18).&rdquo;', 'And since?'))
+A(MARK('sec-toward', CARD('Toward each other<br>' + G('again.'), 'From the wound toward repentance. Research: database, <i>The Division of 1906</i>, &ldquo;Second Split and Reconciliation (2026-12-18).&rdquo;', 'And since?')))
 A(SIDE(ST('Pittsburgh, October 17, 1909.<br>' + G('About 25,000 at the Lord&rsquo;s table.'),
   'The Centennial of the <i>Declaration and Address</i>: the Lord&rsquo;s Supper at Forbes Field, 3 p.m., 500 deacons, about 100 elders presiding at some 45 tables (<i>Centennial Convention Report</i>, 1909, pp. 491&ndash;496; &ldquo;Fully twenty-five thousand,&rdquo; the <i>Christian Standard</i>; the <i>Century</i> says 30,000). The convention had invited the anti-society brethren: &ldquo;Our only notable failure&hellip; was in the case of the anti-society brethren, from whom we were unable to secure a representative.&rdquo; The <i>Advocate</i> called it &ldquo;a spectacular affair.&rdquo; Picture: the report&rsquo;s order of service (public domain).', 'Forbes Field'), 'centennial-1909-lords-supper-order.jpg'))
 A(QK('&ldquo;I felt that the communion and Forbes Field were impossible. ' + GOLDQ('I was mistaken. The Master was there with his people.') + '&rdquo;',
@@ -399,7 +401,7 @@ IDEAS = [
     ('Priesthood is the center.', 'Every practice we have is the priesthood of all believers, embodied: in the water, at the table, in the Book, in reason, in the assembly, in song.'),
     ('Unity is recognition.', 'We hold the whole church&rsquo;s deepest values, so we belong to the whole church, and we recognize the priesthood wherever Christ&rsquo;s image is found. That is what &ldquo;catholic&rdquo; means.'),
 ]
-A('<section class="slide room"><div class=eyebrow>Today&rsquo;s ideas</div>'
+A('<section data-a=sec-ideas class="slide room"><div class=eyebrow>Today&rsquo;s ideas</div>'
   '<div class="litany ideasum" style="text-align:left;gap:2vmin;margin-top:2vmin">'
   + ''.join('<div class="no frag" style="font-size:clamp(34px,7vmin,90px)"><span style="color:var(--gold);display:inline-block;width:1.4em">%d.</span>%s</div>' % (n, h) for n, (h, _) in enumerate(IDEAS, 1))
   + '</div><aside class=notes>Three clicks. ' + ' '.join('%d. %s' % (n, t) for n, (_, t) in enumerate(IDEAS, 1)) + '</aside></section>')
@@ -439,3 +441,57 @@ for i in (1, 2, 3):
 HIDE(_verse(('Praise God, from whom all blessings flow,', 'Praise him all creatures here below,', 'Praise him above, ye heavenly host,', 'Praise Father, Son, and Holy Ghost.'),
          'The Doxology &middot; Old Hundredth', 'Thomas Ken (1695/1709), the last stanza of his morning and evening hymns; sung across the whole church. Sing, and end.', 'kw'))
 A(BLACK)
+
+# ---------- SIDE PATHS BROUGHT BACK FROM EARLIER CHAPTERS (Micah, 2026-12-18: "Put all the side paths up, as side paths. I'll look over them and see.") ----------
+# Each is copied as taught from its own chapter's slides (quotations checked there), marked with invisible anchors (<!--spN-a--> / <!--spN-b-->),
+# and inserted after the Chapter 12 spine slide it hangs from. Labels and anchors are listed in decks/src/week12map/build.py (SIDE).
+_W = {}
+def _chapter(week):
+    if week not in _W:
+        _W[week] = {'week8': w8, 'week9': w9, 'week10': w10, 'week11': w11}.get(week) or _load(week + 'slides_sp', week + '/slides.py')
+    return _W[week].S
+def LIFT(week, first, last=None, until=None):
+    src = _chapter(week)
+    i = next(k for k, x in enumerate(src) if first in x)
+    if until is not None:
+        j = next(k for k, x in enumerate(src) if until in x and k > i) - 1
+    else:
+        j = next(k for k, x in enumerate(src) if (last or first) in x and k >= i)
+    return src[i:j + 1]
+def _tag(slide, mark, note):
+    slide = re.sub(r'(<section\b[^>]*>)', lambda m: m.group(1) + mark, slide, count=1)
+    return slide.replace('<aside class=notes>', '<aside class=notes>' + note + ' ', 1) if note else slide
+SIDEPATHS = []   # (label, chapter, after-anchor in Chapter 12, slides)
+def HANG(label, chapter, after, slides):
+    n = len(SIDEPATHS) + 1
+    slides = list(slides)
+    slides[0] = _tag(slides[0], '<!--sp%d-a-->' % n, 'Side path from %s, as taught.' % chapter)
+    slides[-1] = _tag(slides[-1], '<!--sp%d-b-->' % n, '')
+    SIDEPATHS.append((label, chapter, after, slides))
+def _w5(first, last=None, until=None): return LIFT('week5', first, last, until)
+def _w7(first, last=None, until=None): return LIFT('week7', first, last, until)
+HANG('Two ways not to become a sect', 'Chapter 5', '1804: they gave up their own body', _w5('<h2 style="max-width:none">Two ways not to become a sect</h2>', 'they became Baptists.'))
+HANG('Creeds as tests', 'Chapter 5', 'We would not sacrifice: conscience', _w5('Side path &middot; creeds as tests', 'They may not fence the table.'))
+HANG('Who may ordain?', 'Chapter 6', 'ordained their own minister.', _w5('<div class=eyebrow>Church government &middot; a resource</div>', 'Every other office answers to that'))
+HANG('Who may serve?', 'Chapter 6', 'Anyone may serve at the table', _w5('<h2>Who serves the table?</h2>', 'Hosted by any.'))
+HANG('The church as a microcosm', 'Chapter 7', 'practiced today as a microcosm.', _w7('The church as a microcosm</h2>', until='Practicing the future today</h2>'))
+HANG('Practicing the future today', 'Chapter 7', 'practiced today as a microcosm.', _w7('Practicing the future today</h2>', until='In detecting the false gospels'))
+HANG('Kings and priests, 1830', 'Chapter 7', '<div class=eyebrow>Baptism</div>', _w7('Side path &middot; kings and priests, 1830', 'without the intervention of a mediator'))
+HANG('Your questions', 'Chapter 5', 'in the whole Body of Christ.', _w5('<h2 style="max-width:none">Your questions</h2>', 'Uniformity in God&rsquo;s time.'))
+HANG('Wright on unity', 'Chapter 9', 'attacked the <i>practices,</i>', LIFT('week9', 'Side path &middot; Wright on unity', 'Wright: not uniformity'))
+HANG('Campbell on unity', 'Chapter 9', 'attacked the <i>practices,</i>', LIFT('week9', 'Side path &middot; Campbell on unity', 'Three kinds of thing'))
+HANG('Lunenburg', 'Chapter 10', 'Who is a Christian?', LIFT('week10', 'Side path &middot; Lunenburg', 'innocent when it is involuntary'))
+HANG('The whole history of division', 'Chapter 8', 'How one movement became three churches', LIFT('week8', 'Two thousand years of division &middot; 1', until='come together?</span></h2>'))
+HANG('Garrison, 1891', 'Chapter 11', 'The motto turned around', LIFT('week11', 'perpetual progress in the knowledge of our Lord Jesus Christ'))
+HANG('The reform continues', 'Chapter 11', 'They warned against stopping', LIFT('week11', 'The reform continues', 'ours to continue in our time'))
+HANG('Deism, Atheism, Skepticism', 'Chapter 11', 'But for it Deism, Atheism, and Scepticism', LIFT('week11', 'data-a=deism'))
+# insert each path after its Chapter 12 slide, after any paths already hanging there
+_side = [False] * len(S)
+for _label, _ch, _after, _sl in SIDEPATHS:
+    _hits = [i for i, x in enumerate(S) if _after in x and not _side[i]]
+    assert _hits, 'side path %r: hang-point not found: %r' % (_label, _after)
+    _k = _hits[0]
+    while _k + 1 < len(S) and _side[_k + 1]:
+        _k += 1
+    S[_k + 1:_k + 1] = _sl
+    _side[_k + 1:_k + 1] = [True] * len(_sl)

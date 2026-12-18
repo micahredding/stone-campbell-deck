@@ -84,6 +84,8 @@ def items(s):
 for i, s in enumerate(m.S, 1):
   for k, q in items(s):
       q = html.unescape(re.sub(r'<[^>]+>', '', q)).strip().strip('“”"').replace('…', '...')
+      if k not in SRC:
+          print('%3d  SKIP  (borrowed slide, checked in its own chapter: %s)  %s' % (i, k, q[:60])); continue
       if k == 'none':
           print('%3d  SKIP  (checked by eye; see notes)  %s' % (i, q[:70])); continue
       r = subprocess.run([sys.executable, QC, q, SRC[k], '--context', '8'], capture_output=True, text=True)

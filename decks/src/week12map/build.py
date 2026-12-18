@@ -11,16 +11,33 @@ import mapdeck, resources as R
 SIDE = [   # (label, first-slide anchor, last-slide anchor)
     # Micah, 2026-12-18: "I don't think we'll do the lead-in. It might become a side path." (hangs off the title)
     ('Who may have the Word?', 'in their own mouth?', 'How did we become a church of priests?'),
+    # Micah, 2026-12-18: "Put all the side paths up, as side paths. I'll look over them and see." Copied from earlier chapters
+    # in decks/src/week12/slides.py (SIDEPATHS, same order); anchors are invisible comments on the first and last slide.
+    ('Two ways not to become a sect', '<!--sp1-a-->', '<!--sp1-b-->'),
+    ('Creeds as tests', '<!--sp2-a-->', '<!--sp2-b-->'),
+    ('Who may ordain?', '<!--sp3-a-->', '<!--sp3-b-->'),
+    ('Who may serve?', '<!--sp4-a-->', '<!--sp4-b-->'),
+    ('The church as a microcosm', '<!--sp5-a-->', '<!--sp5-b-->'),
+    ('Practicing the future today', '<!--sp6-a-->', '<!--sp6-b-->'),
+    ('Kings and priests, 1830', '<!--sp7-a-->', '<!--sp7-b-->'),
+    ('Your questions', '<!--sp8-a-->', '<!--sp8-b-->'),
+    ('Wright on unity', '<!--sp9-a-->', '<!--sp9-b-->'),
+    ('Campbell on unity', '<!--sp10-a-->', '<!--sp10-b-->'),
+    ('Lunenburg', '<!--sp11-a-->', '<!--sp11-b-->'),
+    ('The whole history of division', '<!--sp12-a-->', '<!--sp12-b-->'),
+    ('Garrison, 1891', '<!--sp13-a-->', '<!--sp13-b-->'),
+    ('The reform continues', '<!--sp14-a-->', '<!--sp14-b-->'),
+    ('Deism, Atheism, Skepticism', '<!--sp15-a-->', '<!--sp15-b-->'),
 ]
 SECTIONS = [
     ('Opening', 'What are these?'),
     ('I. A Unity Movement', 'A Unity Movement</h1>'),
     ('II. Priesthood', 'Priesthood</h1>'),
     ('III. Unity', 'With the whole church'),
-    ('The thesis', 'the Church of Christ?'),
+    ('The thesis', 'data-a=sec-thesis'),
     ('Open questions', 'The threads we left hanging'),
-    ('Toward each other again', 'Toward each other<br>'),
-    ('Close', 'Today&rsquo;s ideas'),
+    ('Toward each other again', 'data-a=sec-toward'),
+    ('Close', 'data-a=sec-ideas'),
 ]
 _src = open(os.path.join(_H, '..', 'week12', 'build_sources.py')).read()
 GROUPS = eval(_src[_src.index('GROUPS = [') + len('GROUPS = '):_src.index(']\nNAMES')] + ']')
