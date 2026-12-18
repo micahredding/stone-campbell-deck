@@ -66,6 +66,12 @@ Built: after the class title, "Victor Glover, from the moon" (Artemis II, April 
 
 Built after the Babcock slide: "We lost it in the divorce."; "How one movement became three churches" (1849, 1859, 1889, 1906, 1927, 1968, 1971, 2006; sources: *Global History*, Encyclopedia); "One movement for unity, three churches." Refinements in the notes: Sand Creek named missionary societies, choirs, hired pastors and fund-raising as well as instruments; the second split grew from the 1920s and became formal after the 1968 Restructure (1971 separate listing).
 
+## Micah, 2026-12-18, verbatim
+
+"I don't think we'll sing together in class. I don't think we'll do the lead-in. It might become a side path. The rest with your additions is fine. Identify any side-paths we've used in the course of this semester that might be worth bringing back"
+
+Built: the lead-in is a side path off the title; the singing slides are hidden (kept in the source); Benedict x2 cut from Part III; added Ferguson and "We divided over the one thing everyone does together: the song"; "Later, we lost the future"; Combs and Cassius; McGarvey (Larimore in its notes, secondhand); Lipscomb on deception; "Toward each other again".
+
 ## The thesis
 
 **What is the Church of Christ?** Thomas Campbell's answer: "all those in every place that profess their faith in Christ" (*Declaration and Address*, Proposition 1).

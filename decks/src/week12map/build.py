@@ -8,15 +8,18 @@ _H = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(_H, '..'))
 import mapdeck, resources as R
 
-SIDE = []   # no side paths in the rebuild (2026-12-14); the earlier ones stay in slides_peoples_song.py
+SIDE = [   # (label, first-slide anchor, last-slide anchor)
+    # Micah, 2026-12-18: "I don't think we'll do the lead-in. It might become a side path." (hangs off the title)
+    ('Who may have the Word?', 'in their own mouth?', 'How did we become a church of priests?'),
+]
 SECTIONS = [
     ('Opening', 'What are these?'),
-    ('Who may have the Word?', 'in their own mouth?'),
     ('I. A Unity Movement', 'A Unity Movement</h1>'),
     ('II. Priesthood', 'Priesthood</h1>'),
     ('III. Unity', 'With the whole church'),
     ('The thesis', 'the Church of Christ?'),
     ('Open questions', 'The threads we left hanging'),
+    ('Toward each other again', 'Toward each other<br>'),
     ('Close', 'Today&rsquo;s ideas'),
 ]
 _src = open(os.path.join(_H, '..', 'week12', 'build_sources.py')).read()

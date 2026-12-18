@@ -18,10 +18,10 @@ We open with Victor Glover's voice from Artemis II, "we love you from the moon."
 - Quiz: what are these? (the shape notes)
 - Title: All Those in Every Place
 
-**Who may have the Word in their own mouth?**
+**Who may have the Word in their own mouth?** (a side path off the title, since 2026-12-18; not planned for class)
 - Chelmsford, about 1538: William Maldon, "I will learne to read engelyshe"
 - Luther, 1523: once "the voices of the whole people"
-- London, 1559–60: six thousand singing at Paul's Cross; we sing stanza 1 of Psalm 100
+- London, 1559–60: six thousand singing at Paul's Cross
 - Austintown, 1828: a ring of 110, each could "see all the rest"
 - Campbell: "their songs, their praises are incense"
 - Singing is what priests do. How did we become a church of priests?
@@ -58,15 +58,20 @@ We open with Victor Glover's voice from Artemis II, "we love you from the moon."
 **Open questions**
 - What about women? Campbell's deaconesses in the Ancient Order (1827); women exhorting at Cane Ridge; "voiced, not yet extended"; when each church first ordained a woman, from the Congregationalists (1853) to the Episcopalians (1977): the Disciples in 1889, two generations before the Methodists and Presbyterians, the a cappella Churches of Christ last (1987); "as quiet as the rising sun"
 - The divorce: we lost women's ordination in it; how one movement became three churches (1849 missionary society; 1859 Midway; 1889 Sand Creek; 1892 Nashville; 1899 Sherman, Texas, two churches and an organ, with "Bargains in Organs" on the same page of the *Gospel Advocate*; 1906 census; 1927 North American Christian Convention; 1968 Restructure; 1971; 2006 centennial)
-- What went wrong? Five candidates (debating; slogans turned around; the future lost; reform assumed finished; splits over sociology); J. H. Garrison on the motto (1891); "Make anything else a term of communion…"
-- What did the generation after Stone and Campbell think? Errett: "All Christians are royal priests to God"; Richardson: the Bible made "a rubric"; Garrison: "premature fossilization"; Lipscomb: "a more fearful sin than dividing the children of God"
+- What went wrong? Five candidates ("later, we lost the future"); money (Combs, 1907: "Dollar marks") and race (Cassius, 1901: "bad for my people") (debating; slogans turned around; the future lost; reform assumed finished; splits over sociology); J. H. Garrison on the motto (1891); "Make anything else a term of communion…"
+- What did the generation after Stone and Campbell think? Errett: "All Christians are royal priests to God"; McGarvey, on neither side; Richardson: the Bible made "a rubric"; Garrison: "premature fossilization"; Lipscomb: "Division is sinful. To conceal it would be to practice deception," and "a more fearful sin than dividing the children of God"
+
+**Toward each other again**
+- Forbes Field, Pittsburgh, 1909: about 25,000 at the table; "I was mistaken. The Master was there with his people"
+- The 2000 Confession of Sin, from all three streams: "Division in the body of Christ is sin"; its affirmation came from the 1968 document that sealed the second split
+- Abilene, 2009: three streams, one table
 
 **Close**
 - Today's ideas
 - What's beautiful here? The priesthood of all believers: to serve the table and baptize, to ordain, to choose and hold leaders accountable; practiced in communion, baptism, Scripture and song
 - And openness to all that is truly rational: Benedict; Campbell, the creed system the source of unbelief (1829); "Remain open. Study for yourself."; in God's future creation is renewed, so all science and technology are ours to embrace
 - What's worth carrying forward? How do we embody God's future in a microcosm in our churches today?
-- The class site; we sing Psalm 100, stanzas 2–4, and the Doxology
+- The class site
 
 ## Narrative
 
