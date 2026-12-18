@@ -13,6 +13,9 @@ SIDE = [   # (label, first-slide anchor, last-slide anchor)
     ('Who may have the Word?', 'in their own mouth?', 'How did we become a church of priests?'),
     # Micah, 2026-12-18: "Put all the side paths up, as side paths. I'll look over them and see." Copied from earlier chapters
     # in decks/src/week12/slides.py (SIDEPATHS, same order); anchors are invisible comments on the first and last slide.
+    # Chapter 12's own (Micah, 2026-12-18): off the divorce timeline
+    ('Instrumental music', '<!--spI-a-->', '<!--spI-b-->'),
+    ('The missionary societies', '<!--spS-a-->', '<!--spS-b-->'),
     ('Two ways not to become a sect', '<!--sp1-a-->', '<!--sp1-b-->'),
     ('Creeds as tests', '<!--sp2-a-->', '<!--sp2-b-->'),
     ('Who may ordain?', '<!--sp3-a-->', '<!--sp3-b-->'),
@@ -29,13 +32,13 @@ SIDE = [   # (label, first-slide anchor, last-slide anchor)
     ('The reform continues', '<!--sp14-a-->', '<!--sp14-b-->'),
     ('Deism, Atheism, Skepticism', '<!--sp15-a-->', '<!--sp15-b-->'),
 ]
-SECTIONS = [
+SECTIONS = [   # Micah, 2026-12-18: "Let's keep things simple by breaking them into specific sections."
     ('Opening', 'What are these?'),
-    ('I. A Unity Movement', 'A Unity Movement</h1>'),
-    ('II. Priesthood', 'Priesthood</h1>'),
-    ('III. Unity', 'With the whole church'),
-    ('The thesis', 'data-a=sec-thesis'),
-    ('Open questions', 'The threads we left hanging'),
+    ('The story so far', 'A Unity Movement</h1>'),
+    ('Who we are', 'Priesthood</h1>'),
+    ('Women', 'The threads we left hanging'),
+    ('Our divorce', 'data-a=sec-divorce'),
+    ('What went wrong', 'data-a=sec-wrong'),
     ('Toward each other again', 'data-a=sec-toward'),
     ('Close', 'data-a=sec-ideas'),
 ]
