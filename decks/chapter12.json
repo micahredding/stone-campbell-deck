@@ -1399,56 +1399,56 @@
   {
    "index": 199,
    "n": 200,
-   "title": "The irony Their affirmation of faith came from the 1968 document that sealed the second sp",
+   "title": "The affirmation they signed \"As disciples of Jesus Christ We confess that Jesus is the Chr",
    "path": "spine",
-   "doc": null
+   "doc": "w12church"
   },
   {
    "index": 200,
    "n": 201,
-   "title": "The Great Communion Abilene, October 4, 2009: three streams, one table.",
+   "title": "The irony Their affirmation of faith came from the 1968 document that sealed the second sp",
    "path": "spine",
    "doc": null
   },
   {
    "index": 201,
    "n": 202,
-   "title": "Today's ideas 1. Unity is defined by what we would not sacrifice. 2. Priesthood is the cen",
+   "title": "The Great Communion Abilene, October 4, 2009: three streams, one table.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 202,
    "n": 203,
-   "title": "Open question What's beautiful here?",
+   "title": "Today's ideas 1. Unity is defined by what we would not sacrifice. 2. Priesthood is the cen",
    "path": "spine",
    "doc": null
   },
   {
    "index": 203,
    "n": 204,
-   "title": "The priesthood of all believers Empowered to serve at the table, and to baptize: the meani",
+   "title": "Open question What's beautiful here?",
    "path": "spine",
    "doc": null
   },
   {
    "index": 204,
    "n": 205,
-   "title": "What's beautiful here And: openness to all that is truly rational.",
+   "title": "The priesthood of all believers Empowered to serve at the table, and to baptize: the meani",
    "path": "spine",
    "doc": null
   },
   {
    "index": 205,
    "n": 206,
-   "title": "Open to correction \"we Christians must be very careful to remain faithful to this fundamen",
+   "title": "What's beautiful here And: openness to all that is truly rational.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 206,
    "n": 207,
-   "title": "Alexander Campbell This creed system has been the fruitful source of all the corruptions i",
+   "title": "Open to correction \"we Christians must be very careful to remain faithful to this fundamen",
    "path": "spine",
    "doc": null
   },
@@ -1456,40 +1456,47 @@
    "index": 207,
    "n": 208,
    "title": "Alexander Campbell This creed system has been the fruitful source of all the corruptions i",
-   "path": "Deism, Atheism, Skepticism",
+   "path": "spine",
    "doc": null
   },
   {
    "index": 208,
    "n": 209,
-   "title": "A takeaway Remain open. Study for yourself.",
-   "path": "spine",
+   "title": "Alexander Campbell This creed system has been the fruitful source of all the corruptions i",
+   "path": "Deism, Atheism, Skepticism",
    "doc": null
   },
   {
    "index": 209,
    "n": 210,
-   "title": "The future In God's future, creation is renewed, so all science and technology are ours to",
+   "title": "A takeaway Remain open. Study for yourself.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 210,
    "n": 211,
-   "title": "What's worth carrying forward? for discussion How do we embody God's future the priesthood",
+   "title": "The future In God's future, creation is renewed, so all science and technology are ours to",
    "path": "spine",
    "doc": null
   },
   {
    "index": 211,
    "n": 212,
-   "title": "Online stone-campbell .micahredding.com Home Timeline Exhibits People Exhibits Timeline Pe",
+   "title": "What's worth carrying forward? for discussion How do we embody God's future the priesthood",
    "path": "spine",
    "doc": null
   },
   {
    "index": 212,
    "n": 213,
+   "title": "Online stone-campbell .micahredding.com Home Timeline Exhibits People Exhibits Timeline Pe",
+   "path": "spine",
+   "doc": null
+  },
+  {
+   "index": 213,
+   "n": 214,
    "title": "(black)",
    "path": "spine",
    "doc": null
@@ -1584,11 +1591,12 @@
   204,
   205,
   206,
-  208,
+  207,
   209,
   210,
   211,
-  212
+  212,
+  213
  ],
  "branches": [
   {
@@ -1802,9 +1810,9 @@
   },
   {
    "label": "Deism, Atheism, Skepticism",
-   "fork": 206,
+   "fork": 207,
    "slides": [
-    207
+    208
    ]
   }
  ],
@@ -1839,7 +1847,7 @@
   },
   {
    "label": "Close",
-   "at": 82
+   "at": 83
   }
  ],
  "docs": [
@@ -2158,6 +2166,11 @@
    "slide": 198,
    "doc": "w12church",
    "text": "Confession of Sin and Affirmation of Faith,"
+  },
+  {
+   "slide": 199,
+   "doc": "w12church",
+   "text": "As disciples of Jesus ChristWe confess that Jesus is the Christ, the Son of the living God, and proclaim him risen Lord and Savior of the world.In Christ’s name and by his grace we accept the mission to proclaim the gospel to all the world and live in loving service to all people.We rejoice in God, maker of heaven and earth, and in the covenant of love that binds us to God and one another.Through baptism into Christ we enter into newness of life and are made one with the whole people of God.By the gift of the Holy Spirit we are joined together in discipleship and in obedience to Christ.At the table of the Lord, each week we celebrate with thanksgiving the saving acts and presence of Christ and proclaim the Lord’s death until he comes.Within the Body of Christ we receive the gifts of ministry and accept the authoritative witness of scripture.In bonds of Christian faith we yield ourselves to God and one another that we may serve the One whose kingdom has no end.Blessing, glory and honor be to God forever. Amen."
   }
  ],
  "unmatched": [
@@ -2574,7 +2587,7 @@
    "text": "Forbes Field and Calvary"
   },
   {
-   "slide": 205,
+   "slide": 206,
    "text": "we Christians must be very careful to remain faithful to this fundamental line: to live a faith that comes from the Logos, from creative reason, which, because of this, is also open to all that is truly rational."
   }
  ]
