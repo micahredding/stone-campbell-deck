@@ -1084,16 +1084,16 @@
   {
    "index": 154,
    "n": 155,
-   "title": "Part of the Ancient Order \" female deacons, or deaconesses, were appointed... Of this sort",
+   "title": "Cane Ridge, 1801 \"Women, small children, slaves, shy people, illiterate people, all exhort",
    "path": "spine",
-   "doc": "w12ours"
+   "doc": "w12church"
   },
   {
    "index": 155,
    "n": 156,
-   "title": "Cane Ridge, 1801 \"Women, small children, slaves, shy people, illiterate people, all exhort",
+   "title": "Part of the Ancient Order \" female deacons, or deaconesses, were appointed... Of this sort",
    "path": "spine",
-   "doc": "w12church"
+   "doc": "w12ours"
   },
   {
    "index": 156,
@@ -2035,18 +2035,18 @@
   },
   {
    "slide": 154,
+   "doc": "w12church",
+   "text": "Women, small children, slaves, shy people, illiterate people, all exhorted with great effect."
+  },
+  {
+   "slide": 155,
    "doc": "w12ours",
    "text": "female deacons, or deaconesses, were appointed"
   },
   {
-   "slide": 154,
+   "slide": 155,
    "doc": "w12ours",
    "text": "Of this sort was Phebe of Cenchrea"
-  },
-  {
-   "slide": 155,
-   "doc": "w12church",
-   "text": "Women, small children, slaves, shy people, illiterate people, all exhorted with great effect."
   },
   {
    "slide": 158,
@@ -2510,7 +2510,7 @@
    "text": "The fruitful source of all the schism."
   },
   {
-   "slide": 154,
+   "slide": 155,
    "text": "A Restoration of the Ancient Order of Things, No. XIX,"
   },
   {
