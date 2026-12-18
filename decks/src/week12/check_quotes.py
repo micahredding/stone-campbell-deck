@@ -64,6 +64,7 @@ SRC = {
     'fvp': os.path.join(P, 'Millennial Harbinger', 'Faith versus Philosophy Exchange (1857-1858).md'),
     'err': os.path.join(T, 'errett-our-position-young1904.txt'),
     'ga08': os.path.join(T, 'lipscomb-ga1908-p56.txt'),
+    'ga07': os.path.join(T, 'lipscomb-ga1907-p457.txt'),
     # added 2026-12-18 (the split research push)
     'ferg': os.path.join(X, 'The Encyclopedia of the Stone-Campbell Movement (Douglas A. Foster).md'),
     'ce07': os.path.join(P, 'Christian-Evangelist', 'Christian-Evangelist vol 44 1907 alt scan (archive.org christianevange44unse, OCR).txt'),
