@@ -158,6 +158,54 @@ A(CARD('Singing is what priests do.<br>' + G('How did we become a church of prie
 # ---------- PART I. A UNITY MOVEMENT (Micah's summation, 2026-12-14) ----------
 # "We started out as a unity movement, and unity is defined by what you're willing to sacrifice for that unity. We were not,
 # as it turned out, willing to sacrifice radical freedom of conscience, nor the priesthood of all believers."
+# ---------- THE SHAPE OF ALL THE STORIES (Micah, 2026-12-18): "Another way of leading into the identity statement. Keep this and
+# the other one, both, for now. This becomes its own section. 1 and 2 are a slide each." His words in full:
+# research/week12-outline-v4-priesthood-to-unity.md, "A second way in (2026-12-18)". One slide per numbered point. ----------
+_W = 'Micah (2026-12-18): '
+A(MARK('sec-shape', SECT('A second way in', 'The Shape of All the Stories', 'From singing to who we are',
+  'Micah (2026-12-18): another way of leading into the identity statement; both kept for now. Three parts: the story of singing, if I had told it; the shape of all the stories; what is the Church of Christ? The first way in (Parts I&ndash;III and the thesis) follows.')))
+# The story of singing, if I had told it
+A(CARD('A long historical movement<br>' + G('toward democratizing the means of worship.'),
+  _W + '&ldquo;There&rsquo;s a long historical movement towards democratization of the means of worship.&rdquo; The story of singing, if I had told it.', 'The story of singing'))
+A(LIST('The story of singing', 'Three moves', [
+    '<span style="color:var(--gold)">1.</span> ' + G('Bibles in every language:') + ' the Reformation; Campbell&rsquo;s own modern-language translation; ours today.',
+    '<span style="color:var(--gold)">2.</span> ' + G('The liturgy opened to the people:') + ' open-sourced, as in the Book of Common Prayer, or made simple enough for all to take part.',
+    '<span style="color:var(--gold)">3.</span> ' + G('Singing back in the people&rsquo;s voice:') + ' new hymns, harmony, songs the people could sing and understand.'],
+  'Three clicks. ' + _W + 'Bibles in every language, &ldquo;very significant in the Protestant Reformation, carried forward by Alexander Campbell&rsquo;s own modern language translation&rdquo; (<i>The Living Oracles</i>, 1826), &ldquo;and our modern language translations today.&rdquo; The liturgy, &ldquo;sometimes by open sourcing it, as with the Book of Common Prayer, sometimes by simplifying it so the people could easily understand and participate.&rdquo; Singing: Luther pointed out that the people had once sung the music, which had become more and more the property of professional musicians (paraphrase; say it in your own words). In England the order was the Bible (1538), the Prayer Book (1549), the people&rsquo;s psalm at Paul&rsquo;s Cross (1560). More in the side path off the title, &ldquo;Who may have the Word?&rdquo;',
+  size='clamp(24px,5vmin,64px)', gap='3vmin'))
+A(LIST('The story of singing', 'We carried it forward, insisting, to a fault,<br>' + G('on the voice of everyone.'), [
+    'First: no music printed in the books (and today, words on a screen).',
+    'Then: equipping everyone to sing, with singing schools and ' + G('shape notes.')],
+  'Two clicks. ' + _W + '&ldquo;How our movement carried that forward with an insistence to a fault, on the voice of everyone. First opposing even carrying music in the books (which we&rsquo;ve perhaps returned to with words on a screen), then turning to equipping people so that everyone could participate. With singing schools, and shape notes.&rdquo; The shape notes are this morning&rsquo;s quiz.',
+  size='clamp(26px,5.4vmin,70px)', gap='3vmin'))
+A(CARD('Worship is not something we watch.<br>' + G('We take part, with our own voice.'),
+  _W + '&ldquo;How this move to ensure that worship is not just something we observe, but something we participate in, with our own voice, how that continues, and will continue.&rdquo;', 'It continues'))
+# The shape of all the stories
+A(LIST('The shape of all the stories', 'The church&rsquo;s universal values<br>' + G('have always been hard to live out.'), [
+    'Freedom of conscience', 'The priesthood of all', 'Science and reason', 'Unity in Christ'],
+  'Four clicks. ' + _W + '&ldquo;There are universal values of the church, such as freedom of conscience, the priesthood of all, science and reason, the unity in Christ, that have always been difficult to live out in practice.&rdquo;',
+  size='clamp(30px,6.4vmin,84px)', gap='2.4vmin'))
+A(LIST('The shape of all the stories', 'Reformers in every era<br>' + G('pushed them forward.'), [
+    'Often Protestants, like ' + G('Luther.'),
+    'Sometimes, as Benedict told us last week, in what we think of as secular: ' + G('the scientific revolution, the Enlightenment.')],
+  'Two clicks. ' + _W + '&ldquo;Reformers in every era have pushed these forward. Often Protestants like Luther. Sometimes as we saw last week, as pope Benedict told us, in what we think of as secular entities, such as the scientific revolution and the enlightenment.&rdquo; Chapter 11: Benedict, &ldquo;the Enlightenment is of Christian origin.&rdquo;',
+  size='clamp(28px,5.8vmin,76px)', gap='3vmin'))
+A(LIST('The shape of all the stories', 'Our movement carried them forward,<br>' + G('often radically.'), [
+    'Recovering what a region had lost: ' + G('baptism as an assurance of welcome.'),
+    'Taking ' + G('incredibly seriously') + ' what everyone claimed.',
+    'Anticipating by centuries ' + G('where the whole church is going:') + ' non-denominational, ecumenical, modern-language Bibles, what we say about infants who have died.'],
+  'Three clicks. ' + _W + '&ldquo;Our movement picked up these values and carried them forward, in often radical ways. Sometimes by recovering something that had been lost in a particular region, such as baptism as an assurance of welcome; sometimes by grabbing something everyone claimed, and taking it incredibly seriously; sometimes by anticipating by centuries where the universal church is going&mdash;like the non-denominational movement, the ecumenical movement, modern language translations, or, I think, what we say about infants who have died.&rdquo; Baptism and infants: Chapter 10.',
+  size='clamp(24px,5vmin,64px)', gap='3vmin'))
+# What is the Church of Christ?
+A(LIST('What is the Church of Christ?', 'Thomas Campbell: ' + G('&ldquo;all those in every place.&rdquo;') + '<br>And so I am in communion with', [
+    'Irenaeus', 'Gregory of Nyssa', 'Augustine', 'Aquinas', 'Luther', 'Pope Benedict', 'Pope Leo'],
+  'Seven clicks. ' + _W + '&ldquo;Thomas Campbell&rsquo;s all those in every place. And so I am in communion with Irenaeus, and Gregory of Nyssa, and Augustine, and Aquinas, and Luther, and Pope Benedict and Pope Leo.&rdquo; Proposition 1: &ldquo;That the Church of Christ upon earth is essentially, intentionally, and constitutionally one; consisting of all those in every place that profess their faith in Christ&hellip;&rdquo; (the full sentence is on the thesis slide later).',
+  size='clamp(26px,5.2vmin,66px)', gap='1.2vmin').replace('class=litany style="text-align:left;', 'class=litany style="text-align:center;', 1))
+A(LIST('What is our Church of Christ?', 'A movement of reform, carrying forward<br>' + G('the universal values of the church:'), [
+    'Priesthood', 'Freedom', 'Science and reason', 'Unity on Christ alone'],
+  'Four clicks. ' + _W + '&ldquo;What is our Church of Christ? A movement of reform, moving forward the universal values of the church, particularly focused on priesthood, and freedom, and science and reason, and unity on Christ alone. And which still has the power to advance those things today. And so that&rsquo;s a movement that I not only want to share the story of, but invite people into, so that we can continue to advance those things together.&rdquo; Say the last part aloud: still the power to advance them today; not only a story to share, but an invitation.',
+  size='clamp(30px,6.4vmin,84px)', gap='2.4vmin').replace('class=litany style="text-align:left;', 'class=litany style="text-align:center;', 1))
+
 A(SECT('Part I', 'A Unity Movement', 'What would we give up for it?', 'Micah&rsquo;s summation (2026-12-14): we started out as a unity movement; unity is defined by what you are willing to sacrifice for it; we would not sacrifice radical freedom of conscience, nor the priesthood of all believers; so that became our defining character.'))
 A(CARD('We started out as<br>' + G('a unity movement.'),
   'Cane Ridge, 1801: Presbyterians, Methodists and Baptists at one table (Chapter 1). The Last Will, 1804 (Chapter 4). The <i>Declaration and Address</i>, 1809: the church is &ldquo;essentially, intentionally, and constitutionally one&rdquo; (Chapter 3b). The union of Stone&rsquo;s and Campbell&rsquo;s people, 1832.', 'Where we began'))

@@ -204,3 +204,30 @@ Run with `~/projects/agent-framework/tools/quote_check.py` against the research 
 - Campbell on Luther and Calvin: *MH* 1830, no. 1 (site transcription; italics his).
 - Ratzinger, Subiaco 2005 (ZENIT translation): "the religion of the Logos", "the Enlightenment is of Christian origin", "open to all that is truly rational".
 - *Declaration and Address*, Propositions 1, 3, 6 and 10: the class site's full text (`src/documents/declaration-and-address-fulltext.njk`).
+
+## A second way in (Micah, 2026-12-18), verbatim
+
+> Another way of leading into the identity statement. Keep this and the other one, both, for now. This becomes its own section. 1 and 2 are a slide each
+>
+> The story of singing, if I had told it
+>
+> 1. There's a long historical movement towards democratization of the means of worship
+> 2. Three moves:
+>     1. Bibles in every languages, very significant in the Protestant Reformation, carried forward by Alexander Campbell's own modern language translation, and our modern language translations today.
+>     2. Liturgy opened to the people, sometimes by open sourcing it, as with the Book of Common Prayer, sometimes by simplifying it so the people could easily understand and participate.
+>     3. Singing, back in the people's voice. Martin Luther highlighting how the music had once been sung by the people but had increasingly become the property of professional musicians. Reform movements within music of new hymns, of harmony, of songs that people could participate in and understand.
+> 3. How our movement carried that forward with an insistence to a fault, on the voice of everyone. First opposing even carrying music in the books (which we've perhaps returned to with words on a screen), then turning to equipping people so that everyone could participate. With singing schools, and shape notes.
+> 4. How this move to ensure that worship is not just something we observe, but something we participate in, with our own voice, how that continues, and will continue.
+>
+> The shape of all the stories
+>
+> 1. There are universal values of the church, such as freedom of conscience, the priesthood of all, science and reason, the unity in Christ, that have always been difficult to live out in practice
+> 2. Reformers in every era have pushed these forward. Often Protestants like Luther. Sometimes as we saw last week, as pope Benedict told us, in what we think of as secular entities, such as the scientific revolution and the enlightenment.
+> 3. Our movement picked up these values and carried them forward, in often radical ways. Sometimes by recovering something that had been lost in a particular region, such as baptism as an assurance of welcome; sometimes by grabbing something everyone claimed, and taking it incredibly seriously; sometimes by anticipating by centuries where the universal church is going—like the non-denominational movement, the ecumenical movement, modern language translations, or, I think, what we say about infants who have died.
+>
+> What is the Church of Christ?
+>
+> 1. Thomas Campbell's all those in every place. And so I am in communion with Irenaeus, and Gregory of Nyssa, and Augustine, and Aquinas, and Luther, and Pope Benedict and Pope Leo.
+> 2. What is our Church of Christ? A movement of reform, moving forward the universal values of the church, particularly focused on priesthood, and freedom, and science and reason, and unity on Christ alone. And which still has the power to advance those things today. And so that's a movement that I not only want to share the story of, but invite people into, so that we can continue to advance those things together.
+
+Built as the section "The Shape of All the Stories" (spine 7–16), between the title and Part I, one slide per numbered point.

@@ -34,6 +34,7 @@ SIDE = [   # (label, first-slide anchor, last-slide anchor)
 ]
 SECTIONS = [   # Micah, 2026-12-18: "Let's keep things simple by breaking them into specific sections."
     ('Opening', 'What are these?'),
+    ('The shape of all the stories', 'data-a=sec-shape'),
     ('The story so far', 'A Unity Movement</h1>'),
     ('Who we are', 'Priesthood</h1>'),
     ('Women', 'The threads we left hanging'),
