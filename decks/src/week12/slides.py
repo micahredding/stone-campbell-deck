@@ -460,7 +460,7 @@ A('<section data-a=sec-ideas class="slide room"><div class=eyebrow>Today&rsquo;s
   '<div class="litany ideasum" style="text-align:left;gap:2vmin;margin-top:2vmin">'
   + ''.join('<div class="no frag" style="font-size:clamp(34px,7vmin,90px)"><span style="color:var(--gold);display:inline-block;width:1.4em">%d.</span>%s</div>' % (n, h) for n, (h, _) in enumerate(IDEAS, 1))
   + '</div><aside class=notes>Three clicks. ' + ' '.join('%d. %s' % (n, t) for n, (_, t) in enumerate(IDEAS, 1)) + '</aside></section>')
-A(CARD('What&rsquo;s<br>' + G('beautiful here?'), 'The question asked at the end of every chapter. Ask the room first; then Micah&rsquo;s own answer.', 'Open question'))
+A(CARD('What&rsquo;s<br>' + G('beautiful here?'), 'The question asked at the end of every chapter, now for the whole semester. Ask the room; your own answer came just before.', 'Our class questions'))
 A(BULLETS('The priesthood of all believers', [
     'Empowered to ' + G('serve at the table,') + ' and to ' + G('baptize:') + ' the meaning of our baptism.',
     'Empowered to ' + G('ordain our ministers,') + ' and so to recognize all ordinations across the church as valid.',
@@ -659,9 +659,11 @@ NEW = [
   P('The table Anyone may be invited'), P('Being a royal priesthood'), P('Scripture The Bible: common ground'), P('And hast made us unto our God kings and priests'),
   P('practiced today as a microcosm.'), P('so soon as they have believingly been immersed'), P('No one sings for you.'), P('Our practices •'),
   # That's what I find beautiful here
-  MARK('sec-beautiful', P("What's beautiful here?")), P('Empowered to serve at the table'), P('The distinction of clergy and laity'), P('But mostly, the priesthood of all believers.'),
+  MARK('sec-beautiful', CARD('That&rsquo;s what I find<br>' + G('beautiful here.'), 'Micah (2026-12-20): &ldquo;That&rsquo;s what I find beautiful here.&rdquo; My own answer first: catholic, open, embodied; and at the center, the priesthood. Then the class&rsquo;s turn (next section).', 'What I find beautiful')),
+  P('Empowered to serve at the table'), P('The distinction of clergy and laity'), P('But mostly, the priesthood of all believers.'),
   # Our class questions
-  MARK('sec-questions', CARD('Our class<br>' + G('questions.'), 'Micah (2026-12-20): &ldquo;Our class questions.&rdquo; The questions this class raised along the way: did they want to include Catholics? unity or uniformity? (Chapter 5; side path, &ldquo;Your questions&rdquo;). Then the two open questions we promised to come back to: women, and our divorce.', 'Open questions')),
+  MARK('sec-questions', CARD('Our class<br>' + G('questions.'), 'Micah (2026-12-20): &ldquo;Class questions was what is beautiful here what do we carry forward.&rdquo; The two questions asked at the end of every chapter; now for the whole semester. Ask the room.', 'Every chapter')),
+  P("What's beautiful here?"), P("What's worth carrying forward?"),
   P('The threads we left hanging'),
   # Open questions: women
   MARK('sec-women', P('What about women?')), P('all exhorted with great effect'), P('Of this sort was Phebe'), P('voiced, not yet extended'),
@@ -685,7 +687,7 @@ _FIRST = G_('Part I A Unity Movement', 'We started out as a unity movement.', 'U
 _BURL = G_('Burlington, Kentucky, 1819', 'as they sung these with their sweet', 'The next day a friend warned him', 'His daughter Jane had taught', 'Aimed at her own people')
 _TOWARD = G_('Toward each other again.', 'Pittsburgh, October 17, 1909.', 'I felt that the communion and Forbes Field', 'Division in the body of Christ is sin',
              'The affirmation they signed', 'Their affirmation of faith came from the 1968', 'Abilene, October 4, 2009')
-_CLOSE = G_("Today's ideas", "What's worth carrying forward?")
+_CLOSE = G_("Today's ideas")
 # What went wrong, with its two Chapter 11 paths folded in where they hung
 _sp = {lab: sl for lab, ch, aft, sl in SIDEPATHS}
 _WRONG = G_('What went wrong?', 'Candidates •', 'The motto turned around') + _sp['Garrison, 1891'] + G_('The rulebook "makes the Bible', 'premature fossilization.') + _sp['The reform continues'] + G_('Make anything else a term of communion')
@@ -696,7 +698,7 @@ _missing = [(i, _plain(x)[:80]) for i, x in enumerate(_POOL) if i not in _used]
 assert not _missing, 'consolidate: slides not placed: %r' % _missing
 # hang-points that moved (Micah's new spine)
 _REHANG = {'Two ways not to become a sect': 'It is catholic.', 'Creeds as tests': 'This creed system has been the fruitful source',
-           'Who may ordain?': 'Every believer a priest.', 'Your questions': 'Our class questions'}
+           'Who may ordain?': 'Every believer a priest.'}
 SIDEPATHS[:] = [(lab, ch, _REHANG.get(lab, aft), sl) for lab, ch, aft, sl in SIDEPATHS]
 _t = NEW.index(P('One priesthood, one church'))
 S[:] = NEW[:_t + 1] + _LEADIN + NEW[_t + 1:]
