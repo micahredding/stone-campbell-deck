@@ -195,8 +195,8 @@ A(LIST('The shape of all the stories', 'Our movement carried them forward,<br>' 
     '<span style="color:var(--gold)">1.</span> Recovering what a region had lost: ' + G('baptism as an assurance of welcome.'),
     '<span style="color:var(--gold)">2.</span> Taking ' + G('incredibly seriously') + ' what everyone claimed.',
     '<span style="color:var(--gold)">3.</span> Anticipating by centuries ' + G('where the whole church is going:') + ' non-denominational, ecumenical, modern-language Bibles, what we say about infants who have died.',
-    '<span style="color:var(--gold)">4.</span> Embodying these values ' + G('in simple practices.')],   # Micah, 2026-12-20
-  'Four clicks (the fourth, embodying these values in simple practices, added by Micah, 2026-12-20). ' + _W + '&ldquo;Our movement picked up these values and carried them forward, in often radical ways. Sometimes by recovering something that had been lost in a particular region, such as baptism as an assurance of welcome; sometimes by grabbing something everyone claimed, and taking it incredibly seriously; sometimes by anticipating by centuries where the universal church is going&mdash;like the non-denominational movement, the ecumenical movement, modern language translations, or, I think, what we say about infants who have died.&rdquo; Baptism and infants: Chapter 10.',
+    '<span style="color:var(--gold)">4.</span> Embodying these values ' + G('in simple, ecumenical practices.')],   # Micah, 2026-12-20
+  'Four clicks (the fourth, embodying these values in simple, ecumenical practices, added by Micah, 2026-12-20). ' + _W + '&ldquo;Our movement picked up these values and carried them forward, in often radical ways. Sometimes by recovering something that had been lost in a particular region, such as baptism as an assurance of welcome; sometimes by grabbing something everyone claimed, and taking it incredibly seriously; sometimes by anticipating by centuries where the universal church is going&mdash;like the non-denominational movement, the ecumenical movement, modern language translations, or, I think, what we say about infants who have died.&rdquo; Baptism and infants: Chapter 10.',
   size='clamp(22px,4.6vmin,58px)', gap='2.4vmin'))
 # What is the Church of Christ?
 A(LIST('What is the Church of Christ?', 'Thomas Campbell: ' + G('&ldquo;all those in every place.&rdquo;'), [   # "And so I am in communion with" cut from the slide (Micah, 2026-12-20); still said aloud, in the notes
@@ -597,7 +597,7 @@ FOUR = LIST('Unity with the whole Body of Christ', 'Unity, four ways', [   # Mic
     '<span style="color:var(--gold)">2.</span> We ' + G('carry') + ' the whole church&rsquo;s concerns.',
     '<span style="color:var(--gold)">3.</span> We offer a ' + G('ground') + ' for visible unity.',
     '<span style="color:var(--gold)">4.</span> We ' + G('practice') + ' it.'],
-  'Four clicks. ' + _M4 + '&ldquo;I&rsquo;m trying to capture the idea of unity with the whole body of Christ, and I think what ultimately is 4 different ways.&rdquo; One slide for each follows.',
+  'Four clicks. ' + _M4 + '&ldquo;I&rsquo;m trying to capture the idea of unity with the whole body of Christ, and I think what ultimately is 4 different ways.&rdquo; Since 2026-12-20 a recap after the four slides, just before &ldquo;What is the Church of Christ?&rdquo;',
   size='clamp(32px,6.6vmin,86px)', gap='2.6vmin')
 WAY1 = CARD('1. We recognize it.<br>' + G('The Church of Christ is everyone who has faith in Christ.'),
   _M4 + '&ldquo;One is Thomas Campbell&rsquo;s way. We recognize it. We recognize that it exists. The Church of Christ consists of everyone who has faith in Christ.&rdquo; Proposition 1: &ldquo;all those in every place that profess their faith in Christ.&rdquo; Recognition, not creation: the unity is already there.', 'Four ways &middot; 1')
@@ -849,15 +849,15 @@ NEW = [
   # What's worth carrying forward? My answer: the four ways of unity, the priesthood, embodying God's future
   # 62-65 (the carry-forward question, openness, Remain open) are a side path off the slide above (Micah, 2026-12-20: "62-65 make a side path")
   # 1. the four ways of unity
-  MARK('sec-carry', FOUR),
   # Micah, 2026-12-20: "drop 61, 63, 65, 67, 68, 75, 76, 79, 81, 82" (set aside in _SETASIDE); "swap 70 71"
-  WAY1, P('It is the image of Christ the Christian looks for'),
+  MARK('sec-carry', WAY1), P('It is the image of Christ the Christian looks for'),
   WAY2, P('The Reformation: every believer a priest.'),
   WAY3, CONF3,   # WAY3B merged into WAY3 (Micah, 2026-12-20)
-  WAY4, P('Our practices •'),   # Our practices after way 4: Micah, 2026-12-20, "move 73 after 67"; Every Lord's day (LIMA4) and Who wrote this? dropped ("drop 57-58")
+  WAY4, FOUR, P('Our practices •'),   # FOUR moved here, just before 'What is the Church of Christ?' (Micah, 2026-12-20)
+    # Our practices after way 4: Micah, 2026-12-20, "move 73 after 67"; Every Lord's day (LIMA4) and Who wrote this? dropped ("drop 57-58")
   # Micah, 2026-12-20: "make 63-66 into a side path, drop 59-62": the priesthood slides set aside; "We kept it" and the future are the side path 'We kept it' off 'Who wrote this?'
   # What is the Church of Christ? (moved to the end, before the closing url: Micah, 2026-12-20, "48-53 move to the end of the slide deck")
-  P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('Irenaeus Gregory of Nyssa'), FOUR.replace('<aside class=notes>', '<aside class=notes>A copy, as a recap before &ldquo;What is our Church of Christ?&rdquo; (Micah, 2026-12-20: &ldquo;bring back in the Unity in four ways slide, and the practices slide&rdquo;). ', 1), P('Our practices •').replace('<aside class=notes>', '<aside class=notes>A copy, as a recap (Micah, 2026-12-20). ', 1), CARD('What is<br>' + G('<i>our</i> Church of Christ?'), 'Micah (2026-12-20): a title slide like &ldquo;What is the Church of Christ?&rdquo; Pause; then the answer.', 'The thesis'), P('What is our Church of Christ? An embodiment of the deepest values'), P('every voice raised in song'),   # Micah, 2026-12-20: "then 64 goes after 55"
+  P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('Irenaeus Gregory of Nyssa'), CARD('What is<br>' + G('<i>our</i> Church of Christ?'), 'Micah (2026-12-20): a title slide like &ldquo;What is the Church of Christ?&rdquo; Pause; then the answer.', 'The thesis'), P('What is our Church of Christ? An embodiment of the deepest values'), P('every voice raised in song'),   # Micah, 2026-12-20: "then 64 goes after 55"
   # close
   MARK('sec-close', P('stone-campbell'))]
 _BLACK = [i for i, x in enumerate(_POOL) if not _plain(x).strip()]
