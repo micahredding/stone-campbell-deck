@@ -16,7 +16,7 @@ The church has always held certain values: freedom of conscience, the priesthood
 
 In every era, someone carried them forward: the church fathers and mothers, reformers like Luther, and even the scientific revolution and the Enlightenment.
 
-Our movement picked them up and carried them forward too, often radically. Sometimes by recovering what a region had lost, like baptism as welcome. Sometimes by taking with great seriousness what everyone already claimed, above all the priesthood of all believers. And always by embodying them in simple, ecumenical practices: the weekly table, believers' baptism, Scripture in every hand, every voice raised in song.
+Our movement picked them up and carried them forward too, often radically. Sometimes by recovering what a region had lost, like baptism as welcome. Sometimes by taking with great seriousness what everyone already claimed, above all the priesthood of all believers. Sometimes by anticipating what the church would do a century or more later: the non-denominational movement, the ecumenical movement, modern language Bibles, affirming the eternal happiness of deceased infants. And always by embodying them in simple, ecumenical practices: the weekly table, believers' baptism, Scripture in every hand, every voice raised in song.
 
 That is how we belong to the whole Body of Christ:
 
