@@ -837,8 +837,6 @@ NEW = [
   # The shape of all the stories
   MARK('sec-shape2', SECT('', 'The Shape of All the Stories', 'As I would have told it', 'Micah (2026-12-18, 2026-12-20).')),
   P('have always been hard to live out'), P('Reformers in every era'), P('Our movement carried them forward'), FOUR.replace('<aside class=notes>', '<aside class=notes>A copy (Micah, 2026-12-20: &ldquo;copy to after 50&rdquo;); the four ways come in full under &ldquo;What&rsquo;s worth carrying forward?&rdquo; ', 1),
-  # What is the Church of Christ?
-  P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('And so I am in communion with'), CARD('What is<br>' + G('<i>our</i> Church of Christ?'), 'Micah (2026-12-20): a title slide like &ldquo;What is the Church of Christ?&rdquo; Pause; then the answer.', 'The thesis'), P('What is our Church of Christ? An embodiment of the deepest values'), P('every voice raised in song'),   # Micah, 2026-12-20: "then 64 goes after 55"
 
   # Unpacking it: catholic; open to the whole Body; open to all that is truly rational; embodied in our practices
   # Our class questions (Micah, 2026-12-20: "I think this take on the story is what I find beautiful here. The four ways of unity, the
@@ -862,6 +860,8 @@ NEW = [
   P('Empowered to serve at the table'), P('The distinction of clergy and laity'),
   # 3. embodying God's future
   P('And hast made us unto our God kings and priests'), P('practiced today as a microcosm.'), P('creation is renewed'),
+  # What is the Church of Christ? (moved to the end, before the closing url: Micah, 2026-12-20, "48-53 move to the end of the slide deck")
+  P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('And so I am in communion with'), CARD('What is<br>' + G('<i>our</i> Church of Christ?'), 'Micah (2026-12-20): a title slide like &ldquo;What is the Church of Christ?&rdquo; Pause; then the answer.', 'The thesis'), P('What is our Church of Christ? An embodiment of the deepest values'), P('every voice raised in song'),   # Micah, 2026-12-20: "then 64 goes after 55"
   # close
   MARK('sec-close', P('stone-campbell'))]
 _BLACK = [i for i, x in enumerate(_POOL) if not _plain(x).strip()]

@@ -43,10 +43,10 @@ SECTIONS = [   # Micah, 2026-12-20: women and divorce first, then the stories an
     ('Instrument', 'data-a=sec-instr'),
     ('Singing', 'data-a=sec-singing'),
     ('All the stories', 'data-a=sec-shape2'),
-    ('Church of Christ', 'data-a=sec-thesis'),
     ('Questions', 'data-a=sec-questions'),
     ('Beautiful', 'data-a=sec-beautiful'),
     ('Carry forward', 'data-a=sec-carry'),
+    ('Church of Christ', 'data-a=sec-thesis'),   # moved to the end (2026-12-20)
     ('Close', 'data-a=sec-close'),
 ]
 _src = open(os.path.join(_H, '..', 'week12', 'build_sources.py')).read()
