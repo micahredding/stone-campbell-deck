@@ -797,10 +797,11 @@ SPLIT2 = ('<section class="slide"><div class=eyebrow>Then the second split</div>
   '<aside class=notes>Micah (2026-12-20): &ldquo;we need a slide depicting the later Disciples / independent Christian Churches split.&rdquo; The dashed line is the slow second divorce: the 1920s fights over open membership (receiving the unimmersed) in the China mission, biblical criticism and the new United Christian Missionary Society (1919&ndash;20, which absorbed the women&rsquo;s board); the North American Christian Convention, the conservatives&rsquo; own meeting (Indianapolis, 1927); the Disciples&rsquo; Restructure (Kansas City, vote Sept. 28, 1968; the new church constituted Oct. 1), when 2,113 of 8,047 congregations gave notice they would not take part (<i>Christianity Today</i>, Oct. 25, 1968) and in the end over 3,000 withdrew; and 1971, when the <i>Yearbook of American and Canadian Churches</i> listed the Christian Churches/Churches of Christ separately. The Disciples restructured to be one church among the churches; the independents saw a denomination over the congregations. (Research: database, <i>The Division of 1906</i>, &ldquo;Second Split and Reconciliation&rdquo; and &ldquo;What Each Side Was Thinking.&rdquo;)</aside></section>')
 LIPSCOMB_IMG = 'lipscomb-portrait.jpg'   # Micah, 2026-12-20: "give me Lipscomb photo with his quotes too"
 def LIP(x): return SIDE(x, LIPSCOMB_IMG)
+BOTHQ = ('<section class="slide room"><div class=eyebrow>Our class questions</div>''<div class=litany style="gap:5vmin;margin-top:3vmin">''<div class=no style="font-size:clamp(46px,10vmin,128px);line-height:1.1">What&rsquo;s <span style="color:var(--gold)">beautiful</span> here?</div>''<div class=no style="font-size:clamp(46px,10vmin,128px);line-height:1.1">What&rsquo;s worth <span style="color:var(--gold)">carrying forward?</span></div>''</div><aside class=notes>Micah (2026-12-20): &ldquo;put both of our class questions, large, on one slide.&rdquo; The two questions asked at the end of every chapter, now for the whole semester. Then each in turn: the room first, then my answer.</aside></section>')
 NEW = [
   # Opening: Glover, the beginning and the end
   MARK('sec-open', P('The Story, Promise, and Future')), P('Victor Glover, from the moon.'), P('This class began at Cane Ridge'), P('on the space station.'),
-  QUIZ, P('One priesthood, one church'),
+  P('One priesthood, one church'), BOTHQ.replace('<aside class=notes>', '<aside class=notes>A copy, before Open Questions (Micah, 2026-12-20: &ldquo;put a copy of the class questions before Open Questions&rdquo;): name the two questions we will come back to at the end. ', 1),   # the quiz is a side path now (Micah, 2026-12-20: "put the quiz on a side path, before Open Questions put a copy there as well")
   # Micah, 2026-12-20: "I think we tackle the women and divorce question first, then do the story ofs and defining the CoC. So we end on that as what I would carry forward."
   P('The threads we left hanging'),
   # Open questions: women
@@ -827,7 +828,7 @@ NEW = [
   # emphasis on priesthood, and the embodying God's future are my answer to what we can carry forward.") Each question to the room, then his answer.
   MARK('sec-questions', CARD('Our class<br>' + G('questions.'), 'Micah (2026-12-20): &ldquo;Class questions was what is beautiful here what do we carry forward.&rdquo; The two questions asked at the end of every chapter, now for the whole semester. For each: ask the room first, then my answer.', 'Every chapter')),
   # What's beautiful here? My answer: this take on the story
-  '<section class="slide room"><div class=eyebrow>Our class questions</div>''<div class=litany style="gap:5vmin;margin-top:3vmin">''<div class=no style="font-size:clamp(46px,10vmin,128px);line-height:1.1">What&rsquo;s <span style="color:var(--gold)">beautiful</span> here?</div>''<div class=no style="font-size:clamp(46px,10vmin,128px);line-height:1.1">What&rsquo;s worth <span style="color:var(--gold)">carrying forward?</span></div>''</div><aside class=notes>Micah (2026-12-20): &ldquo;put both of our class questions, large, on one slide.&rdquo; The two questions asked at the end of every chapter, now for the whole semester. Then each in turn: the room first, then my answer.</aside></section>', MARK('sec-beautiful', P("What's beautiful here?")), ADMIRE, PEOPLE, CHALLENGE, FUNDAMENTAL, WILDER,
+  BOTHQ, MARK('sec-beautiful', P("What's beautiful here?")), ADMIRE, PEOPLE, CHALLENGE, FUNDAMENTAL, WILDER,
   # What's worth carrying forward? My answer: the four ways of unity, the priesthood, embodying God's future
   MARK('sec-carry', P("What's worth carrying forward?").replace('<aside class=notes>', '<aside class=notes>Ask the room first; then my answer (Micah, 2026-12-20): the four ways of unity, the emphasis on priesthood, and embodying God&rsquo;s future. ', 1)),
   # open to all that is truly rational
@@ -878,6 +879,7 @@ _t = NEW.index(P('One priesthood, one church'))
 S[:] = NEW[:_t + 1] + _LEADIN + NEW[_t + 1:]
 # 'The first way in' dropped (Micah, 2026-12-20: "drop 'the first way in', i think it's redundant now"); its slides stay set aside in _FIRST
 OWN('Burlington, 1819', 'B', 'Where we narrowed it', _BURL)
+OWN('Quiz', 'Q', 'on the space station.', [QUIZ.replace('data-a=sec-quiz ', '', 1)])
 OWN('What went wrong?', 'W', 'One movement for unity, three churches.', _WRONG)
 OWN('Toward each other again', 'T', 'We divided over the one thing everyone does together', _TOWARD)
 OWN('To close', 'C', 'creation is renewed', _CLOSE)
