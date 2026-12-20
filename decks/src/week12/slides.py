@@ -198,7 +198,7 @@ A(LIST('The shape of all the stories', 'Our movement carried them forward,<br>' 
   'Three clicks. ' + _W + '&ldquo;Our movement picked up these values and carried them forward, in often radical ways. Sometimes by recovering something that had been lost in a particular region, such as baptism as an assurance of welcome; sometimes by grabbing something everyone claimed, and taking it incredibly seriously; sometimes by anticipating by centuries where the universal church is going&mdash;like the non-denominational movement, the ecumenical movement, modern language translations, or, I think, what we say about infants who have died.&rdquo; Baptism and infants: Chapter 10.',
   size='clamp(24px,5vmin,64px)', gap='3vmin'))
 # What is the Church of Christ?
-A(LIST('What is the Church of Christ?', 'Thomas Campbell: ' + G('&ldquo;all those in every place.&rdquo;') + '<br>And so I am in communion with', [
+A(LIST('What is the Church of Christ?', 'Thomas Campbell: ' + G('&ldquo;all those in every place.&rdquo;'), [   # "And so I am in communion with" cut from the slide (Micah, 2026-12-20); still said aloud, in the notes
     'Irenaeus', 'Gregory of Nyssa', 'Augustine', 'Aquinas', 'Luther', 'Pope Benedict', 'Pope Leo'],
   'Seven clicks. ' + _W + '&ldquo;Thomas Campbell&rsquo;s all those in every place. And so I am in communion with Irenaeus, and Gregory of Nyssa, and Augustine, and Aquinas, and Luther, and Pope Benedict and Pope Leo.&rdquo; Proposition 1: &ldquo;That the Church of Christ upon earth is essentially, intentionally, and constitutionally one; consisting of all those in every place that profess their faith in Christ&hellip;&rdquo; (the full sentence is on the thesis slide later).',
   size='clamp(26px,5.2vmin,66px)', gap='1.2vmin').replace('class=litany style="text-align:left;', 'class=litany style="text-align:center;', 1))
@@ -861,7 +861,7 @@ NEW = [
   # 3. embodying God's future
   P('And hast made us unto our God kings and priests'), P('practiced today as a microcosm.'), P('creation is renewed'),
   # What is the Church of Christ? (moved to the end, before the closing url: Micah, 2026-12-20, "48-53 move to the end of the slide deck")
-  P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('And so I am in communion with'), CARD('What is<br>' + G('<i>our</i> Church of Christ?'), 'Micah (2026-12-20): a title slide like &ldquo;What is the Church of Christ?&rdquo; Pause; then the answer.', 'The thesis'), P('What is our Church of Christ? An embodiment of the deepest values'), P('every voice raised in song'),   # Micah, 2026-12-20: "then 64 goes after 55"
+  P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('Irenaeus Gregory of Nyssa'), CARD('What is<br>' + G('<i>our</i> Church of Christ?'), 'Micah (2026-12-20): a title slide like &ldquo;What is the Church of Christ?&rdquo; Pause; then the answer.', 'The thesis'), P('What is our Church of Christ? An embodiment of the deepest values'), P('every voice raised in song'),   # Micah, 2026-12-20: "then 64 goes after 55"
   # close
   MARK('sec-close', P('stone-campbell'))]
 _BLACK = [i for i, x in enumerate(_POOL) if not _plain(x).strip()]
