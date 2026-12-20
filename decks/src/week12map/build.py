@@ -17,7 +17,6 @@ SIDE = [   # (label, first-slide anchor, last-slide anchor)
     ('Quiz', '<!--spQ-a-->', '<!--spQ-b-->'),
     ('Burlington, 1819', '<!--spB-a-->', '<!--spB-b-->'),
     ('Lipscomb answers', '<!--spL-a-->', '<!--spL-b-->'),
-    ('What went wrong?', '<!--spW-a-->', '<!--spW-b-->'),
     ('Toward each other again', '<!--spT-a-->', '<!--spT-b-->'),
     ('To close', '<!--spC-a-->', '<!--spC-b-->'),
     ('Two ways not to become a sect', '<!--sp1-a-->', '<!--sp1-b-->'),

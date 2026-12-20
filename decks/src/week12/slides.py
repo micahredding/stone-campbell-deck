@@ -888,7 +888,7 @@ S[:] = NEW[:_t + 1] + _LEADIN + NEW[_t + 1:]
 # 'The first way in' dropped (Micah, 2026-12-20: "drop 'the first way in', i think it's redundant now"); its slides stay set aside in _FIRST
 OWN('Burlington, 1819', 'B', 'Where we narrowed it', _BURL)
 OWN('Quiz', 'Q', 'on the space station.', [QUIZ.replace('data-a=sec-quiz ', '', 1)])
-OWN('What went wrong?', 'W', 'One movement for unity, three churches.', _WRONG)
+# 'What went wrong?' dropped (Micah, 2026-12-20: "Drop 29 what went wrong"); its slides stay set aside in _WRONG
 OWN('Toward each other again', 'T', 'Then the second split', _TOWARD)
 OWN('To close', 'C', 'creation is renewed', _CLOSE)
 
