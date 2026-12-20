@@ -825,7 +825,7 @@ NEW = [
   # Open questions: women
   MARK('sec-women', P('What about women?')), P('all exhorted with great effect'), P('Of this sort was Phebe'),
   P('When each church first ordained a woman'), P('A Methodist preacher'), CRANK, HOLMAN, HOLQ2,   # HOLQ1 (the singing injunction) dropped, Micah, 2026-12-20: "drop 15"
-  HOLPENT, P('The women organize'), P('as quiet as the rising sun'), P('We lost it in the divorce.'), TREE,
+  HOLPENT, P('The women organize'), P('as quiet as the rising sun'), CARD('What happened?', 'Micah (2026-12-20): &ldquo;before 20, put a slide &lsquo;What happened?&rsquo;&rdquo; Pause on the question; the answer is the next slide.', 'Women'), P('We lost it in the divorce.'), TREE,
   # Open questions: our divorce
   P('How did one movement become three churches?'), DLINFO, TL1,   # DLINFO: Micah, 2026-12-20, "after 22"
    LIP(SANDCREEK), TL2, LIP(P('I do not know a more fearful sin')), LIP(P('If there is a real division')),   # SPLIT2 moved after the instrument (Micah, 2026-12-20)
