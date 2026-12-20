@@ -74,6 +74,16 @@ def build(cfg):
             p, q = spans[k]; html = html[:p] + html[q:]
         S = [x for i, x in enumerate(S) if i not in drop]
         side_of, branches, spine = [None] * len(S), [], list(range(len(S)))
+    if cfg.get('cut'):   # drop a run of spine slides (a taught copy that skipped a stretch): cfg['cut'](S) -> (first, last), inclusive; needs drop_side
+        assert cfg.get('drop_side'), 'cut needs drop_side'
+        i0, i1 = cfg['cut'](S)
+        spans = [m.span() for m in re.finditer(r'<section\b.*?</section>', html, flags=re.S)]
+        assert len(spans) == len(S) and 0 <= i0 <= i1 < len(S)
+        for p, q in reversed(spans[i0:i1 + 1]):
+            html = html[:p] + html[q:]
+        S = S[:i0] + S[i1 + 1:]
+        assert html.count('<section') == len(S)
+        side_of, branches, spine = [None] * len(S), [], list(range(len(S)))
     sections = []
     for label, a in SECTIONS:
         i = find(a)

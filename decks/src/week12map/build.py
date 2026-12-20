@@ -70,8 +70,16 @@ slim('decks/chapter12.html')
 
 # The taught copy for the class site, when Micah says so: CH12_PUBLIC=1 python3 decks/src/week12map/build.py --taught
 # (spine only, images at 960 px; not committed here). Publish with stone-campbell's scripts/strip-deck-notes.mjs.
+# As taught, 2026-12-20 (Micah: "I was only able to cover through the 'divorce' section and missionary societies and instrumental music and then
+# I had to jump forward to What is the Church of Christ? So prepare a version of the slide deck as taught, and put it on the live site"):
+# the spine from the opening through the instrument section, then from "What is the Church of Christ?" to the end.
+def _taught_cut(S):
+    i0 = next(i for i, x in enumerate(S) if 'data-a=sec-singing' in x)
+    i1 = next(i for i, x in enumerate(S) if 'data-a=sec-thesis' in x) - 1
+    return i0, i1
+TAUGHT_SECTIONS = [x for x in SECTIONS if x[0] not in ('Singing', 'All the stories', 'Carry forward')]
 if '--taught' in sys.argv:
     os.environ['CH12_PUBLIC'] = '1'; sys.modules.pop('slides', None)
-    mapdeck.build(dict(CONF, key='w12t', out='decks/chapter12-taught.html', drop_side=True))
+    mapdeck.build(dict(CONF, key='w12t', out='decks/chapter12-taught.html', drop_side=True, cut=_taught_cut, sections=TAUGHT_SECTIONS))
     del os.environ['CH12_PUBLIC']; sys.modules.pop('slides', None)
     slim('decks/chapter12-taught.html', max_side=960)
