@@ -194,9 +194,10 @@ A(LIST('The shape of all the stories', 'Reformers in every era<br>' + G('pushed 
 A(LIST('The shape of all the stories', 'Our movement carried them forward,<br>' + G('often radically.'), [
     '<span style="color:var(--gold)">1.</span> Recovering what a region had lost: ' + G('baptism as an assurance of welcome.'),
     '<span style="color:var(--gold)">2.</span> Taking ' + G('incredibly seriously') + ' what everyone claimed.',
-    '<span style="color:var(--gold)">3.</span> Anticipating by centuries ' + G('where the whole church is going:') + ' non-denominational, ecumenical, modern-language Bibles, what we say about infants who have died.'],
-  'Three clicks. ' + _W + '&ldquo;Our movement picked up these values and carried them forward, in often radical ways. Sometimes by recovering something that had been lost in a particular region, such as baptism as an assurance of welcome; sometimes by grabbing something everyone claimed, and taking it incredibly seriously; sometimes by anticipating by centuries where the universal church is going&mdash;like the non-denominational movement, the ecumenical movement, modern language translations, or, I think, what we say about infants who have died.&rdquo; Baptism and infants: Chapter 10.',
-  size='clamp(24px,5vmin,64px)', gap='3vmin'))
+    '<span style="color:var(--gold)">3.</span> Anticipating by centuries ' + G('where the whole church is going:') + ' non-denominational, ecumenical, modern-language Bibles, what we say about infants who have died.',
+    '<span style="color:var(--gold)">4.</span> Embodying these values ' + G('in simple practices.')],   # Micah, 2026-12-20
+  'Four clicks (the fourth, embodying these values in simple practices, added by Micah, 2026-12-20). ' + _W + '&ldquo;Our movement picked up these values and carried them forward, in often radical ways. Sometimes by recovering something that had been lost in a particular region, such as baptism as an assurance of welcome; sometimes by grabbing something everyone claimed, and taking it incredibly seriously; sometimes by anticipating by centuries where the universal church is going&mdash;like the non-denominational movement, the ecumenical movement, modern language translations, or, I think, what we say about infants who have died.&rdquo; Baptism and infants: Chapter 10.',
+  size='clamp(22px,4.6vmin,58px)', gap='2.4vmin'))
 # What is the Church of Christ?
 A(LIST('What is the Church of Christ?', 'Thomas Campbell: ' + G('&ldquo;all those in every place.&rdquo;'), [   # "And so I am in communion with" cut from the slide (Micah, 2026-12-20); still said aloud, in the notes
     'Irenaeus', 'Gregory of Nyssa', 'Augustine', 'Aquinas', 'Luther', 'Pope Benedict', 'Pope Leo'],
