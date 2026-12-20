@@ -1301,41 +1301,55 @@
   {
    "index": 185,
    "n": 186,
-   "title": "The thesis What is our Church of Christ?",
+   "title": "Unity with the whole Body of Christ Unity, four ways 1. We recognize it. 2. We carry the w",
    "path": "spine",
    "doc": null
   },
   {
    "index": 186,
    "n": 187,
-   "title": "What is our Church of Christ? An embodiment of the deepest values of that universal church",
+   "title": "Our practices Singing. Baptism. Scripture. Communion.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 187,
    "n": 188,
-   "title": "A church Open to all that is truly rational. Open to the whole Body of Christ. Embodying G",
+   "title": "The thesis What is our Church of Christ?",
    "path": "spine",
    "doc": null
   },
   {
    "index": 188,
    "n": 189,
-   "title": "Today's ideas 1. Unity is defined by what we would not sacrifice. 2. Priesthood is the cen",
-   "path": "To close",
+   "title": "What is our Church of Christ? An embodiment of the deepest values of that universal church",
+   "path": "spine",
    "doc": null
   },
   {
    "index": 189,
    "n": 190,
-   "title": "Online stone-campbell .micahredding.com Home Timeline Exhibits People Exhibits Timeline Pe",
+   "title": "A church Open to all that is truly rational. Open to the whole Body of Christ. Embodying G",
    "path": "spine",
    "doc": null
   },
   {
    "index": 190,
    "n": 191,
+   "title": "Today's ideas 1. Unity is defined by what we would not sacrifice. 2. Priesthood is the cen",
+   "path": "To close",
+   "doc": null
+  },
+  {
+   "index": 191,
+   "n": 192,
+   "title": "Online stone-campbell .micahredding.com Home Timeline Exhibits People Exhibits Timeline Pe",
+   "path": "spine",
+   "doc": null
+  },
+  {
+   "index": 192,
+   "n": 193,
    "title": "(black)",
    "path": "spine",
    "doc": null
@@ -1403,8 +1417,10 @@
   185,
   186,
   187,
+  188,
   189,
-  190
+  191,
+  192
  ],
  "branches": [
   {
@@ -1475,9 +1491,9 @@
   },
   {
    "label": "To close",
-   "fork": 187,
+   "fork": 189,
    "slides": [
-    188
+    190
    ]
   },
   {
@@ -1701,7 +1717,7 @@
   },
   {
    "label": "Close",
-   "at": 61
+   "at": 63
   }
  ],
  "docs": [
