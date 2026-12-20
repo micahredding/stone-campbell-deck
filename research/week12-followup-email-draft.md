@@ -19,7 +19,7 @@ So we are tied to the whole Body of Christ in four ways:
 
 1. **We recognize it.** "It is the image of Christ the Christian looks for and loves" (Alexander Campbell).
 2. **We carry its concerns:** conscience, priesthood, Scripture in every hand, reason, the table.
-3. **Visible unity will rest on the confession that Jesus is the Christ,** not on creeds.
+3. **We anticipate the ultimate visible unity of the church**—resting entirely on the confession that Jesus is the Christ.
 4. **Our practices embody God's future,** and they are ecumenical practices: the weekly table, baptism as welcome, Scripture as shared ground, every voice raised in song.
 
 That's who we are, and it's what I'd most want us to carry forward. Remain open, and study for yourself.
