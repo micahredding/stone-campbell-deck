@@ -854,12 +854,7 @@ NEW = [
   WAY3, WAY3B, CONF3,
   WAY4, P('Our practices •'), LIMA4,   # Our practices after way 4: Micah, 2026-12-20, "move 73 after 67"
   P('Who wrote this?'),
-  # 2. the priesthood
-  P('Our defining character •'),
-  P('The table Anyone may be invited'), P('Scripture The Bible: common ground'),
-  P('Empowered to serve at the table'), P('The distinction of clergy and laity'),
-  # 3. embodying God's future
-  P('And hast made us unto our God kings and priests'), P('practiced today as a microcosm.'), P('creation is renewed'),
+  # Micah, 2026-12-20: "make 63-66 into a side path, drop 59-62": the priesthood slides set aside; "We kept it" and the future are the side path 'We kept it' off 'Who wrote this?'
   # What is the Church of Christ? (moved to the end, before the closing url: Micah, 2026-12-20, "48-53 move to the end of the slide deck")
   P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('Irenaeus Gregory of Nyssa'), CARD('What is<br>' + G('<i>our</i> Church of Christ?'), 'Micah (2026-12-20): a title slide like &ldquo;What is the Church of Christ?&rdquo; Pause; then the answer.', 'The thesis'), P('What is our Church of Christ? An embodiment of the deepest values'), P('every voice raised in song'),   # Micah, 2026-12-20: "then 64 goes after 55"
   # close
@@ -880,7 +875,8 @@ _sp = {lab: sl for lab, ch, aft, sl in SIDEPATHS}
 _WRONG = G_('What went wrong?', 'Candidates •', 'The motto turned around') + _sp['Garrison, 1891'] + G_('The rulebook "makes the Bible', 'premature fossilization.') + _sp['The reform continues'] + G_('Make anything else a term of communion')
 SIDEPATHS[:] = [x for x in SIDEPATHS if x[0] not in ('Garrison, 1891', 'The reform continues')]
 # set aside: section titles of the old order and the old quiz picture
-_SETASIDE = G_("What's beautiful here?",  # Micah, 2026-12-20: "drop 47-50"
+_SETASIDE = G_('Our defining character •', 'The table Anyone may be invited', 'Scripture The Bible: common ground', 'Empowered to serve at the table',  # Micah, 2026-12-20: "drop 59-62"
+                "What's beautiful here?",  # Micah, 2026-12-20: "drop 47-50"
                 'Unity is recognizing that priesthood', 'Where we narrowed it', 'None of this was ours alone', 'One of the two great Reformers', 'It is catholic.',
                 'Every believer a priest.', 'whoever comes out of the water of baptism', 'Being a royal priesthood', 'so soon as they have believingly been immersed', 'No one sings for you.',  # Micah, 2026-12-20: "drop 61, 63, 65, 67, 68, 75, 76, 79, 81, 82"
                 'One movement for unity, three churches.',  # Micah, 2026-12-20: "Drop 29 three churches"
@@ -888,6 +884,7 @@ _SETASIDE = G_("What's beautiful here?",  # Micah, 2026-12-20: "drop 47-50"
                 '1849 The American Christian Missionary Society',  # replaced by TL1/TL2 (2026-12-20)
                 'voiced, not yet extended',  # Micah, 2026-12-20: "Drop slide 11"
                 'But mostly, the priesthood of all believers.', 'Extra points if you can sing this.', 'A second way in', 'Part II Priesthood Our defining character', 'Part III Unity With the whole church')
+_KEPT = G_('The distinction of clergy and laity', 'And hast made us unto our God kings and priests', 'practiced today as a microcosm.', 'creation is renewed')   # Micah, 2026-12-20: "make 63-66 into a side path"
 _CARRY = [P("What's worth carrying forward?").replace('<aside class=notes>', '<aside class=notes>Ask the room first; then my answer (Micah, 2026-12-20): the four ways of unity, the emphasis on priesthood, and embodying God&rsquo;s future. ', 1),
           P('And: openness to all that is truly rational.'), P('An openness to the future, to discovery, to science.'), P('Remain open. Study for yourself.')]
 _missing = [(i, _plain(x)[:80]) for i, x in enumerate(_POOL) if i not in _used]
@@ -897,7 +894,8 @@ _REHANG = {'Two ways not to become a sect': 'The Reformation: every believer a p
            'Who may ordain?': 'Who wrote this?',
            # their slides were dropped (2026-12-20); each path moves to the spine slide before
            'Your questions': 'The Church of Christ is everyone who has faith in Christ.', 'Wright on unity': 'The Reformation: every believer a priest.',
-           'Campbell on unity': 'The Reformation: every believer a priest.', 'Kings and priests, 1830': 'Scripture The Bible: common ground'}
+           'Campbell on unity': 'The Reformation: every believer a priest.', 'Kings and priests, 1830': 'Who wrote this?',
+           'Who may serve?': 'Who wrote this?', 'The church as a microcosm': 'Who wrote this?', 'Practicing the future today': 'Who wrote this?'}
 SIDEPATHS[:] = [(lab, ch, _REHANG.get(lab, aft), sl) for lab, ch, aft, sl in SIDEPATHS]
 S[:] = NEW   # the lead-in side path 'Who may have the Word?' dropped (Micah, 2026-12-20: "drop the side path off of 5"); its slides stay in _LEADIN
 # 'The first way in' dropped (Micah, 2026-12-20: "drop 'the first way in', i think it's redundant now"); its slides stay set aside in _FIRST
@@ -911,6 +909,8 @@ SIDEPATHS.insert(0, SIDEPATHS.pop())
 OWN('Openness', 'O', 'Our movement carried them forward', _CARRY)   # Micah, 2026-12-20: "62-65 make a side path"
 SIDEPATHS.insert(0, SIDEPATHS.pop())   # first off its slide, ahead of Creeds as tests and Deism
 SIDEPATHS.insert(0, SIDEPATHS.pop(next(k for k, x in enumerate(SIDEPATHS) if x[0] == 'What I admire')))   # What I admire first, then Openness
+OWN('We kept it', 'K', 'Who wrote this?', _KEPT)
+SIDEPATHS.insert(0, SIDEPATHS.pop())   # first off its slide
 OWN('To close', 'C', 'every voice raised in song', _CLOSE)   # off the last thesis slide (Micah, 2026-12-20: "yes")
 
 # insert each path after its Chapter 12 slide, after any paths already hanging there

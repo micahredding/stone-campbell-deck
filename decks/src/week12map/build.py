@@ -9,6 +9,7 @@ sys.path.insert(0, os.path.join(_H, '..'))
 import mapdeck, resources as R
 
 SIDE = [   # (label, first-slide anchor, last-slide anchor)
+    ('We kept it', '<!--spK-a-->', '<!--spK-b-->'),   # Micah, 2026-12-20: "make 63-66 into a side path" (first off 'Who wrote this?')
     # Micah, 2026-12-18: "I don't think we'll do the lead-in. It might become a side path." (hangs off the title)
     # 'Who may have the Word?' dropped (Micah, 2026-12-20: "drop the side path off of 5")
     # Micah, 2026-12-18: "Put all the side paths up, as side paths. I'll look over them and see." Copied from earlier chapters
