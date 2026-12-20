@@ -65,6 +65,8 @@ SRC = {
     'err': os.path.join(T, 'errett-our-position-young1904.txt'),
     'ga08': os.path.join(T, 'lipscomb-ga1908-p56.txt'),
     'ga07': os.path.join(T, 'lipscomb-ga1907-p457.txt'),
+    'cr44': os.path.join(X, 'Campbell-Rice Debate 1844 (debatebetweenrev00camp).txt'),
+    'lima': os.path.join(T, 'lima-1982-excerpts.txt'),
     # added 2026-12-18 (the split research push)
     'ferg': os.path.join(X, 'The Encyclopedia of the Stone-Campbell Movement (Douglas A. Foster).md'),
     'ce07': os.path.join(P, 'Christian-Evangelist', 'Christian-Evangelist vol 44 1907 alt scan (archive.org christianevange44unse, OCR).txt'),

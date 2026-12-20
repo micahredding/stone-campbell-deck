@@ -579,6 +579,43 @@ HANG('Garrison, 1891', 'Chapter 11', 'The motto turned around', LIFT('week11', '
 HANG('The reform continues', 'Chapter 11', 'Fossilization', LIFT('week11', 'The reform continues', 'ours to continue in our time'))
 HANG('Deism, Atheism, Skepticism', 'Chapter 11', 'But for it Deism, Atheism, and Scepticism', LIFT('week11', 'data-a=deism'))
 
+# ---------- UNITY WITH THE WHOLE BODY: FOUR WAYS (Micah, 2026-12-20) ----------
+# "I'm trying to capture the idea of unity with the whole body of Christ, and I think what ultimately is 4 different ways. One is Thomas
+# Campbell's way. We recognize it. We recognize that it exists. The Church of Christ consists of everyone who has faith in Christ. 2 is the
+# way in which we carry on these concerns that are universal concerns in the body of Christ. They are particularly potent in Protestantism,
+# but they go all the way back to the root of our faith. 3 is that if people ever want to join with us in visible unity. Yeah. Or join with
+# each other in visible unity. I don't think it will be on the basis of creeds, which most churches already share and aren't uniting them.
+# It will be on the basis of, first of all, this recognition and an understanding of that our unity consists in the fact that we profess
+# that Jesus is the Christ. And 4, we have these practices that attempt to embody that unity. And those practices are also the ecumenical
+# practices. They are the ones that have been already part of the story of the universal church and the ecumenical movements within it."
+# Placed in the CONSOLIDATED spine below (section "Catholic, open, embodied").
+_M4 = 'Micah (2026-12-20): '
+FOUR = LIST('Unity with the whole Body of Christ', 'Four ways', [
+    '<span style="color:var(--gold)">1.</span> We ' + G('recognize') + ' it.',
+    '<span style="color:var(--gold)">2.</span> We ' + G('carry') + ' the whole church&rsquo;s concerns.',
+    '<span style="color:var(--gold)">3.</span> We offer a ' + G('ground') + ' for visible unity.',
+    '<span style="color:var(--gold)">4.</span> We ' + G('practice') + ' it.'],
+  'Four clicks. ' + _M4 + '&ldquo;I&rsquo;m trying to capture the idea of unity with the whole body of Christ, and I think what ultimately is 4 different ways.&rdquo; One slide for each follows.',
+  size='clamp(32px,6.6vmin,86px)', gap='2.6vmin')
+WAY1 = CARD('1. We recognize it.<br>' + G('The Church of Christ is everyone who has faith in Christ.'),
+  _M4 + '&ldquo;One is Thomas Campbell&rsquo;s way. We recognize it. We recognize that it exists. The Church of Christ consists of everyone who has faith in Christ.&rdquo; Proposition 1: &ldquo;all those in every place that profess their faith in Christ.&rdquo; Recognition, not creation: the unity is already there.', 'Four ways &middot; 1')
+WAY2 = CARD('2. We carry the whole church&rsquo;s concerns.<br>' + G('Strongest in Protestantism, rooted in the faith itself.'),
+  _M4 + '&ldquo;2 is the way in which we carry on these concerns that are universal concerns in the body of Christ. They are particularly potent in Protestantism, but they go all the way back to the root of our faith.&rdquo; Conscience, the priesthood, Scripture in every hand, reason, the table: not ours alone.', 'Four ways &middot; 2')
+WAY3 = CARD('3. If Christians ever unite visibly,<br>' + G('it will not be on creeds.'),
+  _M4 + '&ldquo;3 is that if people ever want to join with us in visible unity&hellip; Or join with each other in visible unity. I don&rsquo;t think it will be on the basis of creeds, which most churches already share and aren&rsquo;t uniting them.&rdquo; Say aloud: most churches already confess the Nicene Creed, and it has not made them one table.', 'Four ways &middot; 3')
+CONF3 = QK('&ldquo;We receive men of all denominations under heaven &mdash; of all sects and parties, who will make ' + GOLDQ('the good confession, on which Jesus Christ builded his church.') + '&rdquo;',
+  'Alexander Campbell, <i>Campbell&ndash;Rice Debate</i> (1844), p. 784', 'The good confession', 'cr44',
+  'The confession: Peter&rsquo;s, &ldquo;Thou art the Christ, the Son of the living God&rdquo; (Matt. 16:16). Campbell, same debate, p. 505: &ldquo;Our bond of union is not opinion, nor unity of opinion. It is one Lord, one faith, one baptism, one Spirit, one hope, one God and Father of all.&rdquo; And <i>The Christian System</i>, p. 122: &ldquo;The belief of this one fact, and submission to ONE INSTITUTION expressive of it, is all that is required of Heaven to admission into the church.&rdquo; Research: database, <i>The Good Confession and the Ground of Unity</i> (quote bank N9, U6, N8).',
+  size='clamp(38px,7.8vmin,100px)', width='28ch')
+WAY3B = CARD('It will be on recognition,<br>' + G('and the confession that Jesus is the Christ.'),
+  _M4 + '&ldquo;It will be on the basis of, first of all, this recognition and an understanding of that our unity consists in the fact that we profess that Jesus is the Christ.&rdquo; Walter Scott: the creed of the church is the Messiahship; &ldquo;By a series of negations, I might exclude every creed in Christendom&hellip; but I would arrive at the above at last&rdquo; (<i>The Messiahship</i>, 1859, p. 275).', 'Four ways &middot; 3')
+WAY4 = CARD('4. Our practices embody that unity,<br>' + G('and they are the ecumenical practices.'),
+  _M4 + '&ldquo;And 4, we have these practices that attempt to embody that unity. And those practices are also the ecumenical practices. They are the ones that have been already part of the story of the universal church and the ecumenical movements within it.&rdquo; Next: the World Council of Churches on the Supper; then Vatican II on the people&rsquo;s participation; then our practices one by one. Research: database, <i>Arguments/The Ecumenical Movement Recommends Our Practices</i>.', 'Four ways &middot; 4')
+LIMA4 = QK('&ldquo;As the eucharist celebrates the resurrection of Christ, ' + GOLDQ('it is appropriate that it should take place at least every Sunday.') + '&rdquo;',
+  'World Council of Churches, Faith and Order, <i>Baptism, Eucharist and Ministry</i> (Lima, 1982), Eucharist &sect;31', 'Every Lord&rsquo;s day', 'lima',
+  'The ecumenical movement&rsquo;s best-known text: Protestant, Orthodox and Catholic theologians together. Also Lima, Baptism &sect;6: &ldquo;Our common baptism, which unites us to Christ in faith, is thus a basic bond of unity.&rdquo; The Disciples&ndash;Catholic dialogue (1992, &sect;8) describes our movement as coming &ldquo;from the desire to lead the Church towards a unity rooted in the weekly celebration of the Lords Supper.&rdquo; Honest limits: Lima is a convergence text, not a decision of any church; it expects an ordained minister to preside, and it says baptism &ldquo;is an unrepeatable act.&rdquo; Australia&rsquo;s Churches of Christ answered Lima: we &ldquo;celebrate the Lord&rsquo;s supper at least each Sunday (&sect;31).&rdquo;',
+  size='clamp(40px,8.2vmin,104px)', width='26ch')
+
 # ---------- CONSOLIDATED (Micah, 2026-12-20) ----------
 # "I think we need: Victor Glover intro. Beginning end. / Quiz on shape notes. Need a simpler picture of these shapes on a staff. /
 # The Story of Singing as I would have told it / The shape of all the stories as I would have told it / What is the Church of Christ /
@@ -651,10 +688,15 @@ NEW = [
   P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('And so I am in communion with'), P('A movement of reform, carrying forward'),
   # Unpacking it: catholic; open to the whole Body; open to all that is truly rational; embodied in our practices
   MARK('sec-catholic', P('every voice raised in song')),
-  P('None of this was ours alone'), P('The Reformation: every believer a priest.'), P('Who wrote this?'), P('It is catholic.'),
-  P('Unity is recognizing that priesthood'), P('One of the two great Reformers'), P('It is the image of Christ the Christian looks for'), P('Where we narrowed it'),
+  # open to all that is truly rational
   P('And: openness to all that is truly rational.'), P('An openness to the future, to discovery, to science.'), P('open to all that is truly rational.'),
   P('This creed system has been the fruitful source'), P('Remain open. Study for yourself.'), P('creation is renewed'),
+  # open to the whole Body of Christ: four ways (Micah, 2026-12-20)
+  FOUR,
+  WAY1, P('Unity is recognizing that priesthood'), P('It is the image of Christ the Christian looks for'), P('Where we narrowed it'),
+  WAY2, P('None of this was ours alone'), P('The Reformation: every believer a priest.'), P('One of the two great Reformers'), P('It is catholic.'),
+  WAY3, CONF3, WAY3B,
+  WAY4, LIMA4, P('Who wrote this?'),
   P('Every believer a priest.'), P('whoever comes out of the water of baptism'), P('Our defining character •'),
   P('The table Anyone may be invited'), P('Being a royal priesthood'), P('Scripture The Bible: common ground'), P('And hast made us unto our God kings and priests'),
   P('practiced today as a microcosm.'), P('so soon as they have believingly been immersed'), P('No one sings for you.'), P('Our practices •'),
