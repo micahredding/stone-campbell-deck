@@ -816,7 +816,6 @@ NEW = [
   # Open questions: our divorce
   P('How did one movement become three churches?'), DLINFO, TL1,   # DLINFO: Micah, 2026-12-20, "after 22"
    LIP(SANDCREEK), TL2, LIP(P('I do not know a more fearful sin')), LIP(P('If there is a real division')),   # SPLIT2 moved after the instrument (Micah, 2026-12-20)
-  P('One movement for unity, three churches.'),
   CARD('Two issues that went<br>' + G('to the heart of our movement.'), 'Micah (2026-12-20). The missionary societies, and instrumental music. Both are about the priesthood of the people: who governs, and who sings.', 'Our divorce'),
   MARK('sec-soc', _SOCQ)] + [_socpic(x) for x in _SOC if x is not CWBM and not any(k in x for k in ('I was president of a missionary society', 'Campbell, its president', 'but it was bad for my people'))] + [   # McGarvey set aside (Micah, 2026-12-20: "drop 33"); Campbell as president, the CWBM and Cassius dropped (Micah, 2026-12-20)
   MARK('sec-instr', _INSQ)] + _INSTR + [
@@ -873,7 +872,8 @@ _sp = {lab: sl for lab, ch, aft, sl in SIDEPATHS}
 _WRONG = G_('What went wrong?', 'Candidates •', 'The motto turned around') + _sp['Garrison, 1891'] + G_('The rulebook "makes the Bible', 'premature fossilization.') + _sp['The reform continues'] + G_('Make anything else a term of communion')
 SIDEPATHS[:] = [x for x in SIDEPATHS if x[0] not in ('Garrison, 1891', 'The reform continues')]
 # set aside: section titles of the old order and the old quiz picture
-_SETASIDE = G_('open to all that is truly rational.', 'This creed system has been the fruitful source',  # Micah, 2026-12-20: "drop 67 68"
+_SETASIDE = G_('One movement for unity, three churches.',  # Micah, 2026-12-20: "Drop 29 three churches"
+                'open to all that is truly rational.', 'This creed system has been the fruitful source',  # Micah, 2026-12-20: "drop 67 68"
                 '1849 The American Christian Missionary Society',  # replaced by TL1/TL2 (2026-12-20)
                 'voiced, not yet extended',  # Micah, 2026-12-20: "Drop slide 11"
                 'But mostly, the priesthood of all believers.', 'Extra points if you can sing this.', 'A second way in', 'Part II Priesthood Our defining character', 'Part III Unity With the whole church')
