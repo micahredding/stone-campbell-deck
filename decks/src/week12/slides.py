@@ -182,9 +182,9 @@ A(CARD('Worship is not something we watch.<br>' + G('We take part, with our own 
   _W + '&ldquo;How this move to ensure that worship is not just something we observe, but something we participate in, with our own voice, how that continues, and will continue.&rdquo;', 'It continues'))
 # The shape of all the stories
 A(LIST('The shape of all the stories', 'The church&rsquo;s universal values<br>' + G('have always been hard to live out.'), [
-    'Freedom of conscience', 'The priesthood of all', 'Science and reason', 'Unity in Christ'],
-  'Four clicks. ' + _W + '&ldquo;There are universal values of the church, such as freedom of conscience, the priesthood of all, science and reason, the unity in Christ, that have always been difficult to live out in practice.&rdquo;',
-  size='clamp(30px,6.4vmin,84px)', gap='2.4vmin'))
+    'Freedom of conscience', 'The priesthood of all', 'Science and reason', 'Unity in Christ', 'The future'],   # 'The future': Micah, 2026-12-20, "add future to 44 as well"
+  'Five clicks. ' + _W + '&ldquo;There are universal values of the church, such as freedom of conscience, the priesthood of all, science and reason, the unity in Christ, that have always been difficult to live out in practice.&rdquo; The fifth, the future, added at Micah&rsquo;s word (2026-12-20), as on &ldquo;What is our Church of Christ?&rdquo;',
+  size='clamp(28px,5.6vmin,74px)', gap='2vmin'))
 A(LIST('The shape of all the stories', 'Reformers in every era<br>' + G('pushed them forward.'), [
     'Often Protestants, like ' + G('Luther.'),
     'Sometimes, as Benedict told us last week, in what we think of as secular: ' + G('the scientific revolution, the Enlightenment.')],
