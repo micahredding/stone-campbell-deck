@@ -36,16 +36,16 @@ SIDE = [   # (label, first-slide anchor, last-slide anchor)
 ]
 SECTIONS = [   # Micah, 2026-12-20: the consolidated order
     ('Opening', 'data-a=sec-open'),
-    ('The story of singing', 'data-a=sec-singing'),
-    ('The shape of all the stories', 'data-a=sec-shape2'),
-    ('What is the Church of Christ?', 'data-a=sec-thesis'),
-    ('Catholic, open, embodied', 'data-a=sec-catholic'),
-    ("What's beautiful here", 'data-a=sec-beautiful'),
-    ('Our class questions', 'data-a=sec-questions'),
+    ('Singing', 'data-a=sec-singing'),
+    ('All the stories', 'data-a=sec-shape2'),
+    ('Church of Christ', 'data-a=sec-thesis'),
+    ('Catholic', 'data-a=sec-catholic'),
+    ('Beautiful', 'data-a=sec-beautiful'),
+    ('Questions', 'data-a=sec-questions'),
     ('Women', 'data-a=sec-women'),
-    ('Our divorce', 'data-a=sec-divorce'),
-    ('The missionary societies', 'data-a=sec-soc'),
-    ('Instrumental music', 'data-a=sec-instr'),
+    ('Divorce', 'data-a=sec-divorce'),
+    ('Societies', 'data-a=sec-soc'),
+    ('Instrument', 'data-a=sec-instr'),
     ('Close', 'data-a=sec-close'),
 ]
 _src = open(os.path.join(_H, '..', 'week12', 'build_sources.py')).read()
