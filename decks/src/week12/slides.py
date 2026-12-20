@@ -293,7 +293,7 @@ A(CARD(G('It is catholic.'),
   'Lowercase, in the Creed&rsquo;s sense: &ldquo;one holy catholic and apostolic church&rdquo; (Chapter 10, from the Orthodox baptismal service). Belonging to the whole. The Last Will (Part I) pointed here: &ldquo;sink into union with the Body of Christ at large.&rdquo; Say so aloud: not &ldquo;Roman Catholic.&rdquo; Micah (2026-12-13): &ldquo;It is Catholic.&rdquo;', ''))
 
 # ---------- THE THESIS ----------
-A(CARD('What is<br>' + G('the Church of Christ?'), 'The question the class began with, in our name.', 'The thesis').replace('<section class="slide', '<section data-a=sec-thesis class="slide', 1))
+A(CARD('What is<br>' + G('the Church of Christ?'), 'The question the class began with, in our name.', 'The thesis', ';font-size:clamp(64px,15vmin,190px);line-height:1.05').replace('<section class="slide', '<section data-a=sec-thesis class="slide', 1))   # larger: Micah, 2026-12-20
 A(SIDE(QK('&ldquo;That the Church of Christ upon earth is essentially, intentionally, and constitutionally one; consisting of ' + GOLDQ('all those in every place that profess their faith in Christ') + '&hellip;&rdquo;',
      DA + ', Proposition 1', 'Thomas Campbell&rsquo;s answer', 'da',
      'The sentence continues: &ldquo;and obedience to him in all things according to the Scriptures, and that manifest the same by their tempers and conduct, and of none else.&rdquo; The Prologue: our name is &ldquo;not a founder&rsquo;s name, not a doctrine&rsquo;s name, just whose church it is.&rdquo; Check against the class site&rsquo;s full text before class.'), TC))
@@ -839,7 +839,7 @@ NEW = [
   P('toward democratizing the means of worship'), P('Bibles in every language:'), P('insisting, to a fault'), P('Worship is not something we watch'),
   # The shape of all the stories
   MARK('sec-shape2', SECT('', 'The Shape of All the Stories', 'As I would have told it', 'Micah (2026-12-18, 2026-12-20).')),
-  P('have always been hard to live out'), P('Reformers in every era'), P('Our movement carried them forward'),   # the 'We are catholic' copy dropped (Micah, 2026-12-20: "drop 47-50")
+  P('have always been hard to live out'), P('Reformers in every era'), P('Our movement carried them forward'), BOTHQ.replace('<aside class=notes>', '<aside class=notes>A copy (Micah, 2026-12-20: &ldquo;put another What is beautiful here what do we carry forward&rdquo;). ', 1), FOUR.replace('<aside class=notes>', '<aside class=notes>A copy, the summary before the four ways (Micah, 2026-12-20: &ldquo;before 48, put a copy of the four ways summary slide&rdquo;). ', 1),   # the 'We are catholic' copy dropped (Micah, 2026-12-20: "drop 47-50")
 
   # Unpacking it: catholic; open to the whole Body; open to all that is truly rational; embodied in our practices
   # Our class questions (Micah, 2026-12-20: "I think this take on the story is what I find beautiful here. The four ways of unity, the
@@ -857,7 +857,8 @@ NEW = [
     # Our practices after way 4: Micah, 2026-12-20, "move 73 after 67"; Every Lord's day (LIMA4) and Who wrote this? dropped ("drop 57-58")
   # Micah, 2026-12-20: "make 63-66 into a side path, drop 59-62": the priesthood slides set aside; "We kept it" and the future are the side path 'We kept it' off 'Who wrote this?'
   # What is the Church of Christ? (moved to the end, before the closing url: Micah, 2026-12-20, "48-53 move to the end of the slide deck")
-  P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('Irenaeus Gregory of Nyssa'), CARD('What is<br>' + G('<i>our</i> Church of Christ?'), 'Micah (2026-12-20): a title slide like &ldquo;What is the Church of Christ?&rdquo; Pause; then the answer.', 'The thesis'), P('What is our Church of Christ? An embodiment of the deepest values'), P('every voice raised in song'),   # Micah, 2026-12-20: "then 64 goes after 55"
+  P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('Irenaeus Gregory of Nyssa'), CARD('What is<br>' + G('<i>our</i> Church of Christ?'), 'Micah (2026-12-20): a title slide like &ldquo;What is the Church of Christ?&rdquo; Pause; then the answer.', 'The thesis', ';font-size:clamp(64px,15vmin,190px);line-height:1.05'), P('What is our Church of Christ? An embodiment of the deepest values'), P('every voice raised in song'),   # Micah, 2026-12-20: "then 64 goes after 55"
+  BOTHQ.replace('<aside class=notes>', '<aside class=notes>A copy, at the end (Micah, 2026-12-20). ', 1),
   # close
   MARK('sec-close', P('stone-campbell'))]
 _BLACK = [i for i, x in enumerate(_POOL) if not _plain(x).strip()]
