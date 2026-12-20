@@ -676,6 +676,17 @@ HOLQ2 = QK('&ldquo;Do you think it was a mere accident with no meaning attached,
   'Her closing question. Then: &ldquo;I am at present making a study of the &lsquo;woman question,&rsquo; and I want to look at it from every possible standpoint. Indeed, it is my custom to study every side of any question that may come before me, in order that I may not mentally grow one-sided.&rdquo; (Remain open; study for yourself.) Earlier, against Bunner: he wrote &ldquo;as if a woman&rsquo;s standpoint and a scriptural standpoint were quite two different things.&rdquo; Mother of seven at the time (&ldquo;the oldest just twelve&rdquo;).',
   size='clamp(36px,7.4vmin,96px)', width='30ch')
 
+# Micah, 2026-12-20: "Include her quotes on a slide. Put his on a side path slide. We probably won't get into the back and forth on it."
+HOLPENT = QK('&ldquo;The women were present on the day of Pentecost at that mighty outpouring of the spirit and ' + GOLDQ('men and women alike were equally blessed') + ' with that wonderful baptism that enabled them to speak with tongues and to prophesy. It certainly cannot be said that women did not speak in public on at least one occasion in the New Testament&hellip;&rdquo;',
+  'Silena Moore Holman &middot; <i>Gospel Advocate</i>, October 10, 1888', 'Holman on Pentecost', 'hol88b',
+  'The sentence ends: &ldquo;where there were as many as one hundred and twenty persons present when they began, and a much larger number when they quit.&rdquo; Her proof: Acts 2:4, &ldquo;they were all filled,&rdquo; with Acts 1:14, &ldquo;these all continued&hellip; with the women.&rdquo; Then Peter &ldquo;told them that the time had come when the Lord had promised he would pour out his Spirit on all flesh; when the sons and the daughters should prophesy.&rdquo; Also: &ldquo;I never could understand how a man could say that woman shall not tell the story of the cross, when she received her commission to do so from the Savior&rsquo;s own lips.&rdquo; Her close: &ldquo;let us, in all charity, and brotherly kindness, at least give each other the credit of being sincere in our convictions, and conscientious in our interpretations.&rdquo; Lipscomb&rsquo;s answer is the side path (down arrow), if asked.',
+  size='clamp(30px,6.2vmin,80px)', width='36ch')
+DLPENT = QK('&ldquo;Well if our sister will look back into the first chapter she will see ' + GOLDQ('the all did not include the women.') + '&hellip; Now it is not certain a single woman was present, if so they were in addition to the all mentioned.&rdquo;',
+  'David Lipscomb, &ldquo;Women in the Church&rdquo; &middot; <i>Gospel Advocate</i>, November 21, 1888', 'Lipscomb answers', 'dl88',
+  'Omitted at the ellipsis: his reading of Acts 1:14, &ldquo;These all (apostles) continued with one accord in prayer and supplication, with the women and Mary the mother of Jesus and his brethren,&rdquo; &ldquo;showing that these all were the apostles, and the women and the mother of Jesus and his brethren are in addition to these all&rdquo;; so the &ldquo;all&rdquo; filled at Pentecost (Acts 2:4) were the men. He goes on: &ldquo;This last is positive and there is not the shadow of ground for saying a woman spoke on this occasion&rdquo;; and &ldquo;There is no doubt women received spiritual gifts during the apostolic age, but not the least evidence that these led her to speak in public.&rdquo; Both read the same verse, Acts 1:14, the opposite ways: an inference either way (Proposition 6).',
+  size='clamp(34px,7vmin,90px)', width='30ch')
+OWN('Lipscomb answers', 'L', 'Holman on Pentecost', [DLPENT])
+
 # ---------- CONSOLIDATED (Micah, 2026-12-20) ----------
 # "I think we need: Victor Glover intro. Beginning end. / Quiz on shape notes. Need a simpler picture of these shapes on a staff. /
 # The Story of Singing as I would have told it / The shape of all the stories as I would have told it / What is the Church of Christ /
@@ -742,7 +753,7 @@ NEW = [
   P('The threads we left hanging'),
   # Open questions: women
   MARK('sec-women', P('What about women?')), P('all exhorted with great effect'), P('Of this sort was Phebe'),
-  P('When each church first ordained a woman'), P('A Methodist preacher'), CRANK, HOLMAN, HOLQ1, HOLQ2, P('The women organize'), P('as quiet as the rising sun'), P('We lost it in the divorce.'),
+  P('When each church first ordained a woman'), P('A Methodist preacher'), CRANK, HOLMAN, HOLQ1, HOLQ2, HOLPENT, P('The women organize'), P('as quiet as the rising sun'), P('We lost it in the divorce.'),
   # Open questions: our divorce
   P('How did one movement become three churches?'), P('1849 The American Christian Missionary Society'), P('If there is a real division'), P('I do not know a more fearful sin'),
   P('One movement for unity, three churches.'),
@@ -816,6 +827,7 @@ OWN('Burlington, 1819', 'B', 'Where we narrowed it', _BURL)
 OWN('What went wrong?', 'W', 'One movement for unity, three churches.', _WRONG)
 OWN('Toward each other again', 'T', 'We divided over the one thing everyone does together', _TOWARD)
 OWN('To close', 'C', 'creation is renewed', _CLOSE)
+
 # insert each path after its Chapter 12 slide, after any paths already hanging there
 _side = [False] * len(S)
 for _label, _ch, _after, _sl in SIDEPATHS:
