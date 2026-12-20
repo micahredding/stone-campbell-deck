@@ -616,6 +616,36 @@ LIMA4 = QK('&ldquo;As the eucharist celebrates the resurrection of Christ, ' + G
   'The ecumenical movement&rsquo;s best-known text: Protestant, Orthodox and Catholic theologians together. Also Lima, Baptism &sect;6: &ldquo;Our common baptism, which unites us to Christ in faith, is thus a basic bond of unity.&rdquo; The Disciples&ndash;Catholic dialogue (1992, &sect;8) describes our movement as coming &ldquo;from the desire to lead the Church towards a unity rooted in the weekly celebration of the Lords Supper.&rdquo; Honest limits: Lima is a convergence text, not a decision of any church; it expects an ordained minister to preside, and it says baptism &ldquo;is an unrepeatable act.&rdquo; Australia&rsquo;s Churches of Christ answered Lima: we &ldquo;celebrate the Lord&rsquo;s supper at least each Sunday (&sect;31).&rdquo;',
   size='clamp(40px,8.2vmin,104px)', width='26ch')
 
+# ---------- WHAT I ADMIRE (Micah, 2026-12-20, dictated) ----------
+# "This is what I admire about this story. The story of people who were willing to break through barriers to try to recognize the unity of
+# the body of Christ. People who are willing to take risks, to go against religious authorities. People who were willing to fight violence
+# itself to try to bring about unity. People who were willing to go to great lengths to recognize the priesthood of all believers, to affirm,
+# to recognize their freedom of conscience, and try to extend unity with them across that freedom. People who are willing to sacrifice their
+# own institutions, the things that they had themselves built, to pursue that unity. A tradition of challenging and critiquing tradition. [...]
+# Most fundamentally, a tradition, a movement of people who were willing at any point to challenge everything that had come before. To
+# challenge and reconsider. To open themselves to all that was truly rational. And to open themselves to the entirety of the body of Christ.
+# And to imagine that it was bigger and broader and wilder than most others had dared to dream."
+# ([...]: a few lines the dictation picked up from elsewhere, left out.)
+_MA = 'Micah (2026-12-20): '
+ADMIRE = CARD('This is what I admire<br>' + G('about this story.'),
+  _MA + '&ldquo;This is what I admire about this story.&rdquo; Your own answer to the question we asked at the end of every chapter; the class gets its turn next.', 'What I find beautiful')
+PEOPLE = LIST('What I admire', 'People who were willing', [
+    'to break through barriers to ' + G('recognize the unity') + ' of the body of Christ.',
+    'to take risks, to go ' + G('against religious authorities.'),
+    'to ' + G('fight violence itself') + ' to bring about unity.',
+    'to go to great lengths to recognize ' + G('the priesthood of all believers.'),
+    'to affirm ' + G('freedom of conscience,') + ' and extend unity across it.',
+    'to ' + G('sacrifice their own institutions,') + ' the things they had built.'],
+  'Six clicks. ' + _MA + '&ldquo;The story of people who were willing to break through barriers to try to recognize the unity of the body of Christ. People who are willing to take risks, to go against religious authorities. People who were willing to fight violence itself to try to bring about unity. People who were willing to go to great lengths to recognize the priesthood of all believers, to affirm, to recognize their freedom of conscience, and try to extend unity with them across that freedom. People who are willing to sacrifice their own institutions, the things that they had themselves built, to pursue that unity.&rdquo; From the semester: Cane Ridge&rsquo;s one table; Thomas Campbell before his synod and Stone before his; Campbell&rsquo;s <i>Address on War</i> (1848) and Lipscomb&rsquo;s refusal to fight; Brush Run ordaining its own; the Springfield Presbytery willing itself to die (1804); the Mahoning Association dissolving itself (1830).',
+  size='clamp(26px,5.6vmin,72px)', gap='1.8vmin')
+CHALLENGE = CARD('A tradition of challenging<br>' + G('and critiquing tradition.'), _MA + '&ldquo;A tradition of challenging and critiquing tradition.&rdquo;', 'What I admire')
+FUNDAMENTAL = LIST('Most fundamentally', 'A movement willing, at any point,<br>' + G('to challenge everything that had come before.'), [
+    'To challenge and reconsider.', 'To open themselves to ' + G('all that was truly rational.'), 'To open themselves to ' + G('the entirety of the body of Christ.')],
+  'Three clicks. ' + _MA + '&ldquo;Most fundamentally, a tradition, a movement of people who were willing at any point to challenge everything that had come before. To challenge and reconsider. To open themselves to all that was truly rational. And to open themselves to the entirety of the body of Christ.&rdquo;',
+  size='clamp(30px,6.2vmin,80px)', gap='2.4vmin').replace('class=litany style="text-align:left;', 'class=litany style="text-align:center;', 1)
+WILDER = CARD('And to imagine it was bigger and broader and wilder<br>' + G('than most others had dared to dream.'),
+  _MA + '&ldquo;And to imagine that it was bigger and broader and wilder than most others had dared to dream.&rdquo; Our wild democracy. Let it land; then the class&rsquo;s turn.', 'What I admire')
+
 # ---------- CONSOLIDATED (Micah, 2026-12-20) ----------
 # "I think we need: Victor Glover intro. Beginning end. / Quiz on shape notes. Need a simpler picture of these shapes on a staff. /
 # The Story of Singing as I would have told it / The shape of all the stories as I would have told it / What is the Church of Christ /
@@ -701,8 +731,9 @@ NEW = [
   P('The table Anyone may be invited'), P('Being a royal priesthood'), P('Scripture The Bible: common ground'), P('And hast made us unto our God kings and priests'),
   P('practiced today as a microcosm.'), P('so soon as they have believingly been immersed'), P('No one sings for you.'), P('Our practices •'),
   # That's what I find beautiful here
-  MARK('sec-beautiful', CARD('That&rsquo;s what I find<br>' + G('beautiful here.'), 'Micah (2026-12-20): &ldquo;That&rsquo;s what I find beautiful here.&rdquo; My own answer first: catholic, open, embodied; and at the center, the priesthood. Then the class&rsquo;s turn (next section).', 'What I find beautiful')),
-  P('Empowered to serve at the table'), P('The distinction of clergy and laity'), P('But mostly, the priesthood of all believers.'),
+  MARK('sec-beautiful', ADMIRE), PEOPLE, CHALLENGE,
+  P('Empowered to serve at the table'), P('The distinction of clergy and laity'),
+  FUNDAMENTAL, WILDER,
   # Our class questions
   MARK('sec-questions', CARD('Our class<br>' + G('questions.'), 'Micah (2026-12-20): &ldquo;Class questions was what is beautiful here what do we carry forward.&rdquo; The two questions asked at the end of every chapter; now for the whole semester. Ask the room.', 'Every chapter')),
   P("What's beautiful here?"), P("What's worth carrying forward?"),
@@ -735,7 +766,7 @@ _sp = {lab: sl for lab, ch, aft, sl in SIDEPATHS}
 _WRONG = G_('What went wrong?', 'Candidates •', 'The motto turned around') + _sp['Garrison, 1891'] + G_('The rulebook "makes the Bible', 'premature fossilization.') + _sp['The reform continues'] + G_('Make anything else a term of communion')
 SIDEPATHS[:] = [x for x in SIDEPATHS if x[0] not in ('Garrison, 1891', 'The reform continues')]
 # set aside: section titles of the old order and the old quiz picture
-_SETASIDE = G_('Extra points if you can sing this.', 'A second way in', 'Part II Priesthood Our defining character', 'Part III Unity With the whole church')
+_SETASIDE = G_('But mostly, the priesthood of all believers.', 'Extra points if you can sing this.', 'A second way in', 'Part II Priesthood Our defining character', 'Part III Unity With the whole church')
 _missing = [(i, _plain(x)[:80]) for i, x in enumerate(_POOL) if i not in _used]
 assert not _missing, 'consolidate: slides not placed: %r' % _missing
 # hang-points that moved (Micah's new spine)
