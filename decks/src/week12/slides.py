@@ -577,7 +577,7 @@ HANG('Lunenburg', 'Chapter 10', 'Who is a Christian?', LIFT('week10', 'Side path
 HANG('The whole history of division', 'Chapter 8', 'How one movement became three churches', LIFT('week8', 'Two thousand years of division &middot; 1', until='come together?</span></h2>'))
 HANG('Garrison, 1891', 'Chapter 11', 'The motto turned around', LIFT('week11', 'perpetual progress in the knowledge of our Lord Jesus Christ'))
 HANG('The reform continues', 'Chapter 11', 'Fossilization', LIFT('week11', 'The reform continues', 'ours to continue in our time'))
-HANG('Deism, Atheism, Skepticism', 'Chapter 11', 'But for it Deism, Atheism, and Scepticism', LIFT('week11', 'data-a=deism'))
+HANG('Deism, Atheism, Skepticism', 'Chapter 11', 'And: openness to all that is truly rational.', LIFT('week11', 'data-a=deism'))
 
 # ---------- UNITY WITH THE WHOLE BODY: FOUR WAYS (Micah, 2026-12-20) ----------
 # "I'm trying to capture the idea of unity with the whole body of Christ, and I think what ultimately is 4 different ways. One is Thomas
@@ -831,8 +831,8 @@ NEW = [
   # What's worth carrying forward? My answer: the four ways of unity, the priesthood, embodying God's future
   MARK('sec-carry', P("What's worth carrying forward?").replace('<aside class=notes>', '<aside class=notes>Ask the room first; then my answer (Micah, 2026-12-20): the four ways of unity, the emphasis on priesthood, and embodying God&rsquo;s future. ', 1)),
   # open to all that is truly rational
-  P('And: openness to all that is truly rational.'), P('An openness to the future, to discovery, to science.'), P('open to all that is truly rational.'),
-  P('This creed system has been the fruitful source'), P('Remain open. Study for yourself.'),
+  P('And: openness to all that is truly rational.'), P('An openness to the future, to discovery, to science.'), 
+  P('Remain open. Study for yourself.'),
   # 1. the four ways of unity
   FOUR,
   WAY1, P('Unity is recognizing that priesthood'), P('It is the image of Christ the Christian looks for'), P('Where we narrowed it'),
@@ -864,18 +864,19 @@ _sp = {lab: sl for lab, ch, aft, sl in SIDEPATHS}
 _WRONG = G_('What went wrong?', 'Candidates •', 'The motto turned around') + _sp['Garrison, 1891'] + G_('The rulebook "makes the Bible', 'premature fossilization.') + _sp['The reform continues'] + G_('Make anything else a term of communion')
 SIDEPATHS[:] = [x for x in SIDEPATHS if x[0] not in ('Garrison, 1891', 'The reform continues')]
 # set aside: section titles of the old order and the old quiz picture
-_SETASIDE = G_('1849 The American Christian Missionary Society',  # replaced by TL1/TL2 (2026-12-20)
+_SETASIDE = G_('open to all that is truly rational.', 'This creed system has been the fruitful source',  # Micah, 2026-12-20: "drop 67 68"
+                '1849 The American Christian Missionary Society',  # replaced by TL1/TL2 (2026-12-20)
                 'voiced, not yet extended',  # Micah, 2026-12-20: "Drop slide 11"
                 'But mostly, the priesthood of all believers.', 'Extra points if you can sing this.', 'A second way in', 'Part II Priesthood Our defining character', 'Part III Unity With the whole church')
 _missing = [(i, _plain(x)[:80]) for i, x in enumerate(_POOL) if i not in _used]
 assert not _missing, 'consolidate: slides not placed: %r' % _missing
 # hang-points that moved (Micah's new spine)
-_REHANG = {'Two ways not to become a sect': 'It is catholic.', 'Creeds as tests': 'This creed system has been the fruitful source',
+_REHANG = {'Two ways not to become a sect': 'It is catholic.', 'Creeds as tests': 'And: openness to all that is truly rational.',
            'Who may ordain?': 'Every believer a priest.'}
 SIDEPATHS[:] = [(lab, ch, _REHANG.get(lab, aft), sl) for lab, ch, aft, sl in SIDEPATHS]
 _t = NEW.index(P('One priesthood, one church'))
 S[:] = NEW[:_t + 1] + _LEADIN + NEW[_t + 1:]
-OWN('The first way in', 'F', 'What is our Church of Christ? An embodiment of the deepest values', _FIRST)
+# 'The first way in' dropped (Micah, 2026-12-20: "drop 'the first way in', i think it's redundant now"); its slides stay set aside in _FIRST
 OWN('Burlington, 1819', 'B', 'Where we narrowed it', _BURL)
 OWN('What went wrong?', 'W', 'One movement for unity, three churches.', _WRONG)
 OWN('Toward each other again', 'T', 'We divided over the one thing everyone does together', _TOWARD)

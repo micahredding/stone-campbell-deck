@@ -14,7 +14,6 @@ SIDE = [   # (label, first-slide anchor, last-slide anchor)
     # Micah, 2026-12-18: "Put all the side paths up, as side paths. I'll look over them and see." Copied from earlier chapters
     # in decks/src/week12/slides.py (SIDEPATHS, same order); anchors are invisible comments on the first and last slide.
     # Chapter 12's own (Micah, 2026-12-20: "Consolidate everything around that I think. Or a side path off of that.")
-    ('The first way in', '<!--spF-a-->', '<!--spF-b-->'),
     ('Burlington, 1819', '<!--spB-a-->', '<!--spB-b-->'),
     ('Lipscomb answers', '<!--spL-a-->', '<!--spL-b-->'),
     ('What went wrong?', '<!--spW-a-->', '<!--spW-b-->'),
