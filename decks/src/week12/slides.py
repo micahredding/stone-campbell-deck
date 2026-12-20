@@ -475,7 +475,7 @@ A(QK('&ldquo;The distinction of clergy and laity is not known among us. ' + GOLD
 # Benedict and from our anti-creedal position. I might pull back in AC's idea about creeds as the source of all disbelief. I might point out that
 # in God's future, we will embrace the renewal of creation, and thus implicitly all science and technology."
 A(CARD('And:<br>' + G('openness to all that is truly rational.'),
-  'Micah (2026-12-15): the other thing beautiful here, and worth carrying forward. It comes from two places: Benedict, and our refusal of creeds.', 'What&rsquo;s beautiful here'))
+  'Micah (2026-12-15): the other thing beautiful here, and worth carrying forward. It comes from two places: Benedict, and our refusal of creeds.', 'Catholic, open, embodied'))
 A(BORROW(w11, 'open to all that is truly rational.', 'Borrowed from Chapter 11 as taught. From Benedict.'))
 A(BORROW(w11, 'But for it Deism, Atheism, and Scepticism', 'Borrowed from Chapter 11 as taught. From our refusal of creeds: Campbell thought the creed system, not reason, was what drove people to unbelief. No creed, so nothing true for us to fear.'))
 A(CARD('Remain open.<br>' + G('Study for yourself.'),
@@ -562,8 +562,7 @@ def OWN(label, tag, after, slides):
     slides[0] = _tag(slides[0], '<!--sp%s-a-->' % tag, '')
     slides[-1] = _tag(slides[-1], '<!--sp%s-b-->' % tag, '')
     SIDEPATHS.append((label, 'Chapter 12', after, slides))
-OWN('Instrumental music', 'I', 'How one movement became three churches', _INSTR)
-OWN('The missionary societies', 'S', 'How one movement became three churches', _SOC)
+# (2026-12-20: the instrument and the societies moved to the spine, see CONSOLIDATED below)
 HANG('Two ways not to become a sect', 'Chapter 5', '1804: they gave up their own body', _w5('<h2 style="max-width:none">Two ways not to become a sect</h2>', 'they became Baptists.'))
 HANG('Creeds as tests', 'Chapter 5', 'We would not sacrifice: conscience', _w5('Side path &middot; creeds as tests', 'They may not fence the table.'))
 HANG('Who may ordain?', 'Chapter 6', 'ordained their own minister.', _w5('<div class=eyebrow>Church government &middot; a resource</div>', 'Every other office answers to that'))
@@ -579,10 +578,137 @@ HANG('The whole history of division', 'Chapter 8', 'How one movement became thre
 HANG('Garrison, 1891', 'Chapter 11', 'The motto turned around', LIFT('week11', 'perpetual progress in the knowledge of our Lord Jesus Christ'))
 HANG('The reform continues', 'Chapter 11', 'Fossilization', LIFT('week11', 'The reform continues', 'ours to continue in our time'))
 HANG('Deism, Atheism, Skepticism', 'Chapter 11', 'But for it Deism, Atheism, and Scepticism', LIFT('week11', 'data-a=deism'))
+
+# ---------- CONSOLIDATED (Micah, 2026-12-20) ----------
+# "I think we need: Victor Glover intro. Beginning end. / Quiz on shape notes. Need a simpler picture of these shapes on a staff. /
+# The Story of Singing as I would have told it / The shape of all the stories as I would have told it / What is the Church of Christ /
+# Unpacking that a bit, how we are Catholic, etc. How we open to all the body of Christ, open to all that is truly rational, embodying
+# that in our practices. / That's what I find beautiful here / Our class questions / Open questions: Women / Open questions: Divorce /
+# Two issues that went to the heart of our movement: / The issue of mission societies. How to maintain freedom? How to avoid the
+# influence of money? / The issue of instrumental music. How to avoid replacing the people? How to avoid offending the conscience? /
+# Consolidate everything around that I think. Or a side path off of that."
+# The spine is rebuilt here from the slides above, found by their visible text; every slide not on the spine goes to a side path
+# (or, for section titles that no longer fit, is set aside, listed in _SETASIDE). Nothing above is deleted.
+import html as _html
+def _plain(x):
+    x = re.sub(r'<aside class=notes>.*?</aside>|<style>.*?</style>', ' ', x, flags=re.S)
+    x = _html.unescape(re.sub(r'<[^>]+>', ' ', x)).replace('\u2019', "'").replace('\u2018', "'").replace('\u201c', '"').replace('\u201d', '"')
+    return re.sub(r'\s+', ' ', x)
+_i0 = next(i for i, x in enumerate(S) if 'in their own mouth?' in x)
+_i1 = next(i for i, x in enumerate(S) if 'How did we become a church of priests?' in x)
+_LEADIN = S[_i0:_i1 + 1]
+_POOL = S[:_i0] + S[_i1 + 1:]
+_used = set()
+def P(text):
+    hits = [i for i, x in enumerate(_POOL) if text in _plain(x)]
+    assert len(hits) == 1, 'consolidate: %r matches %d slides: %r' % (text, len(hits), [_plain(_POOL[i])[:80] for i in hits])
+    _used.add(hits[0]); return _POOL[hits[0]]
+
+# the quiz: shapes on a staff (Micah: "a simpler picture")
+def _staff():
+    W, H = 900, 330; top, gap = 70, 26
+    lines = ''.join('<line x1="40" y1="%d" x2="%d" y2="%d" stroke="#e9dfc9" stroke-width="2.4"/>' % (top + k * gap, W - 40, top + k * gap) for k in range(5))
+    clef = '<text x="52" y="%d" font-size="120" fill="#e9dfc9" font-family="serif">&#119070;</text>' % (top + 4 * gap + 14)
+    # fa (triangle), sol (round), la (square), mi (diamond): the four shapes of The Southern Harmony, on the notes F, G, A, B
+    xs = [270, 430, 590, 750]; ys = [top + 3.5 * gap, top + 3 * gap, top + 2.5 * gap, top + 2 * gap]
+    r = 17; gold = '#c9a24a'; out = []
+    out.append('<polygon points="%d,%d %d,%d %d,%d" fill="%s"/>' % (xs[0] - r - 4, ys[0] + r - 2, xs[0] + r + 4, ys[0] + r - 2, xs[0] + r + 4, ys[0] - r - 2, gold))
+    out.append('<ellipse cx="%d" cy="%d" rx="%d" ry="%d" fill="%s" transform="rotate(-20 %d %d)"/>' % (xs[1], ys[1], r + 4, r - 4, gold, xs[1], ys[1]))
+    out.append('<rect x="%d" y="%d" width="%d" height="%d" fill="%s"/>' % (xs[2] - r - 2, ys[2] - r + 4, 2 * r + 4, 2 * r - 8, gold))
+    out.append('<polygon points="%d,%d %d,%d %d,%d %d,%d" fill="%s"/>' % (xs[3] - r - 6, ys[3], xs[3], ys[3] - r + 2, xs[3] + r + 6, ys[3], xs[3], ys[3] + r - 2, gold))
+    for x, y in zip(xs, ys):
+        out.append('<line x1="%d" y1="%d" x2="%d" y2="%d" stroke="%s" stroke-width="3"/>' % (x + r + 3, y, x + r + 3, y - 3.4 * gap, gold))
+    names = '<g class="frag">' + ''.join('<text x="%d" y="%d" text-anchor="middle" font-size="44" font-style="italic" fill="%s" font-family="serif">%s</text>' % (x, top + 4 * gap + 78, gold, n) for x, n in zip(xs, ('fa', 'sol', 'la', 'mi'))) + '</g>'
+    return '<svg viewBox="0 0 %d %d" style="width:min(86vw,140vh);height:auto" role="img" aria-label="Four shape notes on a staff: triangle, round, square, diamond">%s%s%s%s</svg>' % (W, H, lines, clef, ''.join(out), names)
+QUIZ = ('<section data-a=sec-quiz class="slide"><div class=eyebrow>Quiz</div>'
+  '<h2 style="max-width:none;font-size:clamp(40px,7.4vmin,94px)">What are these?</h2>'
+  '<div style="display:flex;justify-content:center;margin-top:1vmin">' + _staff() + '</div>'
+  '<div class=sub style="margin-top:2vmin">Extra points if you can sing them.</div>'
+  '<aside class=notes>One click shows the names. From <code>quizzes.md</code>. Shape notes: <i>The Southern Harmony</i> (1847), &ldquo;the me is a diamond, faw is triangle, sol is round, and law is square.&rdquo; Four shapes, so people who could not read music could sight-read four parts; on this staff they sit on F, G, A, B. Our gospel songbooks used seven shapes (do, re, mi&hellip;); same idea. Drawn for this deck (Micah, 2026-12-20: &ldquo;a simpler picture of these shapes on a staff&rdquo;); the Southern Harmony page is set aside in the source. Hold the answer: the singing schools taught everyone to sing their part.</aside></section>')
+
+_N = []
+def N(*xs): _N.extend(xs)
+_SOCQ = LIST('Two issues &middot; 1', 'The missionary societies', [
+    'How do we keep ' + G('our freedom?'), 'How do we keep clear of ' + G('the influence of money?')],
+  'Two clicks. Micah (2026-12-20): &ldquo;The issue of mission societies. How to maintain freedom? How to avoid the influence of money?&rdquo; Freedom: a society over the churches, with a vote bought by payment (Lipscomb: &ldquo;a moneyed membership&rdquo;). Money: Combs, the society&rsquo;s own president, &ldquo;Dollar marks.&rdquo; And yet: missions to Jamaica and India, the women&rsquo;s board.',
+  size='clamp(36px,7.4vmin,96px)', gap='3vmin').replace('class=litany style="text-align:left;', 'class=litany style="text-align:center;', 1)
+_INSQ = LIST('Two issues &middot; 2', 'Instrumental music', [
+    'How do we keep from ' + G('replacing the people?'), 'How do we keep from ' + G('offending the conscience?')],
+  'Two clicks. Micah (2026-12-20): &ldquo;The issue of instrumental music. How to avoid replacing the people? How to avoid offending the conscience?&rdquo; Replacing the people: the organ, then the choir, then the people listening (the Reformation&rsquo;s old fear, Luther, Chapter 3b). The conscience: Ferguson, those opposed &ldquo;could not participate.&rdquo;',
+  size='clamp(36px,7.4vmin,96px)', gap='3vmin').replace('class=litany style="text-align:left;', 'class=litany style="text-align:center;', 1)
+
+NEW = [
+  # Opening: Glover, the beginning and the end
+  MARK('sec-open', P('The Story, Promise, and Future')), P('Victor Glover, from the moon.'), P('This class began at Cane Ridge'), P('on the space station.'),
+  QUIZ, P('One priesthood, one church'),
+  # The story of singing, as I would have told it
+  MARK('sec-singing', SECT('', 'The Story of Singing', 'As I would have told it', 'Micah (2026-12-18, 2026-12-20): the story of singing, as I would have told it.')),
+  P('toward democratizing the means of worship'), P('Bibles in every language:'), P('insisting, to a fault'), P('Worship is not something we watch'),
+  # The shape of all the stories
+  MARK('sec-shape2', SECT('', 'The Shape of All the Stories', 'As I would have told it', 'Micah (2026-12-18, 2026-12-20).')),
+  P('have always been hard to live out'), P('Reformers in every era'), P('Our movement carried them forward'),
+  # What is the Church of Christ?
+  P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('And so I am in communion with'), P('A movement of reform, carrying forward'),
+  # Unpacking it: catholic; open to the whole Body; open to all that is truly rational; embodied in our practices
+  MARK('sec-catholic', P('every voice raised in song')),
+  P('None of this was ours alone'), P('The Reformation: every believer a priest.'), P('Who wrote this?'), P('It is catholic.'),
+  P('Unity is recognizing that priesthood'), P('One of the two great Reformers'), P('It is the image of Christ the Christian looks for'), P('Where we narrowed it'),
+  P('And: openness to all that is truly rational.'), P('An openness to the future, to discovery, to science.'), P('open to all that is truly rational.'),
+  P('This creed system has been the fruitful source'), P('Remain open. Study for yourself.'), P('creation is renewed'),
+  P('Every believer a priest.'), P('whoever comes out of the water of baptism'), P('Our defining character •'),
+  P('The table Anyone may be invited'), P('Being a royal priesthood'), P('Scripture The Bible: common ground'), P('And hast made us unto our God kings and priests'),
+  P('practiced today as a microcosm.'), P('so soon as they have believingly been immersed'), P('No one sings for you.'), P('Our practices •'),
+  # That's what I find beautiful here
+  MARK('sec-beautiful', P("What's beautiful here?")), P('Empowered to serve at the table'), P('The distinction of clergy and laity'), P('But mostly, the priesthood of all believers.'),
+  # Our class questions
+  MARK('sec-questions', CARD('Our class<br>' + G('questions.'), 'Micah (2026-12-20): &ldquo;Our class questions.&rdquo; The questions this class raised along the way: did they want to include Catholics? unity or uniformity? (Chapter 5; side path, &ldquo;Your questions&rdquo;). Then the two open questions we promised to come back to: women, and our divorce.', 'Open questions')),
+  P('The threads we left hanging'),
+  # Open questions: women
+  MARK('sec-women', P('What about women?')), P('all exhorted with great effect'), P('Of this sort was Phebe'), P('voiced, not yet extended'),
+  P('When each church first ordained a woman'), P('A Methodist preacher'), P('The women organize'), P('as quiet as the rising sun'), P('We lost it in the divorce.'),
+  # Open questions: our divorce
+  P('How did one movement become three churches?'), P('1849 The American Christian Missionary Society'), P('If there is a real division'), P('I do not know a more fearful sin'),
+  P('One movement for unity, three churches.'),
+  CARD('Two issues that went<br>' + G('to the heart of our movement.'), 'Micah (2026-12-20). The missionary societies, and instrumental music. Both are about the priesthood of the people: who governs, and who sings.', 'Our divorce'),
+  MARK('sec-soc', _SOCQ)] + _SOC + [
+  MARK('sec-instr', _INSQ)] + _INSTR + [
+  P('We divided over the one thing everyone does together'),
+  # close
+  MARK('sec-close', P('stone-campbell'))]
+_BLACK = [i for i, x in enumerate(_POOL) if not _plain(x).strip()]
+assert len(_BLACK) == 1; _used.add(_BLACK[0]); NEW.append(_POOL[_BLACK[0]])
+# side paths of what no longer sits on the spine
+def G_(*texts): return [P(t) for t in texts]
+_FIRST = G_('Part I A Unity Movement', 'We started out as a unity movement.', 'Unity is defined by what you are willing', '1804: they gave up their own body',
+            'What we would not sacrifice •', 'We would not sacrifice: conscience', 'The people ordained their own minister.', 'So this became our defining character.',
+            'And what is our Church of Christ?', 'An embodiment of the deepest values')
+_BURL = G_('Burlington, Kentucky, 1819', 'as they sung these with their sweet', 'The next day a friend warned him', 'His daughter Jane had taught', 'Aimed at her own people')
+_TOWARD = G_('Toward each other again.', 'Pittsburgh, October 17, 1909.', 'I felt that the communion and Forbes Field', 'Division in the body of Christ is sin',
+             'The affirmation they signed', 'Their affirmation of faith came from the 1968', 'Abilene, October 4, 2009')
+_CLOSE = G_("Today's ideas", "What's worth carrying forward?")
+# What went wrong, with its two Chapter 11 paths folded in where they hung
+_sp = {lab: sl for lab, ch, aft, sl in SIDEPATHS}
+_WRONG = G_('What went wrong?', 'Candidates •', 'The motto turned around') + _sp['Garrison, 1891'] + G_('The rulebook "makes the Bible', 'premature fossilization.') + _sp['The reform continues'] + G_('Make anything else a term of communion')
+SIDEPATHS[:] = [x for x in SIDEPATHS if x[0] not in ('Garrison, 1891', 'The reform continues')]
+# set aside: section titles of the old order and the old quiz picture
+_SETASIDE = G_('Extra points if you can sing this.', 'A second way in', 'Part II Priesthood Our defining character', 'Part III Unity With the whole church')
+_missing = [(i, _plain(x)[:80]) for i, x in enumerate(_POOL) if i not in _used]
+assert not _missing, 'consolidate: slides not placed: %r' % _missing
+# hang-points that moved (Micah's new spine)
+_REHANG = {'Two ways not to become a sect': 'It is catholic.', 'Creeds as tests': 'This creed system has been the fruitful source',
+           'Who may ordain?': 'Every believer a priest.', 'Your questions': 'Our class questions'}
+SIDEPATHS[:] = [(lab, ch, _REHANG.get(lab, aft), sl) for lab, ch, aft, sl in SIDEPATHS]
+_t = NEW.index(P('One priesthood, one church'))
+S[:] = NEW[:_t + 1] + _LEADIN + NEW[_t + 1:]
+OWN('The first way in', 'F', 'A movement of reform, carrying forward', _FIRST)
+OWN('Burlington, 1819', 'B', 'Where we narrowed it', _BURL)
+OWN('What went wrong?', 'W', 'One movement for unity, three churches.', _WRONG)
+OWN('Toward each other again', 'T', 'We divided over the one thing everyone does together', _TOWARD)
+OWN('To close', 'C', 'We divided over the one thing everyone does together', _CLOSE)
 # insert each path after its Chapter 12 slide, after any paths already hanging there
 _side = [False] * len(S)
 for _label, _ch, _after, _sl in SIDEPATHS:
-    _hits = [i for i, x in enumerate(S) if _after in x and not _side[i]]
+    _hits = [i for i, x in enumerate(S) if (_after in x or _after in _plain(x)) and not _side[i]]
     assert _hits, 'side path %r: hang-point not found: %r' % (_label, _after)
     _k = _hits[0]
     while _k + 1 < len(S) and _side[_k + 1]:

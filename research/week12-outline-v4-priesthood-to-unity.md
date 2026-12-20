@@ -231,3 +231,25 @@ Run with `~/projects/agent-framework/tools/quote_check.py` against the research 
 > 2. What is our Church of Christ? A movement of reform, moving forward the universal values of the church, particularly focused on priesthood, and freedom, and science and reason, and unity on Christ alone. And which still has the power to advance those things today. And so that's a movement that I not only want to share the story of, but invite people into, so that we can continue to advance those things together.
 
 Built as the section "The Shape of All the Stories" (spine 7–16), between the title and Part I, one slide per numbered point.
+
+## The consolidated order (Micah, 2026-12-20), verbatim
+
+> I think we need
+>
+> Victor Glover intro. Beginning end.
+> Quiz on shape notes. Need a simpler picture of these shapes on a staff.
+> The Story of Singing as I would have told it
+> The shape of all the stories as I would have told it
+> What is the Church of Christ
+> Unpacking that a bit, how we are Catholic, etc. How we open to all the body of Christ, open to all that is truly rational, embodying that in our practices.
+> That's what I find beautiful here
+> Our class questions
+> Open questions: Women
+> Open questions: Divorce
+> Two issues that went to the heart of our movement:
+> The issue of mission societies. How to maintain freedom? How to avoid the influence of money?
+> The issue of instrumental music. How to avoid replacing the people? How to avoid offending the conscience?
+>
+> Consolidate everything around that I think. Or a side path off of that.
+
+Built in `decks/src/week12/slides.py` (block "CONSOLIDATED"): an 80-slide spine in twelve sections. Off the spine as side paths: "The first way in" (Part I and the old thesis), "Burlington, 1819", "What went wrong?" (with Garrison 1891 and The reform continues folded in), "Toward each other again", "To close" (today's ideas; what's worth carrying forward). Set aside: the old quiz picture and the Part II, Part III and "A second way in" title slides.

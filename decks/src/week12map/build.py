@@ -13,9 +13,12 @@ SIDE = [   # (label, first-slide anchor, last-slide anchor)
     ('Who may have the Word?', 'in their own mouth?', 'How did we become a church of priests?'),
     # Micah, 2026-12-18: "Put all the side paths up, as side paths. I'll look over them and see." Copied from earlier chapters
     # in decks/src/week12/slides.py (SIDEPATHS, same order); anchors are invisible comments on the first and last slide.
-    # Chapter 12's own (Micah, 2026-12-18): off the divorce timeline
-    ('Instrumental music', '<!--spI-a-->', '<!--spI-b-->'),
-    ('The missionary societies', '<!--spS-a-->', '<!--spS-b-->'),
+    # Chapter 12's own (Micah, 2026-12-20: "Consolidate everything around that I think. Or a side path off of that.")
+    ('The first way in', '<!--spF-a-->', '<!--spF-b-->'),
+    ('Burlington, 1819', '<!--spB-a-->', '<!--spB-b-->'),
+    ('What went wrong?', '<!--spW-a-->', '<!--spW-b-->'),
+    ('Toward each other again', '<!--spT-a-->', '<!--spT-b-->'),
+    ('To close', '<!--spC-a-->', '<!--spC-b-->'),
     ('Two ways not to become a sect', '<!--sp1-a-->', '<!--sp1-b-->'),
     ('Creeds as tests', '<!--sp2-a-->', '<!--sp2-b-->'),
     ('Who may ordain?', '<!--sp3-a-->', '<!--sp3-b-->'),
@@ -28,20 +31,22 @@ SIDE = [   # (label, first-slide anchor, last-slide anchor)
     ('Campbell on unity', '<!--sp10-a-->', '<!--sp10-b-->'),
     ('Lunenburg', '<!--sp11-a-->', '<!--sp11-b-->'),
     ('The whole history of division', '<!--sp12-a-->', '<!--sp12-b-->'),
-    ('Garrison, 1891', '<!--sp13-a-->', '<!--sp13-b-->'),
-    ('The reform continues', '<!--sp14-a-->', '<!--sp14-b-->'),
+    # Garrison, 1891 and The reform continues are folded into What went wrong? (2026-12-20)
     ('Deism, Atheism, Skepticism', '<!--sp15-a-->', '<!--sp15-b-->'),
 ]
-SECTIONS = [   # Micah, 2026-12-18: "Let's keep things simple by breaking them into specific sections."
-    ('Opening', 'What are these?'),
-    ('The shape of all the stories', 'data-a=sec-shape'),
-    ('The story so far', 'A Unity Movement</h1>'),
-    ('Who we are', 'Priesthood</h1>'),
-    ('Women', 'The threads we left hanging'),
+SECTIONS = [   # Micah, 2026-12-20: the consolidated order
+    ('Opening', 'data-a=sec-open'),
+    ('The story of singing', 'data-a=sec-singing'),
+    ('The shape of all the stories', 'data-a=sec-shape2'),
+    ('What is the Church of Christ?', 'data-a=sec-thesis'),
+    ('Catholic, open, embodied', 'data-a=sec-catholic'),
+    ("What's beautiful here", 'data-a=sec-beautiful'),
+    ('Our class questions', 'data-a=sec-questions'),
+    ('Women', 'data-a=sec-women'),
     ('Our divorce', 'data-a=sec-divorce'),
-    ('What went wrong', 'data-a=sec-wrong'),
-    ('Toward each other again', 'data-a=sec-toward'),
-    ('Close', 'data-a=sec-ideas'),
+    ('The missionary societies', 'data-a=sec-soc'),
+    ('Instrumental music', 'data-a=sec-instr'),
+    ('Close', 'data-a=sec-close'),
 ]
 _src = open(os.path.join(_H, '..', 'week12', 'build_sources.py')).read()
 GROUPS = eval(_src[_src.index('GROUPS = [') + len('GROUPS = '):_src.index(']\nNAMES')] + ']')
