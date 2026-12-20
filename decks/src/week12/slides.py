@@ -202,7 +202,7 @@ A(LIST('What is the Church of Christ?', 'Thomas Campbell: ' + G('&ldquo;all thos
   'Seven clicks. ' + _W + '&ldquo;Thomas Campbell&rsquo;s all those in every place. And so I am in communion with Irenaeus, and Gregory of Nyssa, and Augustine, and Aquinas, and Luther, and Pope Benedict and Pope Leo.&rdquo; Proposition 1: &ldquo;That the Church of Christ upon earth is essentially, intentionally, and constitutionally one; consisting of all those in every place that profess their faith in Christ&hellip;&rdquo; (the full sentence is on the thesis slide later).',
   size='clamp(26px,5.2vmin,66px)', gap='1.2vmin').replace('class=litany style="text-align:left;', 'class=litany style="text-align:center;', 1))
 A('<section class="slide breath"><div class=eyebrow>What is our Church of Christ?</div>'
-  '<h2 style="max-width:none">A movement of reform, carrying forward the universal values of the church:<br>'
+  '<h2 style="max-width:none">An embodiment of the deepest values of that universal church:<br>'   # Micah, 2026-12-20
   '<span style="color:var(--gold)">the priesthood of all believers, taken to a radical extent.</span></h2>'
   '<div style="display:flex;justify-content:center;gap:4vw;flex-wrap:wrap;margin-top:4vmin;font-size:clamp(26px,5.4vmin,70px)">'
   '<span class=frag>And freedom.</span><span class=frag>Science and reason.</span><span class=frag>Unity on Christ alone.</span></div>'
@@ -820,7 +820,7 @@ NEW = [
   MARK('sec-shape2', SECT('', 'The Shape of All the Stories', 'As I would have told it', 'Micah (2026-12-18, 2026-12-20).')),
   P('have always been hard to live out'), P('Reformers in every era'), P('Our movement carried them forward'),
   # What is the Church of Christ?
-  P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('And so I am in communion with'), CARD('What is<br>' + G('<i>our</i> Church of Christ?'), 'Micah (2026-12-20): a title slide like &ldquo;What is the Church of Christ?&rdquo; Pause; then the answer.', 'The thesis'), P('A movement of reform, carrying forward'), P('every voice raised in song'),   # Micah, 2026-12-20: "then 64 goes after 55"
+  P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('And so I am in communion with'), CARD('What is<br>' + G('<i>our</i> Church of Christ?'), 'Micah (2026-12-20): a title slide like &ldquo;What is the Church of Christ?&rdquo; Pause; then the answer.', 'The thesis'), P('What is our Church of Christ? An embodiment of the deepest values'), P('every voice raised in song'),   # Micah, 2026-12-20: "then 64 goes after 55"
 
   # Unpacking it: catholic; open to the whole Body; open to all that is truly rational; embodied in our practices
   # Our class questions (Micah, 2026-12-20: "I think this take on the story is what I find beautiful here. The four ways of unity, the
@@ -854,7 +854,7 @@ assert len(_BLACK) == 1; _used.add(_BLACK[0]); NEW.append(_POOL[_BLACK[0]])
 def G_(*texts): return [P(t) for t in texts]
 _FIRST = G_('Part I A Unity Movement', 'We started out as a unity movement.', 'Unity is defined by what you are willing', '1804: they gave up their own body',
             'What we would not sacrifice •', 'We would not sacrifice: conscience', 'The people ordained their own minister.', 'So this became our defining character.',
-            'And what is our Church of Christ?', 'An embodiment of the deepest values')
+            'And what is our Church of Christ?', 'The thesis An embodiment of the deepest values')
 _BURL = G_('Burlington, Kentucky, 1819', 'as they sung these with their sweet', 'The next day a friend warned him', 'His daughter Jane had taught', 'Aimed at her own people')
 _TOWARD = G_('Toward each other again.', 'Pittsburgh, October 17, 1909.', 'I felt that the communion and Forbes Field', 'Division in the body of Christ is sin',
              'The affirmation they signed', 'Their affirmation of faith came from the 1968', 'Abilene, October 4, 2009')
@@ -875,7 +875,7 @@ _REHANG = {'Two ways not to become a sect': 'It is catholic.', 'Creeds as tests'
 SIDEPATHS[:] = [(lab, ch, _REHANG.get(lab, aft), sl) for lab, ch, aft, sl in SIDEPATHS]
 _t = NEW.index(P('One priesthood, one church'))
 S[:] = NEW[:_t + 1] + _LEADIN + NEW[_t + 1:]
-OWN('The first way in', 'F', 'A movement of reform, carrying forward', _FIRST)
+OWN('The first way in', 'F', 'What is our Church of Christ? An embodiment of the deepest values', _FIRST)
 OWN('Burlington, 1819', 'B', 'Where we narrowed it', _BURL)
 OWN('What went wrong?', 'W', 'One movement for unity, three churches.', _WRONG)
 OWN('Toward each other again', 'T', 'We divided over the one thing everyone does together', _TOWARD)
