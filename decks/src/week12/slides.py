@@ -187,7 +187,7 @@ A(LIST('The shape of all the stories', 'The church&rsquo;s universal values<br>'
   size='clamp(28px,5.6vmin,74px)', gap='2vmin'))
 A(LIST('The shape of all the stories', 'Reformers in every era<br>' + G('pushed them forward.'), [
     'Church fathers and mothers.',   # Micah, 2026-12-20
-    'Often Protestants, like ' + G('Luther.'),
+    'Protestants, like ' + G('Luther.'),   # "Often" cut (Micah, 2026-12-20)
     'Sometimes, as Benedict told us last week, in what we think of as secular: ' + G('the scientific revolution, the Enlightenment.')],
   'Three clicks (the first, church fathers and mothers, added by Micah, 2026-12-20). ' + _W + '&ldquo;Reformers in every era have pushed these forward. Often Protestants like Luther. Sometimes as we saw last week, as pope Benedict told us, in what we think of as secular entities, such as the scientific revolution and the enlightenment.&rdquo; Chapter 11: Benedict, &ldquo;the Enlightenment is of Christian origin.&rdquo;',
   size='clamp(28px,5.8vmin,76px)', gap='3vmin'))
@@ -591,7 +591,7 @@ HANG('Deism, Atheism, Skepticism', 'Chapter 11', 'Our movement carried them forw
 # practices. They are the ones that have been already part of the story of the universal church and the ecumenical movements within it."
 # Placed in the CONSOLIDATED spine below (section "Catholic, open, embodied").
 _M4 = 'Micah (2026-12-20): '
-FOUR = LIST('Unity with the whole Body of Christ', 'We are catholic', [   # Micah, 2026-12-20: "'Four ways', replace with We are catholic"
+FOUR = LIST('Unity with the whole Body of Christ', 'Unity, four ways', [   # Micah, 2026-12-20: "It should be 'Unity, four ways'" (was 'Four ways', then 'We are catholic')   # Micah, 2026-12-20: "'Four ways', replace with We are catholic"
     '<span style="color:var(--gold)">1.</span> We ' + G('recognize') + ' it.',
     '<span style="color:var(--gold)">2.</span> We ' + G('carry') + ' the whole church&rsquo;s concerns.',
     '<span style="color:var(--gold)">3.</span> We offer a ' + G('ground') + ' for visible unity.',
@@ -602,8 +602,8 @@ WAY1 = CARD('1. We recognize it.<br>' + G('The Church of Christ is everyone who 
   _M4 + '&ldquo;One is Thomas Campbell&rsquo;s way. We recognize it. We recognize that it exists. The Church of Christ consists of everyone who has faith in Christ.&rdquo; Proposition 1: &ldquo;all those in every place that profess their faith in Christ.&rdquo; Recognition, not creation: the unity is already there.', 'Four ways &middot; 1')
 WAY2 = CARD('2. We carry the whole church&rsquo;s concerns.<br>' + G('Strongest in Protestantism, rooted in the faith itself.'),
   _M4 + '&ldquo;2 is the way in which we carry on these concerns that are universal concerns in the body of Christ. They are particularly potent in Protestantism, but they go all the way back to the root of our faith.&rdquo; Conscience, the priesthood, Scripture in every hand, reason, the table: not ours alone.', 'Four ways &middot; 2')
-WAY3 = CARD('3. If Christians ever unite visibly,<br>' + G('it will not be on creeds.'),
-  _M4 + '&ldquo;3 is that if people ever want to join with us in visible unity&hellip; Or join with each other in visible unity. I don&rsquo;t think it will be on the basis of creeds, which most churches already share and aren&rsquo;t uniting them.&rdquo; Say aloud: most churches already confess the Nicene Creed, and it has not made them one table.', 'Four ways &middot; 3')
+WAY3 = CARD('3. If Christians ever unite visibly,<br>' + G('it will be on the confession that Jesus is the Christ.'),   # merged with WAY3B (Micah, 2026-12-20: "merge 52-53")
+  _M4 + 'Merged with the next slide (Micah, 2026-12-20). ' + _M4 + '&ldquo;3 is that if people ever want to join with us in visible unity&hellip; Or join with each other in visible unity. I don&rsquo;t think it will be on the basis of creeds, which most churches already share and aren&rsquo;t uniting them.&rdquo; Say aloud: most churches already confess the Nicene Creed, and it has not made them one table. Then: &ldquo;It will be on the basis of, first of all, this recognition and an understanding of that our unity consists in the fact that we profess that Jesus is the Christ.&rdquo; Walter Scott: the creed of the church is the Messiahship; &ldquo;By a series of negations, I might exclude every creed in Christendom&hellip; but I would arrive at the above at last&rdquo; (<i>The Messiahship</i>, 1859, p. 275).', 'Four ways &middot; 3')
 CONF3 = QK('&ldquo;We receive men of all denominations under heaven &mdash; of all sects and parties, who will make ' + GOLDQ('the good confession, on which Jesus Christ builded his church.') + '&rdquo;',
   'Alexander Campbell, <i>Campbell&ndash;Rice Debate</i> (1844), p. 784', 'The good confession', 'cr44',
   'The confession: Peter&rsquo;s, &ldquo;Thou art the Christ, the Son of the living God&rdquo; (Matt. 16:16). Campbell, same debate, p. 505: &ldquo;Our bond of union is not opinion, nor unity of opinion. It is one Lord, one faith, one baptism, one Spirit, one hope, one God and Father of all.&rdquo; And <i>The Christian System</i>, p. 122: &ldquo;The belief of this one fact, and submission to ONE INSTITUTION expressive of it, is all that is required of Heaven to admission into the church.&rdquo; Research: database, <i>The Good Confession and the Ground of Unity</i> (quote bank N9, U6, N8).',
@@ -851,9 +851,8 @@ NEW = [
   # Micah, 2026-12-20: "drop 61, 63, 65, 67, 68, 75, 76, 79, 81, 82" (set aside in _SETASIDE); "swap 70 71"
   WAY1, P('It is the image of Christ the Christian looks for'),
   WAY2, P('The Reformation: every believer a priest.'),
-  WAY3, WAY3B, CONF3,
-  WAY4, P('Our practices •'), LIMA4,   # Our practices after way 4: Micah, 2026-12-20, "move 73 after 67"
-  P('Who wrote this?'),
+  WAY3, CONF3,   # WAY3B merged into WAY3 (Micah, 2026-12-20)
+  WAY4, P('Our practices •'),   # Our practices after way 4: Micah, 2026-12-20, "move 73 after 67"; Every Lord's day (LIMA4) and Who wrote this? dropped ("drop 57-58")
   # Micah, 2026-12-20: "make 63-66 into a side path, drop 59-62": the priesthood slides set aside; "We kept it" and the future are the side path 'We kept it' off 'Who wrote this?'
   # What is the Church of Christ? (moved to the end, before the closing url: Micah, 2026-12-20, "48-53 move to the end of the slide deck")
   P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('Irenaeus Gregory of Nyssa'), CARD('What is<br>' + G('<i>our</i> Church of Christ?'), 'Micah (2026-12-20): a title slide like &ldquo;What is the Church of Christ?&rdquo; Pause; then the answer.', 'The thesis'), P('What is our Church of Christ? An embodiment of the deepest values'), P('every voice raised in song'),   # Micah, 2026-12-20: "then 64 goes after 55"
@@ -875,7 +874,8 @@ _sp = {lab: sl for lab, ch, aft, sl in SIDEPATHS}
 _WRONG = G_('What went wrong?', 'Candidates •', 'The motto turned around') + _sp['Garrison, 1891'] + G_('The rulebook "makes the Bible', 'premature fossilization.') + _sp['The reform continues'] + G_('Make anything else a term of communion')
 SIDEPATHS[:] = [x for x in SIDEPATHS if x[0] not in ('Garrison, 1891', 'The reform continues')]
 # set aside: section titles of the old order and the old quiz picture
-_SETASIDE = G_('Our defining character •', 'The table Anyone may be invited', 'Scripture The Bible: common ground', 'Empowered to serve at the table',  # Micah, 2026-12-20: "drop 59-62"
+_SETASIDE = G_('Who wrote this?',  # Micah, 2026-12-20: "drop 57-58"
+                'Our defining character •', 'The table Anyone may be invited', 'Scripture The Bible: common ground', 'Empowered to serve at the table',  # Micah, 2026-12-20: "drop 59-62"
                 "What's beautiful here?",  # Micah, 2026-12-20: "drop 47-50"
                 'Unity is recognizing that priesthood', 'Where we narrowed it', 'None of this was ours alone', 'One of the two great Reformers', 'It is catholic.',
                 'Every believer a priest.', 'whoever comes out of the water of baptism', 'Being a royal priesthood', 'so soon as they have believingly been immersed', 'No one sings for you.',  # Micah, 2026-12-20: "drop 61, 63, 65, 67, 68, 75, 76, 79, 81, 82"
@@ -891,11 +891,11 @@ _missing = [(i, _plain(x)[:80]) for i, x in enumerate(_POOL) if i not in _used]
 assert not _missing, 'consolidate: slides not placed: %r' % _missing
 # hang-points that moved (Micah's new spine)
 _REHANG = {'Two ways not to become a sect': 'The Reformation: every believer a priest.', 'Creeds as tests': 'Our movement carried them forward',
-           'Who may ordain?': 'Who wrote this?',
+           'Who may ordain?': 'Our practices •',
            # their slides were dropped (2026-12-20); each path moves to the spine slide before
            'Your questions': 'The Church of Christ is everyone who has faith in Christ.', 'Wright on unity': 'The Reformation: every believer a priest.',
-           'Campbell on unity': 'The Reformation: every believer a priest.', 'Kings and priests, 1830': 'Who wrote this?',
-           'Who may serve?': 'Who wrote this?', 'The church as a microcosm': 'Who wrote this?', 'Practicing the future today': 'Who wrote this?'}
+           'Campbell on unity': 'The Reformation: every believer a priest.', 'Kings and priests, 1830': 'Our practices •',
+           'Who may serve?': 'Our practices •', 'The church as a microcosm': 'Our practices •', 'Practicing the future today': 'Our practices •'}
 SIDEPATHS[:] = [(lab, ch, _REHANG.get(lab, aft), sl) for lab, ch, aft, sl in SIDEPATHS]
 S[:] = NEW   # the lead-in side path 'Who may have the Word?' dropped (Micah, 2026-12-20: "drop the side path off of 5"); its slides stay in _LEADIN
 # 'The first way in' dropped (Micah, 2026-12-20: "drop 'the first way in', i think it's redundant now"); its slides stay set aside in _FIRST
@@ -909,7 +909,7 @@ SIDEPATHS.insert(0, SIDEPATHS.pop())
 OWN('Openness', 'O', 'Our movement carried them forward', _CARRY)   # Micah, 2026-12-20: "62-65 make a side path"
 SIDEPATHS.insert(0, SIDEPATHS.pop())   # first off its slide, ahead of Creeds as tests and Deism
 SIDEPATHS.insert(0, SIDEPATHS.pop(next(k for k, x in enumerate(SIDEPATHS) if x[0] == 'What I admire')))   # What I admire first, then Openness
-OWN('We kept it', 'K', 'Who wrote this?', _KEPT)
+OWN('We kept it', 'K', 'Our practices •', _KEPT)
 SIDEPATHS.insert(0, SIDEPATHS.pop())   # first off its slide
 OWN('To close', 'C', 'every voice raised in song', _CLOSE)   # off the last thesis slide (Micah, 2026-12-20: "yes")
 
