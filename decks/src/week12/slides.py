@@ -201,10 +201,12 @@ A(LIST('What is the Church of Christ?', 'Thomas Campbell: ' + G('&ldquo;all thos
     'Irenaeus', 'Gregory of Nyssa', 'Augustine', 'Aquinas', 'Luther', 'Pope Benedict', 'Pope Leo'],
   'Seven clicks. ' + _W + '&ldquo;Thomas Campbell&rsquo;s all those in every place. And so I am in communion with Irenaeus, and Gregory of Nyssa, and Augustine, and Aquinas, and Luther, and Pope Benedict and Pope Leo.&rdquo; Proposition 1: &ldquo;That the Church of Christ upon earth is essentially, intentionally, and constitutionally one; consisting of all those in every place that profess their faith in Christ&hellip;&rdquo; (the full sentence is on the thesis slide later).',
   size='clamp(26px,5.2vmin,66px)', gap='1.2vmin').replace('class=litany style="text-align:left;', 'class=litany style="text-align:center;', 1))
-A(LIST('What is our Church of Christ?', 'A movement of reform, carrying forward<br>' + G('the universal values of the church:'), [
-    'Priesthood', 'Freedom', 'Science and reason', 'Unity on Christ alone'],
-  'Four clicks. ' + _W + '&ldquo;What is our Church of Christ? A movement of reform, moving forward the universal values of the church, particularly focused on priesthood, and freedom, and science and reason, and unity on Christ alone. And which still has the power to advance those things today. And so that&rsquo;s a movement that I not only want to share the story of, but invite people into, so that we can continue to advance those things together.&rdquo; Say the last part aloud: still the power to advance them today; not only a story to share, but an invitation.',
-  size='clamp(30px,6.4vmin,84px)', gap='2.4vmin').replace('class=litany style="text-align:left;', 'class=litany style="text-align:center;', 1))
+A('<section class="slide breath"><div class=eyebrow>What is our Church of Christ?</div>'
+  '<h2 style="max-width:none">A movement of reform, carrying forward the universal values of the church:<br>'
+  '<span style="color:var(--gold)">the priesthood of all believers, taken to a radical extent.</span></h2>'
+  '<div style="display:flex;justify-content:center;gap:4vw;flex-wrap:wrap;margin-top:4vmin;font-size:clamp(26px,5.4vmin,70px)">'
+  '<span class=frag>And freedom.</span><span class=frag>Science and reason.</span><span class=frag>Unity on Christ alone.</span></div>'
+  '<aside class=notes>Three clicks (Micah, 2026-12-20: &ldquo;like 10. With freedom, science and reason, and unity on christ alone as add-ons&rdquo;; 10 = the side-path card &ldquo;An embodiment&hellip; taken to a radical extent&rdquo;). ' + _W + '&ldquo;What is our Church of Christ? A movement of reform, moving forward the universal values of the church, particularly focused on priesthood, and freedom, and science and reason, and unity on Christ alone. And which still has the power to advance those things today. And so that&rsquo;s a movement that I not only want to share the story of, but invite people into, so that we can continue to advance those things together.&rdquo; Say the last part aloud: still the power to advance them today; not only a story to share, but an invitation.' + '</aside></section>')
 
 A(SECT('Part I', 'A Unity Movement', 'What would we give up for it?', 'Micah&rsquo;s summation (2026-12-14): we started out as a unity movement; unity is defined by what you are willing to sacrifice for it; we would not sacrifice radical freedom of conscience, nor the priesthood of all believers; so that became our defining character.'))
 A(CARD('We started out as<br>' + G('a unity movement.'),
@@ -818,7 +820,8 @@ NEW = [
   MARK('sec-shape2', SECT('', 'The Shape of All the Stories', 'As I would have told it', 'Micah (2026-12-18, 2026-12-20).')),
   P('have always been hard to live out'), P('Reformers in every era'), P('Our movement carried them forward'),
   # What is the Church of Christ?
-  P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('And so I am in communion with'), CARD('What is<br>' + G('<i>our</i> Church of Christ?'), 'Micah (2026-12-20): a title slide like &ldquo;What is the Church of Christ?&rdquo; Pause; then the answer.', 'The thesis'), P('A movement of reform, carrying forward'),
+  P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('And so I am in communion with'), CARD('What is<br>' + G('<i>our</i> Church of Christ?'), 'Micah (2026-12-20): a title slide like &ldquo;What is the Church of Christ?&rdquo; Pause; then the answer.', 'The thesis'), P('A movement of reform, carrying forward'), P('every voice raised in song'),   # Micah, 2026-12-20: "then 64 goes after 55"
+
   # Unpacking it: catholic; open to the whole Body; open to all that is truly rational; embodied in our practices
   # Our class questions (Micah, 2026-12-20: "I think this take on the story is what I find beautiful here. The four ways of unity, the
   # emphasis on priesthood, and the embodying God's future are my answer to what we can carry forward.") Each question to the room, then his answer.
@@ -827,7 +830,6 @@ NEW = [
   MARK('sec-beautiful', P("What's beautiful here?")), ADMIRE, PEOPLE, CHALLENGE, FUNDAMENTAL, WILDER,
   # What's worth carrying forward? My answer: the four ways of unity, the priesthood, embodying God's future
   MARK('sec-carry', P("What's worth carrying forward?").replace('<aside class=notes>', '<aside class=notes>Ask the room first; then my answer (Micah, 2026-12-20): the four ways of unity, the emphasis on priesthood, and embodying God&rsquo;s future. ', 1)),
-  P('every voice raised in song'),
   # open to all that is truly rational
   P('And: openness to all that is truly rational.'), P('An openness to the future, to discovery, to science.'), P('open to all that is truly rational.'),
   P('This creed system has been the fruitful source'), P('Remain open. Study for yourself.'),
