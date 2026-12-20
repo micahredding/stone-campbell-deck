@@ -10,7 +10,7 @@ import mapdeck, resources as R
 
 SIDE = [   # (label, first-slide anchor, last-slide anchor)
     # Micah, 2026-12-18: "I don't think we'll do the lead-in. It might become a side path." (hangs off the title)
-    ('Who may have the Word?', 'in their own mouth?', 'How did we become a church of priests?'),
+    # 'Who may have the Word?' dropped (Micah, 2026-12-20: "drop the side path off of 5")
     # Micah, 2026-12-18: "Put all the side paths up, as side paths. I'll look over them and see." Copied from earlier chapters
     # in decks/src/week12/slides.py (SIDEPATHS, same order); anchors are invisible comments on the first and last slide.
     # Chapter 12's own (Micah, 2026-12-20: "Consolidate everything around that I think. Or a side path off of that.")

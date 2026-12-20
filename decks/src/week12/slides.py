@@ -806,13 +806,15 @@ DLINFO = INFO(LIPSCOMB_IMG, '1831&ndash;1917 &middot; Tennessee', 'David Lipscom
 BOTHQ = ('<section class="slide room"><div class=eyebrow>Our class questions</div>''<div class=litany style="gap:5vmin;margin-top:3vmin">''<div class=no style="font-size:clamp(46px,10vmin,128px);line-height:1.1">What&rsquo;s <span style="color:var(--gold)">beautiful</span> here?</div>''<div class=no style="font-size:clamp(46px,10vmin,128px);line-height:1.1">What&rsquo;s worth <span style="color:var(--gold)">carrying forward?</span></div>''</div><aside class=notes>Micah (2026-12-20): &ldquo;put both of our class questions, large, on one slide.&rdquo; The two questions asked at the end of every chapter, now for the whole semester. Then each in turn: the room first, then my answer.</aside></section>')
 NEW = [
   # Opening: Glover, the beginning and the end
-  MARK('sec-open', P('The Story, Promise, and Future')), P('Victor Glover, from the moon.'), P('This class began at Cane Ridge'), P('on the space station.'),
-  P('One priesthood, one church'), BOTHQ.replace('<aside class=notes>', '<aside class=notes>A copy, before Open Questions (Micah, 2026-12-20: &ldquo;put a copy of the class questions before Open Questions&rdquo;): name the two questions we will come back to at the end. ', 1),   # the quiz is a side path now (Micah, 2026-12-20: "put the quiz on a side path, before Open Questions put a copy there as well")
+  MARK('sec-open', P('The Story, Promise, and Future')), P('One priesthood, one church'),   # Micah, 2026-12-20: "move 5 after 1"
+  P('Victor Glover, from the moon.'), P('This class began at Cane Ridge'), P('on the space station.'),
+  BOTHQ.replace('<aside class=notes>', '<aside class=notes>A copy, before Open Questions (Micah, 2026-12-20: &ldquo;put a copy of the class questions before Open Questions&rdquo;): name the two questions we will come back to at the end. ', 1),   # the quiz is a side path now (Micah, 2026-12-20: "put the quiz on a side path, before Open Questions put a copy there as well")
   # Micah, 2026-12-20: "I think we tackle the women and divorce question first, then do the story ofs and defining the CoC. So we end on that as what I would carry forward."
   P('The threads we left hanging'),
   # Open questions: women
   MARK('sec-women', P('What about women?')), P('all exhorted with great effect'), P('Of this sort was Phebe'),
-  P('When each church first ordained a woman'), P('A Methodist preacher'), CRANK, HOLMAN, HOLQ1, HOLQ2, HOLPENT, P('The women organize'), P('as quiet as the rising sun'), P('We lost it in the divorce.'), TREE,
+  P('When each church first ordained a woman'), P('A Methodist preacher'), CRANK, HOLMAN, HOLQ2,   # HOLQ1 (the singing injunction) dropped, Micah, 2026-12-20: "drop 15"
+  HOLPENT, P('The women organize'), P('as quiet as the rising sun'), P('We lost it in the divorce.'), TREE,
   # Open questions: our divorce
   P('How did one movement become three churches?'), DLINFO, TL1,   # DLINFO: Micah, 2026-12-20, "after 22"
    LIP(SANDCREEK), TL2, LIP(P('I do not know a more fearful sin')), LIP(P('If there is a real division')),   # SPLIT2 moved after the instrument (Micah, 2026-12-20)
@@ -883,8 +885,7 @@ assert not _missing, 'consolidate: slides not placed: %r' % _missing
 _REHANG = {'Two ways not to become a sect': 'It is catholic.', 'Creeds as tests': 'And: openness to all that is truly rational.',
            'Who may ordain?': 'Every believer a priest.'}
 SIDEPATHS[:] = [(lab, ch, _REHANG.get(lab, aft), sl) for lab, ch, aft, sl in SIDEPATHS]
-_t = NEW.index(P('One priesthood, one church'))
-S[:] = NEW[:_t + 1] + _LEADIN + NEW[_t + 1:]
+S[:] = NEW   # the lead-in side path 'Who may have the Word?' dropped (Micah, 2026-12-20: "drop the side path off of 5"); its slides stay in _LEADIN
 # 'The first way in' dropped (Micah, 2026-12-20: "drop 'the first way in', i think it's redundant now"); its slides stay set aside in _FIRST
 OWN('Burlington, 1819', 'B', 'Where we narrowed it', _BURL)
 OWN('Quiz', 'Q', 'on the space station.', [QUIZ.replace('data-a=sec-quiz ', '', 1)])
