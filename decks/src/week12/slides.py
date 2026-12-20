@@ -757,6 +757,19 @@ _INSQ = LIST('Two issues &middot; 2', 'Instrumental music', [
   'Two clicks. Micah (2026-12-20): &ldquo;The issue of instrumental music. How to avoid replacing the people? How to avoid offending the conscience?&rdquo; Replacing the people: the organ, then the choir, then the people listening (the Reformation&rsquo;s old fear, Luther, Chapter 3b). The conscience: Ferguson, those opposed &ldquo;could not participate.&rdquo;',
   size='clamp(36px,7.4vmin,96px)', gap='3vmin').replace('class=litany style="text-align:left;', 'class=litany style="text-align:center;', 1)
 
+# Micah, 2026-12-20: "after 1890, stop the timeline, go to the next slide with the lipscomb quote. After that, Then bring back in the timeline
+# to that point, with bullets building to 1906." Two slides from _SPLIT: TL1 builds 1849-1890; TL2 shows those and builds 1892-1906.
+_TLORIG = P('1849 The American Christian Missionary Society')
+_TLNOTE = re.search(r'<aside class=notes>(.*?)</aside>', _TLORIG, re.S).group(1)
+def _tl(rows, built, note):
+    return ('<section class="slide"><div class=eyebrow>How one movement became three churches</div>'
+            '<div class=litany style="text-align:left;gap:1vmin;max-width:94vw">'
+            + ''.join('<div class="no%s" style="font-size:clamp(22px,5vmin,64px);line-height:1.2;padding-left:3em;text-indent:-3em"><span style="color:var(--gold);display:inline-block;width:3em;text-indent:0">%s</span>%s</div>'
+                      % (' frag' if k >= built else '', y, t) for k, (y, t) in enumerate(rows))
+            + '</div><aside class=notes>' + note + '</aside></section>')
+_cut = next(k for k, (y, t) in enumerate(_SPLIT) if y == '1890') + 1
+TL1 = _tl(_SPLIT[:_cut], 0, 'Part 1 of the timeline: %d clicks, to 1890. Then Lipscomb on Sand Creek, then the timeline resumes. ' % _cut + _TLNOTE)
+TL2 = _tl(_SPLIT, _cut, 'Part 2: the timeline again, 1849&ndash;1890 already shown; %d clicks, 1892 to 1906. (Full notes on part 1.)' % (len(_SPLIT) - _cut))
 NEW = [
   # Opening: Glover, the beginning and the end
   MARK('sec-open', P('The Story, Promise, and Future')), P('Victor Glover, from the moon.'), P('This class began at Cane Ridge'), P('on the space station.'),
@@ -767,7 +780,7 @@ NEW = [
   MARK('sec-women', P('What about women?')), P('all exhorted with great effect'), P('Of this sort was Phebe'),
   P('When each church first ordained a woman'), P('A Methodist preacher'), CRANK, HOLMAN, HOLQ1, HOLQ2, HOLPENT, P('The women organize'), P('as quiet as the rising sun'), P('We lost it in the divorce.'), TREE,
   # Open questions: our divorce
-  P('How did one movement become three churches?'), P('1849 The American Christian Missionary Society'), SANDCREEK, P('If there is a real division'), P('I do not know a more fearful sin'),
+  P('How did one movement become three churches?'), TL1, SANDCREEK, TL2, P('If there is a real division'), P('I do not know a more fearful sin'),
   P('One movement for unity, three churches.'),
   CARD('Two issues that went<br>' + G('to the heart of our movement.'), 'Micah (2026-12-20). The missionary societies, and instrumental music. Both are about the priesthood of the people: who governs, and who sings.', 'Our divorce'),
   MARK('sec-soc', _SOCQ)] + _SOC + [
@@ -824,7 +837,8 @@ _sp = {lab: sl for lab, ch, aft, sl in SIDEPATHS}
 _WRONG = G_('What went wrong?', 'Candidates •', 'The motto turned around') + _sp['Garrison, 1891'] + G_('The rulebook "makes the Bible', 'premature fossilization.') + _sp['The reform continues'] + G_('Make anything else a term of communion')
 SIDEPATHS[:] = [x for x in SIDEPATHS if x[0] not in ('Garrison, 1891', 'The reform continues')]
 # set aside: section titles of the old order and the old quiz picture
-_SETASIDE = G_('voiced, not yet extended',  # Micah, 2026-12-20: "Drop slide 11"
+_SETASIDE = G_('1849 The American Christian Missionary Society',  # replaced by TL1/TL2 (2026-12-20)
+                'voiced, not yet extended',  # Micah, 2026-12-20: "Drop slide 11"
                 'But mostly, the priesthood of all believers.', 'Extra points if you can sing this.', 'A second way in', 'Part II Priesthood Our defining character', 'Part III Unity With the whole church')
 _missing = [(i, _plain(x)[:80]) for i, x in enumerate(_POOL) if i not in _used]
 assert not _missing, 'consolidate: slides not placed: %r' % _missing
