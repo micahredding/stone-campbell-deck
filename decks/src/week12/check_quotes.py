@@ -67,6 +67,7 @@ SRC = {
     'ga07': os.path.join(T, 'lipscomb-ga1907-p457.txt'),
     'hol88': os.path.join(T, 'holman-ga1888-aug1.txt'),
     'hol88b': os.path.join(T, 'holman-ga1888-oct10.txt'),
+    'sc92': os.path.join(T, 'lipscomb-ga1892-nov17-sand-creek.txt'),
     'dl88': os.path.join(T, 'lipscomb-ga1888-nov21.txt'),
     'cr44': os.path.join(X, 'Campbell-Rice Debate 1844 (debatebetweenrev00camp).txt'),
     'lima': os.path.join(T, 'lima-1982-excerpts.txt'),
