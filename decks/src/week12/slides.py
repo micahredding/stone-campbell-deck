@@ -662,10 +662,19 @@ CRANK = TEXTINFO('1863&ndash;1948 &middot; Illinois', 'Sadie McCoy Crank', [
   'Encyclopedia, &ldquo;Crank, Sarah Catherine (Sadie) McCoy&rdquo; (Debra B. Hull): church authorities were &ldquo;torn between denying those confessions and recognizing a woman&rsquo;s authority to receive them,&rdquo; and ordained her. She also officiated at 361 weddings and more than 1,000 funerals, and worked with the women&rsquo;s board and the WCTU. Haynes, <i>History of the Disciples of Christ in Illinois</i> (1915), p. 651: &ldquo;Miss Sadie McCoy, who married Min. J. R. Crank &mdash; she was employed by the State Mission Board in 1893 and added 127 people to the churches in 188 days of service.&rdquo; Her home church, Mt. Pleasant, &ldquo;gave&hellip; Mrs. Sadie McCoy Crank&hellip; to the ministry&rdquo; (p. 221). The priesthood argument in one person: the people&rsquo;s confession made the ordination. No public-domain portrait found.')
 HOLMAN = TEXTINFO('1850&ndash;1915 &middot; Tennessee', 'Silena Moore Holman', [
     'President of the Tennessee WCTU for fifteen years; mother of eight.',
-    '1888: answered David Lipscomb in his own <i>Gospel Advocate:</i> ' + G('&ldquo;Let Your Women Keep Silent.&rdquo;'),
+    '1888: in Lipscomb&rsquo;s own <i>Gospel Advocate:</i> ' + G('&ldquo;Let Your Women Keep Silence.&rdquo;'),
     'Argued that a woman who knew the Bible could ' + G('teach it to men and women.'),
     'Debated him for years, and over wine at the Lord&rsquo;s table too.'],
-  'Encyclopedia, &ldquo;Holman, Silena Moore.&rdquo; &ldquo;Let Your Women Keep Silent&rdquo; is her article&rsquo;s title (an ironic one). The third line is the Encyclopedia&rsquo;s summary of her argument, not her words: the 1888 <i>Advocate</i> is not in the research database, so nothing of hers is quoted here. She kept the traditional view of the home (the husband as head), and lifted up the women God himself put in positions of power. In the 1890s she stood for the &ldquo;new woman&rdquo;: suffrage, reform work, education, more leadership in the churches. A Church of Christ woman, in Tennessee, arguing in the <i>Advocate</i>: the debate was inside our own house. No public-domain portrait found.')
+  'Encyclopedia, &ldquo;Holman, Silena Moore&rdquo; (which misprints her title as &ldquo;Keep Silent&rdquo;). Her article: &ldquo;Let Your Women Keep Silence,&rdquo; <i>Gospel Advocate</i>, Aug. 1, 1888, answering a Bro. Bunner, who had attacked her earlier piece on women teaching Sunday school (&ldquo;A Peculiar People&rdquo;). Lipscomb answered her too. The third line summarizes her argument; her own words follow on the next two slides. She kept the traditional view of the home (the husband as head), and lifted up the women God himself put in positions of power. In the 1890s she stood for the &ldquo;new woman&rdquo;: suffrage, reform work, education, more leadership in the churches. A Church of Christ woman, in Tennessee, arguing in the <i>Advocate</i>: the debate was inside our own house. No public-domain portrait found.')
+
+HOLQ1 = QK('&ldquo;Is it not a violation of this injunction for women to sing in the Church? If not, why not? ' + GOLDQ('They cannot sing and keep silence') + ' or without speaking the words they sing.&rdquo;',
+  'Silena Moore Holman, &ldquo;Let Your Women Keep Silence,&rdquo; <i>Gospel Advocate</i>, August 1, 1888', 'Holman&rsquo;s questions', 'hol88',
+  'One of a string of questions she put to Bro. Bunner, who had said women may do no public work in the church. Next in her list: &ldquo;Is it not a violation of the injunction when men and women together sing the words written by women? For thus it is women speaking through the voices of others; for a large portion of the songs sung in our churches are written by women?&rdquo; She asks about Gal. 3:28 too: &ldquo;there is neither male nor female; for ye are all one in Christ.&rdquo; The singing church already let women speak. Scan: Internet Archive, gospel-advocate-1888 (OCR breaks &ldquo;si lence&rdquo;; words match).',
+  size='clamp(38px,7.8vmin,100px)', width='28ch')
+HOLQ2 = QK('&ldquo;Do you think it was a mere accident with no meaning attached, that Christ appeared first to a woman after he had arisen, and that ' + GOLDQ('a woman received the first commission to tell the tidings of the resurrection?') + '&rdquo;',
+  'Silena Moore Holman, &ldquo;Let Your Women Keep Silence,&rdquo; <i>Gospel Advocate</i>, August 1, 1888', 'Holman&rsquo;s questions', 'hol88',
+  'Her closing question. Then: &ldquo;I am at present making a study of the &lsquo;woman question,&rsquo; and I want to look at it from every possible standpoint. Indeed, it is my custom to study every side of any question that may come before me, in order that I may not mentally grow one-sided.&rdquo; (Remain open; study for yourself.) Earlier, against Bunner: he wrote &ldquo;as if a woman&rsquo;s standpoint and a scriptural standpoint were quite two different things.&rdquo; Mother of seven at the time (&ldquo;the oldest just twelve&rdquo;).',
+  size='clamp(36px,7.4vmin,96px)', width='30ch')
 
 # ---------- CONSOLIDATED (Micah, 2026-12-20) ----------
 # "I think we need: Victor Glover intro. Beginning end. / Quiz on shape notes. Need a simpler picture of these shapes on a staff. /
@@ -733,7 +742,7 @@ NEW = [
   P('The threads we left hanging'),
   # Open questions: women
   MARK('sec-women', P('What about women?')), P('all exhorted with great effect'), P('Of this sort was Phebe'), P('voiced, not yet extended'),
-  P('When each church first ordained a woman'), P('A Methodist preacher'), CRANK, HOLMAN, P('The women organize'), P('as quiet as the rising sun'), P('We lost it in the divorce.'),
+  P('When each church first ordained a woman'), P('A Methodist preacher'), CRANK, HOLMAN, HOLQ1, HOLQ2, P('The women organize'), P('as quiet as the rising sun'), P('We lost it in the divorce.'),
   # Open questions: our divorce
   P('How did one movement become three churches?'), P('1849 The American Christian Missionary Society'), P('If there is a real division'), P('I do not know a more fearful sin'),
   P('One movement for unity, three churches.'),
