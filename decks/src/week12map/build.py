@@ -34,18 +34,18 @@ SIDE = [   # (label, first-slide anchor, last-slide anchor)
     # Garrison, 1891 and The reform continues are folded into What went wrong? (2026-12-20)
     ('Deism, Atheism, Skepticism', '<!--sp15-a-->', '<!--sp15-b-->'),
 ]
-SECTIONS = [   # Micah, 2026-12-20: the consolidated order
+SECTIONS = [   # Micah, 2026-12-20: women and divorce first, then the stories and the Church of Christ, ending on what to carry forward
     ('Opening', 'data-a=sec-open'),
+    ('Women', 'data-a=sec-women'),
+    ('Divorce', 'data-a=sec-divorce'),
+    ('Societies', 'data-a=sec-soc'),
+    ('Instrument', 'data-a=sec-instr'),
     ('Singing', 'data-a=sec-singing'),
     ('All the stories', 'data-a=sec-shape2'),
     ('Church of Christ', 'data-a=sec-thesis'),
     ('Questions', 'data-a=sec-questions'),
     ('Beautiful', 'data-a=sec-beautiful'),
     ('Carry forward', 'data-a=sec-carry'),
-    ('Women', 'data-a=sec-women'),
-    ('Divorce', 'data-a=sec-divorce'),
-    ('Societies', 'data-a=sec-soc'),
-    ('Instrument', 'data-a=sec-instr'),
     ('Close', 'data-a=sec-close'),
 ]
 _src = open(os.path.join(_H, '..', 'week12', 'build_sources.py')).read()

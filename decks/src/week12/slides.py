@@ -708,6 +708,18 @@ NEW = [
   # Opening: Glover, the beginning and the end
   MARK('sec-open', P('The Story, Promise, and Future')), P('Victor Glover, from the moon.'), P('This class began at Cane Ridge'), P('on the space station.'),
   QUIZ, P('One priesthood, one church'),
+  # Micah, 2026-12-20: "I think we tackle the women and divorce question first, then do the story ofs and defining the CoC. So we end on that as what I would carry forward."
+  P('The threads we left hanging'),
+  # Open questions: women
+  MARK('sec-women', P('What about women?')), P('all exhorted with great effect'), P('Of this sort was Phebe'), P('voiced, not yet extended'),
+  P('When each church first ordained a woman'), P('A Methodist preacher'), P('The women organize'), P('as quiet as the rising sun'), P('We lost it in the divorce.'),
+  # Open questions: our divorce
+  P('How did one movement become three churches?'), P('1849 The American Christian Missionary Society'), P('If there is a real division'), P('I do not know a more fearful sin'),
+  P('One movement for unity, three churches.'),
+  CARD('Two issues that went<br>' + G('to the heart of our movement.'), 'Micah (2026-12-20). The missionary societies, and instrumental music. Both are about the priesthood of the people: who governs, and who sings.', 'Our divorce'),
+  MARK('sec-soc', _SOCQ)] + _SOC + [
+  MARK('sec-instr', _INSQ)] + _INSTR + [
+  P('We divided over the one thing everyone does together'),
   # The story of singing, as I would have told it
   MARK('sec-singing', SECT('', 'The Story of Singing', 'As I would have told it', 'Micah (2026-12-18, 2026-12-20): the story of singing, as I would have told it.')),
   P('toward democratizing the means of worship'), P('Bibles in every language:'), P('insisting, to a fault'), P('Worship is not something we watch'),
@@ -741,17 +753,6 @@ NEW = [
   P('Empowered to serve at the table'), P('The distinction of clergy and laity'),
   # 3. embodying God's future
   P('And hast made us unto our God kings and priests'), P('practiced today as a microcosm.'), P('creation is renewed'),
-  P('The threads we left hanging'),
-  # Open questions: women
-  MARK('sec-women', P('What about women?')), P('all exhorted with great effect'), P('Of this sort was Phebe'), P('voiced, not yet extended'),
-  P('When each church first ordained a woman'), P('A Methodist preacher'), P('The women organize'), P('as quiet as the rising sun'), P('We lost it in the divorce.'),
-  # Open questions: our divorce
-  P('How did one movement become three churches?'), P('1849 The American Christian Missionary Society'), P('If there is a real division'), P('I do not know a more fearful sin'),
-  P('One movement for unity, three churches.'),
-  CARD('Two issues that went<br>' + G('to the heart of our movement.'), 'Micah (2026-12-20). The missionary societies, and instrumental music. Both are about the priesthood of the people: who governs, and who sings.', 'Our divorce'),
-  MARK('sec-soc', _SOCQ)] + _SOC + [
-  MARK('sec-instr', _INSQ)] + _INSTR + [
-  P('We divided over the one thing everyone does together'),
   # close
   MARK('sec-close', P('stone-campbell'))]
 _BLACK = [i for i, x in enumerate(_POOL) if not _plain(x).strip()]
@@ -783,7 +784,7 @@ OWN('The first way in', 'F', 'A movement of reform, carrying forward', _FIRST)
 OWN('Burlington, 1819', 'B', 'Where we narrowed it', _BURL)
 OWN('What went wrong?', 'W', 'One movement for unity, three churches.', _WRONG)
 OWN('Toward each other again', 'T', 'We divided over the one thing everyone does together', _TOWARD)
-OWN('To close', 'C', 'We divided over the one thing everyone does together', _CLOSE)
+OWN('To close', 'C', 'creation is renewed', _CLOSE)
 # insert each path after its Chapter 12 slide, after any paths already hanging there
 _side = [False] * len(S)
 for _label, _ch, _after, _sl in SIDEPATHS:

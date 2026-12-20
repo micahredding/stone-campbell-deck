@@ -271,3 +271,9 @@ Built as the section "What I find beautiful" (spine 54–60): "This is what I ad
 > I think this take on the story is what I find beautiful here. The four ways of unity, the emphasis on priesthood, and the embodying God's future are my answer to what we can carry forward.
 
 Built: "Our class questions" (20) → "What's beautiful here?" (21) → his answer, "This is what I admire about this story" (22–26) → "What's worth carrying forward?" (27) → his answer (28–63): the roadmap and open to all that is truly rational; the four ways of unity; the priesthood; embodying God's future (kings and priests, the microcosm, creation renewed).
+
+## Order (Micah, 2026-12-20), verbatim
+
+> I think we tackle the women and divorce question first, then do the story ofs and defining the CoC. So we end on that as what I would carry forward.
+
+Built: Opening (1–6) → Open Questions, Women (7–16) → Our divorce, the societies, the instrument (17–35) → The Story of Singing (35–39) → The Shape of All the Stories (40–43) → What is the Church of Christ? (44–47) → Our class questions: what's beautiful, what to carry forward (48–91) → Close.
