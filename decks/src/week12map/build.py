@@ -18,6 +18,7 @@ SIDE = [   # (label, first-slide anchor, last-slide anchor)
     ('Burlington, 1819', '<!--spB-a-->', '<!--spB-b-->'),
     ('Lipscomb answers', '<!--spL-a-->', '<!--spL-b-->'),
     ('Toward each other again', '<!--spT-a-->', '<!--spT-b-->'),
+    ('What I admire', '<!--spA-a-->', '<!--spA-b-->'),
     ('Openness', '<!--spO-a-->', '<!--spO-b-->'),
     ('To close', '<!--spC-a-->', '<!--spC-b-->'),
     ('Two ways not to become a sect', '<!--sp1-a-->', '<!--sp1-b-->'),
@@ -43,8 +44,6 @@ SECTIONS = [   # Micah, 2026-12-20: women and divorce first, then the stories an
     ('Instrument', 'data-a=sec-instr'),
     ('Singing', 'data-a=sec-singing'),
     ('All the stories', 'data-a=sec-shape2'),
-    ('Questions', 'data-a=sec-questions'),
-    ('Beautiful', 'data-a=sec-beautiful'),
     ('Carry forward', 'data-a=sec-carry'),
     ('Church of Christ', 'data-a=sec-thesis'),   # moved to the end (2026-12-20)
     ('Close', 'data-a=sec-close'),

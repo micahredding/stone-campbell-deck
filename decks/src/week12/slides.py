@@ -578,7 +578,7 @@ HANG('Lunenburg', 'Chapter 10', 'Who is a Christian?', LIFT('week10', 'Side path
 HANG('The whole history of division', 'Chapter 8', 'How one movement became three churches', LIFT('week8', 'Two thousand years of division &middot; 1', until='come together?</span></h2>'))
 HANG('Garrison, 1891', 'Chapter 11', 'The motto turned around', LIFT('week11', 'perpetual progress in the knowledge of our Lord Jesus Christ'))
 HANG('The reform continues', 'Chapter 11', 'Fossilization', LIFT('week11', 'The reform continues', 'ours to continue in our time'))
-HANG('Deism, Atheism, Skepticism', 'Chapter 11', 'This is what I admire about this story. People willing', LIFT('week11', 'data-a=deism'))
+HANG('Deism, Atheism, Skepticism', 'Chapter 11', 'Our movement carried them forward', LIFT('week11', 'data-a=deism'))
 
 # ---------- UNITY WITH THE WHOLE BODY: FOUR WAYS (Micah, 2026-12-20) ----------
 # "I'm trying to capture the idea of unity with the whole body of Christ, and I think what ultimately is 4 different ways. One is Thomas
@@ -837,14 +837,13 @@ NEW = [
   P('toward democratizing the means of worship'), P('Bibles in every language:'), P('insisting, to a fault'), P('Worship is not something we watch'),
   # The shape of all the stories
   MARK('sec-shape2', SECT('', 'The Shape of All the Stories', 'As I would have told it', 'Micah (2026-12-18, 2026-12-20).')),
-  P('have always been hard to live out'), P('Reformers in every era'), P('Our movement carried them forward'), FOUR.replace('<aside class=notes>', '<aside class=notes>A copy (Micah, 2026-12-20: &ldquo;copy to after 50&rdquo;); the four ways come in full under &ldquo;What&rsquo;s worth carrying forward?&rdquo; ', 1),
+  P('have always been hard to live out'), P('Reformers in every era'), P('Our movement carried them forward'),   # the 'We are catholic' copy dropped (Micah, 2026-12-20: "drop 47-50")
 
   # Unpacking it: catholic; open to the whole Body; open to all that is truly rational; embodied in our practices
   # Our class questions (Micah, 2026-12-20: "I think this take on the story is what I find beautiful here. The four ways of unity, the
   # emphasis on priesthood, and the embodying God's future are my answer to what we can carry forward.") Each question to the room, then his answer.
-  MARK('sec-questions', CARD('Our class<br>' + G('questions.'), 'Micah (2026-12-20): &ldquo;Class questions was what is beautiful here what do we carry forward.&rdquo; The two questions asked at the end of every chapter, now for the whole semester. For each: ask the room first, then my answer.', 'Every chapter')),
   # What's beautiful here? My answer: this take on the story
-  BOTHQ, MARK('sec-beautiful', P("What's beautiful here?")), ADMIRE, ADMIRED,
+  # dropped (Micah, 2026-12-20: "drop 47-50, turn 51-52 into a side path"): the questions card, both questions, "What's beautiful here?"; ADMIRE and ADMIRED are the side path 'What I admire'
   # What's worth carrying forward? My answer: the four ways of unity, the priesthood, embodying God's future
   # 62-65 (the carry-forward question, openness, Remain open) are a side path off the slide above (Micah, 2026-12-20: "62-65 make a side path")
   # 1. the four ways of unity
@@ -881,7 +880,8 @@ _sp = {lab: sl for lab, ch, aft, sl in SIDEPATHS}
 _WRONG = G_('What went wrong?', 'Candidates •', 'The motto turned around') + _sp['Garrison, 1891'] + G_('The rulebook "makes the Bible', 'premature fossilization.') + _sp['The reform continues'] + G_('Make anything else a term of communion')
 SIDEPATHS[:] = [x for x in SIDEPATHS if x[0] not in ('Garrison, 1891', 'The reform continues')]
 # set aside: section titles of the old order and the old quiz picture
-_SETASIDE = G_('Unity is recognizing that priesthood', 'Where we narrowed it', 'None of this was ours alone', 'One of the two great Reformers', 'It is catholic.',
+_SETASIDE = G_("What's beautiful here?",  # Micah, 2026-12-20: "drop 47-50"
+                'Unity is recognizing that priesthood', 'Where we narrowed it', 'None of this was ours alone', 'One of the two great Reformers', 'It is catholic.',
                 'Every believer a priest.', 'whoever comes out of the water of baptism', 'Being a royal priesthood', 'so soon as they have believingly been immersed', 'No one sings for you.',  # Micah, 2026-12-20: "drop 61, 63, 65, 67, 68, 75, 76, 79, 81, 82"
                 'One movement for unity, three churches.',  # Micah, 2026-12-20: "Drop 29 three churches"
                 'open to all that is truly rational.', 'This creed system has been the fruitful source',  # Micah, 2026-12-20: "drop 67 68"
@@ -893,7 +893,7 @@ _CARRY = [P("What's worth carrying forward?").replace('<aside class=notes>', '<a
 _missing = [(i, _plain(x)[:80]) for i, x in enumerate(_POOL) if i not in _used]
 assert not _missing, 'consolidate: slides not placed: %r' % _missing
 # hang-points that moved (Micah's new spine)
-_REHANG = {'Two ways not to become a sect': 'The Reformation: every believer a priest.', 'Creeds as tests': 'This is what I admire about this story. People willing',
+_REHANG = {'Two ways not to become a sect': 'The Reformation: every believer a priest.', 'Creeds as tests': 'Our movement carried them forward',
            'Who may ordain?': 'Who wrote this?',
            # their slides were dropped (2026-12-20); each path moves to the spine slide before
            'Your questions': 'The Church of Christ is everyone who has faith in Christ.', 'Wright on unity': 'The Reformation: every believer a priest.',
@@ -906,8 +906,11 @@ SIDEPATHS.insert(0, SIDEPATHS.pop())   # first off its slide, ahead of Lunenburg
 OWN('Quiz', 'Q', 'on the space station.', [QUIZ.replace('data-a=sec-quiz ', '', 1)])
 # 'What went wrong?' dropped (Micah, 2026-12-20: "Drop 29 what went wrong"); its slides stay set aside in _WRONG
 OWN('Toward each other again', 'T', 'Then the second split', _TOWARD)
-OWN('Openness', 'O', 'This is what I admire about this story. People willing', _CARRY)   # Micah, 2026-12-20: "62-65 make a side path"
+OWN('What I admire', 'A', 'Our movement carried them forward', [ADMIRE, ADMIRED])   # Micah, 2026-12-20: "turn 51-52 into a side path"
+SIDEPATHS.insert(0, SIDEPATHS.pop())
+OWN('Openness', 'O', 'Our movement carried them forward', _CARRY)   # Micah, 2026-12-20: "62-65 make a side path"
 SIDEPATHS.insert(0, SIDEPATHS.pop())   # first off its slide, ahead of Creeds as tests and Deism
+SIDEPATHS.insert(0, SIDEPATHS.pop(next(k for k, x in enumerate(SIDEPATHS) if x[0] == 'What I admire')))   # What I admire first, then Openness
 OWN('To close', 'C', 'every voice raised in song', _CLOSE)   # off the last thesis slide (Micah, 2026-12-20: "yes")
 
 # insert each path after its Chapter 12 slide, after any paths already hanging there
