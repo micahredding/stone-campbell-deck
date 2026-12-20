@@ -475,7 +475,7 @@ A(QK('&ldquo;The distinction of clergy and laity is not known among us. ' + GOLD
 # Benedict and from our anti-creedal position. I might pull back in AC's idea about creeds as the source of all disbelief. I might point out that
 # in God's future, we will embrace the renewal of creation, and thus implicitly all science and technology."
 A(CARD('And:<br>' + G('openness to all that is truly rational.'),
-  'Micah (2026-12-15): the other thing beautiful here, and worth carrying forward. It comes from two places: Benedict, and our refusal of creeds.', 'Catholic, open, embodied'))
+  'Micah (2026-12-15): the other thing beautiful here, and worth carrying forward. It comes from two places: Benedict, and our refusal of creeds.', 'Worth carrying forward'))
 A(BORROW(w11, 'open to all that is truly rational.', 'Borrowed from Chapter 11 as taught. From Benedict.'))
 A(BORROW(w11, 'But for it Deism, Atheism, and Scepticism', 'Borrowed from Chapter 11 as taught. From our refusal of creeds: Campbell thought the creed system, not reason, was what drove people to unbelief. No creed, so nothing true for us to fear.'))
 A(CARD('Remain open.<br>' + G('Study for yourself.'),
@@ -628,7 +628,7 @@ LIMA4 = QK('&ldquo;As the eucharist celebrates the resurrection of Christ, ' + G
 # ([...]: a few lines the dictation picked up from elsewhere, left out.)
 _MA = 'Micah (2026-12-20): '
 ADMIRE = CARD('This is what I admire<br>' + G('about this story.'),
-  _MA + '&ldquo;This is what I admire about this story.&rdquo; Your own answer to the question we asked at the end of every chapter; the class gets its turn next.', 'What I find beautiful')
+  _MA + '&ldquo;This is what I admire about this story.&rdquo; My answer to &ldquo;What&rsquo;s beautiful here?&rdquo;, after the room&rsquo;s (Micah, 2026-12-20: &ldquo;I think this take on the story is what I find beautiful here&rdquo;).', 'What I find beautiful')
 PEOPLE = LIST('What I admire', 'People who were willing', [
     'to break through barriers to ' + G('recognize the unity') + ' of the body of Christ.',
     'to take risks, to go ' + G('against religious authorities.'),
@@ -717,26 +717,30 @@ NEW = [
   # What is the Church of Christ?
   P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('And so I am in communion with'), P('A movement of reform, carrying forward'),
   # Unpacking it: catholic; open to the whole Body; open to all that is truly rational; embodied in our practices
-  MARK('sec-catholic', P('every voice raised in song')),
+  # Our class questions (Micah, 2026-12-20: "I think this take on the story is what I find beautiful here. The four ways of unity, the
+  # emphasis on priesthood, and the embodying God's future are my answer to what we can carry forward.") Each question to the room, then his answer.
+  MARK('sec-questions', CARD('Our class<br>' + G('questions.'), 'Micah (2026-12-20): &ldquo;Class questions was what is beautiful here what do we carry forward.&rdquo; The two questions asked at the end of every chapter, now for the whole semester. For each: ask the room first, then my answer.', 'Every chapter')),
+  # What's beautiful here? My answer: this take on the story
+  MARK('sec-beautiful', P("What's beautiful here?")), ADMIRE, PEOPLE, CHALLENGE, FUNDAMENTAL, WILDER,
+  # What's worth carrying forward? My answer: the four ways of unity, the priesthood, embodying God's future
+  MARK('sec-carry', P("What's worth carrying forward?").replace('<aside class=notes>', '<aside class=notes>Ask the room first; then my answer (Micah, 2026-12-20): the four ways of unity, the emphasis on priesthood, and embodying God&rsquo;s future. ', 1)),
+  P('every voice raised in song'),
   # open to all that is truly rational
   P('And: openness to all that is truly rational.'), P('An openness to the future, to discovery, to science.'), P('open to all that is truly rational.'),
-  P('This creed system has been the fruitful source'), P('Remain open. Study for yourself.'), P('creation is renewed'),
-  # open to the whole Body of Christ: four ways (Micah, 2026-12-20)
+  P('This creed system has been the fruitful source'), P('Remain open. Study for yourself.'),
+  # 1. the four ways of unity
   FOUR,
   WAY1, P('Unity is recognizing that priesthood'), P('It is the image of Christ the Christian looks for'), P('Where we narrowed it'),
   WAY2, P('None of this was ours alone'), P('The Reformation: every believer a priest.'), P('One of the two great Reformers'), P('It is catholic.'),
   WAY3, CONF3, WAY3B,
   WAY4, LIMA4, P('Who wrote this?'),
+  # 2. the priesthood
   P('Every believer a priest.'), P('whoever comes out of the water of baptism'), P('Our defining character •'),
-  P('The table Anyone may be invited'), P('Being a royal priesthood'), P('Scripture The Bible: common ground'), P('And hast made us unto our God kings and priests'),
-  P('practiced today as a microcosm.'), P('so soon as they have believingly been immersed'), P('No one sings for you.'), P('Our practices •'),
-  # That's what I find beautiful here
-  MARK('sec-beautiful', ADMIRE), PEOPLE, CHALLENGE,
+  P('The table Anyone may be invited'), P('Being a royal priesthood'), P('Scripture The Bible: common ground'),
+  P('so soon as they have believingly been immersed'), P('No one sings for you.'), P('Our practices •'),
   P('Empowered to serve at the table'), P('The distinction of clergy and laity'),
-  FUNDAMENTAL, WILDER,
-  # Our class questions
-  MARK('sec-questions', CARD('Our class<br>' + G('questions.'), 'Micah (2026-12-20): &ldquo;Class questions was what is beautiful here what do we carry forward.&rdquo; The two questions asked at the end of every chapter; now for the whole semester. Ask the room.', 'Every chapter')),
-  P("What's beautiful here?"), P("What's worth carrying forward?"),
+  # 3. embodying God's future
+  P('And hast made us unto our God kings and priests'), P('practiced today as a microcosm.'), P('creation is renewed'),
   P('The threads we left hanging'),
   # Open questions: women
   MARK('sec-women', P('What about women?')), P('all exhorted with great effect'), P('Of this sort was Phebe'), P('voiced, not yet extended'),
