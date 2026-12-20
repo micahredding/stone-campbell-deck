@@ -590,7 +590,7 @@ HANG('Deism, Atheism, Skepticism', 'Chapter 11', 'And: openness to all that is t
 # practices. They are the ones that have been already part of the story of the universal church and the ecumenical movements within it."
 # Placed in the CONSOLIDATED spine below (section "Catholic, open, embodied").
 _M4 = 'Micah (2026-12-20): '
-FOUR = LIST('Unity with the whole Body of Christ', 'Four ways', [
+FOUR = LIST('Unity with the whole Body of Christ', 'We are catholic', [   # Micah, 2026-12-20: "'Four ways', replace with We are catholic"
     '<span style="color:var(--gold)">1.</span> We ' + G('recognize') + ' it.',
     '<span style="color:var(--gold)">2.</span> We ' + G('carry') + ' the whole church&rsquo;s concerns.',
     '<span style="color:var(--gold)">3.</span> We offer a ' + G('ground') + ' for visible unity.',
