@@ -683,7 +683,7 @@ DLPENT = QK('&ldquo;Well if our sister will look back into the first chapter she
   'David Lipscomb, &ldquo;Women in the Church&rdquo; &middot; <i>Gospel Advocate</i>, November 21, 1888', 'Lipscomb answers', 'dl88',
   'Omitted at the ellipsis: his reading of Acts 1:14, &ldquo;These all (apostles) continued with one accord in prayer and supplication, with the women and Mary the mother of Jesus and his brethren,&rdquo; &ldquo;showing that these all were the apostles, and the women and the mother of Jesus and his brethren are in addition to these all&rdquo;; so the &ldquo;all&rdquo; filled at Pentecost (Acts 2:4) were the men. He goes on: &ldquo;This last is positive and there is not the shadow of ground for saying a woman spoke on this occasion&rdquo;; and &ldquo;There is no doubt women received spiritual gifts during the apostolic age, but not the least evidence that these led her to speak in public.&rdquo; Both read the same verse, Acts 1:14, the opposite ways: an inference either way (Proposition 6).',
   size='clamp(34px,7vmin,90px)', width='30ch')
-OWN('Lipscomb answers', 'L', 'Holman on Pentecost', [DLPENT])
+OWN('Lipscomb answers', 'L', 'Holman on Pentecost', [SIDE(DLPENT, 'lipscomb-portrait.jpg')])
 
 # Micah, 2026-12-20: "After 20, give me a picture slide showing the three churches. We have one from earlier in the season, with Stone and
 # Campbell and the Three Churches coming out of it" (Chapter 2's tree, borrowed as taught; the week 3 engine fills its portraits)
@@ -771,9 +771,30 @@ _cut = next(k for k, (y, t) in enumerate(_SPLIT) if y == '1890') + 1
 TL1 = _tl(_SPLIT[:_cut], 0, 'Part 1 of the timeline: %d clicks, to 1890. Then Lipscomb on Sand Creek, then the timeline resumes. ' % _cut + _TLNOTE)
 TL2 = _tl(_SPLIT, _cut, 'Part 2: the timeline again, 1849&ndash;1890 already shown; %d clicks, 1892 to 1906. (Full notes on part 1.)' % (len(_SPLIT) - _cut))
 def _socpic(x):   # Micah, 2026-12-20: "the quote from Cassius, pair it with a photo / same for Combs if we can find one"
+    if 'moneyed membership' in x: return SIDE(x, LIPSCOMB_IMG)
     if 'bad for my people' in x: return SIDE(x, 'cassius-portrait.jpg')
     if 'Dollar marks' in x: return SIDE(x, 'combs-1909-centennial-report.jpg')
     return x
+
+def _split2():
+    F1 = 'font-family="IM Fell English SC,IM Fell English,Georgia,serif"'; F2 = 'font-family="IM Fell English,Georgia,serif"'; F3 = 'font-family="Spectral,Georgia,serif" font-style="italic"'
+    g = '#c89b3c'; ink = '#ede4d3'; dim = '#8e8272'
+    t = lambda x, y, s, size, fill, fam, extra='text-anchor="middle"': '<text x="%d" y="%d" %s font-size="%d" fill="%s" %s>%s</text>' % (x, y, fam, size, fill, extra, s)
+    out = [t(500, 60, 'The Stone&#8211;Campbell Movement', 40, g, F2),
+           '<path d="M500,78 L500,110 M500,110 C500,140 220,140 200,175 M500,110 C500,140 640,140 660,175" fill="none" stroke="%s" stroke-width="2.5"/>' % g,
+           t(330, 130, '1906', 22, dim, F1),
+           t(200, 210, 'Churches of Christ', 36, g, F2), t(200, 240, 'a cappella, no societies', 18, dim, F3),
+           t(660, 210, 'Christian Churches / Disciples', 34, ink, F2), t(660, 240, 'instruments, societies; still one body', 18, dim, F3),
+           '<path d="M660,258 L660,300 M660,300 C660,335 520,335 500,375 M660,300 C660,335 800,335 820,375" fill="none" stroke="%s" stroke-width="2.5" stroke-dasharray="6 6"/>' % g,
+           t(648, 292, '1920s &#8594; 1968&#8211;71', 20, dim, F1, 'text-anchor="end"'),
+           t(500, 410, 'Christian Churches /', 28, ink, F2), t(500, 442, 'Churches of Christ', 28, ink, F2), t(500, 472, 'independent congregations', 18, dim, F3),
+           t(820, 410, 'Christian Church', 28, ink, F2), t(820, 442, '(Disciples of Christ)', 28, ink, F2), t(820, 472, 'restructured, 1968', 18, dim, F3)]
+    return ('<svg viewBox="0 0 1000 500" style="width:min(94vw,150vh);height:auto;display:block;margin:0 auto" role="img" '
+            'aria-label="The Stone-Campbell Movement divides in 1906 into Churches of Christ and the Christian Churches/Disciples, which divide again from the 1920s to 1968-71">' + ''.join(out) + '</svg>')
+SPLIT2 = ('<section class="slide"><div class=eyebrow>Then the second split</div>' + _split2() +
+  '<aside class=notes>Micah (2026-12-20): &ldquo;we need a slide depicting the later Disciples / independent Christian Churches split.&rdquo; The dashed line is the slow second divorce: the 1920s fights over open membership (receiving the unimmersed) in the China mission, biblical criticism and the new United Christian Missionary Society (1919&ndash;20, which absorbed the women&rsquo;s board); the North American Christian Convention, the conservatives&rsquo; own meeting (Indianapolis, 1927); the Disciples&rsquo; Restructure (Kansas City, vote Sept. 28, 1968; the new church constituted Oct. 1), when 2,113 of 8,047 congregations gave notice they would not take part (<i>Christianity Today</i>, Oct. 25, 1968) and in the end over 3,000 withdrew; and 1971, when the <i>Yearbook of American and Canadian Churches</i> listed the Christian Churches/Churches of Christ separately. The Disciples restructured to be one church among the churches; the independents saw a denomination over the congregations. (Research: database, <i>The Division of 1906</i>, &ldquo;Second Split and Reconciliation&rdquo; and &ldquo;What Each Side Was Thinking.&rdquo;)</aside></section>')
+LIPSCOMB_IMG = 'lipscomb-portrait.jpg'   # Micah, 2026-12-20: "give me Lipscomb photo with his quotes too"
+def LIP(x): return SIDE(x, LIPSCOMB_IMG)
 NEW = [
   # Opening: Glover, the beginning and the end
   MARK('sec-open', P('The Story, Promise, and Future')), P('Victor Glover, from the moon.'), P('This class began at Cane Ridge'), P('on the space station.'),
@@ -784,7 +805,7 @@ NEW = [
   MARK('sec-women', P('What about women?')), P('all exhorted with great effect'), P('Of this sort was Phebe'),
   P('When each church first ordained a woman'), P('A Methodist preacher'), CRANK, HOLMAN, HOLQ1, HOLQ2, HOLPENT, P('The women organize'), P('as quiet as the rising sun'), P('We lost it in the divorce.'), TREE,
   # Open questions: our divorce
-  P('How did one movement become three churches?'), TL1, SANDCREEK, TL2, P('I do not know a more fearful sin'), P('If there is a real division'),
+  P('How did one movement become three churches?'), TL1, LIP(SANDCREEK), TL2, LIP(P('I do not know a more fearful sin')), LIP(P('If there is a real division')), SPLIT2,
   P('One movement for unity, three churches.'),
   CARD('Two issues that went<br>' + G('to the heart of our movement.'), 'Micah (2026-12-20). The missionary societies, and instrumental music. Both are about the priesthood of the people: who governs, and who sings.', 'Our divorce'),
   MARK('sec-soc', _SOCQ)] + [_socpic(x) for x in _SOC if 'I was president of a missionary society' not in x] + [   # McGarvey set aside (Micah, 2026-12-20: "drop 33")
