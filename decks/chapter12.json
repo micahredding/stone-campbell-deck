@@ -405,7 +405,7 @@
   {
    "index": 57,
    "n": 58,
-   "title": "The shape of all the stories Reformers in every era pushed them forward. Often Protestants",
+   "title": "The shape of all the stories Reformers in every era pushed them forward. Church fathers an",
    "path": "spine",
    "doc": null
   },
@@ -1357,50 +1357,50 @@
   {
    "index": 193,
    "n": 194,
-   "title": "Today's ideas 1. Unity is defined by what we would not sacrifice. 2. Priesthood is the cen",
-   "path": "To close",
-   "doc": null
-  },
-  {
-   "index": 194,
-   "n": 195,
    "title": "The thesis What is the Church of Christ?",
    "path": "spine",
    "doc": null
   },
   {
+   "index": 194,
+   "n": 195,
+   "title": "Thomas Campbell's answer \"That the Church of Christ upon earth is essentially, intentional",
+   "path": "spine",
+   "doc": "w12ours"
+  },
+  {
    "index": 195,
    "n": 196,
-   "title": "Thomas Campbell's answer \"That the Church of Christ upon earth is essentially, intentional",
+   "title": "What is the Church of Christ? Thomas Campbell: \"all those in every place.\" And so I am in ",
    "path": "spine",
    "doc": "w12ours"
   },
   {
    "index": 196,
    "n": 197,
-   "title": "What is the Church of Christ? Thomas Campbell: \"all those in every place.\" And so I am in ",
+   "title": "The thesis What is our Church of Christ?",
    "path": "spine",
-   "doc": "w12ours"
+   "doc": null
   },
   {
    "index": 197,
    "n": 198,
-   "title": "The thesis What is our Church of Christ?",
+   "title": "What is our Church of Christ? An embodiment of the deepest values of that universal church",
    "path": "spine",
    "doc": null
   },
   {
    "index": 198,
    "n": 199,
-   "title": "What is our Church of Christ? An embodiment of the deepest values of that universal church",
+   "title": "A church Open to all that is truly rational. Open to the whole Body of Christ. Embodying G",
    "path": "spine",
    "doc": null
   },
   {
    "index": 199,
    "n": 200,
-   "title": "A church Open to all that is truly rational. Open to the whole Body of Christ. Embodying G",
-   "path": "spine",
+   "title": "Today's ideas 1. Unity is defined by what we would not sacrifice. 2. Priesthood is the cen",
+   "path": "To close",
    "doc": null
   },
   {
@@ -1491,12 +1491,12 @@
   177,
   178,
   192,
+  193,
   194,
   195,
   196,
   197,
   198,
-  199,
   200,
   201
  ],
@@ -1551,9 +1551,9 @@
   },
   {
    "label": "To close",
-   "fork": 192,
+   "fork": 198,
    "slides": [
-    193
+    199
    ]
   },
   {
@@ -2071,12 +2071,12 @@
    "text": "Are we not all praying for that happy event, when there shall be but one fold, as there is but one chief Shepherd? What! shall we pray for a thing, and not strive to obtain it!!"
   },
   {
-   "slide": 195,
+   "slide": 194,
    "doc": "w12ours",
    "text": "That the Church of Christ upon earth is essentially, intentionally, and constitutionally one; consisting of all those in every place that profess their faith in Christ"
   },
   {
-   "slide": 196,
+   "slide": 195,
    "doc": "w12ours",
    "text": "all those in every place."
   }

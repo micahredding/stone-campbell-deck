@@ -186,9 +186,10 @@ A(LIST('The shape of all the stories', 'The church&rsquo;s universal values<br>'
   'Five clicks. ' + _W + '&ldquo;There are universal values of the church, such as freedom of conscience, the priesthood of all, science and reason, the unity in Christ, that have always been difficult to live out in practice.&rdquo; The fifth, the future, added at Micah&rsquo;s word (2026-12-20), as on &ldquo;What is our Church of Christ?&rdquo;',
   size='clamp(28px,5.6vmin,74px)', gap='2vmin'))
 A(LIST('The shape of all the stories', 'Reformers in every era<br>' + G('pushed them forward.'), [
+    'Church fathers and mothers.',   # Micah, 2026-12-20
     'Often Protestants, like ' + G('Luther.'),
     'Sometimes, as Benedict told us last week, in what we think of as secular: ' + G('the scientific revolution, the Enlightenment.')],
-  'Two clicks. ' + _W + '&ldquo;Reformers in every era have pushed these forward. Often Protestants like Luther. Sometimes as we saw last week, as pope Benedict told us, in what we think of as secular entities, such as the scientific revolution and the enlightenment.&rdquo; Chapter 11: Benedict, &ldquo;the Enlightenment is of Christian origin.&rdquo;',
+  'Three clicks (the first, church fathers and mothers, added by Micah, 2026-12-20). ' + _W + '&ldquo;Reformers in every era have pushed these forward. Often Protestants like Luther. Sometimes as we saw last week, as pope Benedict told us, in what we think of as secular entities, such as the scientific revolution and the enlightenment.&rdquo; Chapter 11: Benedict, &ldquo;the Enlightenment is of Christian origin.&rdquo;',
   size='clamp(28px,5.8vmin,76px)', gap='3vmin'))
 A(LIST('The shape of all the stories', 'Our movement carried them forward,<br>' + G('often radically.'), [
     '<span style="color:var(--gold)">1.</span> Recovering what a region had lost: ' + G('baptism as an assurance of welcome.'),
@@ -907,7 +908,7 @@ OWN('Quiz', 'Q', 'on the space station.', [QUIZ.replace('data-a=sec-quiz ', '', 
 OWN('Toward each other again', 'T', 'Then the second split', _TOWARD)
 OWN('Openness', 'O', 'This is what I admire about this story. People willing', _CARRY)   # Micah, 2026-12-20: "62-65 make a side path"
 SIDEPATHS.insert(0, SIDEPATHS.pop())   # first off its slide, ahead of Creeds as tests and Deism
-OWN('To close', 'C', 'creation is renewed', _CLOSE)
+OWN('To close', 'C', 'every voice raised in song', _CLOSE)   # off the last thesis slide (Micah, 2026-12-20: "yes")
 
 # insert each path after its Chapter 12 slide, after any paths already hanging there
 _side = [False] * len(S)
