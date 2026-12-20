@@ -205,8 +205,8 @@ A('<section class="slide breath"><div class=eyebrow>What is our Church of Christ
   '<h2 style="max-width:none">An embodiment of the deepest values of that universal church:<br>'   # Micah, 2026-12-20
   '<span style="color:var(--gold)">the priesthood of all believers, taken to a radical extent.</span></h2>'
   '<div style="display:flex;justify-content:center;gap:4vw;flex-wrap:wrap;margin-top:4vmin;font-size:clamp(26px,5.4vmin,70px)">'
-  '<span class=frag>And freedom.</span><span class=frag>Science and reason.</span><span class=frag>Unity on Christ alone.</span></div>'
-  '<aside class=notes>Three clicks (Micah, 2026-12-20: &ldquo;like 10. With freedom, science and reason, and unity on christ alone as add-ons&rdquo;; 10 = the side-path card &ldquo;An embodiment&hellip; taken to a radical extent&rdquo;). ' + _W + '&ldquo;What is our Church of Christ? A movement of reform, moving forward the universal values of the church, particularly focused on priesthood, and freedom, and science and reason, and unity on Christ alone. And which still has the power to advance those things today. And so that&rsquo;s a movement that I not only want to share the story of, but invite people into, so that we can continue to advance those things together.&rdquo; Say the last part aloud: still the power to advance them today; not only a story to share, but an invitation.' + '</aside></section>')
+  '<span class=frag>And freedom.</span><span class=frag>Science and reason.</span><span class=frag>Unity on Christ alone.</span><span class=frag>And the future.</span></div>'   # future: Micah, 2026-12-20, "add future"
+  '<aside class=notes>Four clicks; the fourth, the future, added at Micah&rsquo;s word (2026-12-20: &ldquo;add future&rdquo;), from the class&rsquo;s values board (Chapters 1&ndash;2: Unity, Priesthood, Future). (Micah, 2026-12-20: &ldquo;like 10. With freedom, science and reason, and unity on christ alone as add-ons&rdquo;; 10 = the side-path card &ldquo;An embodiment&hellip; taken to a radical extent&rdquo;). ' + _W + '&ldquo;What is our Church of Christ? A movement of reform, moving forward the universal values of the church, particularly focused on priesthood, and freedom, and science and reason, and unity on Christ alone. And which still has the power to advance those things today. And so that&rsquo;s a movement that I not only want to share the story of, but invite people into, so that we can continue to advance those things together.&rdquo; Say the last part aloud: still the power to advance them today; not only a story to share, but an invitation.' + '</aside></section>')
 
 A(SECT('Part I', 'A Unity Movement', 'What would we give up for it?', 'Micah&rsquo;s summation (2026-12-14): we started out as a unity movement; unity is defined by what you are willing to sacrifice for it; we would not sacrifice radical freedom of conscience, nor the priesthood of all believers; so that became our defining character.'))
 A(CARD('We started out as<br>' + G('a unity movement.'),
@@ -609,7 +609,7 @@ CONF3 = QK('&ldquo;We receive men of all denominations under heaven &mdash; of a
   size='clamp(38px,7.8vmin,100px)', width='28ch')
 WAY3B = CARD('It will be on recognition,<br>' + G('and the confession that Jesus is the Christ.'),
   _M4 + '&ldquo;It will be on the basis of, first of all, this recognition and an understanding of that our unity consists in the fact that we profess that Jesus is the Christ.&rdquo; Walter Scott: the creed of the church is the Messiahship; &ldquo;By a series of negations, I might exclude every creed in Christendom&hellip; but I would arrive at the above at last&rdquo; (<i>The Messiahship</i>, 1859, p. 275).', 'Four ways &middot; 3')
-WAY4 = CARD('4. Our practices embody that unity,<br>' + G('and they are the ecumenical practices.'),
+WAY4 = CARD('4. Our practices embody that unity and that priesthood,<br>' + G('as ecumenical practices.'),   # Micah, 2026-12-20
   _M4 + '&ldquo;And 4, we have these practices that attempt to embody that unity. And those practices are also the ecumenical practices. They are the ones that have been already part of the story of the universal church and the ecumenical movements within it.&rdquo; Next: the World Council of Churches on the Supper; then Vatican II on the people&rsquo;s participation; then our practices one by one. Research: database, <i>Arguments/The Ecumenical Movement Recommends Our Practices</i>.', 'Four ways &middot; 4')
 LIMA4 = QK('&ldquo;As the eucharist celebrates the resurrection of Christ, ' + GOLDQ('it is appropriate that it should take place at least every Sunday.') + '&rdquo;',
   'World Council of Churches, Faith and Order, <i>Baptism, Eucharist and Ministry</i> (Lima, 1982), Eucharist &sect;31', 'Every Lord&rsquo;s day', 'lima',
@@ -850,14 +850,15 @@ NEW = [
   # 62-65 (the carry-forward question, openness, Remain open) are a side path off the slide above (Micah, 2026-12-20: "62-65 make a side path")
   # 1. the four ways of unity
   MARK('sec-carry', FOUR),
-  WAY1, P('Unity is recognizing that priesthood'), P('It is the image of Christ the Christian looks for'), P('Where we narrowed it'),
-  WAY2, P('None of this was ours alone'), P('The Reformation: every believer a priest.'), P('One of the two great Reformers'), P('It is catholic.'),
-  WAY3, CONF3, WAY3B,
+  # Micah, 2026-12-20: "drop 61, 63, 65, 67, 68, 75, 76, 79, 81, 82" (set aside in _SETASIDE); "swap 70 71"
+  WAY1, P('It is the image of Christ the Christian looks for'),
+  WAY2, P('The Reformation: every believer a priest.'),
+  WAY3, WAY3B, CONF3,
   WAY4, LIMA4, P('Who wrote this?'),
   # 2. the priesthood
-  P('Every believer a priest.'), P('whoever comes out of the water of baptism'), P('Our defining character •'),
-  P('The table Anyone may be invited'), P('Being a royal priesthood'), P('Scripture The Bible: common ground'),
-  P('so soon as they have believingly been immersed'), P('No one sings for you.'), P('Our practices •'),
+  P('Our defining character •'),
+  P('The table Anyone may be invited'), P('Scripture The Bible: common ground'),
+  P('Our practices •'),
   P('Empowered to serve at the table'), P('The distinction of clergy and laity'),
   # 3. embodying God's future
   P('And hast made us unto our God kings and priests'), P('practiced today as a microcosm.'), P('creation is renewed'),
@@ -879,7 +880,9 @@ _sp = {lab: sl for lab, ch, aft, sl in SIDEPATHS}
 _WRONG = G_('What went wrong?', 'Candidates •', 'The motto turned around') + _sp['Garrison, 1891'] + G_('The rulebook "makes the Bible', 'premature fossilization.') + _sp['The reform continues'] + G_('Make anything else a term of communion')
 SIDEPATHS[:] = [x for x in SIDEPATHS if x[0] not in ('Garrison, 1891', 'The reform continues')]
 # set aside: section titles of the old order and the old quiz picture
-_SETASIDE = G_('One movement for unity, three churches.',  # Micah, 2026-12-20: "Drop 29 three churches"
+_SETASIDE = G_('Unity is recognizing that priesthood', 'Where we narrowed it', 'None of this was ours alone', 'One of the two great Reformers', 'It is catholic.',
+                'Every believer a priest.', 'whoever comes out of the water of baptism', 'Being a royal priesthood', 'so soon as they have believingly been immersed', 'No one sings for you.',  # Micah, 2026-12-20: "drop 61, 63, 65, 67, 68, 75, 76, 79, 81, 82"
+                'One movement for unity, three churches.',  # Micah, 2026-12-20: "Drop 29 three churches"
                 'open to all that is truly rational.', 'This creed system has been the fruitful source',  # Micah, 2026-12-20: "drop 67 68"
                 '1849 The American Christian Missionary Society',  # replaced by TL1/TL2 (2026-12-20)
                 'voiced, not yet extended',  # Micah, 2026-12-20: "Drop slide 11"
@@ -889,12 +892,16 @@ _CARRY = [P("What's worth carrying forward?").replace('<aside class=notes>', '<a
 _missing = [(i, _plain(x)[:80]) for i, x in enumerate(_POOL) if i not in _used]
 assert not _missing, 'consolidate: slides not placed: %r' % _missing
 # hang-points that moved (Micah's new spine)
-_REHANG = {'Two ways not to become a sect': 'It is catholic.', 'Creeds as tests': 'This is what I admire about this story. People willing',
-           'Who may ordain?': 'Every believer a priest.'}
+_REHANG = {'Two ways not to become a sect': 'The Reformation: every believer a priest.', 'Creeds as tests': 'This is what I admire about this story. People willing',
+           'Who may ordain?': 'Who wrote this?',
+           # their slides were dropped (2026-12-20); each path moves to the spine slide before
+           'Your questions': 'The Church of Christ is everyone who has faith in Christ.', 'Wright on unity': 'The Reformation: every believer a priest.',
+           'Campbell on unity': 'The Reformation: every believer a priest.', 'Kings and priests, 1830': 'Scripture The Bible: common ground'}
 SIDEPATHS[:] = [(lab, ch, _REHANG.get(lab, aft), sl) for lab, ch, aft, sl in SIDEPATHS]
 S[:] = NEW   # the lead-in side path 'Who may have the Word?' dropped (Micah, 2026-12-20: "drop the side path off of 5"); its slides stay in _LEADIN
 # 'The first way in' dropped (Micah, 2026-12-20: "drop 'the first way in', i think it's redundant now"); its slides stay set aside in _FIRST
-OWN('Burlington, 1819', 'B', 'Where we narrowed it', _BURL)
+OWN('Burlington, 1819', 'B', 'Who is a Christian?', _BURL)
+SIDEPATHS.insert(0, SIDEPATHS.pop())   # first off its slide, ahead of Lunenburg (so the map hangs it from the spine)
 OWN('Quiz', 'Q', 'on the space station.', [QUIZ.replace('data-a=sec-quiz ', '', 1)])
 # 'What went wrong?' dropped (Micah, 2026-12-20: "Drop 29 what went wrong"); its slides stay set aside in _WRONG
 OWN('Toward each other again', 'T', 'Then the second split', _TOWARD)
