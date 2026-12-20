@@ -783,7 +783,7 @@ NEW = [
   P('How did one movement become three churches?'), TL1, SANDCREEK, TL2, P('I do not know a more fearful sin'), P('If there is a real division'),
   P('One movement for unity, three churches.'),
   CARD('Two issues that went<br>' + G('to the heart of our movement.'), 'Micah (2026-12-20). The missionary societies, and instrumental music. Both are about the priesthood of the people: who governs, and who sings.', 'Our divorce'),
-  MARK('sec-soc', _SOCQ)] + _SOC + [
+  MARK('sec-soc', _SOCQ)] + [x for x in _SOC if 'I was president of a missionary society' not in x] + [   # McGarvey set aside (Micah, 2026-12-20: "drop 33")
   MARK('sec-instr', _INSQ)] + _INSTR + [
   P('We divided over the one thing everyone does together'),
   # The story of singing, as I would have told it
