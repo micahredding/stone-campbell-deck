@@ -808,12 +808,13 @@ NEW = [
   MARK('sec-women', P('What about women?')), P('all exhorted with great effect'), P('Of this sort was Phebe'),
   P('When each church first ordained a woman'), P('A Methodist preacher'), CRANK, HOLMAN, HOLQ1, HOLQ2, HOLPENT, P('The women organize'), P('as quiet as the rising sun'), P('We lost it in the divorce.'), TREE,
   # Open questions: our divorce
-  P('How did one movement become three churches?'), TL1, LIP(SANDCREEK), TL2, LIP(P('I do not know a more fearful sin')), LIP(P('If there is a real division')), SPLIT2,
+  P('How did one movement become three churches?'), TL1, LIP(SANDCREEK), TL2, LIP(P('I do not know a more fearful sin')), LIP(P('If there is a real division')),   # SPLIT2 moved after the instrument (Micah, 2026-12-20)
   P('One movement for unity, three churches.'),
   CARD('Two issues that went<br>' + G('to the heart of our movement.'), 'Micah (2026-12-20). The missionary societies, and instrumental music. Both are about the priesthood of the people: who governs, and who sings.', 'Our divorce'),
-  MARK('sec-soc', _SOCQ)] + [_socpic(x) for x in _SOC if 'I was president of a missionary society' not in x] + [   # McGarvey set aside (Micah, 2026-12-20: "drop 33")
+  MARK('sec-soc', _SOCQ)] + [_socpic(x) for x in _SOC if x is not CWBM and not any(k in x for k in ('I was president of a missionary society', 'Campbell, its president', 'but it was bad for my people'))] + [   # McGarvey set aside (Micah, 2026-12-20: "drop 33"); Campbell as president, the CWBM and Cassius dropped (Micah, 2026-12-20)
   MARK('sec-instr', _INSQ)] + _INSTR + [
   P('We divided over the one thing everyone does together'),
+  SPLIT2,   # Micah, 2026-12-20: "Move the second split slide after 41, and hang the side path off of that"
   # The story of singing, as I would have told it
   MARK('sec-singing', SECT('', 'The Story of Singing', 'As I would have told it', 'Micah (2026-12-18, 2026-12-20): the story of singing, as I would have told it.')),
   P('toward democratizing the means of worship'), P('Bibles in every language:'), P('insisting, to a fault'), P('Worship is not something we watch'),
@@ -881,7 +882,7 @@ S[:] = NEW[:_t + 1] + _LEADIN + NEW[_t + 1:]
 OWN('Burlington, 1819', 'B', 'Where we narrowed it', _BURL)
 OWN('Quiz', 'Q', 'on the space station.', [QUIZ.replace('data-a=sec-quiz ', '', 1)])
 OWN('What went wrong?', 'W', 'One movement for unity, three churches.', _WRONG)
-OWN('Toward each other again', 'T', 'We divided over the one thing everyone does together', _TOWARD)
+OWN('Toward each other again', 'T', 'Then the second split', _TOWARD)
 OWN('To close', 'C', 'creation is renewed', _CLOSE)
 
 # insert each path after its Chapter 12 slide, after any paths already hanging there
