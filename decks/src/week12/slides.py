@@ -818,7 +818,7 @@ NEW = [
   P('toward democratizing the means of worship'), P('Bibles in every language:'), P('insisting, to a fault'), P('Worship is not something we watch'),
   # The shape of all the stories
   MARK('sec-shape2', SECT('', 'The Shape of All the Stories', 'As I would have told it', 'Micah (2026-12-18, 2026-12-20).')),
-  P('have always been hard to live out'), P('Reformers in every era'), P('Our movement carried them forward'),
+  P('have always been hard to live out'), P('Reformers in every era'), P('Our movement carried them forward'), FOUR.replace('<aside class=notes>', '<aside class=notes>A copy (Micah, 2026-12-20: &ldquo;copy to after 50&rdquo;); the four ways come in full under &ldquo;What&rsquo;s worth carrying forward?&rdquo; ', 1),
   # What is the Church of Christ?
   P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('And so I am in communion with'), CARD('What is<br>' + G('<i>our</i> Church of Christ?'), 'Micah (2026-12-20): a title slide like &ldquo;What is the Church of Christ?&rdquo; Pause; then the answer.', 'The thesis'), P('What is our Church of Christ? An embodiment of the deepest values'), P('every voice raised in song'),   # Micah, 2026-12-20: "then 64 goes after 55"
 
