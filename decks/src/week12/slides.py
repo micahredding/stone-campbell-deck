@@ -300,7 +300,7 @@ A(CARD('And what is<br>' + G('<i>our</i> Church of Christ?'), 'The tradition we 
 A(CARD('An embodiment of the deepest values of that universal church:<br>' + G('the priesthood of all believers, taken to a radical extent.'),
   'Micah&rsquo;s thesis (2026-12-13): &ldquo;an attempt to express the true values of the Christian tradition, rooted in the priesthood of all believers, taken to a radical extent.&rdquo;', 'The thesis'))
 A(BULLETS('A church', ['Open to ' + G('all that is truly rational.'), 'Open to ' + G('the whole Body of Christ.'),
-  'Embodying ' + G('God&rsquo;s future:') + ' an open table, baptism, Scripture as shared ground and story, every voice raised in song.'],
+  'Embodying ' + G('God&rsquo;s future:') + ' an open table, baptism as welcome, Scripture as shared ground and story, every voice raised in song.'],   # "baptism as welcome": Micah, 2026-12-20
   'Three clicks. &ldquo;Open to all that is truly rational&rdquo; is Benedict&rsquo;s phrase for Christianity (Subiaco; Chapter 11&rsquo;s mirror): what he says of the whole church, we set out to be.', size='clamp(28px,6vmin,80px)'))
 
 # ---------- OPEN QUESTIONS (Micah, 2026-12-15) ----------
