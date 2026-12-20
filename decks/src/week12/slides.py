@@ -818,7 +818,7 @@ NEW = [
   MARK('sec-shape2', SECT('', 'The Shape of All the Stories', 'As I would have told it', 'Micah (2026-12-18, 2026-12-20).')),
   P('have always been hard to live out'), P('Reformers in every era'), P('Our movement carried them forward'),
   # What is the Church of Christ?
-  P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('And so I am in communion with'), P('A movement of reform, carrying forward'),
+  P('The thesis What is the Church of Christ?'), P('That the Church of Christ upon earth is essentially'), P('And so I am in communion with'), CARD('What is<br>' + G('<i>our</i> Church of Christ?'), 'Micah (2026-12-20): a title slide like &ldquo;What is the Church of Christ?&rdquo; Pause; then the answer.', 'The thesis'), P('A movement of reform, carrying forward'),
   # Unpacking it: catholic; open to the whole Body; open to all that is truly rational; embodied in our practices
   # Our class questions (Micah, 2026-12-20: "I think this take on the story is what I find beautiful here. The four ways of unity, the
   # emphasis on priesthood, and the embodying God's future are my answer to what we can carry forward.") Each question to the room, then his answer.
