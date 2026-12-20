@@ -18,6 +18,7 @@ SIDE = [   # (label, first-slide anchor, last-slide anchor)
     ('Burlington, 1819', '<!--spB-a-->', '<!--spB-b-->'),
     ('Lipscomb answers', '<!--spL-a-->', '<!--spL-b-->'),
     ('Toward each other again', '<!--spT-a-->', '<!--spT-b-->'),
+    ('Openness', '<!--spO-a-->', '<!--spO-b-->'),
     ('To close', '<!--spC-a-->', '<!--spC-b-->'),
     ('Two ways not to become a sect', '<!--sp1-a-->', '<!--sp1-b-->'),
     ('Creeds as tests', '<!--sp2-a-->', '<!--sp2-b-->'),

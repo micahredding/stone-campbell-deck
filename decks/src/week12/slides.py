@@ -191,9 +191,9 @@ A(LIST('The shape of all the stories', 'Reformers in every era<br>' + G('pushed 
   'Two clicks. ' + _W + '&ldquo;Reformers in every era have pushed these forward. Often Protestants like Luther. Sometimes as we saw last week, as pope Benedict told us, in what we think of as secular entities, such as the scientific revolution and the enlightenment.&rdquo; Chapter 11: Benedict, &ldquo;the Enlightenment is of Christian origin.&rdquo;',
   size='clamp(28px,5.8vmin,76px)', gap='3vmin'))
 A(LIST('The shape of all the stories', 'Our movement carried them forward,<br>' + G('often radically.'), [
-    'Recovering what a region had lost: ' + G('baptism as an assurance of welcome.'),
-    'Taking ' + G('incredibly seriously') + ' what everyone claimed.',
-    'Anticipating by centuries ' + G('where the whole church is going:') + ' non-denominational, ecumenical, modern-language Bibles, what we say about infants who have died.'],
+    '<span style="color:var(--gold)">1.</span> Recovering what a region had lost: ' + G('baptism as an assurance of welcome.'),
+    '<span style="color:var(--gold)">2.</span> Taking ' + G('incredibly seriously') + ' what everyone claimed.',
+    '<span style="color:var(--gold)">3.</span> Anticipating by centuries ' + G('where the whole church is going:') + ' non-denominational, ecumenical, modern-language Bibles, what we say about infants who have died.'],
   'Three clicks. ' + _W + '&ldquo;Our movement picked up these values and carried them forward, in often radical ways. Sometimes by recovering something that had been lost in a particular region, such as baptism as an assurance of welcome; sometimes by grabbing something everyone claimed, and taking it incredibly seriously; sometimes by anticipating by centuries where the universal church is going&mdash;like the non-denominational movement, the ecumenical movement, modern language translations, or, I think, what we say about infants who have died.&rdquo; Baptism and infants: Chapter 10.',
   size='clamp(24px,5vmin,64px)', gap='3vmin'))
 # What is the Church of Christ?
@@ -577,7 +577,7 @@ HANG('Lunenburg', 'Chapter 10', 'Who is a Christian?', LIFT('week10', 'Side path
 HANG('The whole history of division', 'Chapter 8', 'How one movement became three churches', LIFT('week8', 'Two thousand years of division &middot; 1', until='come together?</span></h2>'))
 HANG('Garrison, 1891', 'Chapter 11', 'The motto turned around', LIFT('week11', 'perpetual progress in the knowledge of our Lord Jesus Christ'))
 HANG('The reform continues', 'Chapter 11', 'Fossilization', LIFT('week11', 'The reform continues', 'ours to continue in our time'))
-HANG('Deism, Atheism, Skepticism', 'Chapter 11', 'And: openness to all that is truly rational.', LIFT('week11', 'data-a=deism'))
+HANG('Deism, Atheism, Skepticism', 'Chapter 11', 'This is what I admire about this story. People willing', LIFT('week11', 'data-a=deism'))
 
 # ---------- UNITY WITH THE WHOLE BODY: FOUR WAYS (Micah, 2026-12-20) ----------
 # "I'm trying to capture the idea of unity with the whole body of Christ, and I think what ultimately is 4 different ways. One is Thomas
@@ -645,6 +645,14 @@ FUNDAMENTAL = LIST('Most fundamentally', 'A movement willing, at any point,<br>'
   size='clamp(30px,6.2vmin,80px)', gap='2.4vmin').replace('class=litany style="text-align:left;', 'class=litany style="text-align:center;', 1)
 WILDER = CARD('And to imagine it was bigger and broader and wilder<br>' + G('than most others had dared to dream.'),
   _MA + '&ldquo;And to imagine that it was bigger and broader and wilder than most others had dared to dream.&rdquo; Our wild democracy. Let it land; then the class&rsquo;s turn.', 'What I admire')
+
+ADMIRED = LIST('What I admire', 'This is what I admire about this story.', [   # Micah, 2026-12-20: "58-61 combine into one slide"
+    'People willing to ' + G('recognize the unity') + ' of the body of Christ: to defy religious authorities, fight violence itself, recognize ' + G('the priesthood of all believers') + ' and ' + G('freedom of conscience,') + ' and sacrifice their own institutions.',
+    'A tradition of ' + G('challenging and critiquing tradition.'),
+    'Willing at any point to ' + G('challenge everything') + ' that had come before; open to ' + G('all that was truly rational') + ' and to ' + G('the entirety of the body of Christ.'),
+    'And to imagine it was bigger and broader and wilder ' + G('than most others had dared to dream.')],
+  'Four clicks. ' + _MA + 'one slide for the four that were here (&ldquo;People who were willing&rdquo;, &ldquo;A tradition of challenging&rdquo;, &ldquo;Most fundamentally&rdquo;, &ldquo;bigger and broader and wilder&rdquo;; set aside, not deleted). His words in full: &ldquo;The story of people who were willing to break through barriers to try to recognize the unity of the body of Christ. People who are willing to take risks, to go against religious authorities. People who were willing to fight violence itself to try to bring about unity. People who were willing to go to great lengths to recognize the priesthood of all believers, to affirm, to recognize their freedom of conscience, and try to extend unity with them across that freedom. People who are willing to sacrifice their own institutions, the things that they had themselves built, to pursue that unity. A tradition of challenging and critiquing tradition. &hellip; Most fundamentally, a tradition, a movement of people who were willing at any point to challenge everything that had come before. To challenge and reconsider. To open themselves to all that was truly rational. And to open themselves to the entirety of the body of Christ. And to imagine that it was bigger and broader and wilder than most others had dared to dream.&rdquo; Our wild democracy. Let it land; then the class&rsquo;s turn.',
+  size='clamp(22px,4.3vmin,54px)', gap='2.2vmin')
 
 # ---------- MORE WOMEN (Micah, 2026-12-20: "Sure sounds good") ----------
 def TEXTINFO(eyebrow, name, lines, note):   # INFO without a picture
@@ -837,14 +845,11 @@ NEW = [
   # emphasis on priesthood, and the embodying God's future are my answer to what we can carry forward.") Each question to the room, then his answer.
   MARK('sec-questions', CARD('Our class<br>' + G('questions.'), 'Micah (2026-12-20): &ldquo;Class questions was what is beautiful here what do we carry forward.&rdquo; The two questions asked at the end of every chapter, now for the whole semester. For each: ask the room first, then my answer.', 'Every chapter')),
   # What's beautiful here? My answer: this take on the story
-  BOTHQ, MARK('sec-beautiful', P("What's beautiful here?")), ADMIRE, PEOPLE, CHALLENGE, FUNDAMENTAL, WILDER,
+  BOTHQ, MARK('sec-beautiful', P("What's beautiful here?")), ADMIRE, ADMIRED,
   # What's worth carrying forward? My answer: the four ways of unity, the priesthood, embodying God's future
-  MARK('sec-carry', P("What's worth carrying forward?").replace('<aside class=notes>', '<aside class=notes>Ask the room first; then my answer (Micah, 2026-12-20): the four ways of unity, the emphasis on priesthood, and embodying God&rsquo;s future. ', 1)),
-  # open to all that is truly rational
-  P('And: openness to all that is truly rational.'), P('An openness to the future, to discovery, to science.'), 
-  P('Remain open. Study for yourself.'),
+  # 62-65 (the carry-forward question, openness, Remain open) are a side path off the slide above (Micah, 2026-12-20: "62-65 make a side path")
   # 1. the four ways of unity
-  FOUR,
+  MARK('sec-carry', FOUR),
   WAY1, P('Unity is recognizing that priesthood'), P('It is the image of Christ the Christian looks for'), P('Where we narrowed it'),
   WAY2, P('None of this was ours alone'), P('The Reformation: every believer a priest.'), P('One of the two great Reformers'), P('It is catholic.'),
   WAY3, CONF3, WAY3B,
@@ -879,10 +884,12 @@ _SETASIDE = G_('One movement for unity, three churches.',  # Micah, 2026-12-20: 
                 '1849 The American Christian Missionary Society',  # replaced by TL1/TL2 (2026-12-20)
                 'voiced, not yet extended',  # Micah, 2026-12-20: "Drop slide 11"
                 'But mostly, the priesthood of all believers.', 'Extra points if you can sing this.', 'A second way in', 'Part II Priesthood Our defining character', 'Part III Unity With the whole church')
+_CARRY = [P("What's worth carrying forward?").replace('<aside class=notes>', '<aside class=notes>Ask the room first; then my answer (Micah, 2026-12-20): the four ways of unity, the emphasis on priesthood, and embodying God&rsquo;s future. ', 1),
+          P('And: openness to all that is truly rational.'), P('An openness to the future, to discovery, to science.'), P('Remain open. Study for yourself.')]
 _missing = [(i, _plain(x)[:80]) for i, x in enumerate(_POOL) if i not in _used]
 assert not _missing, 'consolidate: slides not placed: %r' % _missing
 # hang-points that moved (Micah's new spine)
-_REHANG = {'Two ways not to become a sect': 'It is catholic.', 'Creeds as tests': 'And: openness to all that is truly rational.',
+_REHANG = {'Two ways not to become a sect': 'It is catholic.', 'Creeds as tests': 'This is what I admire about this story. People willing',
            'Who may ordain?': 'Every believer a priest.'}
 SIDEPATHS[:] = [(lab, ch, _REHANG.get(lab, aft), sl) for lab, ch, aft, sl in SIDEPATHS]
 S[:] = NEW   # the lead-in side path 'Who may have the Word?' dropped (Micah, 2026-12-20: "drop the side path off of 5"); its slides stay in _LEADIN
@@ -891,6 +898,8 @@ OWN('Burlington, 1819', 'B', 'Where we narrowed it', _BURL)
 OWN('Quiz', 'Q', 'on the space station.', [QUIZ.replace('data-a=sec-quiz ', '', 1)])
 # 'What went wrong?' dropped (Micah, 2026-12-20: "Drop 29 what went wrong"); its slides stay set aside in _WRONG
 OWN('Toward each other again', 'T', 'Then the second split', _TOWARD)
+OWN('Openness', 'O', 'This is what I admire about this story. People willing', _CARRY)   # Micah, 2026-12-20: "62-65 make a side path"
+SIDEPATHS.insert(0, SIDEPATHS.pop())   # first off its slide, ahead of Creeds as tests and Deism
 OWN('To close', 'C', 'creation is renewed', _CLOSE)
 
 # insert each path after its Chapter 12 slide, after any paths already hanging there
