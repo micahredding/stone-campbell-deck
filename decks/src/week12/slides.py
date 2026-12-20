@@ -687,6 +687,14 @@ DLPENT = QK('&ldquo;Well if our sister will look back into the first chapter she
   size='clamp(34px,7vmin,90px)', width='30ch')
 OWN('Lipscomb answers', 'L', 'Holman on Pentecost', [DLPENT])
 
+# Micah, 2026-12-20: "After 20, give me a picture slide showing the three churches. We have one from earlier in the season, with Stone and
+# Campbell and the Three Churches coming out of it" (Chapter 2's tree, borrowed as taught; the week 3 engine fills its portraits)
+w2 = _load('w2slides', 'week2/slides.py')
+TREE = next(x for x in w2.S if 'treeslide' in x)
+TREE = (TREE.replace('<section class="slide treeslide">', '<section class="slide treeslide" style="padding:2vmin 3vmin 6vmin">', 1)
+            .replace('<svg class=tree ', '<svg class=tree style="width:min(96vw,150vh);height:auto;display:block;margin:0 auto" ', 1)
+            .replace('<aside class=notes>', '<aside class=notes>Borrowed from Chapter 2, as taught (Micah, 2026-12-20). One movement, three churches: the a cappella Churches of Christ, the Christian Churches/Churches of Christ, the Christian Church (Disciples of Christ). How it happened is next. ', 1))
+
 # ---------- CONSOLIDATED (Micah, 2026-12-20) ----------
 # "I think we need: Victor Glover intro. Beginning end. / Quiz on shape notes. Need a simpler picture of these shapes on a staff. /
 # The Story of Singing as I would have told it / The shape of all the stories as I would have told it / What is the Church of Christ /
@@ -753,7 +761,7 @@ NEW = [
   P('The threads we left hanging'),
   # Open questions: women
   MARK('sec-women', P('What about women?')), P('all exhorted with great effect'), P('Of this sort was Phebe'),
-  P('When each church first ordained a woman'), P('A Methodist preacher'), CRANK, HOLMAN, HOLQ1, HOLQ2, HOLPENT, P('The women organize'), P('as quiet as the rising sun'), P('We lost it in the divorce.'),
+  P('When each church first ordained a woman'), P('A Methodist preacher'), CRANK, HOLMAN, HOLQ1, HOLQ2, HOLPENT, P('The women organize'), P('as quiet as the rising sun'), P('We lost it in the divorce.'), TREE,
   # Open questions: our divorce
   P('How did one movement become three churches?'), P('1849 The American Christian Missionary Society'), P('If there is a real division'), P('I do not know a more fearful sin'),
   P('One movement for unity, three churches.'),
