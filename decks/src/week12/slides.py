@@ -817,6 +817,7 @@ BOTHQ = ('<section class="slide room"><div class=eyebrow>Our class questions</di
 NEW = [
   # Opening: Glover, the beginning and the end
   MARK('sec-open', P('The Story, Promise, and Future')), P('One priesthood, one church'),   # Micah, 2026-12-20: "move 5 after 1"
+  QUIZ.replace('data-a=sec-quiz ', '', 1),   # the shape-note quiz back on the spine, before Glover (Micah, 2026-12-20: "put back in the shape notes slide")
   P('Victor Glover, from the moon.'), P('This class began at Cane Ridge'), P('on the space station.'),
   BOTHQ.replace('<aside class=notes>', '<aside class=notes>A copy, before Open Questions (Micah, 2026-12-20: &ldquo;put a copy of the class questions before Open Questions&rdquo;): name the two questions we will come back to at the end. ', 1),   # the quiz is a side path now (Micah, 2026-12-20: "put the quiz on a side path, before Open Questions put a copy there as well")
   # Micah, 2026-12-20: "I think we tackle the women and divorce question first, then do the story ofs and defining the CoC. So we end on that as what I would carry forward."
@@ -902,7 +903,6 @@ S[:] = NEW   # the lead-in side path 'Who may have the Word?' dropped (Micah, 20
 # 'The first way in' dropped (Micah, 2026-12-20: "drop 'the first way in', i think it's redundant now"); its slides stay set aside in _FIRST
 OWN('Burlington, 1819', 'B', 'Who is a Christian?', _BURL)
 SIDEPATHS.insert(0, SIDEPATHS.pop())   # first off its slide, ahead of Lunenburg (so the map hangs it from the spine)
-OWN('Quiz', 'Q', 'on the space station.', [QUIZ.replace('data-a=sec-quiz ', '', 1)])
 # 'What went wrong?' dropped (Micah, 2026-12-20: "Drop 29 what went wrong"); its slides stay set aside in _WRONG
 OWN('Toward each other again', 'T', 'Then the second split', _TOWARD)
 OWN('What I admire', 'A', 'Our movement carried them forward', [ADMIRE, ADMIRED])   # Micah, 2026-12-20: "turn 51-52 into a side path"

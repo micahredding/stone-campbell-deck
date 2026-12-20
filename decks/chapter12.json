@@ -20,29 +20,29 @@
   {
    "index": 2,
    "n": 3,
-   "title": "Artemis II April 2026 Victor Glover, from the moon.",
+   "title": "Quiz What are these? fa sol la mi Extra points if you can sing them.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 3,
    "n": 4,
-   "title": "Where we began This class began at Cane Ridge, at the communion table.",
+   "title": "Artemis II April 2026 Victor Glover, from the moon.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 4,
    "n": 5,
-   "title": "Last week Last week we ended with communion on the space station.",
+   "title": "Where we began This class began at Cane Ridge, at the communion table.",
    "path": "spine",
    "doc": null
   },
   {
    "index": 5,
    "n": 6,
-   "title": "Quiz What are these? fa sol la mi Extra points if you can sing them.",
-   "path": "Quiz",
+   "title": "Last week Last week we ended with communion on the space station.",
+   "path": "spine",
    "doc": null
   },
   {
@@ -1361,6 +1361,7 @@
   2,
   3,
   4,
+  5,
   6,
   7,
   8,
@@ -1431,13 +1432,6 @@
     133,
     134,
     135
-   ]
-  },
-  {
-   "label": "Quiz",
-   "fork": 4,
-   "slides": [
-    5
    ]
   },
   {
@@ -1685,39 +1679,39 @@
   },
   {
    "label": "Women",
-   "at": 7
+   "at": 8
   },
   {
    "label": "Divorce",
-   "at": 20
+   "at": 21
   },
   {
    "label": "Societies",
-   "at": 28
+   "at": 29
   },
   {
    "label": "Instrument",
-   "at": 31
+   "at": 32
   },
   {
    "label": "Singing",
-   "at": 37
+   "at": 38
   },
   {
    "label": "All the stories",
-   "at": 42
+   "at": 43
   },
   {
    "label": "Carry forward",
-   "at": 46
+   "at": 47
   },
   {
    "label": "Church of Christ",
-   "at": 55
+   "at": 56
   },
   {
    "label": "Close",
-   "at": 63
+   "at": 64
   }
  ],
  "docs": [
