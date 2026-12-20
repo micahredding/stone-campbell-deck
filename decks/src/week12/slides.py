@@ -854,11 +854,11 @@ NEW = [
   WAY1, P('It is the image of Christ the Christian looks for'),
   WAY2, P('The Reformation: every believer a priest.'),
   WAY3, WAY3B, CONF3,
-  WAY4, LIMA4, P('Who wrote this?'),
+  WAY4, P('Our practices •'), LIMA4,   # Our practices after way 4: Micah, 2026-12-20, "move 73 after 67"
+  P('Who wrote this?'),
   # 2. the priesthood
   P('Our defining character •'),
   P('The table Anyone may be invited'), P('Scripture The Bible: common ground'),
-  P('Our practices •'),
   P('Empowered to serve at the table'), P('The distinction of clergy and laity'),
   # 3. embodying God's future
   P('And hast made us unto our God kings and priests'), P('practiced today as a microcosm.'), P('creation is renewed'),
