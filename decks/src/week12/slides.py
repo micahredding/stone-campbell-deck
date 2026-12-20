@@ -741,7 +741,7 @@ NEW = [
   # Micah, 2026-12-20: "I think we tackle the women and divorce question first, then do the story ofs and defining the CoC. So we end on that as what I would carry forward."
   P('The threads we left hanging'),
   # Open questions: women
-  MARK('sec-women', P('What about women?')), P('all exhorted with great effect'), P('Of this sort was Phebe'), P('voiced, not yet extended'),
+  MARK('sec-women', P('What about women?')), P('all exhorted with great effect'), P('Of this sort was Phebe'),
   P('When each church first ordained a woman'), P('A Methodist preacher'), CRANK, HOLMAN, HOLQ1, HOLQ2, P('The women organize'), P('as quiet as the rising sun'), P('We lost it in the divorce.'),
   # Open questions: our divorce
   P('How did one movement become three churches?'), P('1849 The American Christian Missionary Society'), P('If there is a real division'), P('I do not know a more fearful sin'),
@@ -801,7 +801,8 @@ _sp = {lab: sl for lab, ch, aft, sl in SIDEPATHS}
 _WRONG = G_('What went wrong?', 'Candidates •', 'The motto turned around') + _sp['Garrison, 1891'] + G_('The rulebook "makes the Bible', 'premature fossilization.') + _sp['The reform continues'] + G_('Make anything else a term of communion')
 SIDEPATHS[:] = [x for x in SIDEPATHS if x[0] not in ('Garrison, 1891', 'The reform continues')]
 # set aside: section titles of the old order and the old quiz picture
-_SETASIDE = G_('But mostly, the priesthood of all believers.', 'Extra points if you can sing this.', 'A second way in', 'Part II Priesthood Our defining character', 'Part III Unity With the whole church')
+_SETASIDE = G_('voiced, not yet extended',  # Micah, 2026-12-20: "Drop slide 11"
+                'But mostly, the priesthood of all believers.', 'Extra points if you can sing this.', 'A second way in', 'Part II Priesthood Our defining character', 'Part III Unity With the whole church')
 _missing = [(i, _plain(x)[:80]) for i, x in enumerate(_POOL) if i not in _used]
 assert not _missing, 'consolidate: slides not placed: %r' % _missing
 # hang-points that moved (Micah's new spine)
