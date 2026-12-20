@@ -550,8 +550,8 @@ _SOC.append(QK('&ldquo;' + GOLDQ('Dollar marks') + ' are on our speeches and our
      'George H. Combs, president of the American Christian Missionary Society, at Norfolk &middot; <i>Christian-Evangelist</i>, October 31, 1907, p. 1392', 'Money', 'ce07',
      'The society&rsquo;s own president, the year of the census letter. He wanted the pulpit to have &ldquo;room for our Lipscombs and Sewells and Hardings, opponents of missionary societies&hellip;&rdquo; Lipscomb (1907): &ldquo;As they increased in number and wealth, many desired to become popular also.&rdquo; McGarvey (1898) accused the other side of &ldquo;hoarding their money&rdquo; from missions.', size='clamp(48px,10vmin,128px)', width='20ch'))
 _SOC.append(QK('&ldquo;I have always said that societies might be a good thing for white Christians, ' + GOLDQ('but it was bad for my people.') + '&rdquo;',
-     'S. R. Cassius, &ldquo;Our Colored Disciples,&rdquo; <i>Christian-Evangelist</i>, October 10, 1901, p. 1301', 'Race', 'cas01',
-     'Samuel Robert Cassius, a Black evangelist in Oklahoma Territory, founder of the Tohee Industrial School, later with the Churches of Christ. Just before: &ldquo;I have not fought organized work, except to keep it away from my race.&rdquo; In 1897 he called the societies &ldquo;trusts&hellip; money making concerns&rdquo; that never reached Black people &ldquo;on the same level&rdquo; as white. He wrote to both sides&rsquo; papers; the census line did not describe him.', size='clamp(40px,8.4vmin,108px)', width='26ch'))
+     'S. R. Cassius, &ldquo;Our Colored Disciples,&rdquo; <i>Christian-Evangelist</i>, October 10, 1901, p. 1301', 'From Oklahoma Territory', 'cas01',
+     'Context (Micah, 2026-12-20: &ldquo;I need to know what it&rsquo;s in relation to&rdquo;): a letter to the <i>Christian-Evangelist</i> (signed Tohee, Okla., Sept. 29, 1901), mostly an appeal for help: ten years of work, from three disciples to 150 across three counties; the Tohee Industrial School; his home about to be foreclosed. Earlier in the letter: &ldquo;When the convention met in Nashville, I went there to see if the negro board of education and evangelization would help me. I was told that it would be ten years before any help could be given to this work, and I told them that in ten years the work would not need the board, and praise the Lord! I did not miss it.&rdquo; Just before the quote: &ldquo;I have not fought organized work, except to keep it away from my race.&rdquo; The reason he gives right after: &ldquo;My people like office too well to have the temptation of being heads of societies placed before them.&rdquo; So: the society&rsquo;s board had told him to wait ten years, and he did not want the societies&rsquo; offices among Black churches. Samuel Robert Cassius (1853&ndash;1931), born enslaved in Virginia; later with the Churches of Christ. Portrait: from the class site (see SOURCES.md).', size='clamp(40px,8.4vmin,108px)', width='26ch'))
 _SOC.append(QK('&ldquo;a general organization of the churches under ' + GOLDQ('a missionary society with a moneyed membership') + '&hellip; This is a subversion of the fundamental principle on which the churches were based.&rdquo;',
      'David Lipscomb to the Director of the Census, June 22, 1907 &middot; <i>Gospel Advocate</i>, July 18, 1907, p. 457', 'Lipscomb on the society', 'ga07',
      'Added 2026-12-18 (Micah: &ldquo;add a Lipscomb quote on the societies&rdquo;). Omitted at the ellipsis: &ldquo;and the adoption of instrumental music in the worship.&rdquo; He named both together. The sentence before: &ldquo;As they increased in number and wealth, many desired to become popular also, and sought to adopt the very human inventions that in the beginning of the movement had been opposed.&rdquo; &ldquo;Moneyed membership&rdquo;: the society&rsquo;s constitution gave votes by payment ($10 a year for a church delegate; $20 for life membership), which the 1910 census sketch names as the clause that gave most offense. Not on the slide: &ldquo;the church, God&rsquo;s only missionary society&rdquo; is C. A. Wheeler (<i>Advocate</i>, 1908), not Lipscomb.', size='clamp(36px,7.4vmin,96px)', width='30ch'))
@@ -770,6 +770,10 @@ def _tl(rows, built, note):
 _cut = next(k for k, (y, t) in enumerate(_SPLIT) if y == '1890') + 1
 TL1 = _tl(_SPLIT[:_cut], 0, 'Part 1 of the timeline: %d clicks, to 1890. Then Lipscomb on Sand Creek, then the timeline resumes. ' % _cut + _TLNOTE)
 TL2 = _tl(_SPLIT, _cut, 'Part 2: the timeline again, 1849&ndash;1890 already shown; %d clicks, 1892 to 1906. (Full notes on part 1.)' % (len(_SPLIT) - _cut))
+def _socpic(x):   # Micah, 2026-12-20: "the quote from Cassius, pair it with a photo / same for Combs if we can find one"
+    if 'bad for my people' in x: return SIDE(x, 'cassius-portrait.jpg')
+    if 'Dollar marks' in x: return SIDE(x, 'combs-1909-centennial-report.jpg')
+    return x
 NEW = [
   # Opening: Glover, the beginning and the end
   MARK('sec-open', P('The Story, Promise, and Future')), P('Victor Glover, from the moon.'), P('This class began at Cane Ridge'), P('on the space station.'),
@@ -783,7 +787,7 @@ NEW = [
   P('How did one movement become three churches?'), TL1, SANDCREEK, TL2, P('I do not know a more fearful sin'), P('If there is a real division'),
   P('One movement for unity, three churches.'),
   CARD('Two issues that went<br>' + G('to the heart of our movement.'), 'Micah (2026-12-20). The missionary societies, and instrumental music. Both are about the priesthood of the people: who governs, and who sings.', 'Our divorce'),
-  MARK('sec-soc', _SOCQ)] + [x for x in _SOC if 'I was president of a missionary society' not in x] + [   # McGarvey set aside (Micah, 2026-12-20: "drop 33")
+  MARK('sec-soc', _SOCQ)] + [_socpic(x) for x in _SOC if 'I was president of a missionary society' not in x] + [   # McGarvey set aside (Micah, 2026-12-20: "drop 33")
   MARK('sec-instr', _INSQ)] + _INSTR + [
   P('We divided over the one thing everyone does together'),
   # The story of singing, as I would have told it
